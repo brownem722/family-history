@@ -1,0 +1,380 @@
+# Roy Robson, 13th Battalion, 1915 to 1918.
+# Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
+title = "Sixteen hours"
+standfirst = "Roy Robson of Gladesville, Cecil’s younger brother, manned a machine gun for sixteen hours in the spring of 1918. He was killed that July, aged 20."
+person = "edwin-arthur-robson"
+template = "sixteen"
+look = "tunnel cutting"
+
+[views]
+ocean = ["oceans", 0, -46, 166, 50]
+pozieres = ["somme", 2.60, 49.965, 2.86, 50.085]
+march = ["somme", 2.44, 50.085, 2.80, 50.235]
+village = ["hebuterne", 2.600, 50.1035, 2.688, 50.143]
+cemetery = ["hebuterne", 2.618, 50.109, 2.670, 50.1325]
+river = ["somme", 2.24, 49.82, 2.68, 50.00]
+wood = ["hamel", 2.503, 49.871, 2.596, 49.913]
+
+[[layer]]
+id = "suevic"
+plate = "oceans"
+kind = "route"
+points = [[151.3, -33.9], [150, -40], [138, -41], [114, -36], [88, -12], [62, 7], [46, 12.2], [39, 20], [32.6, 30]]
+[[layer]]
+id = "suevic"
+plate = "oceans"
+kind = "text"
+text = "Suevic, December 1915"
+at = [92, -14]
+dx = 14
+dy = 20
+[[layer]]
+id = "marseilles"
+plate = "oceans"
+kind = "route"
+points = [[29.9, 31.2], [22, 34], [15, 36.2], [9, 40], [5.4, 43.3]]
+
+[[layer]]
+id = "base"
+plate = "somme"
+kind = "names"
+names = [["Albert", 2.650, 50.001, "dot", 9, 5], ["Pozières", 2.7275, 50.0405, "dot", 9, 9], ["Amiens", 2.298, 49.894, "dot", 9, 5], ["Allonville", 2.364, 49.940, "dot", 9, 5], ["Daours", 2.448, 49.902, "dot", -9, -5], ["Villers-Bretonneux", 2.518, 49.868, "dot", 9, 12], ["Hamel", 2.571, 49.900, "dot", 9, -3], ["Hébuterne", 2.636, 50.125, "dot", 0, 22], ["La Herlière", 2.566, 50.2065, "dot", -9, 0]]
+[[layer]]
+id = "mouquet"
+plate = "somme"
+kind = "names"
+names = [["Mouquet Farm", 2.7140, 50.0530, "dot", -9, -6]]
+[[layer]]
+id = "mouquet"
+plate = "somme"
+kind = "arrow"
+side = "own"
+points = [[2.655, 50.004], [2.690, 50.022], [2.712, 50.035], [2.7175, 50.0455]]
+[[layer]]
+id = "mouquet"
+plate = "somme"
+kind = "line"
+side = "enemy"
+points = [[2.690, 50.050], [2.705, 50.0520], [2.720, 50.0505], [2.738, 50.0520], [2.756, 50.0440]]
+[[layer]]
+id = "approach"
+plate = "somme"
+kind = "arrow"
+side = "own"
+points = [[2.566, 50.2065], [2.574, 50.185], [2.592, 50.166], [2.624, 50.169], [2.632, 50.149], [2.6355, 50.133]]
+[[layer]]
+id = "approach"
+plate = "somme"
+kind = "arrow"
+side = "enemy"
+points = [[2.775, 50.105], [2.725, 50.110], [2.675, 50.118]]
+[[layer]]
+id = "approach"
+plate = "somme"
+kind = "names"
+names = [["Souastre", 2.5641, 50.1527, "dot", -9, 0], ["Bienvillers", 2.6203, 50.1748, "dot", 9, -6]]
+[[layer]]
+id = "daours"
+plate = "somme"
+kind = "arrow"
+side = "own"
+points = [[2.522, 49.886], [2.490, 49.893], [2.453, 49.900]]
+
+[[layer]]
+id = "base"
+plate = "hebuterne"
+kind = "names"
+names = [["Hébuterne", 2.6322, 50.1258, "", 0, 0], ["Sailly-au-Bois", 2.5957, 50.1199, "", 0, 24], ["Gommecourt", 2.6441, 50.1401, "", 0, 0], ["Puisieux", 2.6920, 50.1167, "", -12, 0], ["Serre", 2.6709, 50.1047, "", 0, -8], ["Cemetery", 2.6381, 50.1194, "dot", -9, 14]]
+[[layer]]
+id = "clear"
+plate = "hebuterne"
+kind = "arrow"
+side = "own"
+points = [[2.6335, 50.1345], [2.6352, 50.1295], [2.6385, 50.1255], [2.6416, 50.1222]]
+[[layer]]
+id = "blines"
+plate = "hebuterne"
+kind = "line"
+side = "own"
+points = [[2.6418, 50.1220], [2.6404, 50.1208], [2.6387, 50.1202]]
+[[layer]]
+id = "blines"
+plate = "hebuterne"
+kind = "text"
+text = "B Company"
+class = "own"
+at = [2.6418, 50.1220]
+dx = 12
+dy = -4
+[[layer]]
+id = "attack"
+plate = "hebuterne"
+kind = "arrow"
+side = "enemy"
+points = [[2.6690, 50.1130], [2.6560, 50.1142], [2.6440, 50.1160], [2.6340, 50.1168]]
+[[layer]]
+id = "attack"
+plate = "hebuterne"
+kind = "arrow"
+side = "enemy"
+points = [[2.6545, 50.1085], [2.6528, 50.1118], [2.6500, 50.1150]]
+[[layer]]
+id = "bombers"
+plate = "hebuterne"
+kind = "arrow"
+side = "own"
+points = [[2.6418, 50.1220], [2.6420, 50.1208], [2.6404, 50.1195]]
+[[layer]]
+id = "held"
+plate = "hebuterne"
+kind = "line"
+side = "own"
+points = [[2.6418, 50.1220], [2.6416, 50.1206], [2.6403, 50.1194]]
+[[layer]]
+id = "held"
+plate = "hebuterne"
+kind = "text"
+text = "B Company"
+class = "own"
+at = [2.6418, 50.1220]
+dx = 12
+dy = -4
+[[layer]]
+id = "held"
+plate = "hebuterne"
+kind = "line"
+side = "enemy"
+points = [[2.6500, 50.1225], [2.6480, 50.1192], [2.6452, 50.1170], [2.6400, 50.1155]]
+
+[[layer]]
+id = "base"
+plate = "hamel"
+kind = "names"
+names = [["Hamel", 2.5712, 49.9001, "", 0, 0], ["Vaire Wood", 2.5510, 49.8893, "wood", 0, 0], ["Corbie", 2.5111, 49.9083, "", 0, 0], ["Vaire", 2.547, 49.9147, "", 0, 0], ["Warfusée", 2.5901, 49.8718, "", 0, -14]]
+[[layer]]
+id = "before"
+plate = "hamel"
+kind = "line"
+side = "own"
+points = [[2.5366, 49.8709], [2.5414, 49.8759], [2.5443, 49.8808], [2.5429, 49.8853], [2.5405, 49.8898], [2.5432, 49.8923], [2.5468, 49.8967], [2.5510, 49.9006], [2.5529, 49.9034], [2.5518, 49.9085], [2.5557, 49.9118], [2.5691, 49.9119]]
+[[layer]]
+id = "before"
+plate = "hamel"
+kind = "line"
+side = "enemy"
+points = [[2.5474, 49.8771], [2.5472, 49.8816], [2.5505, 49.8862], [2.5521, 49.8900], [2.5546, 49.8927], [2.5518, 49.8964], [2.5581, 49.8981], [2.5620, 49.9015], [2.5660, 49.9043], [2.5724, 49.9051]]
+[[layer]]
+id = "advance"
+plate = "hamel"
+kind = "arrow"
+side = "own"
+points = [[2.5380, 49.8842], [2.5445, 49.8836], [2.5490, 49.8829], [2.5550, 49.8834], [2.5605, 49.8866]]
+[[layer]]
+id = "won"
+plate = "hamel"
+kind = "line"
+side = "own"
+points = [[2.5545, 49.8790], [2.5614, 49.8843], [2.5628, 49.8885], [2.5665, 49.8940], [2.5770, 49.9005], [2.5820, 49.9075]]
+[[layer]]
+id = "relief"
+plate = "hamel"
+kind = "line"
+side = "own"
+points = [[2.5085, 49.8839], [2.5157, 49.8838], [2.5270, 49.8836], [2.5338, 49.8833]]
+[[layer]]
+id = "relief"
+plate = "hamel"
+kind = "text"
+text = "B Company, Pioneer Switch"
+class = "own"
+at = [2.5270, 49.8836]
+dx = 0
+dy = 26
+[[layer]]
+id = "relief"
+plate = "hamel"
+kind = "route"
+side = "own"
+points = [[2.5570, 49.8842], [2.5440, 49.8860], [2.5320, 49.8900], [2.5194, 49.8944]]
+[[layer]]
+id = "relief"
+plate = "hamel"
+kind = "text"
+text = "The rest of the battalion"
+class = "own"
+at = [2.5320, 49.8900]
+dx = 14
+dy = -14
+
+[[step]]
+date = "20 Dec 1915"
+place = "Sydney"
+view = "ocean"
+show = ["suevic"]
+title = "A storeman, aged 19"
+text = "He enlisted in August 1915 and sailed on the Suevic five days before Christmas. His brother Cecil had just been brought home wounded from Gallipoli."
+source = "Army file; embarkation roll"
+
+[[step]]
+date = "8 Jun 1916"
+place = "Marseilles"
+view = "ocean"
+show = ["marseilles"]
+title = "Egypt, then France"
+text = "Roy joined the 13th Battalion at Tel-el-Kebir in March, was twice in hospital that April and May, and landed at Marseilles in June."
+source = "Army file"
+
+[[step]]
+date = "13 Aug 1916"
+place = "Near Mouquet Farm"
+view = "pozieres"
+show = ["mouquet"]
+night = true
+title = "Until half past two"
+text = "At half past ten on the night of the 12th the battalion went forward from Pozières towards Mouquet Farm and took a German dugout full of shells. The German guns replied until half past two. About eighty of the battalion were wounded over the two days, and Roy was one of them. It was thirteen months before he saw his battalion again, on 10 September 1917."
+source = "13th Battalion war diary, August 1916; Army file"
+
+[[step]]
+date = "26 Mar 1918"
+place = "La Herlière"
+view = "march"
+show = ["approach"]
+title = "Enemy have broken through"
+text = "The German spring offensive was five days old. The message came at noon: the enemy were through at Hébuterne. The battalion was on the road in three quarters of an hour. At Humbercamps they heard that armoured cars had reached Souastre. They got to the ridge above Souastre and found nobody there."
+source = "13th Battalion war diary, March and April 1918"
+
+[[step]]
+date = "26 Mar 1918"
+place = "Hébuterne"
+view = "village"
+show = ["clear", "blines"]
+night = true
+title = "The password was Dinkum"
+text = "They reached the north end of the village at a quarter past nine at night, with a German patrol reported inside it. B Company was told to clear the houses and take the left of the line beyond them. This was Roy’s company. By twenty to twelve it was in position, facing a cemetery with at least three German machine guns in it."
+image = "hebuterne-village.jpg"
+alt = "Broken trees and heaps of rubble around a pond, with trenches in front"
+credit = "Hébuterne, photographed in May 1918. Australian War Memorial A02537"
+source = "13th Battalion war diary, March and April 1918"
+
+[[step]]
+date = "27 Mar 1918"
+place = "Hébuterne"
+view = "village"
+show = ["blines", "attack"]
+title = "About twelve waves"
+text = "At a quarter to two the Germans attacked across the battalion’s front towards Sailly, in about twelve waves. The Australians were side-on to them and fired along the lines. Artillery broke up a second attack. Later that afternoon B Company turned back another 150 men."
+image = "hebuterne-fields.jpg"
+alt = "Open fields of long grass running to a low horizon"
+credit = "The fields in front of Hébuterne, photographed that August. Australian War Memorial E03022"
+source = "13th Battalion war diary, March and April 1918"
+
+[[step]]
+date = "28 Mar 1918"
+place = "Hébuterne"
+view = "cemetery"
+show = ["bombers"]
+night = true
+title = "Lance corporal"
+text = "At twenty past one in the morning, bombing sections of B and C Companies worked along the trenches to the cemetery and cleared it. Eight prisoners were taken. The village was shelled heavily from eleven and B Company lost a few men in the front line. Roy was made a lance corporal that day."
+source = "13th Battalion war diary, March and April 1918; Army file"
+
+[[step]]
+date = "To 8 Apr 1918"
+place = "Hébuterne"
+view = "cemetery"
+show = ["held"]
+title = "Sixteen hours"
+text = "The Sun told the story in August. Roy was with a machine-gun section. The N.C.O. was killed, Roy took over an important post, and “for 16 hours continuously manned the gun and kept the enemy off until his company was relieved”. The paper gave no date or place. It was probably here. B Company held this line for thirteen days, and the medal was announced a month later."
+source = "Sun, Sydney, 11 August 1918; 13th Battalion war diaries, April to June 1918"
+
+[[step]]
+date = "26 May 1918"
+place = "Allonville"
+view = "river"
+show = []
+title = "Church, medals, cricket"
+text = "General Birdwood came to present the medals and ribbons on a Sunday. Roy is last on B Company’s list, for the Military Medal. The diary gives the day as church parade, medals, march past, cricket match."
+image = "medal-list.jpg"
+alt = "Typed list headed B Company: Massey, Gurney, Treharne and 3895 Robson A. R., M.M."
+credit = "The 13th Battalion’s list. Australian War Memorial, AWM4 23/30/43"
+source = "13th Battalion war diary, May 1918"
+
+[[step]]
+date = "4 Jul 1918"
+place = "Vaire Wood"
+view = "wood"
+show = ["before", "advance"]
+title = "Hamel"
+text = "The barrage opened at ten past three in the morning. With tanks, and a platoon of Americans attached to each company, the battalion went round the south of Vaire Wood. B Company followed behind and came into the line on the final objective, a little after four. Aeroplanes dropped ammunition by parachute."
+image = "vaire-parachute.jpg"
+alt = "A bare, shelled wood with a parachute caught in the top of a tree and smoke to the right"
+credit = "An ammunition parachute caught in Vaire Wood, 5 July 1918. The smoke on the right is a German shell. Australian War Memorial E03845"
+source = "13th Battalion report on Vaire Wood, 8 July 1918"
+
+[[step]]
+date = "6 Jul 1918"
+place = "Vaire Wood"
+view = "wood"
+show = ["won"]
+night = true
+title = "Holding it"
+text = "The battalion stayed in the new line for two more days. Before dawn on the 6th the valley behind was shelled with gas, and then the forward posts were bombarded. Of the battalion’s 200 Lewis gunners, 55 were casualties in the operation."
+image = "vaire-post.jpg"
+alt = "Four soldiers in a deep trench under a canvas cover"
+credit = "A 13th Battalion observation post near Vaire Wood on 3 July, with Lieutenant T. Dwyer, Corporal W. L. Blaw and an American officer. Australian War Memorial E02696"
+source = "13th Battalion report on Vaire Wood, 8 July 1918"
+
+[[step]]
+date = "7 Jul 1918"
+place = "Pioneer Switch"
+view = "wood"
+show = ["won", "relief"]
+title = "Killed in action"
+text = "They were relieved at ten past midnight. Most of the battalion went back to rest, with baths at Corbie, clean underclothing and a visit from the French Prime Minister. B Company was left in a trench nearer the front, Pioneer Switch. Roy’s Army file says he was killed on the 7th. The Sun said the 6th. Nothing we have found says how."
+source = "13th Battalion war diary, July 1918; Army file"
+
+[[step]]
+date = "July 1918"
+place = "Daours"
+view = "river"
+show = ["daours"]
+title = "Plot 3, row D, grave 19"
+text = "The Reverend M. G. Hinsby buried him at Daours, by the Somme."
+image = "daours-poppies.jpg"
+alt = "Wooden crosses standing in long grass and poppies under dark trees"
+credit = "Soldiers’ graves near Daours, June 1918. Australian War Memorial E02648"
+source = "Army file"
+
+[[question]]
+ask = "Where did Roy’s medal go?"
+why = "In January 1920 the Army recommended giving it to his mother, Matilda, at Gladesville."
+[[question]]
+ask = "Did anyone keep his letters?"
+why = "The Sun quoted the last one, so Matilda had it in August 1918."
+[[question]]
+ask = "Is there a better photograph?"
+why = "The newspaper worked from a studio portrait. We only have the printed copy."
+
+[[source]]
+label = "M.M.’s Sacrifice, Sun, Sydney, 11 August 1918, page 15"
+url = "https://trove.nla.gov.au/newspaper/article/221422642"
+[[source]]
+label = "Army file, National Archives of Australia, B2455, item 8037149"
+[[source]]
+label = "13th Battalion war diary, August 1916, Australian War Memorial, AWM4 23/30/22"
+url = "https://www.awm.gov.au/collection/RCDIG1004147"
+[[source]]
+label = "13th Battalion war diary, April 1918, with the report on Hébuterne, AWM4 23/30/42"
+url = "https://www.awm.gov.au/collection/RCDIG1004654"
+[[source]]
+label = "13th Battalion war diary, May 1918, with the medal list, AWM4 23/30/43"
+url = "https://www.awm.gov.au/collection/RCDIG1004658"
+[[source]]
+label = "13th Battalion war diary, July 1918, with the report on Vaire Wood, AWM4 23/30/45"
+url = "https://www.awm.gov.au/collection/RCDIG1004660"
+[[source]]
+label = "Roll of Honour, Australian War Memorial"
+url = "https://www.awm.gov.au/collection/R1665457"
+[[source]]
+label = "Military Medal, Australian War Memorial"
+url = "https://www.awm.gov.au/collection/R1522396"

@@ -121,7 +121,7 @@ body.tunnel{--paper:#ece7d8;--pink:#f2cdc8;--stamp:#6a2c78;--pencil:#33456b;--re
 .plan .head{padding:0 clamp(1rem,5vw,5rem) clamp(3rem,7vw,6rem);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem clamp(2rem,6vw,6rem);align-items:start;margin-top:-1.5rem;position:relative}
 .plan h1{font-size:clamp(3.6rem,11.5vw,11rem);line-height:.86;grid-row:1/4;letter-spacing:-.02em}.plan p{font-size:1.2rem;max-width:32rem}.plan p.cap{font:400 .9rem/1.5 Archivo,sans-serif;color:#555a58}
 .tunnel .stage{background:var(--sheet);transition:background-color 1.4s}.tunnel .plate path,.tunnel .plate text{transition:fill 1.4s,stroke 1.4s,opacity .6s}
-.trescault,.somme{background:var(--land)}.trescault,.somme{transition:opacity .9s,background-color 1.4s}
+.trescault,.somme,.hebuterne,.hamel{background:var(--land)}.trescault,.somme,.hebuterne,.hamel{transition:opacity .9s,background-color 1.4s}
 .plate .letter{font:400 84px "Goudy Bookletter 1911",serif;fill:var(--grid);stroke:none;opacity:.28}.plate .number{font-size:11px;font-weight:500;fill:var(--grid);stroke:none}[data-view=sector] .number{opacity:0}
 .night::after{opacity:.35}.stage::after{transition:opacity 1.4s;content:"";position:absolute;inset:0;pointer-events:none}.tunnel .stage::after{background:linear-gradient(90deg,transparent calc(33.3% - 5px),#0000000f 33.3%,#ffffff40 calc(33.3% + 2px),transparent calc(33.3% + 7px),transparent calc(66.6% - 5px),#0000000f 66.6%,#ffffff40 calc(66.6% + 2px),transparent calc(66.6% + 7px)),linear-gradient(transparent calc(50% - 5px),#0000000f 50%,#ffffff40 calc(50% + 2px),transparent calc(50% + 7px))}
 .plate .dug path{stroke:var(--label);stroke-width:2.2;fill:var(--halo)}.plate .s1 path{stroke:var(--green)}.plate .s2 path{stroke:#a4791b}.plate .s3 path{stroke:var(--red)}.plate .s4 path{stroke:var(--stamp)}
@@ -141,6 +141,20 @@ body.tunnel{--paper:#ece7d8;--pink:#f2cdc8;--stamp:#6a2c78;--pencil:#33456b;--re
 /* Russell's Top: the tunneller's paper, opened on a page from an album */
 .album{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.5rem,5vw,5rem);padding:clamp(1.5rem,4vw,4rem) clamp(1rem,5vw,5rem) clamp(3rem,7vw,6rem);align-items:end}.album img{width:100%;max-height:82vh;object-fit:cover;object-position:50% 70%;border:10px solid #f6f1e2;box-shadow:0 10px 30px #23262b40}.album figcaption{font:400 .85rem/1.45 Archivo,sans-serif;color:#555a58;margin-top:.8rem}
 .album h1{font-size:clamp(3.4rem,10vw,9.5rem);line-height:.86;letter-spacing:-.02em}.album p{font-size:1.15rem;max-width:32rem;margin-top:1.1rem}
+
+/* Sixteen hours: Roy's page, on newsprint */
+body.cutting{--paper:#e6e4dc;--pink:#f3f1ea;--stamp:#1c1b19;--red:#b3261e;--land:#dcdad1;--contour:#b3aea0;--wood:#bdc4b1;--village:#77736a;--road:#98948a;--label:#1c1b19;--halo:#e6e4dc;--own:#1f3f77;--enemy:#b3261e;--sheet:#cdd2d0;color:#1c1b19;font-family:"Old Standard TT",Georgia,serif;font-size:1.19rem}
+.cutting h1,.cutting .later h2,.cutting .ask h2,.cutting .sources h2{font-family:Archivo,sans-serif;font-weight:800;font-stretch:62%;text-transform:uppercase;letter-spacing:0}
+.notice{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 clamp(1.5rem,5vw,5rem);padding:clamp(1rem,2vw,2rem) clamp(1rem,5vw,5rem) clamp(3rem,7vw,6rem)}
+.notice .rule{grid-column:1/-1;display:flex;justify-content:space-between;border-top:5px solid;border-bottom:1.5px solid;padding:.45rem 0;font-style:italic}
+.notice h1{font-size:clamp(4.4rem,16.5vw,16rem);line-height:.82;margin:clamp(1.4rem,3vw,3rem) 0 0}
+.notice figure{grid-column:2;grid-row:2/4;margin-top:clamp(1.4rem,3vw,3rem)}.notice img{width:100%;height:auto;max-height:84vh;object-fit:contain;mix-blend-mode:multiply}.notice figcaption{text-align:center;font-weight:700;margin-top:.6rem}.notice figcaption a{font-weight:400;white-space:nowrap}
+.notice div:last-child{align-self:end;margin-top:2rem}.notice p{font-size:1.3rem;line-height:1.42;max-width:34rem}.notice p+p{margin-top:1rem}
+.cutting .form{border-top:5px solid #1c1b19}.cutting .form header{border-bottom:1px solid #1c1b19}.cutting .form header p+p{border-color:#1c1b19}.cutting .form header span{color:#5d5a52}.cutting .form h2{font-family:"Old Standard TT",serif;font-weight:700}.cutting .form>p{font-size:1.12rem}.cutting .form .from{border-color:#a8a397;color:#55524a}
+.cutting.night,.cutting .night{--land:#24262b;--contour:#40434b;--wood:#2b3130;--village:#565964;--road:#4b4e57;--label:#e6e4dc;--halo:#24262b;--own:#9db7ec;--enemy:#f0776c;--sheet:#24262b}
+.later blockquote{font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.25;font-style:italic;max-width:46rem;margin:1.4rem 0;border-block:1px solid;padding:1.2rem 0}
+.lead.cutting{background:#e6e4dc;color:#1c1b19}.lead.cutting .who{color:#5d5a52}.lead.cutting h2{font:800 clamp(2.2rem,4.4vw,4.2rem)/.9 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase}.lead.cutting img{object-position:50% 30%;filter:none}.lead.cutting .go{border-color:#b3261e}.lead.cutting:hover .go{background:#b3261e;color:#fff}
+@media(max-width:800px){.notice{grid-template-columns:minmax(0,1fr)}.notice figure{grid-column:1;grid-row:auto}.notice img{max-height:62vh}.notice h1{font-size:25vw}}
 
 /* The same ship: a white hull, a green band, one red cross */
 body.ship{--green:#23704d;--red:#c5273a;background:#f7f8f5;color:#1f2a28;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.ship a{text-decoration-color:var(--red)}.ship :focus-visible{outline-color:var(--red)}

@@ -206,6 +206,16 @@ who = "Cecil Robson, Gallipoli, 1915"
 text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
 
 [[story]]
+file = "sixteen-hours"
+side = "robson"
+go = "Follow Roy to Hébuterne"
+image = "roy-robson.jpg"
+alt = "Newspaper portrait of a young soldier in a peaked cap"
+title = "Sixteen hours"
+who = "Roy Robson, France, 1916 to 1918"
+text = "Cecil’s younger brother won the Military Medal with a machine gun. He was 20 when he was killed."
+
+[[story]]
 file = "tunneller"
 side = "browne"
 go = "Follow him to France"
