@@ -1,0 +1,370 @@
+# Edwin Arthur Robson, 3rd Battalion, 1915 to 1918.
+# Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
+title = "Unofficially killed"
+standfirst = "In the autumn of 1917 Harry Witton wrote home that his uncle, Edwin Arthur Robson, was dead, and that he had seen the body. Edwin Arthur died in 1937."
+person = "edwin-arthur-robson"
+template = "enquiry"
+look = "tunnel enquiry"
+
+[views]
+ocean = ["oceans", 0, -46, 166, 50]
+levant = ["oceans", 18, 27.5, 37, 42]
+medit = ["oceans", -4, 27, 38, 48]
+shell = ["anzac", 26.266, 40.2175, 26.300, 40.2380]
+egypt = ["oceans", 25, 27.5, 36, 34.5]
+tasman = ["oceans", 95, -50, 172, -4]
+pozieres = ["somme", 2.60, 49.965, 2.86, 50.085]
+ridge = ["ypres", 2.915, 50.838, 3.025, 50.882]
+canal = ["ypres", 2.835, 50.818, 3.000, 50.884]
+channel = ["channel", -4.2, 49.0, 5.4, 52.6]
+
+[[layer]]
+id = "orsova"
+plate = "oceans"
+kind = "route"
+points = [[151.3, -33.9], [150, -40], [138, -41], [114, -36], [88, -12], [62, 7], [46, 12.2], [39, 20], [32.6, 30]]
+[[layer]]
+id = "orsova"
+plate = "oceans"
+kind = "text"
+text = "Orsova, July 1915"
+at = [92, -14]
+dx = 14
+dy = 20
+[[layer]]
+id = "simla"
+plate = "oceans"
+kind = "route"
+points = [[25.3, 39.85], [24.9, 38.4], [25.9, 36.0], [28.0, 33.4], [29.9, 31.2]]
+[[layer]]
+id = "simla"
+plate = "oceans"
+kind = "names"
+names = [["Lemnos", 25.3, 39.9, "dot", -9, 0], ["Anzac", 26.27, 40.23, "dot", 9, 0], ["Alexandria", 29.9, 31.2, "dot", -9, 14]]
+[[layer]]
+id = "cairo"
+plate = "oceans"
+kind = "names"
+names = [["Alexandria", 29.9, 31.2, "dot", -9, -4], ["Tel-el-Kebir", 31.78, 30.55, "dot", 9, 4], ["Cairo", 31.23, 30.05, "dot", -9, 16]]
+[[layer]]
+id = "canalcamps"
+plate = "oceans"
+kind = "names"
+names = [["Roy, Tel-el-Kebir", 31.78, 30.55, "dot", -9, 22], ["Edwin Arthur, Serapeum", 32.36, 30.47, "dot", 9, 4], ["Alexandria", 29.9, 31.2, "dot", -9, -6]]
+[[layer]]
+id = "grampian"
+plate = "oceans"
+kind = "route"
+points = [[29.9, 31.2], [22, 34], [15, 35.3], [9.5, 39.5], [5.4, 43.3]]
+[[layer]]
+id = "grampian"
+plate = "oceans"
+kind = "names"
+names = [["Marseilles", 5.4, 43.3, "dot", 0, -12], ["Malta", 14.4, 35.9, "dot", 0, -12]]
+[[layer]]
+id = "home"
+plate = "oceans"
+kind = "route"
+points = [[-1.4, 50.4], [-7, 47], [-16, 30], [-19, 12], [-4, -10], [12, -30], [22, -38], [60, -41], [100, -40], [135, -42], [150, -40], [151.3, -33.9]]
+[[layer]]
+id = "home"
+plate = "oceans"
+kind = "text"
+text = "Suevic, April to June 1918"
+at = [72, -41]
+dx = 0
+dy = 30
+[[layer]]
+id = "sydney"
+plate = "oceans"
+kind = "names"
+names = [["Sydney", 151.2, -33.9, "dot", -12, 5]]
+
+[[layer]]
+id = "base"
+plate = "anzac"
+kind = "names"
+names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Lone Pine", 26.2873, 40.2303, "", 12, 0], ["Shell Green", 26.2796, 40.2259, "", 0, 0], ["Chatham’s Post", 26.2793, 40.2222, "", -8, 6]]
+[[layer]]
+id = "greengully"
+plate = "anzac"
+kind = "arrow"
+points = [[26.2690, 40.2330], [26.2738, 40.2318], [26.2790, 40.2297], [26.2806, 40.2272]]
+[[layer]]
+id = "firing"
+plate = "anzac"
+kind = "line"
+points = [[26.2808, 40.2230], [26.2824, 40.2243], [26.2834, 40.2256], [26.2847, 40.2270]]
+[[layer]]
+id = "firing"
+plate = "anzac"
+kind = "text"
+text = "3rd Battalion"
+class = "own"
+at = [26.2834, 40.2250]
+dx = 16
+dy = 6
+
+[[layer]]
+id = "assault"
+plate = "somme"
+kind = "arrow"
+points = [[2.690, 50.0170], [2.712, 50.0230], [2.727, 50.0310], [2.7280, 50.0385]]
+[[layer]]
+id = "assault"
+plate = "somme"
+kind = "names"
+names = [["Albert", 2.650, 50.001, "dot", 9, 5], ["Pozières", 2.7275, 50.0405, "dot", 9, 5], ["Mouquet Farm", 2.7140, 50.0530, "dot", 9, -6]]
+
+[[layer]]
+id = "base"
+plate = "ypres"
+kind = "names"
+names = [["Ypres", 2.8850, 50.8512, "", 0, 0], ["Zonnebeke", 2.9875, 50.8732, "", 0, -4], ["Broodseinde", 3.0022, 50.8756, "", 12, -2], ["Molenaarelst", 3.0066, 50.8634, "", 12, 10], ["Passchendaele", 3.0204, 50.9003, "", 0, 0]]
+[[layer]]
+id = "broodseinde"
+plate = "ypres"
+kind = "arrow"
+points = [[2.9720, 50.8555], [2.9830, 50.8590], [2.9920, 50.8615], [3.0025, 50.8640]]
+[[layer]]
+id = "broodseinde"
+plate = "ypres"
+kind = "text"
+text = "Anzac Ridge"
+at = [2.9720, 50.8555]
+dx = -20
+dy = 26
+[[layer]]
+id = "camp"
+plate = "ypres"
+kind = "names"
+names = [["The camp, by the canal", 2.8880, 50.8395, "dot", 12, 14]]
+[[layer]]
+id = "camp"
+plate = "ypres"
+kind = "route"
+doubt = true
+points = [[2.8900, 50.8412], [2.9110, 50.8475], [2.9340, 50.8505], [2.9560, 50.8545]]
+[[layer]]
+id = "camp"
+plate = "ypres"
+kind = "text"
+text = "Railway work, forward area"
+at = [2.9110, 50.8475]
+dx = -10
+dy = -40
+
+[[layer]]
+id = "etaples"
+plate = "channel"
+kind = "names"
+names = [["Étaples", 1.64, 50.52, "dot", -9, 14], ["Halinghen", 1.69, 50.60, "dot", 9, -4], ["Ypres", 2.885, 50.851, "dot", 0, -12]]
+[[layer]]
+id = "london"
+plate = "channel"
+kind = "names"
+names = [["London", -0.12, 51.51, "dot", 0, -12], ["Étaples", 1.64, 50.52, "dot", 9, 14]]
+
+[[step]]
+date = "14 Jul 1915"
+place = "Sydney"
+view = "ocean"
+show = ["orsova"]
+title = "Forty-four, near enough"
+text = "He was 43, a labourer, five foot four and three quarters and nine stone. He told the Army he was 44. His son Cecil had sailed eighteen days before him. His son Roy enlisted a month after."
+source = "Army file; AIF Project"
+
+[[step]]
+date = "30 Oct 1915"
+place = "Anzac"
+view = "shell"
+show = ["greengully"]
+title = "Sixty-six new men"
+text = "The 3rd Battalion had been resting on Lemnos. It came back to Gallipoli on the night he joined it, with 265 men present, not counting officers. Its tally so far was 212 killed and 589 wounded. The next day’s diary counts 66 reinforcements. Cecil had been carried off this beach eight weeks earlier."
+source = "3rd Battalion war diary, October 1915; Army file"
+
+[[step]]
+date = "3 Nov 1915"
+place = "Shell Green"
+view = "shell"
+show = ["firing"]
+title = "Winter quarters"
+text = "They took over the firing line above Shell Green, an old cotton field, and dug themselves underground for the winter. Hot soup came up at eleven at night. On 28 November it was cold enough to stop the machine guns."
+image = "shell-green.jpg"
+alt = "Two pale cleared fields on a scrubby hillside with a track running between them"
+credit = "Shell Green. Australian War Memorial C01524"
+source = "3rd Battalion war diary, November 1915"
+
+[[step]]
+date = "25 to 27 Nov 1915"
+place = "Shell Green"
+view = "shell"
+show = ["firing"]
+night = true
+title = "Nobody fired"
+text = "For about three days the battalion held its fire, to make the Turks wonder. The diary calls it the silent ruse. By the time the trenches really did go quiet, three weeks later, the Turks had heard it before."
+source = "3rd Battalion war diary, November 1915"
+
+[[step]]
+date = "17 to 20 Dec 1915"
+place = "Shell Green"
+view = "shell"
+show = ["firing"]
+title = "Cricket, then out"
+text = "On the 17th the Light Horse played cricket behind the line to look like men who were staying. The battalion went in parties over the next two nights and a day. The last thirteen left the trenches at ten to three on the morning of the 20th. Nobody was lost. We don’t know which party was his."
+image = "shell-green-cricket.jpg"
+alt = "Soldiers playing cricket on a bare field below a scrubby ridge"
+credit = "Cricket on Shell Green, 17 December 1915, with shells going over. Australian War Memorial G01289"
+source = "3rd Battalion war diary, December 1915; Australian War Memorial"
+
+[[step]]
+date = "25 Dec 1915"
+place = "Mudros harbour"
+view = "levant"
+show = ["simla"]
+title = "“A good Xmas dinner”"
+text = "The battalion ate it on the Simla, at anchor off Lemnos. They sailed on Boxing Day and he landed at Alexandria on the 29th."
+source = "3rd Battalion war diary, December 1915; Army file"
+
+[[step]]
+date = "7 Jan 1916"
+place = "Cairo"
+view = "egypt"
+show = ["cairo"]
+title = "“No date given”"
+text = "He went into hospital at Ghezireh with a mild gunshot wound of the shoulder. Anzac had been empty for more than two weeks. The Army never recorded when he was hit. He was out in three days."
+source = "Army file"
+
+[[step]]
+date = "4 Mar 1916"
+place = "Serapeum"
+view = "egypt"
+show = ["canalcamps"]
+title = "Thirty-five miles from Roy"
+text = "Roy joined the 13th Battalion at Tel-el-Kebir that day. His father’s battalion had been there in February, and was now camped by the Suez Canal. It had a swimming parade that afternoon."
+source = "Army files; 3rd Battalion war diary, March 1916"
+
+[[step]]
+date = "22 Mar 1916"
+place = "Alexandria"
+view = "medit"
+show = ["grampian"]
+title = "Twenty-two men short"
+text = "The Prince of Wales had inspected them on the 19th. When the Grampian put to sea for Marseilles, 22 of the battalion had deserted. He was aboard."
+source = "3rd Battalion war diary, March 1916; Army file"
+
+[[step]]
+date = "23 Jul 1916"
+place = "Pozières"
+view = "pozieres"
+show = ["assault"]
+night = true
+title = "Pozières"
+text = "The battalion attacked in the dark and held on under shellfire until the 26th. In five days it lost 91 men killed, 350 wounded and 43 missing. His file says nothing about that summer, so we can’t say if he was in it. Roy was wounded near Mouquet Farm three weeks later."
+source = "3rd Battalion war diary, July 1916"
+
+[[step]]
+date = "19 Feb 1917"
+place = "1st Division school"
+view = "pozieres"
+show = []
+title = "Cook"
+text = "He spent a month at an Army school that winter, and eleven days sick. Then the division made him a cook at its own school, and he stayed until June. He was 45."
+source = "Army file"
+
+[[step]]
+date = "4 Oct 1917"
+place = "Broodseinde"
+view = "ridge"
+show = ["broodseinde"]
+title = "Pillboxes"
+text = "The battalion attacked again at six in the morning. A line of concrete pillboxes held it up and was taken, and by seven it was digging in on the objective. He was back on its books by then. His file doesn’t say what he was doing."
+image = "broodseinde-pillbox.jpg"
+alt = "A battered concrete pillbox with rubble and equipment heaped at its entrance"
+credit = "A pillbox used as the 3rd Battalion’s headquarters that day. Australian War Memorial H15260"
+source = "3rd Battalion report on operations, 10 October 1917"
+
+[[step]]
+date = "24 Oct 1917"
+place = "Near Ypres"
+view = "canal"
+show = ["camp"]
+title = "Killed, according to his nephew"
+text = "The battalion was camped by the canal and building light railways with a Canadian company. The diary calls the day dull and cold and records nobody killed. It lost one man on the 22nd, one on the 23rd and four on the 25th. Harry may have seen one of those and taken him for his uncle."
+image = "ypres-railway.jpg"
+alt = "A small steam engine under a tarpaulin pulls open trucks full of soldiers past a flooded crater"
+credit = "Australian pioneers riding home by light railway near Ypres. Australian War Memorial E01216"
+source = "3rd Battalion war diary, October 1917; Red Cross file"
+
+[[step]]
+date = "8 Dec 1917"
+place = "Étaples"
+view = "channel"
+show = ["etaples"]
+title = "Error of refraction"
+text = "Six weeks after his death he was made a batman at brigade headquarters and sent to hospital the same day. It was his eyesight. He was back at work on the 11th."
+source = "Army file"
+
+[[step]]
+date = "19 Mar 1918"
+place = "London"
+view = "channel"
+show = ["london"]
+title = "Not sent on"
+text = "The Red Cross in Sydney had written to London in January. London checked with Army headquarters and with Rouen, and found him with his unit. In March it worked out who Harry was. “As Robson rejoined his unit 11.12.17 we have not communicated with Witton.”"
+image = "card-witton.jpg"
+alt = "Typed card reporting Witton’s letter, with the handwritten words not sent on"
+credit = "Red Cross Wounded and Missing Enquiry Bureau. Australian War Memorial, 1DRL/0428"
+source = "Red Cross file"
+
+[[step]]
+date = "21 Apr 1918"
+place = "At sea"
+view = "ocean"
+show = ["home"]
+title = "Premature senility"
+text = "That was one of the Army’s two reasons for sending him home. The other was dermatitis. He was 46. The ship was the Suevic, which had taken Roy to the war."
+image = "suevic-dazzle.jpg"
+alt = "A four-masted steamship painted in jagged black and white shapes"
+credit = "The Suevic in wartime dazzle paint. State Library of New South Wales"
+source = "Army file"
+
+[[step]]
+date = "7 Jul 1918"
+place = "Sydney"
+view = "tasman"
+show = ["sydney"]
+title = "One month home"
+text = "He had landed a month before when Roy was killed in France. The Army discharged Edwin Arthur ten days later, medically unfit."
+story = "sixteen-hours"
+link = "Read Roy’s story"
+source = "Army files"
+
+[[question]]
+ask = "Does anyone have a photograph of him?"
+why = "We have his height, his weight and the colour of his eyes, which were brown. We don’t have a picture."
+[[question]]
+ask = "Who got Harry’s letter?"
+why = "Harry Witton’s mother was Nina Witton, of Mort Street, Balmain. She may have been Edwin Arthur’s sister. Somebody took the news to the Red Cross in Sydney."
+[[question]]
+ask = "Did the family believe it?"
+why = "Any story about a Robson who came back from the dead would help, however unlikely it sounds."
+
+[[source]]
+label = "Army file, National Archives of Australia, B2455, item 8037166"
+url = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037166"
+[[source]]
+label = "Red Cross Wounded and Missing file, Australian War Memorial, 1DRL/0428"
+url = "https://www.awm.gov.au/collection/RCDIG1051618"
+[[source]]
+label = "3rd Battalion war diaries, 1915 to 1917, Australian War Memorial, AWM4 23/20"
+url = "https://www.awm.gov.au/collection/RCDIG1007915"
+[[source]]
+label = "Edwin Arthur Robson, AIF Project, UNSW Canberra"
+url = "https://aif.adfa.edu.au/showPerson?pid=259120"
+[[source]]
+label = "Harry Cecil Witton, AIF Project, UNSW Canberra"
+url = "https://aif.adfa.edu.au/showPerson?pid=330138"
+[[source]]
+label = "Death notice, 1937, Trove"
+url = "https://trove.nla.gov.au/newspaper/article/17443930"

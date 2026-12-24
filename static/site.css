@@ -121,7 +121,7 @@ body.tunnel{--paper:#ece7d8;--pink:#f2cdc8;--stamp:#6a2c78;--pencil:#33456b;--re
 .plan .head{padding:0 clamp(1rem,5vw,5rem) clamp(3rem,7vw,6rem);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem clamp(2rem,6vw,6rem);align-items:start;margin-top:-1.5rem;position:relative}
 .plan h1{font-size:clamp(3.6rem,11.5vw,11rem);line-height:.86;grid-row:1/4;letter-spacing:-.02em}.plan p{font-size:1.2rem;max-width:32rem}.plan p.cap{font:400 .9rem/1.5 Archivo,sans-serif;color:#555a58}
 .tunnel .stage{background:var(--sheet);transition:background-color 1.4s}.tunnel .plate path,.tunnel .plate text{transition:fill 1.4s,stroke 1.4s,opacity .6s}
-.trescault,.somme,.hebuterne,.hamel{background:var(--land)}.trescault,.somme,.hebuterne,.hamel{transition:opacity .9s,background-color 1.4s}
+.trescault,.somme,.hebuterne,.hamel,.ypres{background:var(--land)}.trescault,.somme,.hebuterne,.hamel,.ypres{transition:opacity .9s,background-color 1.4s}
 .plate .letter{font:400 84px "Goudy Bookletter 1911",serif;fill:var(--grid);stroke:none;opacity:.28}.plate .number{font-size:11px;font-weight:500;fill:var(--grid);stroke:none}[data-view=sector] .number{opacity:0}
 .night::after{opacity:.35}.stage::after{transition:opacity 1.4s;content:"";position:absolute;inset:0;pointer-events:none}.tunnel .stage::after{background:linear-gradient(90deg,transparent calc(33.3% - 5px),#0000000f 33.3%,#ffffff40 calc(33.3% + 2px),transparent calc(33.3% + 7px),transparent calc(66.6% - 5px),#0000000f 66.6%,#ffffff40 calc(66.6% + 2px),transparent calc(66.6% + 7px)),linear-gradient(transparent calc(50% - 5px),#0000000f 50%,#ffffff40 calc(50% + 2px),transparent calc(50% + 7px))}
 .plate .dug path{stroke:var(--label);stroke-width:2.2;fill:var(--halo)}.plate .s1 path{stroke:var(--green)}.plate .s2 path{stroke:#a4791b}.plate .s3 path{stroke:var(--red)}.plate .s4 path{stroke:var(--stamp)}
@@ -155,6 +155,20 @@ body.cutting{--paper:#e6e4dc;--pink:#f3f1ea;--stamp:#1c1b19;--red:#b3261e;--land
 .later blockquote{font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.25;font-style:italic;max-width:46rem;margin:1.4rem 0;border-block:1px solid;padding:1.2rem 0}
 .lead.cutting{background:#e6e4dc;color:#1c1b19}.lead.cutting .who{color:#5d5a52}.lead.cutting h2{font:800 clamp(2.2rem,4.4vw,4.2rem)/.9 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase}.lead.cutting img{object-position:50% 30%;filter:none}.lead.cutting .go{border-color:#b3261e}.lead.cutting:hover .go{background:#b3261e;color:#fff}
 @media(max-width:800px){.notice{grid-template-columns:minmax(0,1fr)}.notice figure{grid-column:1;grid-row:auto}.notice img{max-height:62vh}.notice h1{font-size:25vw}}
+
+/* Unofficially killed: typed index cards, a purple-black ribbon, one red pencil */
+body.enquiry{--paper:#c8d1cc;--card:#f3f3ec;--pink:#f3f3ec;--stamp:#2b2a4c;--red:#b5362c;--land:#dbe2da;--coast:#6c7f7c;--contour:#aebcb1;--wood:#bccdb8;--village:#8a938f;--road:#9aa39d;--river:#6f98a6;--label:#22243c;--halo:#e4eae2;--own:#2b2a4c;--enemy:#b5362c;--sheet:#b3c5c8;background:var(--paper);color:#22243c;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}
+.enquiry h1,.enquiry h2,.enquiry h3{font-family:"Courier Prime","Courier New",monospace;font-weight:400;letter-spacing:-.045em}
+.index{padding:clamp(.5rem,2vw,1.5rem) clamp(1rem,5vw,5rem) clamp(3rem,7vw,6rem);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:end}
+.index figure{background:var(--card);box-shadow:0 1px 0 #fff inset,0 14px 34px #22243c38}.index img{width:100%;mix-blend-mode:multiply}
+.index h1{font-size:clamp(2.7rem,5.1vw,5.4rem);line-height:.95;text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.16em;margin-bottom:.55em}.index p{font-size:1.2rem;max-width:32rem}.index p+p{margin-top:1rem}
+.enquiry .form{background:var(--card);padding-bottom:3.6rem;mask:radial-gradient(circle 13px at 50% calc(100% - 26px),#0000 12.5px,#000 13px)}
+.enquiry .form header{border-bottom:1.5px solid var(--red);font-family:"Courier Prime",monospace}.enquiry .form header p,.enquiry .form header p+p{font-weight:400;font-size:1.05rem;border:0}.enquiry .form header span{color:#5d6470;font:500 .72rem Archivo,sans-serif}.enquiry .form h2{font-size:1.7rem;line-height:1.08}.enquiry .form>p{font-size:1.06rem}.enquiry .form .from{border-color:#b9c2bd;color:#5a6069}
+.enquiry .route.doubt{stroke-dasharray:.03 .025}.enquiry .form a{text-decoration-color:var(--red)}.enquiry .form img[src*="card-"]{mix-blend-mode:multiply}
+.enquiry.night,.enquiry .night{--land:#23263a;--contour:#3d4158;--wood:#2a3040;--village:#555a70;--road:#4a4f66;--label:#e8ebe2;--halo:#23263a;--own:#c9cdf0;--sheet:#23263a;--coast:#666d88}
+.enquiry .later{padding-top:clamp(3rem,7vw,6rem)}.enquiry .later h2,.enquiry .ask h2{font-size:clamp(2rem,4.4vw,3.8rem)}.enquiry .ask{background:#22243c}.enquiry .ask li{border-color:#c8d1cc}
+.lead.enquiry{background:#f3f3ec;color:#22243c}.lead.enquiry .who{color:#5a6069}.lead.enquiry h2{font:400 clamp(1.7rem,2.75vw,2.9rem)/1 "Courier Prime",monospace;letter-spacing:-.05em}.lead.enquiry img{object-position:50% 20%;filter:none}.lead.enquiry .go{border-color:#b5362c}.lead.enquiry:hover .go{background:#b5362c;color:#fff}
+@media(max-width:800px){.index{grid-template-columns:minmax(0,1fr)}.index h1{font-size:12.2vw}}
 
 /* The same ship: a white hull, a green band, one red cross */
 body.ship{--green:#23704d;--red:#c5273a;background:#f7f8f5;color:#1f2a28;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.ship a{text-decoration-color:var(--red)}.ship :focus-visible{outline-color:var(--red)}

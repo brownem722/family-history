@@ -97,9 +97,9 @@ t.out['letters'] = [['JKLPQRVWX'[r * 3 + c], *[round(v) for v in yd(18000 + c * 
 t.out['numbers'] = [[str(r * 6 + c + 1), *[round(v) for v in yd(18000 + C * 6000 + c * 1000 + 500, rows[R + 1] + r * 1000 + 500)]] for R in range(3) for C in range(3) for r in range((rows[R + 2] - rows[R + 1]) // 1000) for c in range(6)]
 print({k: len(v) for k, v in t.out['dugouts'].items()}, len(t.out['march3'])); t.save()
 
-# ---------- Hébuterne and Hamel, 10 m to the unit ----------
-for name, b in (('hebuterne', (2.580, 50.095, 2.700, 50.155)), ('hamel', (2.490, 49.868, 2.620, 49.920))):
-    els = osm(f'{name}-osm.json'); ways = [e for e in els if e['type'] == 'way']; q = Plate(name, *b, 10); q.contours(5 if name == 'hebuterne' else 10, 50, 3, least=40)
+# ---------- Hébuterne and Hamel, 10 m to the unit, and Ypres, 20 m ----------
+for name, b, m in (('hebuterne', (2.580, 50.095, 2.700, 50.155), 10), ('hamel', (2.490, 49.868, 2.620, 49.920), 10), ('ypres', (2.800, 50.790, 3.060, 50.910), 20)):
+    els = osm(f'{name}-osm.json'); ways = [e for e in els if e['type'] == 'way']; q = Plate(name, *b, m); q.contours(10 if name == 'hamel' else 5, 50, 3, least=40)
     q.out['road'] = q.path([line(e) for e in ways if tag(e, 'highway') in ('primary', 'secondary', 'tertiary', 'unclassified')])
     q.out['wood'] = q.path([Polygon(line(e)).buffer(0) for e in ways if (tag(e, 'landuse') == 'forest' or tag(e, 'natural') == 'wood') and len(e['geometry']) > 3 and Polygon(line(e)).area > 2e-6]
         + [Polygon([(p['lon'], p['lat']) for p in m['geometry']]).buffer(0) for e in els if e['type'] == 'relation' for m in e['members'] if m.get('role') == 'outer' and len(m.get('geometry', [])) > 3], 1)

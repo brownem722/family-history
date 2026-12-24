@@ -206,6 +206,16 @@ who = "Cecil Robson, Gallipoli, 1915"
 text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
 
 [[story]]
+file = "unofficially-killed"
+side = "robson"
+go = "Read his card"
+image = "card-killed.jpg"
+alt = "Typed Red Cross card headed Unoff: K/Action"
+title = "Unofficially killed"
+who = "Edwin Arthur Robson, 1915 to 1918"
+text = "Cecil and Roy’s father went to the war at 43. His nephew wrote home to say he was dead."
+
+[[story]]
 file = "sixteen-hours"
 side = "robson"
 go = "Follow Roy to Hébuterne"
