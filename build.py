@@ -190,29 +190,89 @@ for side in (None, *site['side']):
     page(f'{side}-tree.html' if side else 'tree.html', 'tree.html', 'The family tree · ' + me['title'], f'{len(ids)} ancestors, {me["treehead"]}.', 'pedigree', side,
          tree=''.join(f'<li>{card(i, 0)}</li>' for i in me['roots']), data=json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
 
+# ---------- military symbols ----------
+# u is how many map units one screen pixel covers when the card is showing, so broad arrows and trenches come out the size they should.
+def smooth(P, each=14):
+    """Points along the same smooth line that curve() draws."""
+    out = [P[0]]
+    for k in range(len(P) - 1):
+        a, b, c, d = P[max(k - 1, 0)], P[k], P[k + 1], P[min(k + 2, len(P) - 1)]
+        q = [b, (b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6), (c[0] - (d[0] - b[0]) / 6, c[1] - (d[1] - b[1]) / 6), c]
+        for i in range(1, each + 1):
+            t = i / each; w = ((1 - t) ** 3, 3 * t * (1 - t) ** 2, 3 * t * t * (1 - t), t ** 3); out.append(tuple(sum(w[j] * q[j][z] for j in range(4)) for z in (0, 1)))
+    return out
+def along(P, step, first=0):
+    """Evenly spaced places on a line, each with its direction."""
+    out, at, want = [], 0, first
+    for a, b in zip(P, P[1:]):
+        n = math.dist(a, b)
+        while n and want <= at + n:
+            t = (want - at) / n; out.append((a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, (b[0] - a[0]) / n, (b[1] - a[1]) / n)); want += step
+        at += n
+    return out
+def length(P): return sum(math.dist(a, b) for a, b in zip(P, P[1:]))
+def facing(P, enemy):
+    """+1 or -1: which side of the line the enemy is on."""
+    a, b = min(zip(P, P[1:]), key=lambda s: math.dist(((s[0][0] + s[1][0]) / 2, (s[0][1] + s[1][1]) / 2), enemy))
+    return 1 if (b[0] - a[0]) * (enemy[1] - a[1]) - (b[1] - a[1]) * (enemy[0] - a[0]) > 0 else -1
+def rider(P, side, when=''):
+    """An arrowhead that travels along the line as it is drawn, and stops at the end."""
+    return f'<g class="rider" style="offset-path:path(&quot;{d_of(P)}&quot;){when}"><path class="px tip {side}" d="M6 0L-14 -9L-9 0L-14 9Z"/></g>'
+def d_of(P): return 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in P)
+def revealed(P, width, when, inner):
+    revealed.n = getattr(revealed, 'n', 0) + 1; xs, ys = [p[0] for p in P], [p[1] for p in P]; m = width * 2
+    box = f'x="{min(xs) - m:.0f}" y="{min(ys) - m:.0f}" width="{max(xs) - min(xs) + 2 * m:.0f}" height="{max(ys) - min(ys) + 2 * m:.0f}"'
+    return f'<mask id="rv{revealed.n}" maskUnits="userSpaceOnUse" {box}><path class="reveal" style="stroke-width:{width:.1f}px{when}" pathLength="1" d="{d_of(P)}"/></mask><g mask="url(#rv{revealed.n})">{inner}</g>'
+def push(P, u, side, when, slim=False):
+    """An attack: a broad arrow, wide at the tail and swept to a big head."""
+    P = smooth(P); L = length(P); s = u * min(1, L / (105 * u)) * (.62 if slim else 1); head = 27 * s; pts = [q for q in along(P, L / 48)]
+    body = [q for i, q in enumerate(pts) if i * L / 48 < L - head * .86]; w = lambda i: s * (15 - 7.5 * i / max(len(body) - 1, 1))
+    left = [(x - dy * w(i), y + dx * w(i)) for i, (x, y, dx, dy) in enumerate(body)]; right = [(x + dy * w(i), y - dx * w(i)) for i, (x, y, dx, dy) in enumerate(body)]
+    tip = P[-1]; x, y, dx, dy = body[-1]; bx, by, tx, ty = body[0]; notch = (bx + tx * 9 * s, by + ty * 9 * s); k = 18 * s
+    outline = d_of([notch, *left, (x - dy * k - dx * 5 * s, y + dx * k - dy * 5 * s), tip, (x + dy * k - dx * 5 * s, y - dx * k - dy * 5 * s), *reversed(right)]) + 'Z'
+    return revealed([*P, (tip[0] + dx * 6 * s, tip[1] + dy * 6 * s)], 62 * s, when, f'<path class="push {side}" d="{outline}"/>')
+def trail(P, u, side, when, doubt=False):
+    """Our man, or his unit, on the move: a line of dots."""
+    P = smooth(P); dots = f'<path class="trail {side}{" doubt" if doubt else ""}" d="{d_of(P)}"/>'
+    return dots if doubt else revealed(P, 24 * u, when, dots)
+def teeth(P, u, side, enemy):
+    """A front: a line with triangles on the side that faces the enemy."""
+    P = smooth(P); f = facing(P, enemy); L = length(P); gap = max(27 * u, L / 40); n = max(1, round(L / gap)); gap = L / n
+    return f'<path class="front {side}" d="{d_of(P)}"/>' + ''.join(f'<g transform="translate({x:.1f} {y:.1f}) rotate({math.degrees(math.atan2(dy, dx)) + (0 if f > 0 else 180):.0f})"><path class="px tooth {side}" d="M-6.5 0H6.5L0 11Z"/></g>' for x, y, dx, dy in along(P, gap, gap / 2)[:n])
+def trench(P, u, side, enemy):
+    """A trench as the Army's maps drew it, with its bays."""
+    P = smooth(P); f = facing(P, enemy); out = []
+    for i, (x, y, dx, dy) in enumerate(along(P, 8 * u)):
+        a, b = (0, 5.5) if i % 2 else (5.5, 0); out += [(x - dy * k * u * f, y + dx * k * u * f) for k in (a, b)]
+    return f'<path class="trench {side}" d="{d_of(out)}"/>'
+def railway(P): return f'<path class="lightrail" d="{d_of(smooth(P))}"/><path class="lightrail ties" d="{d_of(smooth(P))}"/>'
+def roadwork(P): return f'<path class="roadwork" d="{d_of(smooth(P))}"/><path class="roadwork core" d="{d_of(smooth(P))}"/>'
+
 # ---------- stories ----------
 P = milne['places']
 def label(k, text, dx=0, dy=0, cls='', anchor='start'):
     x, y = P[k]; return f'<text class="{cls}" x="{x + dx}" y="{y + dy}" text-anchor="{anchor}">{text}</text>'
-def arrow(cls, pts):
-    return f'<path class="{cls}" marker-end="url(#{cls.split()[0]})" d="M' + 'L'.join(f'{x} {y}' for x, y in pts) + '"/>'
+def arrow(cls, pts, u=.45):   # u: .45 for the close views, 1.6 along the coast, 2.8 for the whole bay
+    side = 'enemy' if cls.startswith('jap') else 'own'
+    if 'march' not in cls: return push(pts, u, side, '', 'thin' in cls)
+    return trail(pts, u, side, ';--at:.5s;--for:2.6s') + rider(smooth(pts), side)
 mx, my = P['motieau']; kx, ky = P['mission']; gx, gy = P['gama']; ex, ey = P['creek_east']; fx, fy = P['far']; wx, wy = P['waga']; lx, ly = P['lilihoa']; sx, sy = P['ships']
 layers = {
  'ships': ''.join(f'<g class="ship" transform="translate({sx + dx} {sy + dy}) scale(1.5)"><path d="M-22 0L-15 8H15L24 0Z M-6 0V-9H7V0Z"/></g>' for dx, dy in ((0, 0), (95, 45), (170, -30), (60, 120))),
  'landing': f'<ellipse class="zone" cx="{(wx + lx) // 2}" cy="{(wy + ly) // 2 - 6}" rx="235" ry="62"/>' + label('waga', 'Landing area', 180, -110, 'enemy', 'middle'),
- 'advance1': arrow('jap', [(wx, wy - 14), (wx - 110, wy - 30), (ex + 30, ey - 12)]),
- 'bcoy': f'<path class="aus" d="M{ex} {ey - 45}V{ey - 2}"/>' + label('creek_east', 'B Company', 0, -62, 'own', 'middle'),
+ 'advance1': arrow('jap', [(wx, wy - 14), (wx - 110, wy - 30), (ex + 30, ey - 12)], 1.6),
+ 'bcoy': teeth([(ex, ey - 45), (ex, ey - 2)], .6, 'own', (ex + 90, ey)) + label('creek_east', 'B Company', 0, -62, 'own', 'middle'),
  'attack': arrow('ausarrow', [(kx + 5, ky - 10), (fx - 6, fy - 12)]),
- 'japline': f'<path class="japline" d="M{fx + 6} {fy - 48}V{fy}"/>',
- 'line': f'<path class="aus" d="M{mx - 8} {my - 4}L{mx + 6} {my - 26}L{mx + 30} {my - 42}"/>' + label('motieau', '61st Battalion', -12, 51, 'own', 'middle'),
+ 'japline': teeth([(fx + 6, fy - 48), (fx + 6, fy)], .5, 'enemy', (fx - 90, fy)),
+ 'line': teeth([(mx - 8, my - 4), (mx + 6, my - 26), (mx + 30, my - 42)], .36, 'own', (mx + 90, my + 10)) + label('motieau', '61st Battalion', -12, 51, 'own', 'middle'),
  'japattack': arrow('jap', [(kx - 8, ky + 4), (mx + 146, my + 50), (mx + 99, my + 33), (mx + 44, my - 10)]),
  'forward': arrow('ausarrow', [(mx + 34, my - 34), (mx + 100, my + 8), (kx - 34, ky - 4)]),
  'flame': f'<g class="flame" transform="translate({kx - 22} {ky - 8})"><circle r="11"/><circle r="6"/><circle r="2.5"/></g>',
  'mortar': ''.join(f'<circle class="burst" style="--d:{i * .35}s" cx="{mx + dx}" cy="{my + dy}" r="6"/>' for i, (dx, dy) in enumerate(((-20, -34), (4, -44), (-10, -14), (20, -20)))),
  'flank': arrow('jap thin', [(mx + 118, my + 78), (mx + 62, my + 60), (mx + 8, my + 34), (mx - 16, my + 10)]) + arrow('jap thin', [(mx + 96, my - 44), (mx + 50, my - 74), (mx - 4, my - 58)]) + label('motieau', 'by sea', 50, 74, 'enemy small') + label('motieau', 'by swamp', 56, -76, 'enemy small'),
- 'withdraw': arrow('ausarrow', [(mx - 4, my - 14), (gx + 14, gy + 14)]),
- 'arrive': arrow('ausarrow', [(2950, 1500), (2350, 1340), (1805, 1118)]) + label('giligili', 'The 61st land, from Townsville', 560, 300, 'own'),
- 'foothills': arrow('ausarrow loose', [(2640, 925), (2560, 850), (2440, 772), (2250, 760), (2100, 790), (2062, 850)]) + label('mission', 'Men still coming back', 62, -150, 'own'),
+ 'withdraw': arrow('march', [(mx - 4, my - 14), (gx + 14, gy + 14)]),
+ 'arrive': arrow('march', [(2950, 1500), (2350, 1340), (1805, 1118)], 2.8) + label('giligili', 'The 61st land, from Townsville', 560, 300, 'own'),
+ 'foothills': arrow('march', [(2640, 925), (2560, 850), (2440, 772), (2250, 760), (2100, 790), (2062, 850)], 1.6) + label('mission', 'Men still coming back', 62, -150, 'own'),
 }
 views = {'bay': [1650, 640, 2250, 1150], 'coast': [2000, 720, 1330, 480], 'mission': [gx - 40, gy - 60, 400, 230], 'creek': [mx - 60, my - 95, 285, 200]}
 def milne_plate():
@@ -241,16 +301,21 @@ def plate(name):
     d = json.loads((ROOT / f'static/maps/{name}.json').read_text(encoding='utf-8'))
     if 'origin' in d: d['proj'] = d['origin']
     return d
-def draw(l, d):
+def draw(l, d, u=0):   # u is only given for the war maps
     lon0, lat0, kx, ky = d['proj']; xy = lambda p: ((p[0] - lon0) * kx, (lat0 - p[1]) * ky)
     k, side = l['kind'], l.get('side', 'own')
     start, last = l.get('timing', (.5, 1.1 if k == 'arrow' else 2.6)); when = f' style="--at:{start:.1f}s;--for:{last}s;--tip:{start + last - .1:.1f}s"'
     at = lambda x, y, inner, cls='': f'<g transform="translate({x:.1f} {y:.1f})"><g class="px {cls}">{inner}</g></g>'
-    def head(a, b, cls):
-        return f'<g transform="translate({b[0]:.1f} {b[1]:.1f}) rotate({math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])):.0f})"{when}><path class="px tip {cls}" d="M6 0L-14 -9L-9 0L-14 9Z"/></g>'
+    if u and k in ('route', 'arrow', 'line', 'front', 'track'):
+        q = [xy(p) for p in (d['front'] if k == 'front' else l['points'])]; timed = f';--at:{start:.1f}s;--for:{last}s'
+        if k == 'arrow': return push(q, u, side, timed)
+        if k == 'route': return trail(q, u, side, timed, l.get('doubt')) + rider(smooth(q), side + (' doubt' if l.get('doubt') else ''), timed)
+        if k == 'track': return (railway if l['of'] == 'rail' else roadwork)(q)
+        if k == 'front': return teeth(q, u, 'own', xy((3.2, 50.13))) + at(*q[5], '<text class="own" x="-14" y="8" text-anchor="end">British front line</text>')
+        return (trench if l.get('trench') else teeth)(q, u, side, xy(l['enemy']))
     if k in ('route', 'arrow'):
         q = [xy(p) for p in l['points']]; cls = f'{k} {side}' + (' doubt' if l.get('doubt') else '')
-        return f'<path class="{cls}"{when} pathLength="1" d="{curve(q)}"/>' + head(q[-2], q[-1], side)
+        return f'<path class="{cls}"{when} pathLength="1" d="{d_of(smooth(q))}"/>' + rider(smooth(q), side + (' doubt' if l.get('doubt') else ''), f';--at:{start:.1f}s;--for:{last}s')
     if k == 'snake':
         q = [xy(p) for p in l['points']]; c = curve(q); draw.n = getattr(draw, 'n', 0) + 1; w, h = d['size']
         body = f'<mask id="sn{draw.n}" maskUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}"><path class="reveal"{when if "timing" in l else ""} pathLength="1" d="{c}"/></mask><g class="snake {side}" mask="url(#sn{draw.n})"><path d="{c}"/><path class="band" d="{c}"/></g>'
@@ -267,7 +332,13 @@ def draw(l, d):
     if k == 'gas': return '<defs><radialGradient id="haze"><stop offset="0" stop-color="#d6c94e" stop-opacity=".4"/><stop offset=".45" stop-color="#c2b545" stop-opacity=".19"/><stop offset="1" stop-color="#b5a93f" stop-opacity="0"/></radialGradient></defs>' + ''.join('<circle class="gas" cx="%.0f" cy="%.0f" r="%d" style="--d:%ds"/>' % (*xy(p), 58 + n * 23 % 50, -n) for n, p in enumerate(l['points']))
     if k == 'shells':   # shell bursts, one at each point, going off in turn
         return ''.join(at(*xy(p), f'<g class="boom" style="--d:{n * .37 % 2.2:.2f}s"><path d="M0 -15L3 -6L11 -11L7 -3L16 0L7 4L10 12L2 7L-2 15L-4 6L-13 10L-7 2L-16 -2L-7 -4L-9 -12L-3 -6Z"/><circle r="4"/></g>') for n, p in enumerate(l['points']))
-    if k == 'fire': return ''.join(f'<path class="fire {side}" d="M{"L".join("%.1f %.1f" % xy(p) for p in a)}"/>' for a in l['lines'])   # rifle and machine-gun fire
+    if k == 'fire':   # rifle and machine-gun fire: flashes along one trench, each with a grey line to the other that fades
+        a, b = (smooth([xy(p) for p in l[z]]) for z in ('from', 'to')); n = l.get('shots', 11); out = ''
+        A, B = (along(z, length(z) / (n + 1), length(z) / (n + 1))[:n] for z in (a, b))
+        for i, (x, y, *_) in enumerate(A):
+            tx, ty, *_ = B[min(max(i + (i * 5 % 4) - 1, 0), n - 1)]; wait = f'--d:-{i * .61 % 1.7:.2f}s'
+            out += f'<path class="shot" style="{wait}" d="M{x:.1f} {y:.1f}L{tx:.1f} {ty:.1f}"/>' + at(x, y, f'<path class="flash" style="{wait}" d="M0 -8L2 -2.500L7 -4L3 0L7 4L2 2.500L0 8L-2 2.500L-7 4L-3 0L-7 -4L-2 -2.500Z"/>')
+        return out
     if k == 'crater': return ''.join(at(*xy(p), '<path class="crater" d="M-10 0A10 7 0 1 0 10 0A10 7 0 1 0 -10 0M-5 0A5 3 0 1 0 5 0A5 3 0 1 0 -5 0"/>') for p in l['points'])
     if k == 'ring': return at(*xy(l['at']), '<g class="ring"><circle r="13"/><circle class="wave" r="13"/></g>')   # the place this card is about
     if k == 'flag': return at(*xy(l['at']), f'<path class="flag" d="M0 0V-20L13 -15L0 -10"/><text x="{l.get("dx", 8)}" y="{l.get("dy", -22)}" text-anchor="middle">{e(l["text"])}</text>')
@@ -290,26 +361,50 @@ def in_turn(layers):
     for c in chains:
         if len(c) > 1:
             for n, l in enumerate(c): last = 1.5 if l['kind'] == 'snake' else .8; l['timing'] = (.4 + n * last, last)
-def drawn_plate(name, layers):
-    d = plate(name); out = ''; in_turn(layers)
+def drawn_plate(name, layers, scale=None):
+    d = plate(name); out = ''; in_turn(layers); m = SHEETS.get(name, (0, 0, 0))[2]; w, h = d['size']
+    if scale and 'grid' not in d and m:   # British maps were ruled in thousand-yard squares
+        g = 914.4 / m * (5 if name == 'somme' else 1); d['grid'] = ''.join(f'M{i * g:.1f} 0V{h}' for i in range(1, int(w / g) + 1)) + ''.join(f'M0 {i * g:.1f}H{w}' for i in range(1, int(h / g) + 1))
+    if scale and name in ('oceans', 'channel'):   # a chart: every ten degrees, or every one
+        lon0, lat0, kx, ky = d['proj']; g = 10 if name == 'oceans' else 1; d['grid'] = ''.join(f'M{i * g * kx:.1f} 0V{h}' for i in range(int(w / kx / g) + 1)) + ''.join(f'M0 {(lat0 % g + i * g) * ky:.1f}H{w}' for i in range(int(h / ky / g) + 1))
     for k in ('land', 'wood', 'village', 'contour', 'contour5', 'water', 'grid', 'grid6', 'road', 'rail'):
+        if k == 'village' and scale and d.get('wood'):   # little trees over the woods
+            g = 17 * min(scale.values(), default=1); out += f'<defs><pattern id="trees-{name}" width="{g:.1f}" height="{g:.1f}" patternUnits="userSpaceOnUse"><path class="tree" transform="scale({g / 17:.3f})" d="M4 7V4M1.800 4.500A2.200 2.200 0 1 1 6.200 4.500M12.500 15.500V12.500M10.300 13A2.200 2.200 0 1 1 14.700 13"/></pattern></defs><path style="fill:url(#trees-{name})" d="{d["wood"]}"/>'
         if d.get(k): out += f'<path class="{"contour five" if k == "contour5" else k}" d="{d[k]}"/>'
     at = lambda t, x, y, c: f'<g transform="translate({x} {y})"><text class="px {c}" text-anchor="middle" y="9">{t}</text></g>'
     out += ''.join(at(*v, 'letter') for v in d.get('letters', [])) + ''.join(at(*v, 'number') for v in d.get('numbers', []))
     ids = sorted(dict.fromkeys(l['id'] for l in layers), key=lambda i: i == 'base')   # place names go on top
-    return out + ''.join(f'<g class="layer{" always" if i == "base" else ""}" data-layer="{i}">' + ''.join(draw(l, d) for l in layers if l['id'] == i) + '</g>' for i in ids)
+    return out + ''.join(f'<g class="layer{" always" if i == "base" else ""}" data-layer="{i}">' + ''.join(draw(l, d, scale.get(i, 1) if scale else 0) for l in layers if l['id'] == i) + '</g>' for i in ids)
 
+# The sheet round a war map: title, where it is, and metres to the map unit
+SHEETS = {'anzac': ('Anzac', 'Gallipoli peninsula', 5), 'trescault': ('Trescault', 'France. Sheet 57c', 10), 'hebuterne': ('Hébuterne', 'France. Sheet 57d', 10),
+          'hamel': ('Hamel', 'France. Sheet 62d', 10), 'ypres': ('Ypres', 'Belgium. Sheet 28', 20), 'somme': ('The Somme', 'France', 50)}
+KEY = [('.front.own', 'Front line', 'own', '<path class="front own" d="M1 4H31"/><path class="tooth own" d="M4 4H14L9 12ZM18 4H28L23 12Z"/>'), ('.front.enemy', 'Enemy front line', 'enemy', '<path class="front enemy" d="M1 4H31"/><path class="tooth enemy" d="M4 4H14L9 12ZM18 4H28L23 12Z"/>'),
+       ('.trench.own', 'Trench', 'own', '<path class="trench own" d="M1 11V5H7V11H13V5H19V11H25V5H31V11"/>'), ('.trench.enemy', 'Enemy trench', 'enemy', '<path class="trench enemy" d="M1 11V5H7V11H13V5H19V11H25V5H31V11"/>'),
+       ('.push.own', 'Attack', 'own', '<path class="push own" d="M1 2L20 5V1L31 8L20 15V11L1 14L5 8Z"/>'), ('.push.enemy', 'Enemy attack', 'enemy', '<path class="push enemy" d="M1 2L20 5V1L31 8L20 15V11L1 14L5 8Z"/>'),
+       ('.trail:not(.doubt)', 'Movement', 'own', '<path class="trail own" d="M4 8H30"/>'), ('.trail.doubt', 'Movement, route not known', 'own', '<path class="trail own doubt" d="M4 8H30"/>'),
+       ('.boom', 'Shellfire', '', '<g class="boom" transform="translate(16 8) scale(.55)"><path d="M0 -15L3 -6L11 -11L7 -3L16 0L7 4L10 12L2 7L-2 15L-4 6L-13 10L-7 2L-16 -2L-7 -4L-9 -12L-3 -6Z"/><circle r="4"/></g>'), ('.flash', 'Rifle and machine-gun fire', '', '<path class="flash" transform="translate(7 8)" d="M0 -8L2 -2.500L7 -4L3 0L7 4L2 2.500L0 8L-2 2.500L-7 4L-3 0L-7 -4L-2 -2.500Z"/><path class="key-shot" d="M14 8H31"/>'),
+       ('.gas', 'Gas', '', '<circle cx="16" cy="8" r="7.500" fill="#c2b545" opacity=".6"/>'), ('.crater', 'Mine crater', '', '<path class="crater" d="M6 8A10 6 0 1 0 26 8A10 6 0 1 0 6 8M11 8A5 2.500 0 1 0 21 8A5 2.500 0 1 0 11 8"/>'),
+       ('.dug', 'Dugout', '', '<g class="dug"><path d="M11 13V3H21V13"/></g>'), ('.lightrail', 'Light railway', '', '<path class="lightrail" d="M1 8H31"/><path class="lightrail ties" d="M1 8H31"/>'), ('.roadwork', 'Road kept open', '', '<path class="roadwork" d="M1 8H31"/><path class="roadwork core" d="M1 8H31"/>')]
+def sheet():
+    key = ''.join(f'<li data-for="{e(sel)}" hidden><svg viewBox="0 0 32 16" class="plate-key">{svg}</svg>{text}</li>' for sel, text, _, svg in KEY)
+    return ('<div class="mapsheet"><div class="maptitle" hidden><b></b><span></span></div><div class="compass" aria-hidden="true" hidden>N<svg width="16" height="34" viewBox="0 0 16 34"><path d="M8 1V33M8 1L2 12M8 1L14 12M3 24H13"/></svg></div>'
+        f'<div class="legend"><ul>{key}</ul><b class="yards" hidden></b></div></div>')
 def stage(s):
     """Every plate a story uses, and its views in plate units."""
-    V, plates = {}, {}
+    V, plates = {}, {}; war = s['look'].split()[0] in ('tunnel', 'war'); scale = {}
+    for x in s['step'] if war else []:   # the size of a pixel on the cards that show each layer
+        if x['view'] in s.get('views', {}):
+            name, w, so, ea, no = s['views'][x['view']]; _, _, kx, ky = plate(name)['proj']
+            for l in [*x['show'], '']: scale.setdefault(name, {}).setdefault(l, []).append(max((ea - w) * kx / 814, (no - so) * ky / 722))
     if s.get('milne'):
         V |= {k: ['milne', *v] for k, v in views.items()}; plates['milne'] = (milne['size'], milne_plate())
     for k, (name, w, so, ea, no) in s.get('views', {}).items():
         lon0, lat0, kx, ky = plate(name)['proj']; V[k] = [name, *[round(v, 1) for v in ((w - lon0) * kx, (lat0 - no) * ky, (ea - w) * kx, (no - so) * ky)]]
-        plates.setdefault(name, (plate(name)['size'], drawn_plate(name, [l for l in s.get('layer', []) if l['plate'] == name])))
+        plates.setdefault(name, (plate(name)['size'], drawn_plate(name, [l for l in s.get('layer', []) if l['plate'] == name], {l: math.sqrt(min(v) * max(v)) for l, v in scale.get(name, {'': [1]}).items()} if war else None)))
     first = V[s['step'][0]['view']]
-    svg = ''.join(f'<svg class="plate {n}{" on" if n == first[0] else ""}" data-plate="{n}" viewBox="{" ".join(map(str, first[1:])) if n == first[0] else f"0 0 {z[0]} {z[1]}"}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{b}</svg>' for n, (z, b) in plates.items())
-    return svg, {'views': V, 'sizes': {n: z for n, (z, _) in plates.items()}, 'open': [n for n in plates if n != 'milne' and plate(n).get('open')], 'inland': [n for n in plates if n != 'milne' and (n == 'channel' or not plate(n).get('land'))]}   # west of Ireland is open sea
+    svg = ''.join(f'<svg class="plate {n}{" on" if n == first[0] else ""}" data-plate="{n}" viewBox="{" ".join(map(str, first[1:])) if n == first[0] else f"0 0 {z[0]} {z[1]}"}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{b}</svg>' for n, (z, b) in plates.items()) + (sheet() if s['look'].startswith('tunnel') else '')
+    return svg, {'views': V, 'sizes': {n: z for n, (z, _) in plates.items()}, 'open': [n for n in plates if n != 'milne' and plate(n).get('open')], 'sheets': {n: SHEETS[n] for n in plates if n in SHEETS}, 'inland': [n for n in plates if n != 'milne' and (n == 'channel' or not plate(n).get('land'))]}   # west of Ireland is open sea
 
 # One map of who was hurt and where: pins on two maps, and a card for each
 FRAMES = {'world': ('world', -12, -42, 158, 58), 'front': ('channel', 1.5, 49.6, 4.0, 51.35)}

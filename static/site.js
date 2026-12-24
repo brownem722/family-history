@@ -128,8 +128,9 @@ if (cardBox) {
 // Maps that move as you read. A stage holds several plates; each step names a view on one of them.
 const stage = $('.stage');
 if (stage) {
-  const { views, sizes, open, inland } = JSON.parse($('#views').textContent), steps = $$('.step'), now = {}; let raf, current, live;
+  const { views, sizes, open, inland, sheets } = JSON.parse($('#views').textContent), steps = $$('.step'), now = {}; let raf, current, live;
   const sheet = $('.field-sheet', stage), scale = $('.distance', stage);
+  const yards = $('.yards', stage), title = $('.maptitle', stage), legend = $$('.legend li', stage);
   const stacked = () => sheet ? getComputedStyle(stage).getPropertyValue('--stacked').trim() === '1' : innerWidth <= 800;
   // Fit an area into the part of the stage the cards don't cover, without running off the edge of the plate.
   // An inland plate has no coast to cut, so its edge may sit behind the cards. The ocean plate is open sea all round.
@@ -142,6 +143,10 @@ if (stage) {
     const units = box[2] / stage.clientWidth;
     svg.setAttribute('viewBox', box.join(' '));
     svg.style.setProperty('--u', units);
+    if (yards && !yards.hidden) {   // a scale in yards, as on the Army's maps
+      const perPixel = units * sheets[live][2] / .9144, n = [20000, 10000, 5000, 2000, 1000, 500, 200, 100, 50].find(y => y <= 130 * perPixel) || 50;
+      yards.style.width = n / perPixel + 'px'; const say = n.toLocaleString('en-AU') + ' yards'; if (yards.textContent !== say) yards.textContent = say;
+    }
     if (!sheet || sheet.hidden) return;
     const metresPerPixel = units * 10;
     const length = [5000, 2000, 1000, 500, 200, 100, 50, 20, 10].find(m => m <= 95 * metresPerPixel) || 5;
@@ -154,7 +159,8 @@ if (stage) {
   const go = view => {
     cancelAnimationFrame(raf); const name = view[0], svg = $(`[data-plate="${name}"]`), to = fit(view), fresh = live !== name;
     const wide = [to[0] - to[2] * .06, to[1] - to[3] * .06, to[2] * 1.12, to[3] * 1.12], from = fresh ? wide : now[name] || to, t0 = performance.now(), ms = still ? 0 : fresh ? 1600 : 1300;
-    live = name; $$('.plate').forEach(p => p.classList.toggle('on', p === svg));
+    live = name; if (title) { const about = sheets[name]; [title, yards, $('.compass', stage)].forEach(x => { x.hidden = !about; }); if (about) { $('b', title).textContent = about[0]; $('span', title).textContent = about[1]; } }
+    $$('.plate').forEach(p => p.classList.toggle('on', p === svg));
     const tick = t => {
       const k = ms ? Math.min((t - t0) / ms, 1) : 1, q = fresh ? 1 - (1 - k) ** 3 : k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
       const size = [2, 3].map(i => from[i] * (to[i] / from[i]) ** q), mid = [0, 1].map(i => { const a = from[i] + from[i + 2] / 2; return a + (to[i] + to[i + 2] / 2 - a) * q; });
@@ -170,6 +176,7 @@ if (stage) {
       $('.sheet-heading span', sheet).textContent = s.dataset.stamp || '';
     }
     $$('.layer').forEach(l => l.classList.toggle('on', l.classList.contains('always') || on.includes(l.dataset.layer))); go(views[s.dataset.view]);
+    legend.forEach(li => { li.hidden = !$(`[data-plate="${live}"] .layer.on ${li.dataset.for}`, stage); });
   };
   const find = () => { const mid = innerHeight * (stacked() ? .72 : .55); set(steps.findLast(s => s.getBoundingClientRect().top < mid) || steps[0]); };
   addEventListener('scroll', find, { passive: true }); addEventListener('resize', () => { current = null; find(); }); find();

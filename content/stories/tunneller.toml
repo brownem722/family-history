@@ -7,6 +7,7 @@ template = "tunneller"
 look = "tunnel"
 
 [views]
+facing = ["trescault", 3.068, 50.07, 3.168, 50.126]
 ytres = ["trescault", 2.98, 50.048, 3.075, 50.096]
 quarry = ["trescault", 3.045, 50.05, 3.125, 50.1]
 road = ["trescault", 3.035, 50.043, 3.152, 50.118]
@@ -79,23 +80,25 @@ dy = 26
 id = "base"
 plate = "anzac"
 kind = "names"
-names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Shrapnel Valley", 26.2815, 40.2345, "", 0, 0], ["Shell Green", 26.2801, 40.2257, "", 0, 18], ["Lone Pine", 26.2871, 40.2304, "", 0, -10], ["Quinn’s Post", 26.2916, 40.2383, "", 10, 4], ["Chatham’s Post", 26.2793, 40.2227, "", -12, 14], ["Russell’s Top", 26.2875, 40.2408, "", 0, 0], ["Ægean Sea", 26.2708, 40.2285, "water", 0, 0]]
+names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Shrapnel Valley", 26.2815, 40.2345, "", 0, 0], ["Shell Green", 26.2801, 40.2257, "", 0, 18], ["Lone Pine", 26.2871, 40.2304, "", 0, -10], ["Quinn’s Post", 26.2927, 40.2383, "", 18, 4], ["Chatham’s Post", 26.2793, 40.2227, "", -12, 14], ["Russell’s Top", 26.2875, 40.2408, "", 0, 0], ["Ægean Sea", 26.2708, 40.2285, "water", 0, 0]]
 [[layer]]
 id = "front1915"
 plate = "anzac"
 kind = "line"
+enemy = [26.3, 40.229]
 side = "own"
 points = [[26.2790, 40.2222], [26.2806, 40.2240], [26.2822, 40.2262], [26.2836, 40.2285], [26.2852, 40.2303], [26.2862, 40.2322], [26.2879, 40.2340], [26.2893, 40.2358], [26.2908, 40.2377], [26.2912, 40.2390]]
 [[layer]]
 id = "front1915"
 plate = "anzac"
 kind = "line"
+enemy = [26.292, 40.252]
 side = "own"
 points = [[26.2893, 40.2420], [26.2876, 40.2426], [26.2848, 40.2434], [26.2834, 40.2443]]
 [[layer]]
 id = "landed"
 plate = "anzac"
-kind = "arrow"
+kind = "route"
 side = "own"
 points = [[26.2722, 40.2352], [26.2772, 40.2334], [26.2800, 40.2341]]
 [[layer]]
@@ -262,7 +265,7 @@ points = [[26.2815, 40.2252], [26.2782, 40.2278], [26.2752, 40.2318]]
 id = "sick"
 plate = "anzac"
 kind = "names"
-names = [["To the beach", 26.2752, 40.2318, "own", -12, 4]]
+names = [["The sick", 26.2752, 40.2318, "own", -12, 4]]
 
 [[layer]]
 id = "saps"
@@ -273,7 +276,8 @@ points = [[26.2832, 40.2268], [26.2812, 40.2243], [26.2846, 40.2292]]
 [[layer]]
 id = "craters"
 plate = "trescault"
-kind = "route"
+kind = "track"
+of = "road"
 points = [[3.0921, 50.0902], [3.0968, 50.095], [3.112, 50.1035], [3.1295, 50.1105]]
 
 [[layer]]
@@ -286,7 +290,7 @@ points = [[3.0903, 50.0896], [3.0941, 50.0912]]
 id = "craters"
 plate = "trescault"
 kind = "names"
-names = [["Two mine craters", 3.0941, 50.0912, "own", 18, 8], ["5,000 yards of road", 3.112, 50.1035, "own", 14, 14]]
+names = [["Two mine craters", 3.0941, 50.0912, "own", 18, 20], ["5,000 yards of road", 3.112, 50.1035, "own", 14, 14]]
 
 [[layer]]
 id = "craters"
@@ -360,6 +364,29 @@ plate = "somme"
 kind = "shells"
 points = [[2.9939, 50.0641], [3.002, 50.069], [2.988, 50.0595]]
 
+# Turkish lines at Anzac are placed roughly, opposite the Australian ones
+[[layer]]
+id = "front1915"
+plate = "anzac"
+kind = "line"
+side = "enemy"
+enemy = [26.284, 40.229]
+points = [[26.2885, 40.2205], [26.2892, 40.2238], [26.2888, 40.2262], [26.2876, 40.2284], [26.2874, 40.2302], [26.2882, 40.2321], [26.2896, 40.2337], [26.2909, 40.2353], [26.2923, 40.2372], [26.2927, 40.2391]]
+
+[[layer]]
+id = "front1915"
+plate = "anzac"
+kind = "line"
+side = "enemy"
+enemy = [26.286, 40.241]
+points = [[26.2914, 40.2408], [26.2903, 40.2424], [26.2886, 40.2436], [26.2862, 40.2446]]
+
+[[layer]]
+id = "front1915"
+plate = "anzac"
+kind = "names"
+names = [["Turkish line", 26.2892, 40.2238, "enemy", 18, 5]]
+
 [[step]]
 date = "16 Apr 1915"
 place = "Brisbane"
@@ -396,7 +423,7 @@ place = "Gallipoli"
 view = "anzac"
 show = ["front1915", "saps", "sick"]
 title = "The other enemy"
-text = "Through July they dug saps and tunnels under shellfire. By August it was sickness that was emptying the trenches: 130 men on one morning’s sick parade, and drugs almost gone. He lasted ten weeks. On 1 September he was in Alexandria with dysentery."
+text = "Through July they dug saps and tunnels under shellfire. By August it was sickness that was emptying the trenches: 130 men on one morning’s sick parade, and drugs almost gone. He lasted ten weeks. The sick went down to the beach, roughly along the dotted line, and were taken off by ship. On 1 September he was in Alexandria with dysentery."
 source = "9th Battalion war diary, July and August 1915; Army file, page 3"
 
 [[step]]
@@ -487,7 +514,7 @@ source = "Army file, page 21"
 date = "28 Feb 1918"
 place = "Ytres"
 view = "quarry"
-show = ["front1918", "january", "camp", "quarry"]
+show = ["january", "camp", "quarry"]
 title = "“The reason is obvious”"
 text = "He had been back from leave three weeks. The company doctor’s report for February has 388 men on sick parade, mostly with laryngitis, bronchitis and sores from the soil. About a dozen were finished, their hearts and lungs worn out by “long service underground”. That week gas shells on No. 1 Section’s dugouts put 75 men out of action."
 source = "2nd Tunnelling Company war diary, February 1918"
@@ -495,7 +522,7 @@ source = "2nd Tunnelling Company war diary, February 1918"
 [[step]]
 date = "10 Mar 1918"
 place = "Trescault"
-view = "trescault"
+view = "facing"
 show = ["front1918", "march"]
 title = "One orange per man"
 text = "Weather fine. Several cases of oranges came up in place of vegetables, one for each man. The next day’s entry says the enemy is expected to attack here any day. The marks are No. 3 Section’s jobs that month, almost certainly his."
@@ -505,7 +532,7 @@ source = "2nd Tunnelling Company war diary, March 1918"
 date = "12 Mar 1918"
 place = "Trescault"
 view = "trescault"
-show = ["front1918", "march", "gas"]
+show = ["march", "gas"]
 night = true
 title = "Seven in the evening"
 text = "The gas shells fell on No. 3 Section’s billets until the early hours. Two officers and 74 sappers were gassed. The company guessed 40,000 shells on the corps front in a day and a night, most of them in and around this village."

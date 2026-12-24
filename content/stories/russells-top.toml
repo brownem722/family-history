@@ -7,6 +7,7 @@ template = "russells"
 look = "tunnel"
 
 [views]
+nek = ["anzac", 26.2838, 40.2375, 26.2952, 40.2458]
 ocean = ["oceans", 14, -44, 166, 46]
 levant = ["oceans", 20, 27.5, 38, 42]
 north = ["anzac", 26.264, 40.2325, 26.306, 40.259]
@@ -54,7 +55,7 @@ names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Walker’s Ridge", 2
 [[layer]]
 id = "landing"
 plate = "anzac"
-kind = "arrow"
+kind = "route"
 side = "own"
 points = [[26.2690, 40.2400], [26.2738, 40.2390], [26.2788, 40.2394]]
 [[layer]]
@@ -66,19 +67,23 @@ points = [[26.2790, 40.2396], [26.2797, 40.2440], [26.2822, 40.2490], [26.2885, 
 [[layer]]
 id = "relief"
 plate = "anzac"
-kind = "arrow"
+kind = "route"
 side = "own"
 points = [[26.2885, 40.2528], [26.2822, 40.2480], [26.2812, 40.2442], [26.2845, 40.2423], [26.2874, 40.2417]]
 [[layer]]
 id = "lines"
 plate = "anzac"
 kind = "line"
+enemy = [26.2905, 40.2425]
+trench = true
 side = "own"
 points = [[26.2872, 40.2428], [26.2884, 40.2424], [26.2890, 40.2417], [26.2887, 40.2408]]
 [[layer]]
 id = "lines"
 plate = "anzac"
 kind = "line"
+enemy = [26.2885, 40.2415]
+trench = true
 side = "enemy"
 points = [[26.2884, 40.2435], [26.2899, 40.2427], [26.2907, 40.2416], [26.2914, 40.2403], [26.2920, 40.2392]]
 [[layer]]
@@ -104,14 +109,16 @@ dy = 0
 id = "ourfire"
 plate = "anzac"
 kind = "fire"
-lines = [[[26.2884, 40.2424], [26.2899, 40.2427]], [[26.289, 40.2417], [26.2907, 40.2416]], [[26.2887, 40.2408], [26.2914, 40.2403]]]
+from = [[26.2872, 40.2428], [26.2884, 40.2424], [26.289, 40.2417], [26.2887, 40.2408]]
+to = [[26.2884, 40.2435], [26.2899, 40.2427], [26.2907, 40.2416], [26.2914, 40.2403]]
 
 [[layer]]
 id = "theirfire"
 plate = "anzac"
 kind = "fire"
 side = "enemy"
-lines = [[[26.2899, 40.2427], [26.2884, 40.2424]], [[26.2907, 40.2416], [26.289, 40.2417]], [[26.2914, 40.2403], [26.2887, 40.2408]]]
+from = [[26.2884, 40.2435], [26.2899, 40.2427], [26.2907, 40.2416], [26.2914, 40.2403]]
+to = [[26.2872, 40.2428], [26.2884, 40.2424], [26.289, 40.2417], [26.2887, 40.2408]]
 
 [[layer]]
 id = "shelling"
@@ -130,7 +137,7 @@ points = [[26.2872, 40.2414], [26.2845, 40.2418], [26.2815, 40.2432], [26.2799, 
 id = "sick"
 plate = "anzac"
 kind = "names"
-names = [["To the beach", 26.2815, 40.2432, "own", 0, -14]]
+names = [["Sick and wounded", 26.2815, 40.2432, "own", 0, -14]]
 
 [[step]]
 date = "26 Jun 1915"
@@ -180,7 +187,7 @@ source = "20th Battalion war diary, August 1915; Australian War Memorial"
 [[step]]
 date = "27 Aug 1915"
 place = "Russell’s Top"
-view = "top"
+view = "nek"
 show = ["lines", "ourfire", "theirfire"]
 title = "Satisfactory result"
 text = "Two companies held the firing line, with two in support. At a quarter to two on the first night they made a demonstration, which meant making enough fuss to get shot at. It drew plenty of fire. They did it again before dawn, and the diary called the result satisfactory."
@@ -195,7 +202,7 @@ place = "Russell’s Top"
 view = "top"
 show = ["lines", "shelling", "sick"]
 title = "Mostly sickness"
-text = "In the first ten days the diary sends about forty men to hospital sick. In the same days bullets and shells wounded eight and killed one, Private W. G. Baker, who was buried on Russell’s Top."
+text = "In the first ten days the diary sends about forty men to hospital sick. The dotted line shows roughly how they got out: down the hill to the beach, then away by ship. In the same days bullets and shells wounded eight and killed one, Private W. G. Baker, who was buried on Russell’s Top."
 image = "woodhill-meal.jpg"
 alt = "Soldiers eating a meal among stores and earth banks"
 credit = "Men of the 20th Battalion eating beside an ammunition depot, from Woodhill’s album. Australian War Memorial P12414.002.003"
@@ -204,7 +211,7 @@ source = "20th Battalion war diary, August and September 1915"
 [[step]]
 date = "3 to 5 Sep 1915"
 place = "Russell’s Top"
-view = "top"
+view = "nek"
 show = ["lines", "theirfire", "shelling"]
 title = "Two wounded, nine sick"
 text = "The diary counts men and seldom names them. Three wounded on the 3rd. None on the 4th. Two on the 5th, with nine sick, and a demonstration by the Turks at five in the afternoon. One of those wounded men was almost certainly Cecil, shot through the lower back or the buttock. His file says both."

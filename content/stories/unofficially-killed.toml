@@ -89,12 +89,14 @@ names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Lone Pine", 26.2873,
 [[layer]]
 id = "greengully"
 plate = "anzac"
-kind = "arrow"
+kind = "route"
 points = [[26.2690, 40.2330], [26.2738, 40.2318], [26.2790, 40.2297], [26.2806, 40.2272]]
 [[layer]]
 id = "firing"
 plate = "anzac"
 kind = "line"
+enemy = [26.29, 40.222]
+trench = true
 points = [[26.2808, 40.2230], [26.2824, 40.2243], [26.2834, 40.2256], [26.2847, 40.2270]]
 [[layer]]
 id = "firing"
@@ -143,8 +145,8 @@ names = [["The camp, by the canal", 2.8880, 50.8395, "dot", 12, 14]]
 [[layer]]
 id = "camp"
 plate = "ypres"
-kind = "route"
-doubt = true
+kind = "track"
+of = "rail"
 points = [[2.8900, 50.8412], [2.9110, 50.8475], [2.9340, 50.8505], [2.9560, 50.8545]]
 [[layer]]
 id = "camp"
@@ -244,6 +246,21 @@ id = "london"
 plate = "channel"
 kind = "ring"
 at = [-0.12, 51.51]
+
+# Turkish lines at Anzac are placed roughly, opposite the Australian ones
+[[layer]]
+id = "firing"
+plate = "anzac"
+kind = "line"
+side = "enemy"
+enemy = [26.283, 40.226]
+points = [[26.2885, 40.2205], [26.2892, 40.2238], [26.2888, 40.2262], [26.2876, 40.2284], [26.2874, 40.2302], [26.2882, 40.2321]]
+
+[[layer]]
+id = "firing"
+plate = "anzac"
+kind = "names"
+names = [["Turkish line", 26.2892, 40.2238, "enemy", 18, 5]]
 
 [[step]]
 date = "14 Jul 1915"
