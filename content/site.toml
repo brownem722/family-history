@@ -1,7 +1,7 @@
 # Site-wide settings. Edit, then run: python build.py
 title = "The Brownes and the Robsons"
 url = "https://brownem722.github.io/family-history/"
-intro = "Nine families left Tyneside, Tyrone, Clare, Westmeath, Mayo, Cornwall and Jutland. This is how they came to be one."
+intro = "Nine families who came to Australia from England, Ireland and Denmark between 1841 and 1905."
 treehead = "back to a wedding in 1570"
 treetext = "Four branches, from coal miners and shoemakers to a shipmaster and a snake expert."
 roots = ["edwin-robson", "eileen-obrien", "john-browne", "nancy-svendsen"]

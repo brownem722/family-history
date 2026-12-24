@@ -75,7 +75,7 @@ place = "Brisbane"
 view = "rail"
 show = ["train"]
 title = "Slide 1. The train west"
-text = "Daniel O’Brien was a factory inspector by day. By night he was the Royal Geographical Society’s best salesman. In July 1937 he took a party into the Carnarvon Range with a priest, a naturalist and a movie camera. The government gave them the train to Roma for nothing."
+text = "Daniel O’Brien was a factory inspector who gave lantern lectures and belonged to the Royal Geographical Society. In July 1937 he took a party into the Carnarvon Range with a priest, a naturalist and a movie camera. The government gave them the train to Roma for nothing."
 
 [[step]]
 date = "8 July"

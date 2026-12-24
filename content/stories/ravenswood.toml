@@ -130,7 +130,7 @@ date = "1862"
 place = "Snake Valley, Victoria"
 view = "victoria"
 show = ["moran1", "bennett1"]
-title = "Yes, really"
+title = "The Bennetts"
 text = "Eliza Bennett, whom John would marry, was born about a hundred kilometres away in a place called Snake Valley. Her father William was a copper miner from Camborne in Cornwall. He had come out at 22."
 
 [[step]]
@@ -138,7 +138,7 @@ date = "1863 to 1878"
 place = "New South Wales"
 view = "nsw"
 show = ["moran2", "morannames"]
-title = "Follow the cradles"
+title = "Mittagong to Cobar"
 text = "You can trace the Morans by their children’s births: Mittagong, Lithgow, Wingen, Hill End, Frogmore. Patrick mined, laboured, and perhaps worked on the railway. One baby is buried at Hartley. A boy of three died at Cobar."
 
 [[step]]
@@ -154,7 +154,7 @@ date = "7 Nov 1882"
 place = "Cobar, New South Wales"
 view = "cobar"
 show = ["moran2", "bennett2", "cobar"]
-title = "Where the lines cross"
+title = "A wedding at Cobar"
 text = "John Moran, 22, married Eliza Bennett, 20. Two miners’ children who had each grown up at half a dozen diggings."
 
 [[step]]
