@@ -1,14 +1,52 @@
 $ships<main id="main">
 <section class="chart">
 <svg viewBox="0 0 $w $h" role="img" aria-label="Chart of family voyages to Australia between 1841 and 1905">
-<g class="grid">$grid</g><path class="land" d="$land"/>$routes
-<text class="ocean" x="560" y="620">Indian Ocean</text><text class="ocean" x="10" y="478">Atlantic</text>
+<defs>
+<radialGradient id="wash"><stop stop-color="#e8f0e7"/><stop offset="1" stop-color="#c9dfdc"/></radialGradient>
+<pattern id="etching" width="5" height="5" patternUnits="userSpaceOnUse">
+<rect width="5" height="5" fill="#f3e7c8"/><path d="M0 5L5 0" stroke="#936e38" stroke-opacity=".14" stroke-width=".7"/>
+</pattern>
+<path id="shore" d="$land"/>
+<mask id="open-water" maskUnits="userSpaceOnUse" x="0" y="0" width="$w" height="$h">
+<rect width="$w" height="$h" fill="white"/>
+<use href="#shore" fill="black" stroke="black" stroke-width=".7"/>
+<use href="#suez-cut" fill="none" stroke="white" stroke-width="2.4"/>
+</mask>
+<path id="suez-cut" d="M435.75 229.8L436.1 232.7 436.3 238.1 437.85 242.9 438.4 245"/>
+<g id="point"><path d="M-9 0L0 -58 9 0Z" fill="#fff6dc"/><path d="M0 0V-58L9 0Z" fill="currentColor" stroke="none"/></g>
+<g id="cross"><use href="#point"/><use href="#point" transform="rotate(90)"/><use href="#point" transform="rotate(180)"/><use href="#point" transform="rotate(270)"/></g>
+</defs>
+<rect width="100%" height="100%" fill="url(#wash)"/>
+<g class="grid">$grid</g>
+<g stroke-linejoin="round">
+<use href="#shore" fill="none" stroke="#447479" stroke-opacity=".23" stroke-width="10"/>
+<use href="#shore" fill="none" stroke="#e6f0e7" stroke-width="8"/>
+<use href="#shore" fill="none" stroke="#729798" stroke-width="4"/>
+<use href="#shore" fill="url(#etching)" stroke="#685538" stroke-width="1.1"/>
+</g>
+<g class="engraving">
+<text x="335" y="414">Africa</text><text x="1140" y="664">Australia</text>
+<text class="ocean" x="663" y="620">Indian Ocean</text>
+<text class="ocean" transform="translate(124 474) rotate(-84)">Atlantic</text>
+</g>
+<g class="rose" transform="translate(1314 258)">
+<circle r="53" fill="#f7efd9"/><circle r="49" stroke-width="5" stroke-dasharray="1 3.276"/>
+<circle r="44"/><use href="#cross" transform="rotate(45) scale(.68)"/>
+<use href="#cross"/><use href="#point" color="#963522" stroke="#963522"/>
+<circle r="5" fill="#d6aa57"/>
+<text y="-64">N</text><text x="68" y="6">E</text><text y="78">S</text><text x="-68" y="6">W</text>
+</g>
+<g class="neatline"><rect x="5" y="5" width="1404" height="881"/><rect x="10" y="10" width="1394" height="871"/></g>
+<use href="#suez-cut" stroke="#c6dedc" stroke-width="2.5" fill="none"/>
+<g mask="url(#open-water)">$routes</g>$fleet
 </svg>
-<div class="cartouche"><h1>$site</h1><p>$intro</p>$sides</div>
+<div class="cartouche"><h1>$site</h1><p>$intro</p></div>
 <ol class="voyages" aria-label="Voyages">$buttons</ol>
-<p class="note">Choose a ship or a name to read about the voyage. Routes are drawn for the eye, not from ships’ logs.</p>
+<p class="note">Choose a ship or a name to read about the voyage. The lines show approximate sea routes. Where the departure port is unknown, the line starts offshore.</p>
 </section>
+$album
 <section class="stories" id="stories">
+<h2>Stories</h2>
 $live
 $soon
 </section>

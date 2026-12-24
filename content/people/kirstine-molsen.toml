@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "recorded"
 father = "christen-moltsen"
 mother = "bodil-henriksdatter"
-text = "Baptised Kirsten Christensdatter. She married Jens on 4 June 1844."
+text = "Kirstine was eight when Hjørring counted her family in March 1825. The boy she would marry was five and living in Hjørring with his grandparents. She and Jens married on 4 June 1844, when she was 28 and he was 25."
+
+[picture]
+image = "hjorring-st-hans.jpg"
+alt = "A long whitewashed church with a red tiled roof"
+caption = "St Hans in Hjørring in 2008. Kirstine’s son Henry is in its baptism register for 1856."
+credit = "Västgöten, CC BY-SA 3.0"
+source = "https://commons.wikimedia.org/wiki/File:Sankt_Hans_Kirke_(Hj%C3%B8rring_Kommune),_den_30_april_2008,_billede_1.jpg"
+
+[evidence]
+question = "Why does the register say Kirsten Christensdatter?"
+answer = "Christensdatter means Christen’s daughter. Her father used Moltsen. In later records the family name takes several forms, including Molsen at her marriage and Maalsen in the entry for her son Henrik."
+sources = [["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"], ["Marriage register, entry 60", "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94W-8C45"], ["Henrik’s baptism, entry 41", "https://www.familysearch.org/ark:/61903/3:1:3QS7-894W-H4H1"]]

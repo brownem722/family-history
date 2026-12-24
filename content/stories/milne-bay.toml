@@ -26,7 +26,8 @@ plate = "coral-sea"
 kind = "text"
 text = "Hospital ship Manunda"
 at = [154.4, -20]
-dx = 14
+class = "manunda"
+dx = -14
 [[layer]]
 id = "north"
 plate = "coral-sea"
@@ -36,7 +37,7 @@ points = [[153.02, -27.47], [152.2, -20], [153, -12], [155.0, -6.4]]
 [[step]]
 time = "5 AUG"
 view = "bay"
-show = ["base"]
+show = ["base", "arrive"]
 title = "A wharf at the end of New Guinea"
 text = "The 61st Battalion, the Queensland Cameron Highlanders, came from Townsville on a Dutch ship and unloaded at Gili Gili. They built roads and worked the docks in constant rain, and malaria began. The airstrips behind them were why they were there, and why the Japanese would come."
 
@@ -112,7 +113,7 @@ text = "Bicks’s men had gone two days without sleep, and tanks would come with
 time = "1800"
 date = "27 AUG"
 view = "coast"
-show = ["base"]
+show = ["base", "foothills"]
 title = "“King, Robson and Tomlinson”"
 text = "The battalion’s diary counted its dead and wounded that evening, with many men still finding their way back through the foothills. Three wounded officers are named. Edwin is the second. The brigade commander’s message that day began: “Well done Camerons.”"
 image = "war-diary-robson.jpg"

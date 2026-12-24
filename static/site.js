@@ -1,6 +1,19 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// The top bar remembers which side of the family the reader chose, on pages that belong to both or to that side
+const nav = $('.top'), { kind, side } = document.body.dataset;
+if (nav) {
+  let mode = side;
+  try { if (kind === 'page') { const kept = localStorage.getItem('side'); if (kept !== null && (!side || !kept || kept === side) && $(`.modes [data-side="${kept}"]`)) mode = kept; } else localStorage.setItem('side', side); } catch {}
+  if (mode !== side) {
+    const home = (mode || 'index') + '.html', tree = (mode ? mode + '-' : '') + 'tree.html';
+    $$('[data-go]', nav).forEach(a => a.setAttribute('href', (a.dataset.go === 'tree' ? tree : home) + a.hash));
+    $$('.modes a').forEach(a => a.dataset.side === mode ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    if (side) $$(`main a[href^="${side}-tree.html"]`).forEach(a => a.setAttribute('href', tree + a.hash));   // the full tree has everyone; a side's tree may not
+  }
+}
+
 // Front page: link the chart lines and the list
 const chart = $('.chart');
 if (chart) {
@@ -28,34 +41,116 @@ if (cardBox) {
     $$('.open').forEach(b => { let depth = 0; for (let x = b.closest('ul'); x; x = x.parentElement.closest('ul')) depth++; if (open || depth > 3) set(b, open); });
   });
   const el = (tag, text, cls) => { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; };
-  const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
+  const link = (text, href) => { const a = el('a', text); a.href = href; if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener'; } return a; };
   const show = () => {
     const id = decodeURIComponent(location.hash.slice(1)), p = people[id];
     $$('.person.on').forEach(x => x.classList.remove('on')); cardBox.hidden = !p; if (!p) return;
     const node = document.getElementById(id); node.classList.add('on');
     for (let u = node.closest('ul'); u; u = u.parentElement.closest('ul')) if (u.hidden) set($('.open', u.previousElementSibling), true);
-    node.scrollIntoView({ block: 'center', inline: 'center', behavior: still ? 'auto' : 'smooth' });
+    const mobile = innerWidth <= 800;
+    node.scrollIntoView({ block: 'center', inline: 'center', behavior: mobile || still ? 'instant' : 'smooth' });
+    if (mobile) node.closest('.scroller').scrollIntoView({ block: 'start', behavior: 'instant' });
     cardBox.className = p.branch; cardBox.replaceChildren();
     const close = el('button', '×', 'close'); close.setAttribute('aria-label', 'Close'); close.onclick = () => { history.replaceState(null, '', location.pathname); show(); node.focus(); };
-    cardBox.append(close, el('h2', p.name), el('p', `${p.life} · ${p.place}`, 'when'), el('p', p.text));
+    cardBox.append(close, el('h2', p.name), el('p', `${p.life} · ${p.place}`, 'when'));
+    if (p.picture) {
+      const fig = el('figure', '', 'scene'), full = link('', 'static/img/' + p.picture.image), img = el('img'), words = el('figcaption', p.picture.caption + ' ');
+      img.src = full.href; img.alt = p.picture.alt; full.append(img);
+      words.append(p.picture.source ? link(p.picture.credit, p.picture.source) : el('span', p.picture.credit));
+      fig.append(full, words); cardBox.append(fig);
+    }
+    cardBox.append(el('p', p.text));
     for (const [label, list] of [['Parents', p.parents], ['Child', p.children]]) if (list.length) { const r = el('p', label + ': ', 'kin'); list.forEach(([n, i], k) => { if (k) r.append(', '); r.append(link(n, '#' + i)); }); cardBox.append(r); }
     if (p.story) { const a = link('Read: ' + p.story[0], p.story[1]); a.className = 'btn'; cardBox.append(a); }
-    cardBox.append(el('p', words[p.standing], 'standing ' + p.standing), link('Add what you know', p.mail));
+    cardBox.append(el('p', words[p.standing], 'standing ' + p.standing));
+    if (p.evidence) {
+      const note = el('details', '', 'know'), sources = el('ul');
+      for (const [title, url] of p.evidence.sources) {
+        const item = el('li');
+        item.append(link(title, url));
+        sources.append(item);
+      }
+      note.append(el('summary', p.evidence.question), el('p', p.evidence.answer), sources);
+      note.addEventListener('toggle', () => {
+        cardBox.scrollTop = note.open ? note.offsetTop - $('h2', cardBox).offsetHeight - 12 : 0;
+      });
+      cardBox.append(note);
+    }
+    cardBox.append(link('Add what you know', p.mail));
+    cardBox.scrollTop = 0;
   };
   addEventListener('hashchange', show); show();
+
+  const lookup = $('.lookup'), input = $('#ancestor'), results = $('#matches'), status = $('[role=status]', lookup);
+  const fold = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/ø/g, 'o').replace(/['’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const index = Object.entries(people).map(([id, p]) => ({
+    id, p, name: fold(p.name), fields: fold([p.name, p.place, p.life].join(' '))
+  })).sort((a, b) => a.name.localeCompare(b.name) || a.p.life.localeCompare(b.p.life));
+  const search = () => {
+    const query = fold(input.value), terms = query.split(' ');
+    const hits = query ? index.filter(row => terms.every(t => row.fields.includes(t))) : [];
+    results.replaceChildren();
+    results.hidden = !hits.length;
+    status.textContent = !query ? '' : !hits.length ? 'No matches in this tree. Try a shorter name or a place.' :
+      hits.length === 1 ? '1 match' : hits.length + ' matches';
+    for (const { id, p } of hits) {
+      const item = el('li'), a = link('', '#' + id);
+      a.append(el('b', p.name), el('span', [p.life, p.place].filter(Boolean).join(' · ')));
+      a.addEventListener('click', ev => {
+        if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+        ev.preventDefault();
+        input.value = '';
+        search();
+        history.pushState(null, '', a.hash);
+        show();
+        $('.close', cardBox).focus({ preventScroll: true });
+      });
+      item.append(a);
+      results.append(item);
+    }
+    results.scrollTop = 0;
+  };
+  lookup.hidden = false;
+  input.addEventListener('input', search);
+  lookup.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') {
+      input.value = '';
+      search();
+      input.focus();
+    } else if (ev.target === input && results.firstChild) {
+      if (ev.key === 'ArrowDown') { ev.preventDefault(); $('a', results).focus(); }
+      if (ev.key === 'Enter' && results.childElementCount === 1) $('a', results).click();
+    }
+  });
+  search();
 }
 
 // Maps that move as you read. A stage holds several plates; each step names a view on one of them.
 const stage = $('.stage');
 if (stage) {
-  const { views, sizes } = JSON.parse($('#views').textContent), steps = $$('.step'), now = {}; let raf, current, live;
-  // Fit an area into the part of the stage the cards don't cover, without running off the edge of the plate
+  const { views, sizes, open, inland } = JSON.parse($('#views').textContent), steps = $$('.step'), now = {}; let raf, current, live;
+  const sheet = $('.field-sheet', stage), scale = $('.distance', stage);
+  const stacked = () => sheet ? getComputedStyle(stage).getPropertyValue('--stacked').trim() === '1' : innerWidth <= 800;
+  // Fit an area into the part of the stage the cards don't cover, without running off the edge of the plate.
+  // An inland plate has no coast to cut, so its edge may sit behind the cards. The ocean plate is open sea all round.
   const fit = ([name, x, y, w, h]) => {
-    const W = stage.clientWidth, H = stage.clientHeight, card = $('.form').getBoundingClientRect(), left = innerWidth > 800 ? card.right + 20 : 0;
-    const [mw, mh] = sizes[name], k = Math.max(Math.min((W - left) * .94 / w, H * .88 / h), H / mh, W / mw), inside = (v, max) => Math.min(Math.max(v, 0), Math.max(max, 0));
-    return [inside(x + w / 2 - (left + (W - left) / 2) / k, mw - W / k), inside(y + h / 2 - H / 2 / k, mh - H / k), W / k, H / k];
+    const W = stage.clientWidth, H = stage.clientHeight, card = $('.form').getBoundingClientRect(), left = stacked() ? 0 : card.right + 20;
+    const [mw, mh] = sizes[name], sea = open.includes(name), whole = Math.min((W - left) * .94 / w, H * .88 / h), slack = inland.includes(name) ? left : 0, k = sea ? whole : Math.max(whole, H / mh, (W - slack) / mw), inside = (v, max, min = 0) => sea ? v : Math.min(Math.max(v, min), Math.max(max, min));
+    return [inside(x + w / 2 - (left + (W - left) / 2) / k, mw - W / k, -slack / k), inside(y + h / 2 - H / 2 / k, mh - H / k), W / k, H / k];
   };
-  const show = (svg, box) => { svg.setAttribute('viewBox', box.join(' ')); svg.style.setProperty('--u', box[2] / stage.clientWidth); };
+  const show = (svg, box) => {
+    const units = box[2] / stage.clientWidth;
+    svg.setAttribute('viewBox', box.join(' '));
+    svg.style.setProperty('--u', units);
+    if (!sheet || sheet.hidden) return;
+    const metresPerPixel = units * 10;
+    const length = [5000, 2000, 1000, 500, 200, 100, 50, 20, 10].find(m => m <= 95 * metresPerPixel) || 5;
+    scale.style.width = length / metresPerPixel + 'px';
+    const caption = length >= 1000 ? length / 1000 + ' km' : length + ' m';
+    if (scale.textContent !== caption) scale.textContent = caption;
+    svg.classList.toggle('fine-grid', units < .85);
+    svg.classList.toggle('compact-map', units > 3.6);
+  };
   const go = view => {
     cancelAnimationFrame(raf); const name = view[0], svg = $(`[data-plate="${name}"]`), to = fit(view), fresh = live !== name;
     const wide = [to[0] - to[2] * .06, to[1] - to[3] * .06, to[2] * 1.12, to[3] * 1.12], from = fresh ? wide : now[name] || to, t0 = performance.now(), ms = still ? 0 : fresh ? 1600 : 1300;
@@ -70,9 +165,13 @@ if (stage) {
   const set = s => {
     if (s === current) return; current = s; steps.forEach(x => x.classList.toggle('on', x === s)); const on = s.dataset.show.split(' ');
     stage.dataset.view = s.dataset.view; stage.classList.toggle('night', 'night' in s.dataset);
+    if (sheet) {
+      sheet.hidden = !s.dataset.stamp;
+      $('.sheet-heading span', sheet).textContent = s.dataset.stamp || '';
+    }
     $$('.layer').forEach(l => l.classList.toggle('on', l.classList.contains('always') || on.includes(l.dataset.layer))); go(views[s.dataset.view]);
   };
-  const find = () => { const mid = innerHeight * (innerWidth < 800 ? .72 : .55); set(steps.findLast(s => s.getBoundingClientRect().top < mid) || steps[0]); };
+  const find = () => { const mid = innerHeight * (stacked() ? .72 : .55); set(steps.findLast(s => s.getBoundingClientRect().top < mid) || steps[0]); };
   addEventListener('scroll', find, { passive: true }); addEventListener('resize', () => { current = null; find(); }); find();
 }
 
@@ -83,3 +182,13 @@ if (door) door.addEventListener('click', () => { const open = door.parentElement
 // Start the tree at its trunk, which sits halfway down
 const scroller = $('.scroller');
 if (scroller && !location.hash) scroller.scrollTop = (scroller.scrollHeight - scroller.clientHeight) / 2;
+
+// Blood and dysentery: a pin on the map opens its card, and an open card lights its pin
+const tags = $$('.tags details'), pins = $$('.pin');
+if (tags.length) {
+  const light = () => { const now = tags.find(d => d.open); pins.forEach(p => p.classList.toggle('on', p.hash === '#' + now?.id)); };
+  tags.forEach(d => d.addEventListener('toggle', light));
+  pins.forEach(p => p.addEventListener('click', ev => { ev.preventDefault(); const d = $(p.hash); tags.forEach(x => { x.open = x === d; }); light(); d.scrollIntoView({ block: innerWidth <= 1000 ? 'start' : 'nearest', behavior: still ? 'auto' : 'smooth' }); $('summary', d).focus({ preventScroll: true }); }));
+  if (location.hash.startsWith('#hurt-') && $(location.hash)) $(location.hash).open = true;
+  light();
+}

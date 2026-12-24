@@ -6,4 +6,15 @@ branch = "svendsen"
 standing = "recorded"
 father = "edward-canning"
 mother = "mary-canning"
-text = "Born in Cupar to Mayo parents. She sailed for Townsville in 1885 with her sister Sarah. Two years later her mother brought out her daughter, Maria Stella."
+text = "Born at Cupar in Fife, Honoria was living with her widowed mother in Dundee in 1881. Her two children, Maria and Lewis Thomson, were there too. In 1885 she and her sister Sarah sailed for Townsville as domestic servants. Honoria married Henry Svendsen the next year. Her mother brought Maria out to Queensland in 1887."
+
+[picture]
+image = "ship-cloncurry.jpg"
+alt = "A steamer with two masts and one funnel in harbour"
+caption = "The Cloncurry, which brought Honoria and her sister to Townsville in 1885. Photographed between 1890 and 1904."
+credit = "Australian National Maritime Museum, ANMS0047[629]"
+
+[evidence]
+question = "How did Maria make the journey?"
+answer = "The passenger register for the Almora lists Mary and Ellen Canning on page 185. Maria Stella Thompson, nine, appears over the page. All three travelled under remittance number 9874. The spelling Thomson also appears in Honoria’s marriage record."
+sources = [["The household in Dundee, 1881","https://www.findmypast.co.uk/1881-census/mary-canning-0026989775"],["Honoria and Sarah on the Cloncurry, p. 214","https://www.archivessearch.qld.gov.au/items/ITM18482"],["Honoria and Henry’s marriage","https://www.familyhistory.bdm.qld.gov.au/details/cbbb850345f59fc324e0d70d51f9a5fc30b6bfa80516ed00c7b23130bc9333a4"],["The Almora register, pp. 185–186","https://www.archivessearch.qld.gov.au/items/ITM18484"],["Maria’s parents in her death entry","https://www.familyhistory.bdm.qld.gov.au/details/2912a704e18c4251fffbcea9f86ac50ebcee62ee8dbfed082f62b1393ced2783"]]

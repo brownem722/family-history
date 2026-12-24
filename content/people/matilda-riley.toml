@@ -4,4 +4,16 @@ died = "1967"
 place = "Parramatta and Gladesville"
 branch = "robson"
 standing = "recorded"
-text = "Orphaned very young at Parramatta and adopted by Robert and Ellen Mary Caldwell. She kept the family for three years while Edwin Arthur drank, and left him in about 1912. She lived to 98."
+text = "Matilda was born at Parramatta, orphaned very young and adopted by Robert and Ellen Mary Caldwell. She married Edwin Arthur Robson at St Andrew’s Cathedral in 1893. For three years she kept the family while he drank, and in about 1912 she left him. The Army sent her the Military Medal her son Roy had won before he was killed. She lived to 98."
+
+[picture]
+image = "gladesville-wharf.jpg"
+alt = "Sepia view of a small ferry at a wharf on a wooded river"
+caption = "The ferry wharf at Gladesville, early last century."
+credit = "W. H. Broadhurst, State Library of New South Wales 72219"
+source = "https://commons.wikimedia.org/wiki/File:SLNSW_72219_Gladesville_Wharf_Parramatta_River_NSW.jpg"
+
+[evidence]
+question = "Who were her parents?"
+answer = "Even she may not have known. Her marriage entry says their names were not known. Her death entry gives Robert Riley and Mary Caldwell, which looks like a muddle of her own surname and the couple who adopted her. The account of her marriage is her own, given to an Army officer in October 1919."
+sources = [["What she told the Army, 1919", "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037149&S=34"], ["Matilda on WikiTree", "https://www.wikitree.com/wiki/Riley-10844"]]

@@ -4,4 +4,16 @@ died = "before 1852"
 place = "County Tyrone"
 branch = "robson"
 standing = "strong"
-text = "He died before his daughters left Ireland."
+text = "James had died by the time three of his daughters left County Tyrone for New South Wales in 1852. One of them, Anne, was 13. His widow Jane followed two years later."
+
+[picture]
+image = "caledon.jpg"
+alt = "A column with a statue on top, seen through iron railings"
+caption = "Caledon, County Tyrone, in about 1900. We don’t yet know which part of the county James came from."
+credit = "National Library of Ireland"
+source = "https://commons.wikimedia.org/wiki/File:Caledon_Hill_and_monument._(27038747701).jpg"
+
+[evidence]
+question = "What do we know about James himself?"
+answer = "Only his name, his county and that he was dead before 1852. They come from the immigration papers of his daughters and wife, as gathered by family researchers. We don’t yet know his townland or his trade. Anne left Ireland just after the Famine years, but nothing says how he died."
+sources = [["His daughter Anne on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"]]

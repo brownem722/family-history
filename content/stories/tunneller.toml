@@ -7,6 +7,9 @@ template = "tunneller"
 look = "tunnel"
 
 [views]
+ytres = ["trescault", 2.98, 50.048, 3.075, 50.096]
+quarry = ["trescault", 3.045, 50.05, 3.125, 50.1]
+road = ["trescault", 3.035, 50.043, 3.152, 50.118]
 ocean = ["oceans", 14, -44, 166, 46]
 queensland = ["oceans", 134, -30.5, 161, -13.5]
 north = ["oceans", -24, -46, 168, 58]
@@ -153,7 +156,7 @@ points = [[2.99, 50.07], [1.6, 50.9], [-0.2, 51.5], [-3.5, 52.9], [-6.2, 53.3], 
 id = "leave"
 plate = "channel"
 kind = "names"
-names = [["Home, in Clare", -9.3, 52.72, "dot", -4, 22], ["?", -4.4, 53.05, "query", 0, -12], ["Ytres", 2.99, 50.07, "dot", -8, 18]]
+names = [["Home, in Clare", -9.3, 52.72, "dot", 6, 24], ["?", -4.4, 53.05, "query", 0, -34], ["Ytres", 2.99, 50.07, "dot", -8, 18]]
 [[layer]]
 id = "wards"
 plate = "channel"
@@ -238,6 +241,7 @@ kind = "text"
 text = "German attack"
 class = "enemy"
 at = [3.06, 50.118]
+dx = -50
 dy = -14
 
 # ================= the story =================
@@ -246,6 +250,115 @@ id = "queensland"
 plate = "oceans"
 kind = "names"
 names = [["Mossman", 145.37, -16.46, "dot", 9, 0], ["Townsville", 146.82, -19.26, "dot", 9, 4], ["Brisbane", 153.03, -27.47, "dot", -9, 4]]
+
+[[layer]]
+id = "sick"
+plate = "anzac"
+kind = "route"
+doubt = true
+points = [[26.2815, 40.2252], [26.2782, 40.2278], [26.2752, 40.2318]]
+
+[[layer]]
+id = "sick"
+plate = "anzac"
+kind = "names"
+names = [["To the beach", 26.2752, 40.2318, "own", -12, 4]]
+
+[[layer]]
+id = "saps"
+plate = "anzac"
+kind = "shells"
+points = [[26.2832, 40.2268], [26.2812, 40.2243], [26.2846, 40.2292]]
+
+[[layer]]
+id = "craters"
+plate = "trescault"
+kind = "route"
+points = [[3.0921, 50.0902], [3.0968, 50.095], [3.112, 50.1035], [3.1295, 50.1105]]
+
+[[layer]]
+id = "craters"
+plate = "trescault"
+kind = "crater"
+points = [[3.0903, 50.0896], [3.0941, 50.0912]]
+
+[[layer]]
+id = "craters"
+plate = "trescault"
+kind = "names"
+names = [["Two mine craters", 3.0941, 50.0912, "own", 18, 8], ["5,000 yards of road", 3.112, 50.1035, "own", 14, 14]]
+
+[[layer]]
+id = "craters"
+plate = "trescault"
+kind = "flag"
+at = [3.0584, 50.0827]
+text = "Main camp"
+
+[[layer]]
+id = "craters"
+plate = "trescault"
+kind = "flag"
+at = [3.0923, 50.085]
+text = "No. 3 Section"
+dx = 16
+dy = 16
+
+[[layer]]
+id = "nov30"
+plate = "trescault"
+kind = "arrow"
+side = "enemy"
+points = [[3.146, 50.046], [3.1241, 50.0557], [3.098, 50.0665], [3.0757, 50.0756]]
+
+[[layer]]
+id = "nov30"
+plate = "trescault"
+kind = "names"
+names = [["German attack, 30 November", 3.11, 50.0615, "enemy", 0, 34]]
+
+[[layer]]
+id = "moved"
+plate = "trescault"
+kind = "route"
+points = [[3.0584, 50.0827], [3.045, 50.073], [3.02, 50.066], [3.002, 50.066]]
+
+[[layer]]
+id = "moved"
+plate = "trescault"
+kind = "flag"
+at = [3.0584, 50.0827]
+text = "The old camp"
+
+[[layer]]
+id = "quarry"
+plate = "trescault"
+kind = "gas"
+points = [[3.0878, 50.0733], [3.0935, 50.0755], [3.0825, 50.0765], [3.095, 50.0705], [3.084, 50.07]]
+
+[[layer]]
+id = "quarry"
+plate = "trescault"
+kind = "shells"
+points = [[3.0878, 50.0733], [3.0925, 50.0752], [3.0842, 50.0751], [3.0905, 50.0705]]
+
+[[layer]]
+id = "quarry"
+plate = "trescault"
+kind = "names"
+names = [["No. 1 Section’s camp", 3.0878, 50.069, "own", 0, 22]]
+
+[[layer]]
+id = "gas"
+plate = "trescault"
+kind = "shells"
+points = [[3.0921, 50.0902], [3.0885, 50.0885], [3.0962, 50.0922], [3.0985, 50.0868], [3.0868, 50.0928], [3.1025, 50.0905], [3.0832, 50.088], [3.093, 50.0958], [3.0935, 50.0855]]
+
+[[layer]]
+id = "retreat"
+plate = "somme"
+kind = "shells"
+points = [[2.9939, 50.0641], [3.002, 50.069], [2.988, 50.0595]]
 
 [[step]]
 date = "16 Apr 1915"
@@ -281,7 +394,7 @@ source = "9th Battalion war diary, June 1915"
 date = "Aug 1915"
 place = "Gallipoli"
 view = "anzac"
-show = ["front1915"]
+show = ["front1915", "saps", "sick"]
 title = "The other enemy"
 text = "Through July they dug saps and tunnels under shellfire. By August it was sickness that was emptying the trenches: 130 men on one morning’s sick parade, and drugs almost gone. He lasted ten weeks. On 1 September he was in Alexandria with dysentery."
 source = "9th Battalion war diary, July and August 1915; Army file, page 3"
@@ -315,8 +428,36 @@ place = "France and Belgium"
 view = "france"
 show = ["toFrance"]
 title = "The 2nd Tunnelling Company"
-text = "He joined them among the dunes at Nieuport, where they were driving dugouts and subways through the sand. In November they moved inland to the chalk, on the front facing Cambrai."
-source = "Army file, page 5; Western Front Association"
+text = "He joined them at Nieuport, on the Belgian coast. They were camped in the dunes and digging in the sand under the ruined seaside town. The biggest job was a set of tunnels, two thirds of a mile in all, so that infantry could walk to the front line underground. It started in the cellars of the casino, and they tipped the sand out in the ruins."
+image = "nieuport-casino.jpg"
+alt = "The wrecked iron frame and broken walls of a seaside casino, with smashed trees in front"
+credit = "The casino at Nieuport Bains, pasted into the company’s diary. Australian War Memorial, AWM4 16/3/12"
+source = "Army file, page 5; 2nd Tunnelling Company war diary, November 1917"
+know = "What was the digging like?"
+how = """The sand ran, and the shelling shook it loose. The diary says every face had to be held up with boards the whole time, and boxed in tight if work stopped. They kept hitting sewer pipes. The tunnel was never less than twenty feet down. The company also dug machine-gun posts and named them Ballarat, Bendigo and Broken Hill.
+
+His file doesn’t say which section he was in, so we can’t say which of these jobs were his."""
+
+[[step]]
+date = "28 Nov 1917"
+place = "Trescault"
+view = "road"
+show = ["craters", "nov30"]
+title = "“At all costs”"
+text = "Several days’ march with a band in front, then buses, brought them to the Cambrai front in France. No. 3 Section and the reinforcements camped near Trescault and began filling two mine craters in the village. Two days later the Germans attacked and got within 1,600 yards of the company’s main camp. The order was to keep the roads open for ammunition at all costs. The men worked round the clock in shifts."
+source = "2nd Tunnelling Company war diary, November 1917"
+
+[[step]]
+date = "25 Dec 1917"
+place = "Ytres"
+view = "ytres"
+show = ["moved", "camp"]
+title = "Ham, beef and a cat called Satan"
+text = "They had been in their new huts nine days. Two days before Christmas a black Persian cat was taken on the strength as mascot, number 0.000. Dinner was ham and roast beef, pudding, rice and raisins, and a pint of beer each from the sergeants’ mess. It snowed all afternoon. Every man got copies of this card to send home."
+image = "tunnellers-christmas-card.jpg"
+alt = "A 1917 Christmas card headed 2nd A.T.C. A miner stands in a dugout doorway looking across at a hut and windlass in the Australian bush, captioned Thoughts of Home. The border is made of mining tools and explosives"
+credit = "Drawn by Sapper A. L. Cash of the company. Australian War Memorial, AWM4 16/3/13"
+source = "2nd Tunnelling Company war diary, December 1917"
 
 [[step]]
 date = "Jan 1918"
@@ -336,11 +477,20 @@ place = "Not given"
 view = "ireland"
 show = ["leave"]
 title = "Seventeen days’ leave"
-text = "The purple stamp says he proceeded on leave. The form has a column for where, and nobody filled it in. Clare was in open unrest that winter. The family says he once had to be smuggled out of Ireland. If he went home during the war, this is the likeliest time."
+text = "The purple stamp says he proceeded on leave. The form has a column for where, and nobody filled it in. Seventeen days was long enough to get home to Clare, which was in open unrest that winter."
 image = "casualty-form.jpg"
 alt = "Pink Army form with a purple stamp, Proceeded on leave, 22.1.18, and below it Wounded in Action, Gas, 12.3.18"
 credit = "His casualty form. National Archives of Australia, B2455"
 source = "Army file, page 21"
+
+[[step]]
+date = "28 Feb 1918"
+place = "Ytres"
+view = "quarry"
+show = ["front1918", "january", "camp", "quarry"]
+title = "“The reason is obvious”"
+text = "He had been back from leave three weeks. The company doctor’s report for February has 388 men on sick parade, mostly with laryngitis, bronchitis and sores from the soil. About a dozen were finished, their hearts and lungs worn out by “long service underground”. That week gas shells on No. 1 Section’s dugouts put 75 men out of action."
+source = "2nd Tunnelling Company war diary, February 1918"
 
 [[step]]
 date = "10 Mar 1918"
@@ -364,7 +514,9 @@ alt = "Typed war diary entry for 12 March 1918 describing the gas bombardment of
 credit = "The company’s diary. Australian War Memorial, AWM4 16/3/16"
 source = "War diary, 12 March 1918; Army file, page 21"
 know = "How badly was he gassed?"
-how = """The Army’s word for it was “mild”. He was in hospital or a convalescent camp for most of the next seven months, and in hospital again with bronchitis at Christmas."""
+how = """The Army’s word for it was “mild”. The diary has a report on the shelling two weeks earlier, which was mustard gas. Nearly all those men felt nothing at the time. They were gassed 18 to 24 hours later, by ground that seemed clear. It doesn’t name the gas used on 12 March. By the end of March the company doctor had sent away 180 gassed men.
+
+John was in hospital or a convalescent camp for most of the next seven months, and in hospital again with bronchitis at Christmas."""
 see = [["The entries", "john-francis-file", 22], ["“Mild”", "john-francis-file", 25]]
 
 [[step]]
@@ -393,6 +545,11 @@ show = ["home"]
 title = "The same ship"
 text = "They sent him home as an invalid on the Shropshire, the ship that had brought him. He landed at Melbourne on 16 May and was discharged in June."
 source = "Army file, cover and page 5"
+know = "Was he smuggled out of Ireland?"
+how = """The story the family tells, probably from his son John, is that he was let out of hospital after the gas to recuperate with his people in Ireland. He was at Kilrush when the Easter Rebellion broke out. An Australian uniform looked much like a British one, so he was smuggled back to England.
+
+It wasn’t Easter 1916. The Army has him in Queensland that April, and he wasn’t gassed until 1918. Early 1919 fits better. He was a patient in London from late January, just as the War of Independence began, and the file says nothing more until he sailed on 1 April. His leave in January 1918 is the other chance, but that was before the gas. Nothing in the file mentions Ireland."""
+see = [["The entries for 1918 and 1919", "john-francis-file", 24], ["The front of the file", "john-francis-file", 25]]
 
 [[step]]
 date = "31 Oct 1948"
@@ -416,16 +573,16 @@ see = [["The letter", "john-francis-file", 14], ["The form", "john-francis-file"
 
 [[question]]
 ask = "Who told you the Ireland story?"
-why = "Did they name a town, or say who got him out? Did it come before the gas, or after?"
+why = "We have Kilrush, and that it came after the gas. Did anyone say who got him out, or how?"
 [[question]]
 ask = "Is there a photograph of him anywhere?"
 why = "Not one has turned up, in uniform or out of it."
 [[question]]
-ask = "Who has the Anzac medallion?"
-why = "Hazel applied for it in 1967 so that she could leave it to her son John."
+ask = "Could someone photograph his medals?"
+why = "We think they are still in the family, with the Anzac medallion Hazel applied for in 1967."
 [[question]]
 ask = "What was he like afterwards?"
-why = "He lived until 1948. Did his chest trouble him? Did he ever talk about the tunnels?"
+why = "The family remembers a man who never got over the war. Even a small story would help: his chest, his moods, anything he said about it."
 
 [[source]]
 label = "Army file, National Archives of Australia, B2455, item 3131318"
@@ -438,7 +595,7 @@ url = "https://aif.adfa.edu.au/showPerson?pid=36376"
 [[source]]
 label = "9th Battalion war diaries, June to August 1915, Australian War Memorial"
 [[source]]
-label = "2nd Australian Tunnelling Company war diaries, January to March 1918, Australian War Memorial, AWM4 16/3/14 to 16/3/16"
+label = "2nd Australian Tunnelling Company war diaries, September 1917 to March 1918, Australian War Memorial, AWM4 16/3/10 to 16/3/16"
 [[source]]
 label = "Donna Baldey’s profile of him, tunnellers.net (a Word document)"
 url = "https://www.tunnellers.net/profiles___photos/browne_john_francis_r1914.doc"

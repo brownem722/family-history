@@ -5,4 +5,16 @@ place = "Pampoolah"
 branch = "obrien"
 standing = "recorded"
 past = true
-text = "He and his wife moved from the Hunter River to the Manning in about 1849 and farmed at Pampoolah for the rest of their lives. Named in his daughter’s obituary."
+text = "John and his wife moved from the Hunter River to the Manning in about 1849, when their daughter Bridget was six. They farmed at Pampoolah, on the river below Taree, for the rest of their lives. The O’Briens were their neighbours there, and Bridget married one of them."
+
+[picture]
+image = "manning-river.jpg"
+alt = "A broad river with a wharf on one side and green paddocks on the other"
+caption = "The Manning River at Wingham, upstream from John’s farm, in 2007."
+credit = "Grahamec, CC BY-SA 4.0"
+source = "https://commons.wikimedia.org/wiki/File:Manning_at_Wingham.JPG"
+
+[evidence]
+question = "Where did the Barrys come from?"
+answer = "That is still open. His daughter’s obituary is the only place we have found him, and it starts on the Hunter River in about 1843. He was probably an immigrant. Their arrival, and his wife’s name, are the next things to look for."
+sources = [["Bridget’s obituary, Northern Champion, 1924", "https://nla.gov.au/nla.news-article158438263"]]

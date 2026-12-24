@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "recorded"
 father = "niels-svendsen"
 mother = "christiane-koch"
-text = "A day labourer."
+text = "Svend earned his living in Hjørring as a day labourer. A later fire insurance register gives him a trade, butcher. He and Ingeborg raised three boys in a household that also included Svend’s parents."
+
+[picture]
+image = "jutland-farmyard.jpg"
+alt = "Painting of a man on horseback asking the way in a thatched farmyard"
+caption = "A Jutland farmyard, painted by Hans Smidth in 1877. Svend had worked by the day in Hjørring in the 1820s."
+credit = "Statens Museum for Kunst, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Hans_Smidth,_En_fremmed_sp%C3%B8rger_om_vej_i_bondeg%C3%A5rden_p%C3%A5_heden,_1877,_KMS1693,_Statens_Museum_for_Kunst.jpg"
+
+[evidence]
+question = "Where does the word “butcher” come from?"
+answer = "The museum’s editors print Slagter in bold beside Svend’s name. Their key assigns that typeface to the 1828–37 insurance book. The earlier insurance book places the household on Strømgaden, plot 77. The count itself gives no occupation."
+sources = [["The museum’s notes on Strømgaden (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=51"], ["How to read the different typefaces (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=37"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"]]

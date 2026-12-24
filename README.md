@@ -8,9 +8,14 @@ A family history site. Everything readers see comes from plain text files in `co
 - **A question, voyage or front-page story:** edit `content/site.toml`.
 - **A story:** add a file to `content/stories/`, then give its entry in `site.toml` a `file` line. `template` picks the page layout and `look` the styling.
 - **Two lives side by side:** `same-ship` uses `[[row]]` entries instead of maps. Each has a `who`: `cecil`, `john` or `both`. A card with `both = true` shows on both sides of the family.
-- **A ship on the chart:** each voyage has a `kind` of drawing (`ship`, `barque`, `steamer` or `liner`) and `at`, the longitude where it sits on its line. `ship`, `image`, `alt` and `caption` are optional. `tools/draw_ships.py` makes the drawings.
+- **Marks on a story’s map:** besides `route`, `arrow`, `line` and `names`, a `[[layer]]` can be `shells` (bursts at `points`), `fire` (rifle fire along `lines`), `crater`, `gas`, `ring` (the place a card is about) or `flag`. Every card should show something of what it describes. Routes in one layer that join end to end are drawn one after the other.
+- **A map with pins and cards:** `blood-and-dysentery` uses `[[hurt]]` entries. Each needs a `map` (`world` or `front`), a place in longitude and latitude, a `kind` (`shot`, `sick`, `gas`, `killed` or `wrong`), a picture and the `story` it links to. `dx` and `dy` nudge a pin that touches another. `[[mapname]]` adds a place name.
+- **The top bar:** every page has Home and a switch between both sides, the Brownes and the Robsons (`menu` in `site.toml` names each). The browser remembers the choice.
+- **A ship on the chart:** each voyage has `who`, the full names shown in the list and on the card, a `kind` of drawing (`ship`, `barque`, `steamer` or `liner`) and `at`, the longitude where it sits on its line. `ship`, `image`, `alt` and `caption` are optional. `tools/draw_ships.py` makes the drawings.
 - **One side of the family:** `browne.html` and `robson.html` are front pages for relatives on one side, each with its own tree. They are built from the same files. A story’s entry in `site.toml` needs a `side`; a question with no `side` appears on both; a voyage goes by its `branch`.
 - **A map in a story:** under `[views]`, name an area as `[plate, west, south, east, north]`. Add `[[layer]]` entries for routes, arrows, lines and place names, using longitude and latitude. Each `[[step]]` says which view and layers to show.
+- **A person’s picture:** a `[picture]` block in their file, with `image`, `alt`, `caption`, `credit` and an optional `source` link. If it isn’t a picture of the person, the caption gives its place and date and says what the connection is. The build lists anyone without one.
+- **A person’s evidence note:** an `[evidence]` block with a `question`, an `answer` and `sources = [["Label", "https://…"]]`.
 - **Pictures:** put them in `static/img/`. Use only pictures that are public domain or that we have permission to use.
 
 ## Warts and all
@@ -33,4 +38,4 @@ Do not name anyone who may be living, in any text. The build stops if a person�
 
 `tools/make_maps.py` and `tools/make_plates.py` made the files in `static/maps/` from OpenStreetMap, Natural Earth and survey height data. They don’t need running again unless the geography changes. The plates are `oceans`, `channel` (Britain, Ireland and France), `coral-sea`, `anzac`, `trescault`, `somme` and `milne`.
 
-Story layouts: `story` (Milne Bay), `tunneller`, `snake` (Ravenswood, with the safe) and `lantern` (Lila). A new story can reuse any of them by setting `template` and `look` in its file.
+Story layouts: `story` (Milne Bay), `tunneller`, `snake` (Ravenswood, with the safe) `lantern` (Lila), `shop` (the Cannings), `pit` (the Robsons) and `copper` (Mary Ann Thomas, with her route listed in the template). The last three are plain chapters: one `[[after]]` block each, with or without a picture. A new story can reuse any of them by setting `template` and `look` in its file.

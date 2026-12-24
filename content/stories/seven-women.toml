@@ -1,0 +1,121 @@
+# Mary Ann Thomas and her daughter Elizabeth’s family, Cornwall to Ravenswood, 1829 to 1919. Chapters in [[after]] blocks; the route is listed in templates/copper.html.
+title = "Sixty miners and seven women"
+standfirst = "Mary Ann Thomas worked at a copper mine when she was twelve. She married three miners and outlived them all. Wherever she went next, her daughter’s family packed up and came after her."
+person = "mary-ann-thomas"
+template = "copper"
+look = "copper"
+
+[[after]]
+title = "Vogue"
+text = """
+Mary Ann’s father, John Thomas, was a miner. He died in July 1828, and she was born early the next year. Her mother married again, to another miner, James Penrose.
+
+In 1841 they were living in a Cornish village called Vogue. The census has Mary Ann, 12, as a copper miner. Her brother of 15 was one too, and William Penrose, 10, from her stepfather’s family, was at the mine as well. Girls her age usually worked on the surface, breaking up ore with hammers.
+
+She married Richard Knuckey in October 1844. She was fifteen. Neither of them could sign the register, so each made a mark.
+"""
+know = "Was she really fifteen?"
+how = "She was baptised at Redruth on 10 February 1829, and her father had died the July before. A grave listing puts her birth in 1826 at St Agnes, which would make her eighteen. The baptism fits the census of 1841, so we have followed it."
+
+[[after]]
+title = "The Burra"
+text = """
+Richard, Mary Ann and three girls sailed from Plymouth on the Lord Raglan in July 1854. They went to the Burra, the big copper mine in South Australia, where he ended up driving an engine.
+
+Mary Ann had four more children there. Three of them died small.
+
+One evening in June 1860 Richard was riding home. He wasn’t much of a horseman. The horse stumbled, he was knocked out, and he drowned with his face in a puddle. They found him in the morning.
+
+She was 31. She went to the Destitute Board for help more than once.
+"""
+image = "burra-1847.jpg"
+alt = "Watercolour of miners working by candlelight in a high underground chamber"
+caption = "Underground at the Burra in 1847. S. T. Gill, public domain"
+
+[[after]]
+title = "“Twenty-one”"
+text = """
+Elizabeth, the eldest girl, went off to Victoria. She had two uncles on the goldfields there. By sixteen she was a servant in Ballarat.
+
+On 4 July 1861 she married William Bennett, a Cornish miner ten years older. She told the registrar she was 21. She signed her name, and he made his mark.
+
+That same year her mother married again. Tristram Bath was a Cornish widower at the Wallaroo Mines with four children of his own.
+"""
+
+[[after]]
+title = "Two hundred kilometres"
+text = """
+In January 1868 a company at Peak Downs, in central Queensland, sent to South Australia for miners. The party that left had 60 miners, 7 women and 24 children. Mary Ann was one of the seven.
+
+They were landed at St Lawrence, on the coast. It was February, the middle of the wet. They walked inland for more than 200 kilometres, over the ranges and across flooded rivers, to a town called Copperfield.
+
+By 1871 Elizabeth and William had followed her there from Ballarat with four children. They had five more at Copperfield.
+"""
+image = "copperfield-street-1876.jpg"
+alt = "A loaded bullock cart in a wide stony street of low timber shops with verandahs"
+caption = "Christoe Street, Copperfield, in 1876, when Elizabeth and William were living in the town. State Library of Queensland 257587"
+know = "Where does the story of the walk come from?"
+how = "From Margaret Lewis, who researched the family and wrote it up for Immigration Place. We haven’t found the newspaper or company report behind her figures. A history of Peak Downs does mention parties of South Australian miners on their way to the mine."
+
+[[after]]
+title = "Mrs Bath, Mrs Penhallurick"
+text = """
+Tristram Bath went back to South Australia and died there in February 1874. The following January Mary Ann married William Penhallurick, another Cornish miner. He had been a witness at her daughter Caroline’s wedding, five years before.
+
+They moved to Cobar, in New South Wales, where there was a new copper mine. Elizabeth and William came after them again, now with nine children.
+
+Mary Ann was the midwife at Cobar for grandchildren and then for great-grandchildren. In 1882 Elizabeth’s eldest girl, Eliza, married a miner there named John Moran.
+"""
+image = "copperfield-mine-1876.jpg"
+alt = "Headframes and a long row of smelter chimneys beyond scattered trees"
+caption = "The mine and its smelters at Copperfield, 1876. State Library of Queensland 257583"
+
+[[after]]
+title = "Sydney"
+text = """
+In late 1883 the whole tribe moved to Sydney. Elizabeth’s youngest, Arthur, died there in January.
+
+The men wanted another mine. In 1885 William Bennett and John Moran went north to Ravenswood and built a hut of wattle and daub. Eliza had a second baby in Sydney that November, then took both children up by sea.
+
+This time Elizabeth didn’t go. She stayed in Sydney with the younger children and opened a boarding house in Macquarie Street South. Lily, her last daughter, died there of diphtheria in 1889. Elizabeth died in 1900. William lived on with Eliza at Ravenswood until 1922.
+
+Mary Ann outlived her daughter by eighteen years. She died in Sydney on 17 January 1919, just short of ninety. Hazel, her great-granddaughter, eloped that same year.
+"""
+know = "And after that?"
+how = """
+Eliza and John ran the Railway Hotel at Ravenswood together. Their daughter Hazel had a hotel licence in her own name, at Mossman, from 1925 to 1929.
+
+So there are four generations here of women earning a living: Mary Ann at the mine and as a midwife, Elizabeth with her boarders, and Eliza and Hazel behind the bar.
+"""
+
+[[question]]
+ask = "Who were the other six women?"
+why = "A passenger list or a newspaper of January or February 1868 may name the party for Peak Downs."
+[[question]]
+ask = "Is there a photograph of Mary Ann?"
+why = "She lived until 1919, and descendants went to her funeral. Somebody may have one marked Penhallurick."
+[[question]]
+ask = "Where was Elizabeth’s boarding house?"
+why = "A Sydney directory of the late 1880s might list Mrs Bennett in Macquarie Street South."
+
+[[source]]
+label = "Mary Ann Knuckey, by Margaret Lewis"
+url = "https://immigrationplace.com.au/story/mary-ann-knuckey-nee-thomas/"
+[[source]]
+label = "Richard Knuckey, by Margaret Lewis"
+url = "https://immigrationplace.com.au/story/richard-knuckey/"
+[[source]]
+label = "Elizabeth Knuckey, by Margaret Lewis"
+url = "https://immigrationplace.com.au/story/elizabeth-knuckey/"
+[[source]]
+label = "William Bennett, by Margaret Lewis"
+url = "https://immigrationplace.com.au/story/william-bennett/"
+[[source]]
+label = "Mary Ann’s baptism, Redruth, 1829"
+url = "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=4525580"
+[[source]]
+label = "Mary Ann and Richard’s marriage, Gwennap, 1844"
+url = "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2001672"
+[[source]]
+label = "Passengers on the Lord Raglan, page 89"
+url = "https://www.archives.sa.gov.au/__data/assets/pdf_file/0010/982045/GRG35-48-1-Index-J-L-FINAL.pdf#page=89"

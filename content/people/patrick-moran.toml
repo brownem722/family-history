@@ -6,4 +6,16 @@ branch = "browne"
 standing = "recorded"
 father = "nicholas-moran"
 mother = "bridget-donnellan"
-text = "A labourer’s son, baptised at Ballymore on 12 March 1836. He reached South Australia in about 1853 and followed mining and railway work through Victoria and New South Wales to Ravenswood."
+text = "Patrick left Westmeath as a teenager. He worked as a labourer at Sunbury, married Ann Many in Melbourne and was listed as a miner at Hill End in 1875. In Charters Towers he took over the Albion Hotel from his son John. By 1903 Patrick was selling groceries in Barton Street, Ravenswood, the same street where John kept the Railway Hotel."
+
+[picture]
+image = "hill-end-bootmart.jpg"
+alt = "Four men outside a shop with a painted sign"
+caption = "Clarke Street, Hill End, in about 1872. Patrick was listed there as a miner in 1875."
+credit = "Charles Bayliss, National Library of Australia"
+source = "https://commons.wikimedia.org/wiki/File:Four_men_outside_Condell%27s_Great_Western_Boot_Mart,_Clarke_Street,_Hill_End,_New_South_Wales,_ca.1872_(20444452576).jpg"
+
+[evidence]
+question = "How do the Irish and Queensland records fit together?"
+answer = "The Ballymore priest baptised Patk, son of Nicholas Moran and Biddy Donlon, on 12 March 1836. The death entry for Patrick, who died on Boxing Day 1911, gives Nicholas Moran and Bridget Donnellan as his parents. His movements between the two places come from the family account."
+sources = [["Ballymore baptisms, p. 63","https://registers.nli.ie/registers/vtls000635080?locale=en#page/63/mode/1up"],["Margaret Lewis on Patrick’s work","https://immigrationplace.com.au/story/patrick-moran/"]]

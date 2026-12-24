@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "recorded"
 father = "jens-svendsen"
 mother = "kirstine-molsen"
-text = "A shoemaker’s son from the far north of Denmark. He landed at Maryborough in January 1883 and set up as a cabinetmaker in Cairns, where the firm also became undertakers. He was an original member of the Citizens’ Brass Band."
+text = "Henry was already a journeyman cabinetmaker in Hjørring at 23. He landed at Maryborough in January 1883. In Cairns his firm made a cedar sideboard with a plate-glass back for the Railway Hotel. The same year, 1890, the partners had the hospital contract for funerals at £3 10s each. He also played in the Citizens’ Brass Band."
+
+[picture]
+image = "lawsen-svendsen.jpg"
+alt = "A timber shop with a verandah and a tall gable reading Estd A.D. 1884, Lawsen & Svendsen, Cabinetmakers"
+caption = "Henry’s shop in Cairns in about 1892. The gable says the firm was established in 1884, the year after he landed."
+credit = "State Library of Queensland 102224"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_102224_Shop_of_Lawsen_and_Svendsen,_Cabinetmakers_in_Cairns,_Queensland,_ca.1892.jpg"
+
+[evidence]
+question = "Why does the Danish register call him Henrik?"
+answer = "Henrik Marinus Svendsen was born on 18 October 1856. In Cairns he signed his naturalisation papers as Henry, a Danish cabinetmaker aged 29. He took the oath in April 1886 and asked for another copy in 1907 after losing the first."
+sources = [["Henrik’s baptism, entry 41", "https://www.familysearch.org/ark:/61903/3:1:3QS7-894W-H4H1"], ["Hjørring census, 1 February 1880", "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS21-R71N-R"], ["Queensland naturalisation papers, pp. 53–54", "https://www.archivessearch.qld.gov.au/items/ITM882268"], ["The sideboard, Cairns Post", "https://trove.nla.gov.au/newspaper/article/39434735"], ["The hospital contract, Cairns Post", "https://trove.nla.gov.au/newspaper/article/39430873"], ["Henry’s obituary, Northern Herald", "https://trove.nla.gov.au/newspaper/article/150599745"]]

@@ -6,4 +6,16 @@ branch = "obrien"
 standing = "recorded"
 father = "patrick-monaghan"
 mother = "mary-hickey"
-text = "Station master, auctioneer and hotelkeeper at Mount Perry. He and Mary Jane had ten children."
+text = "Born at Ipswich to the Monaghans of the Monsoon. He was railway station master at Mount Perry, a copper town inland from Bundaberg, and stayed on there as an auctioneer and keeper of the Exchange Hotel. He was a justice of the peace, was secretary of the race club and wrote about opening up land for small farmers. He and Mary Jane had ten children."
+
+[picture]
+image = "mount-perry-1907.jpg"
+alt = "A scattered town of timber buildings below hills"
+caption = "Mount Perry in 1907, taken from behind the railway station. John had been station master."
+credit = "State Library of Queensland 103062"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_103062_View_of_Mount_Perry,_1907.jpg"
+
+[evidence]
+question = "How do we know he was Patrick’s son?"
+answer = "His birth entry of November 1857 names Patrick Monaghan and Mary Hickey. His obituary names a brother James and two married sisters, and the Queensland death entries for all three give the same parents."
+sources = [["Obituary, Bundaberg Mail, 1915", "https://trove.nla.gov.au/newspaper/article/215695395"], ["Obituary, Catholic Advocate, 1915", "https://trove.nla.gov.au/newspaper/article/258141319"], ["His birth entry, 1857", "https://www.familyhistory.bdm.qld.gov.au/details/1e3d5b2c83762ad34480a211a5dc19303c59f528336686fd6dc75ce20f79af0c"]]

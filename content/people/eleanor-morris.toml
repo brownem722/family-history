@@ -6,4 +6,16 @@ branch = "robson"
 standing = "strong"
 father = "matthew-morris"
 past = true
-text = "Baptised at St Andrew’s, Newcastle upon Tyne, on 17 April 1774."
+text = "Eleanor was a pitman’s daughter, baptised at St Andrew’s, Newcastle upon Tyne, on 17 April 1774. She married another pitman, William Robson. Their son Matthew was baptised at Carlisle in February 1795, when she was about twenty. When Matthew, a widower, married again some thirty years later, an Elener Robson signed as a witness. She was probably his mother."
+
+[picture]
+image = "newcastle-st-andrew.jpg"
+alt = "An old stone church behind daffodils and gravestones, with a tower block beside it"
+caption = "St Andrew’s, Newcastle upon Tyne, in 2004. Eleanor was baptised here in 1774."
+credit = "Andrew Curtis, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:The_Parish_Church_of_St_Andrew,_Newcastle_upon_Tyne_-_geograph.org.uk_-_1160558.jpg"
+
+[evidence]
+question = "How did her name survive?"
+answer = "Through her son. Matthew died at Mount Keira in 1884, on the other side of the world, and whoever reported his death knew his parents’ names: William and Ellenor. A family researcher bought the record hoping it named his mother and not his wife. It did."
+sources = [["How the death record was found, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]

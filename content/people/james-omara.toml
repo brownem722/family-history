@@ -5,4 +5,16 @@ place = "Kilkee and Moveen, County Clare"
 branch = "svendsen"
 standing = "strong"
 past = true
-text = "He moved his family from Kilkee to Moveen in the 1860s."
+text = "James farmed at Moveen near Kilkee. He appears as James Mara on the birth entries for daughters Annie and Jane. Several of his children made homes in Queensland. Edward became a carpenter and alderman in Warwick, while Annie settled in Cairns."
+
+[picture]
+image = "kilkee-donkeys.jpg"
+alt = "Women, men in top hats and donkeys on the sand below a terrace of houses"
+caption = "Donkey rides at Kilkee in about 1870. James farmed at Moveen, a few miles down the coast."
+credit = "National Library of Ireland, STP_1660"
+source = "https://commons.wikimedia.org/wiki/File:Donkey_rides_at_Kilkee_(9320306370).jpg"
+
+[evidence]
+question = "When did they move to Moveen?"
+answer = "Family research places Edward’s baptism in Kilkee parish in November 1863. Annie’s birth places the family in Moveen by February 1866. Both her sister Jane’s birth and her mother’s death were recorded there too."
+sources = [["Edward’s Kilkee baptism and obituary", "https://www.wikitree.com/wiki/O%27Mara-390"], ["Annie’s birth in 1866", "https://www.irishgenealogy.ie/view/?record_id=cibi-8251107"], ["Jane’s birth in 1868", "https://www.irishgenealogy.ie/view/?record_id=cibi-8003196"], ["Their mother’s death in 1879", "https://www.irishgenealogy.ie/view/?record_id=cide-6113940"]]

@@ -11,11 +11,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bevan&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500..800;1,6..96,500&family=Limelight&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Goudy+Bookletter+1911&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
 <link rel="stylesheet" href="static/site.css?v=$version">
 </head>
-<body class="$css">
+<body class="$css" data-kind="$kind" data-side="$side">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="top" aria-label="Site"><a href="$home">$site</a><span><a href="$tree">Family tree</a> <a href="$home#stories">Stories</a> <a href="$home#ask">Can you help?</a></span></nav>
+<nav class="top" aria-label="Site"><span class="modes" role="group" aria-label="Side of the family">$modes</span><span class="places"><a data-go="tree" href="$tree"$at_tree>Family tree</a> <a data-go="home" href="$home#stories">Stories</a> <a data-go="home" href="$home#ask">Can you help?</a></span><a class="home" data-go="home" href="$home"$at_home>Home</a></nav>
 $body
-<footer class="foot">$onward<p>Know something, or spotted a mistake? <a href="$mail">$address</a></p><p><a href="papers.html">Read the old files</a>, typed out page by page.</p><p>People who may still be living are not named here.</p>$other</footer>
+<footer class="foot">$onward<p>Know something, or spotted a mistake? <a href="$mail">$address</a></p><p><a href="papers.html">Read the old files</a>, typed out page by page.</p><p>People who may still be living are not named here.</p></footer>
 <script src="static/site.js?v=$version" defer></script>
 </body>
 </html>

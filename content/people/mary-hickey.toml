@@ -5,4 +5,16 @@ place = "Parteen, County Clare"
 branch = "obrien"
 standing = "recorded"
 past = true
-text = "She was 24 on the voyage out, with a one-year-old. She and Patrick had very probably married at Parteen in February 1853."
+text = "Mary was from Blackwater, on the Clare side of the Shannon just above Limerick. She married Patrick Minahan at Parteen in February 1853 and Ellen was baptised there that June. The next May they sailed from Liverpool on the Monsoon, with Ellen not yet one. Mary had at least five more children in Queensland."
+
+[picture]
+image = "parteen.jpg"
+alt = "A village street with a pink house and a long terrace"
+caption = "Parteen, County Clare, in 2010. Mary married here in February 1853."
+credit = "David Hawgood, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Parteen_main_street_(geograph_2018605).jpg"
+
+[evidence]
+question = "How was she traced back to one townland?"
+answer = "The immigration list of 1854 names her parents, William and Mary Hickey of Clare. The Parteen marriage register places the couple at Blackwater, with a William Hickey as witness. The land valuation of 1852 lists William Hickey there, next door to a John Minchan, who was very probably Patrick’s father."
+sources = [["The marriage at Parteen, 1853", "https://registers.nli.ie/pages/vtls000634993_008"], ["Ellen’s baptism, 1853", "https://registers.nli.ie/pages/vtls000634992_117"], ["Blackwater in the land valuation", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/griffiths-valuation-1855/st-patricks-parish/"]]

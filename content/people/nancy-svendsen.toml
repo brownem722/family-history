@@ -7,4 +7,16 @@ branch = "svendsen"
 standing = "recorded"
 father = "carl-svendsen"
 mother = "jane-guthrie"
-text = "Born on 23 October 1925, the third daughter of Carl and Jane. She was registered as Ann Therese, and the family knew her as Nancy or Nance."
+text = "Nancy was born on 23 October 1925, the third daughter of Carl and Jane. She was registered as Ann Therese, and was Nancy or Nance to everyone. In June 1950 she was bridesmaid at her youngest sister’s wedding, and the best man was John Browne. Six months later she married him."
+
+[picture]
+image = "cairns-abbott-1924.jpg"
+alt = "Shops with deep verandahs along a wide street"
+caption = "Abbott Street, Cairns, in 1924, the year before Nancy was born."
+credit = "State Library of Queensland 184463"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_184463_Abbott_Street,_Cairns,_1924.jpg"
+
+[evidence]
+question = "How do we know Nance was Ann Therese?"
+answer = "The newspaper calls the bride of December 1950 Nance, third daughter of Mr and Mrs Carl Svendsen. The birth index has an Ann Therese born to Carl and Jane in the right place in the family, and her son remembers both names."
+sources = [["Her birth entry, 1925", "https://www.familyhistory.bdm.qld.gov.au/details/73168b7732884970df40dea222d583f5ef7e75c640f7144089403a5b84c39401"], ["Her sister’s wedding, June 1950", "https://trove.nla.gov.au/newspaper/article/290819487"], ["Her own wedding, December 1950", "https://trove.nla.gov.au/newspaper/article/290967040"]]

@@ -3,5 +3,18 @@ born = "about 1829"
 died = "1919"
 place = "Redruth, Cornwall"
 branch = "browne"
-standing = "lead"
-text = "A copper miner at twelve. She outlived three husbands."
+standing = "strong"
+text = "At twelve Mary Ann was already working in copper mining at Vogue in Cornwall. Her stepfather James Penrose witnessed her marriage to Richard Knuckey. After Richard died, she married Tristram Bath at Wallaroo Mines. In 1868 the family crossed from the coast to the Peak Downs diggings on foot. In Cobar, her descendants remember, she helped deliver several of her own grandchildren."
+story = "seven-women"
+
+[picture]
+image = "cobar-mine.jpg"
+alt = "Men in shirtsleeves in the rough mouth of a mine tunnel"
+caption = "The gold mine at Cobar in 1899. Her descendants remember Mary Ann delivering grandchildren in the town."
+credit = "J. E. Carne, 1899, public domain"
+source = "https://commons.wikimedia.org/wiki/File:CARNE(1899)_p097_COBAR_(LATE_FORT_BOURKE)_GOLD_MINE.jpg"
+
+[evidence]
+question = "Why does the family remember a Mrs Penhallurick?"
+answer = "Mary Ann Thomas of Vogue married Richard Knuckey in 1844. The St Day baptism names Richard and Mary Ann as Elizabeth’s parents. After her marriage to Tristram Bath, Mary Ann married William Penhallurick in Sydney in 1875. That was the name the family remembered from her funeral in 1919."
+sources = [["Mary Anne Thomas, Redruth baptism, 1829", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=4525580"], ["James Penrose marries Elizabeth Thomas, 1830", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2000412"], ["Mary Ann and Richard’s marriage, 1844", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2001672"], ["Elizabeth’s baptism, 1845", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7110019"], ["Margaret Lewis on Mary Ann’s three marriages", "https://immigrationplace.com.au/story/mary-ann-knuckey-nee-thomas/"]]

@@ -4,4 +4,16 @@ died = "1879"
 place = "Moveen, County Clare"
 branch = "svendsen"
 standing = "strong"
-text = "She died at Moveen on 17 October 1879, aged 51."
+text = "The family knew her as Jane O’Mara. In the Moveen registers she is Jane Mara, formerly Burke. Two of her daughters, Annie and Jane, were born there in February 1866 and May 1868. Jane died at Moveen on 17 October 1879, aged 51."
+
+[picture]
+image = "loop-head.jpg"
+alt = "A great stack of layered rock beside a sea cliff"
+caption = "Loop Head in 2003, on the same peninsula as Moveen, where Jane lived."
+credit = "Charles W. Glynn, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Loop_Head_-_geograph.org.uk_-_12618.jpg"
+
+[evidence]
+question = "Where does the O’Neill connection come from?"
+answer = "Jane’s granddaughter wrote that Jane and Lucy McNamara, born O’Neal, were first cousins. A gravestone records Nanny Burke, born O’Neill, who died in 1828. She could have been Jane’s mother, but the letter does not name her."
+sources = [["Jane’s death at Moveen", "https://www.irishgenealogy.ie/view/?record_id=cide-6113940"], ["The letter quoted in the family research", "https://www.wikitree.com/wiki/O%27Neal-3257"], ["Kilnacloghaun gravestone inscriptions", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/graveyard-inscriptions/kilnacloghaun-clohanes-graveyard/2-2/"]]

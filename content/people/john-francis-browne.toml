@@ -6,5 +6,17 @@ branch = "browne"
 standing = "recorded"
 father = "patrick-browne"
 mother = "mary-hehir"
-text = "A farmer’s son from Clonross who reached Queensland in December 1905 and became a miner at Ravenswood. He served at Gallipoli, taught bombing, and went to France as a tunneller, where he was gassed in March 1918. The family says he was once smuggled out of Ireland. He is buried in the war cemetery at Lutwyche, Brisbane."
+text = "A farmer’s son from Clonross who reached Queensland in December 1905 and became a miner at Ravenswood. He served at Gallipoli, taught bombing, and went to France as a tunneller, where he was gassed in March 1918. The family says he was once smuggled out of Ireland, and that he never got over the war. He is buried in the war cemetery at Lutwyche, Brisbane."
 story = "tunneller"
+
+[picture]
+image = "place-brisbane.jpg"
+alt = "Pedestrians on Queen Street, Brisbane"
+caption = "Queen Street, Brisbane, in about 1898. John Francis landed here a week before Christmas 1905. We are still looking for a photograph of him."
+credit = "State Library of Queensland 113348"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_113348_View_of_Queen_Street,_Brisbane,_ca._1898.jpg"
+
+[evidence]
+question = "Did he and Hazel elope?"
+answer = "The family says so: he was Catholic and she was Protestant. The records show a wedding on 18 September 1919, three months after the Army discharged him, and the family chronology puts it in Townsville and not in Ravenswood, where her parents were. That fits, but it doesn’t prove the story."
+sources = [["Marriage entry, 1919", "https://www.familyhistory.bdm.qld.gov.au/details/db0ad96d9c7a735884f99b020a6d8463b3a07bf2fdbfddd8a5664b87740fd168"], ["The family chronology", "https://www.familysearch.org/en/memories/memory/170682698"], ["Funeral notice, 1948", "https://trove.nla.gov.au/newspaper/article/49910435"]]

@@ -6,4 +6,16 @@ branch = "obrien"
 standing = "recorded"
 father = "john-patrick-monaghan"
 mother = "mary-jane-moore"
-text = "Eldest daughter of the Mount Perry hotelkeeper. She married Constable O’Brien at Bundaberg in August 1911, with the wedding breakfast at her grandmother’s house in Bourbong Street."
+text = "May was the eldest daughter of the Mount Perry hotelkeeper. She married Constable O’Brien at Bundaberg in August 1911, with the wedding breakfast at her grandmother’s house in Bourbong Street. They had seven children in the towns he was posted to. The sixth, Theresa, lived three months. May and Daniel share a grave at Nudgee, in Brisbane."
+
+[picture]
+image = "bundaberg-post-office.jpg"
+alt = "Colour postcard of a post office with a tall clock tower"
+caption = "Bundaberg Post Office in about 1910. May was married in the town the next year."
+credit = "Coloured Shell series postcard, public domain"
+source = "https://commons.wikimedia.org/wiki/File:General_Post_Office,_Bundaberg,_Queensland,_Australia_(6599794895).jpg"
+
+[evidence]
+question = "Was she May or Mary?"
+answer = "Both. The wedding reports call her May, as the family did. Her first two children’s births were registered under Mary Monaghan and the other five under Mary Frances. She is buried as Mary Frances O’Brien."
+sources = [["The wedding, Bundaberg Mail, 1911", "https://trove.nla.gov.au/newspaper/article/215655676"], ["The engagement, 1911", "https://trove.nla.gov.au/newspaper/article/215659664"], ["Theresa’s birth entry, 1923", "https://www.familyhistory.bdm.qld.gov.au/details/6b43c9b29d24f7e0cb346299a1a83d9fb89423aa1ccdecda85f0d9f95972bd0e"]]

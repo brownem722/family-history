@@ -5,4 +5,16 @@ place = "Cairn Entral, Camborne"
 branch = "browne"
 standing = "strong"
 father = "william-bennetts-1756"
-text = "A miner, buried at 39. A grandson remembered that both his grandfathers died in mining accidents."
+text = "William was a miner at Cairn Entral. When he married Elizabeth Richards at Illogan in March 1807, the clerk described him as a sojourner, someone staying in the parish. They both made their marks. He was buried at Camborne in November 1823, aged 39. Ten years later his father remembered William’s children in his will."
+
+[picture]
+image = "dolcoath-man-engine.jpg"
+alt = "Miners standing on the platforms of a man engine underground"
+caption = "The man engine at Dolcoath, Camborne, in 1893. In William’s time the miners climbed ladders."
+credit = "J. C. Burrow, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Dolcoath_mine_man_engine.jpg"
+
+[evidence]
+question = "Was William killed in a mine?"
+answer = "His grandson recalled losing both grandfathers in mining accidents. The burial transcript gives William’s age and address but no cause of death. The story comes down to us through the family."
+sources = [["Baptism at Camborne, 1784", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6496765"], ["Illogan marriage, 1807", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1685187"], ["The burial at Camborne, 1823", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4645968"], ["His father’s will", "https://www.thesignsofthetimes.com.au/6/15082.htm"], ["His grandson’s recollection", "https://immigrationplace.com.au/story/william-bennett/"]]

@@ -4,4 +4,16 @@ died = "before 1875"
 place = "Ireland"
 branch = "svendsen"
 standing = "recorded"
-text = "Named in her son Edward’s death entry."
+text = "Bridget’s name comes down to us through her daughter-in-law Mary. When Mary reported the death of her husband Edward in Dundee in 1875, she named his mother as Bridget Canning, born Burns, and his father as Patrick, a farmer. Bridget had died before her son."
+
+[picture]
+image = "westport-st-mary.jpg"
+alt = "The front of a grey stone church"
+caption = "St Mary’s, Westport, in 2006. Bridget’s son said he was married in the town."
+credit = "Bill Henderson, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Westport,_Co._Mayo,_St_Mary%27s_R.C._Church_-_geograph.org.uk_-_223052.jpg"
+
+[evidence]
+question = "What did the registrar actually write?"
+answer = "The entry for Edward on page 169 of the St Clement death register, 1875, gives Bridget’s married name followed by “M.S. Burns”. The initials stand for maiden surname. It is the clearest evidence for her name. The entry gives no address or dates for her."
+sources = [["Edward Canning in the Scottish index","https://www.familysearch.org/en/search/record/results?q.givenName=edward&q.surname=canning&q.spouseGivenName=mary&q.spouseSurname=canning&q.anyPlace=scotland&count=60"],["Scottish death registers and maiden names","https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths"]]

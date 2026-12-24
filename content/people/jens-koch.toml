@@ -4,4 +4,16 @@ died = "1804"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "strong"
-text = "The earliest known Danish ancestor, married in December 1755."
+text = "Jens married Kirsten in Hjørring in December 1755. He was a widower by the time his estate came before the town court in July 1804. The clerk listed three sons and five daughters, including Christiane. One son, Thomas, lived at Nørre Tornby."
+
+[picture]
+image = "hjorring-1768.jpg"
+alt = "An engraving of a small town of steep-roofed houses seen across ploughed strips of field"
+caption = "Hjørring in 1768, engraved by Jonas Haas. Jens and Kirsten had married there thirteen years earlier."
+credit = "Jonas Haas, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
+
+[evidence]
+question = "Which part of the court book names the family?"
+answer = "Erik Brejl’s abstract no. 275 points to folios 178 and 182. It identifies Christiane by her husband, Niels Svendsen. The date 14 July belongs to the probate proceedings. We don’t know the exact day Jens died."
+sources = [["Hjørring probate abstracts, no. 275", "https://www.brejl.dk/hjorring.html#:~:text=275%20Jens%20Madsen%20Koch"], ["Christianna’s baptism, 8 April 1764", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-7ZK6"]]

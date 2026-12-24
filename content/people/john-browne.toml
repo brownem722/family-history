@@ -7,4 +7,15 @@ branch = "browne"
 standing = "recorded"
 father = "john-francis-browne"
 mother = "hazel-moran"
-text = "Born at Stanthorpe on 5 May 1924. He joined the Royal Australian Air Force from Cairns at eighteen, in September 1942, and was discharged in June 1946 as a leading aircraftman. Later he was John Moran Browne, with his mother’s name in the middle."
+text = "Born at Stanthorpe on 5 May 1924. He joined the Royal Australian Air Force from Cairns at eighteen, in September 1942, and was discharged in June 1946 as a leading aircraftman. He became a bank manager. In December 1950 he married Nance Svendsen at St Monica’s Cathedral, Cairns, and gave her a cameo to wear with her pearls."
+
+[picture]
+image = "john-browne-raaf.jpg"
+alt = "A young man in a dark suit and striped tie, holding a board that reads Browne, 78663"
+caption = "John’s Air Force photograph. He joined at eighteen, in 1942."
+credit = "National Archives of Australia, A9301, 78663"
+
+[evidence]
+question = "Where did the Moran in his name come from?"
+answer = "It was his mother’s maiden name. The family story is that the Army asked him for a middle name and he gave them Moran. The records tell it a little differently. He was in the Air Force, his forms say plain John Browne, and two Cairns referees were already calling him John Moran Browne two months before he joined."
+sources = [["His service, on the Second World War roll", "https://nominal-rolls.dva.gov.au/veteran?id=924060&c=WW2"], ["His birth entry, 1924", "https://www.familyhistory.bdm.qld.gov.au/details/c691dc9f4a8c56e0f4a5ec3fb77a30334ed5c6ac84cd7e87c8646d2eca1f6200"], ["The wedding, 1950", "https://trove.nla.gov.au/newspaper/article/290967040"]]

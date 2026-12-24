@@ -22,7 +22,7 @@ names = [["Brisbane", 153.025, -27.47, "dot", 10, 5]]
 id = "warwick"
 plate = "queensland"
 kind = "names"
-names = [["Warwick", 152.035, -28.215, "dot", -10, 14]]
+names = [["Warwick", 152.035, -28.215, "dot", 10, 10]]
 [[layer]]
 id = "toowoomba"
 plate = "queensland"
@@ -145,6 +145,50 @@ plate = "moreton"
 kind = "route"
 points = [[153.272, -27.525], [153.15, -27.50], [153.04, -27.459]]
 
+[[layer]]
+id = "brisbanering"
+plate = "queensland"
+kind = "ring"
+at = [153.025, -27.47]
+
+[[layer]]
+id = "aramacring"
+plate = "queensland"
+kind = "ring"
+at = [145.24, -22.97]
+
+[[layer]]
+id = "clermontroad"
+plate = "queensland"
+kind = "route"
+points = [[145.24, -22.97], [146.4, -22.75], [147.64, -22.824]]
+
+[[layer]]
+id = "milesroad"
+plate = "queensland"
+kind = "route"
+doubt = true
+points = [[149.8, -25.64], [149.95, -26.15], [150.18, -26.66]]
+
+[[layer]]
+id = "milesroad"
+plate = "queensland"
+kind = "names"
+names = [["Miles", 150.18, -26.66, "dot", 10, 5]]
+
+[[layer]]
+id = "redlandroad"
+plate = "moreton"
+kind = "route"
+doubt = true
+points = [[153.19, -27.53], [153.24, -27.57], [153.3, -27.61]]
+
+[[layer]]
+id = "wellingtonring"
+plate = "moreton"
+kind = "ring"
+at = [153.238, -27.478]
+
 [[step]]
 date = "15 March 1887"
 place = "Toowoomba"
@@ -182,7 +226,7 @@ The letter only says his mother was a widow. A Thomas Guthrie whose parents were
 date = "3 October 1890"
 place = "Brisbane"
 view = "downs"
-show = ["warwick", "toowoomba"]
+show = ["warwick", "toowoomba", "brisbanering"]
 title = "A sailor in a borrowed cart"
 text = "A cart came round from Felix Street into Mary Street too fast for Constable Guthrie’s liking. The driver was a sailor put out of work by the strike. He said a friend with a black eye had lent it to him, and he was off to the bush for a week. Its owner, Ah Sin, had left it outside a boarding house for a few minutes. The magistrate decided it was a sailor’s joke and fined him £1."
 source = "The Telegraph, 4 October 1890. The paper gives no first name, so this could be another Constable Guthrie."
@@ -218,7 +262,7 @@ source = "Warwick Argus, 2 March 1895. No first name given."
 date = "December 1897"
 place = "Taroom"
 view = "downs"
-show = ["m3", "goondiwindi", "taroom"]
+show = ["m3", "goondiwindi", "taroom", "milesroad"]
 title = "Elsie"
 text = "Forty miles from Taroom, at two on a Monday morning, he arrested an Aboriginal woman the paper calls Elsie for stealing a carrier’s horse on the Miles road. She pleaded guilty and was given three months in Roma Gaol. The Queenslander’s correspondent thought the capture very clever. It’s the only thing we know about her."
 source = "The Queenslander, 25 December 1897."
@@ -240,7 +284,7 @@ source = "Western Champion, 20 January 1902."
 date = "April 1902"
 place = "Aramac"
 view = "west"
-show = ["aramac", "aramacnear"]
+show = ["aramac", "aramacnear", "clermontroad"]
 title = "Not the Kenniffs"
 text = "Patrick and James Kenniff were wanted for the murder of a constable and a station manager in the ranges to the south-east. Guthrie was ordered to look into a sighting on the Clermont road. They turned out to be two well-known scalpers, men who hunted for the bounty, both young and about six feet tall. The correspondent couldn’t see where the resemblance came in."
 source = "Western Champion, 28 April 1902."
@@ -249,7 +293,7 @@ source = "Western Champion, 28 April 1902."
 date = "September 1902"
 place = "Aramac"
 view = "west"
-show = ["aramac", "aramacnear"]
+show = ["aramac", "aramacnear", "aramacring"]
 title = "The Department sends a bicycle"
 text = "He was told to turn out all the police horses, and the Department sent him a bicycle instead. “I do not know how the police are going to do their work on a bicycle,” the correspondent wrote. The roads just then were “frightfully heavy”, and riding across country was impossible."
 source = "Western Champion, 7 September 1902."
@@ -258,7 +302,7 @@ source = "Western Champion, 7 September 1902."
 date = "7 February 1903"
 place = "Aramac"
 view = "west"
-show = ["aramac", "aramacnear"]
+show = ["aramac", "aramacnear", "aramacring"]
 title = "Three tins of turtle soup"
 text = "On his eleven o’clock rounds one Saturday night he found three tins of turtle soup hidden behind Brown’s store. He hid a few yards off and watched them for an hour. Then John Muller came along for his soup, and ran. He was caught with two of the tins and a key that fitted the store. Things had been going missing for two years. The soup was worth 4s 6d and the sentence was six months, suspended."
 source = "Western Champion, 15 and 22 February 1903. Morning Bulletin, 24 February 1903."
@@ -283,7 +327,7 @@ He was at Cleveland from October 1905 to February 1908, he covered Wellington Po
 date = "March 1906"
 place = "Wellington Point"
 view = "bay"
-show = ["wellington"]
+show = ["wellington", "wellingtonring"]
 title = "A ton of pumpkins"
 text = "A farmer’s cottage burned down on the day he was served with a writ for debt. It was insured for £35. The farmer said it had held timber for four hundred fruit cases, ten bags of chaff and about a ton of pumpkins. Guthrie went through the ashes and reported a few pumpkins. The farmer had paid the debt, he said, before the insurance came. He put his questions to everybody at the inquiry in Cleveland, which was adjourned and, as far as we can find, never finished."
 source = "Brisbane Courier, 6 April 1906. The Telegraph, 5 April 1906."
@@ -292,7 +336,7 @@ source = "Brisbane Courier, 6 April 1906. The Telegraph, 5 April 1906."
 date = "August 1907"
 place = "Capalaba"
 view = "bay"
-show = ["beat"]
+show = ["beat", "redlandroad"]
 title = "Eighty-nine rails"
 text = "A fence on the Redland Bay road lost its rails. Guthrie found some like them beside a half-built shed at Capalaba, and the owner picked out four he said he had trimmed himself. In court the sergeant agreed that he’d never looked at the fence until it was gone, and that the two men accused were of good character. The jury acquitted them without leaving the box."
 source = "The Telegraph, 26 September 1907."

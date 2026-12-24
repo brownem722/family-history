@@ -1,0 +1,112 @@
+# The Robsons, Wallsend on the Tyne to Mount Keira, 1794 to 1902. Told in the "pit" layout: one [[after]] block per chapter.
+title = "Another Wallsend"
+standfirst = "William Robson was a pitman from Wallsend on the Tyne. He sailed for New South Wales with a contract to dig coal. Sixteen years later he opened a mine on Mount Keira, and it was called Wallsend too."
+person = "william-robson"
+template = "pit"
+look = "pit"
+
+[[after]]
+title = "The village"
+text = """
+William was born at Wallsend on 25 February 1817. His father Matthew was a pitman, and so was his father’s father. His mother was Margaret Miller.
+
+She died in January 1825, after having a baby. She was buried on the day the baby was christened. The baby, another Margaret, lived seven weeks. William was seven. His father had married again by the end of June.
+
+On 18 June 1835 the pit exploded and killed 102 men and boys. The youngest was eight. Many are buried at St Peter’s, where the Robsons had their children baptised. William was eighteen. We don’t know where he was working that day.
+"""
+image = "wallsend-shaft.jpg"
+alt = "Drawing of a pit shaft and its smoking chimney at Wallsend"
+caption = "An air shaft at Wallsend, published in 1844. Thomas Harrison Hair, public domain"
+know = "How do we know so much about Margaret’s last days?"
+how = "The parish registers of Wallsend have her burial, the baby’s christening and the baby’s burial. Virginia Rundle, who descends from William’s son William, found them. We have used her account and haven’t seen the pages."
+
+[[after]]
+title = "Seven years"
+text = """
+The Australian Agricultural Company wanted trained men for its mines at Newcastle, New South Wales. William signed for seven years. He left Portsmouth in September 1841 on the Emerald Isle with his wife Ann Veitch, who was very pregnant, and their daughter Margaret.
+
+Ann had a son on 11 September, barely a week out. They called him Matthew Emerald, after his grandfather and the ship.
+
+They reached Sydney two days before Christmas. A folder of family notes has them at Newcastle on Christmas Day.
+"""
+image = "pitmen-at-work.jpg"
+alt = "Engraving of pitmen and a boy by lamplight on underground rails, with a crane lifting a basket of coal"
+caption = "Underground in the north-east of England, published in 1844. Thomas Harrison Hair, public domain"
+
+[[after]]
+title = "On his own account"
+text = """
+William preached almost from the day he arrived, in rooms, in churches and out in the open air. He went on doing it for 45 years.
+
+When his seven years were up he worked at Four Mile Creek, mined a seam near Morpeth and opened the Minmi colliery, then sold out of it. He bought land at Tighes Hill, on the edge of Newcastle.
+
+Two small daughters died, Mary in 1848 and Jane in 1851. Ann died at East Maitland in September 1853. She was about 36 and left four children. William married again. Margaret Elliott was a widow with a son of her own, and she and William had a large family.
+"""
+
+[[after]]
+title = "Twenty teams wanted"
+text = """
+In 1857 William opened a new mine on Mount Keira, above Wollongong, for the landowner Henry Osborne. It was called the Osborne Wallsend.
+
+The first load, three and a half tons, went down to the harbour behind bullocks on 16 April, to be tried in the steamer Illawarra. In May he was advertising in the Mercury for twenty teams to cart coal to the wharf at six shillings a ton. The mine turned out more than 5,000 tons by Christmas.
+
+Carts were never going to keep up. His obituary says that he put the colliery in order and built the tramway from the mountain to the harbour. It calls him the first man to put the Illawarra coal trade on a marketable basis.
+
+He took the lease with three partners, Jackson, Nixon and Tulip. He also paid deposits to bring out mining families from Northumberland. One was his sister Elizabeth’s.
+"""
+image = "mount-keira-1873.jpg"
+alt = "Engraving of a road through tall forest at Mount Keira"
+caption = "The road at Mount Keira, from a book of 1873. E. C. Booth, Australia, public domain"
+know = "Who named it Wallsend?"
+how = "We haven’t found anyone at the time saying so. William came from Wallsend and opened the mine, and Wallsend was also a name that sold: the best household coal in London had been known as “Wallsend” for years. Both reasons may be true."
+
+[[after]]
+title = "Alderman Robson"
+text = """
+William was one of the first nine aldermen Wollongong elected, and later its mayor. He was a magistrate, a trustee of the building society and a pillar of the Wesleyan church.
+
+His father came out to join him. Old Matthew had buried two wives in England. In June 1860, at 65, he married a third, Eleanor Neville from Fermanagh, at Keiraville.
+
+In about 1864 four generations of them sat for a photograph: Matthew, William, Matthew Emerald and his little boy Walter. The album is in Wollongong Library.
+"""
+know = "Which year was he mayor?"
+how = "Virginia Rundle says 1867. His two obituaries of 1888 say that he was mayor and give no year. The Newcastle one says he had been an alderman and mayor at Wickham as well."
+
+[[after]]
+title = "Wallsend Cottage"
+text = """
+He gave up the mine in about 1871. A sore near his left temple turned to cancer. In March 1888 he went up to Sydney with his wife for an operation. It seemed at first to have worked. He died there on 5 April at the home of his son William, who had a senior post in the Treasury and later went into Parliament. A steamer brought him back to Wollongong.
+
+Matthew Emerald did less well. He was an alderman at 28, insolvent at 38, and in 1881 did three days in gaol for deserting his wife Anne. Then he went home to her. He died in 1899 at Mount Keira, in a house called Wallsend Cottage.
+
+On 31 July 1902 the Mount Keira mine exploded. It killed 96 men and boys, almost as many as the pit at Wallsend had in 1835. The Robsons had been out of it for thirty years.
+"""
+
+[[question]]
+ask = "Do you have a Robson photograph from Wollongong?"
+why = "The four generations picture is in the library’s album. Other copies hung in family houses."
+[[question]]
+ask = "Was William at Wallsend in June 1835?"
+why = "He was eighteen, and a pitman’s son. A name in a list of the rescued, or a cousin among the dead, would tell us."
+[[question]]
+ask = "What was Wallsend Cottage?"
+why = "Matthew Emerald died there in 1899. We don’t know who built it or whether any of it is left."
+
+[[source]]
+label = "“Death of Mr. William Robson, J.P.”, Illawarra Mercury, 7 April 1888, page 2"
+url = "https://trove.nla.gov.au/newspaper/article/135872418"
+[[source]]
+label = "“The Late Mr. William Robson, J.P., of Wollongong”, Newcastle Morning Herald, 17 April 1888, page 3"
+url = "https://trove.nla.gov.au/newspaper/article/134052979"
+[[source]]
+label = "The Robson family history, by Virginia Rundle"
+url = "https://www.relativesmatter.com/2015/11/11/robson-family-history/"
+[[source]]
+label = "Kemira Colliery, a year by year history with extracts from the Illawarra Mercury"
+url = "https://www.illawarracoal.com/minebase/minebase-d-l/300-kemira-colliery.html"
+[[source]]
+label = "Mount Keira and Kemira Colliery, Illawarra Heritage Trail"
+url = "https://www.illawarra-heritage-trail.com.au/mt-keira-kemira-colliery/"
+[[source]]
+label = "Matthew Emerald Robson on WikiTree"
+url = "https://www.wikitree.com/wiki/Robson-2829"

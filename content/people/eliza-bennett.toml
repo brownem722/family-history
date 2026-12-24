@@ -1,9 +1,20 @@
 name = "Eliza Ann Bennett"
-born = ""
+born = "1862"
 died = "1942"
 place = "Cobar and Ravenswood"
 branch = "browne"
 standing = "recorded"
 father = "william-bennett"
 mother = "elizabeth-knuckey"
-text = "She married John Moran at Cobar in 1882 and died at Hazel’s home sixty years later."
+text = "Eliza was born in the Victorian goldfields and married John Moran at Cobar in 1882. She travelled by sea to Townsville with two small children after John and her father went ahead to Ravenswood. There she and John ran a hotel together. Sixty years after their wedding she died at the home of their daughter Hazel in Edge Hill, Cairns."
+
+[picture]
+image = "ravenswood-back.jpg"
+alt = "Iron-roofed cottages and yards in the back streets of Ravenswood"
+caption = "The back streets of Ravenswood in 1905, when Eliza and John had the Railway Hotel."
+credit = "State Library of Queensland 84508"
+
+[evidence]
+question = "Did Eliza work at the hotel too?"
+answer = "Her obituary explicitly credits both husband and wife with running it. The same notice gives her age as eighty and her birthplace as Ballarat. The family history puts her birth more precisely at nearby Snake Valley on 13 May 1862 and cites Victorian registration 1862/7031."
+sources = [["Eliza’s obituary in the Cairns Post, 1942","https://trove.nla.gov.au/newspaper/article/42369051"],["Her Queensland death entry","https://www.familyhistory.bdm.qld.gov.au/details/59b986de922ff29c00d66b04a026f93146b30c9216ae1fa72249dff00a43f011"],["Bennett family notes on the birth and marriage","https://www.thesignsofthetimes.com.au/9/7602.htm"],["The journey north with her children","https://immigrationplace.com.au/story/william-bennett/"]]

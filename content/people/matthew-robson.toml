@@ -6,4 +6,16 @@ branch = "robson"
 standing = "strong"
 father = "william-robson-pitman"
 mother = "eleanor-morris"
-text = "Baptised in Carlisle in February 1795 and married in Newcastle upon Tyne in 1816. He died at Mount Keira in his ninetieth year."
+text = "Matthew was baptised at Carlisle in February 1795 and married Margaret Miller in Newcastle upon Tyne in 1816. She died in 1825. Late in life, widowed for a second time, he followed his son William to New South Wales and married again. He died at Mount Keira in 1884, in his ninetieth year."
+
+[picture]
+image = "mount-keira-1873.jpg"
+alt = "Engraving of two small figures on a track beneath very tall palms"
+caption = "The road through the forest at Mount Keira, from a book of 1873. Matthew died there eleven years later."
+credit = "E. C. Booth, Australia, public domain"
+source = "https://commons.wikimedia.org/wiki/File:BOOTH(1873)_2.325_MOUNT_KIERA,_NEW_SOUTH_WALES.jpg"
+
+[evidence]
+question = "Is there a picture of him?"
+answer = "Yes, and it is a remarkable one. A photograph taken in about 1864 shows four generations together: Matthew standing behind his son William, his grandson Matthew Emerald, and a great-grandson of about four. He was born in the 1790s, so very few people his age were ever photographed. The album is with Wollongong Library, and Virginia Rundle shows the picture on her page."
+sources = [["The four generations photograph, on Virginia Rundle’s page", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]

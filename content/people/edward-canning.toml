@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "recorded"
 father = "patrick-canning"
 mother = "bridget-burns"
-text = "A licensed hawker, called a grocer in his widow’s death entry. He and Mary said they married at Westport in March 1846, in the Famine. He died suddenly in Dundee."
+text = "Edward sold goods on the road as a licensed hawker. In 1861, when he registered his daughter Rose Ann’s birth in Cupar, he gave Westport in Ireland as the place where he and Mary had married. Their children’s births trace a journey from Cupar to Arbroath and Dundee. He died suddenly in Paterson Street on 4 November 1875. His widow Mary registered the death."
+
+[picture]
+image = "westport-bridge.jpg"
+alt = "A stone bridge and lamp post at the bottom of a sloping street"
+caption = "Bridge Street, Westport, in the 1880s. Edward gave Westport as the place where he and Mary married."
+credit = "Robert French, Lawrence Collection, National Library of Ireland"
+source = "https://commons.wikimedia.org/wiki/File:Bottom_of_Bridge_Street,_Westport,_late_19th_century.jpg"
+
+[evidence]
+question = "What do we know about the wedding?"
+answer = "Rose Ann’s birth entry, Cupar 420/12, gives March 1846. Her mother’s maiden name was Canning too. No matching entry has come to light in the surviving Westport register. Edward’s death entry, Dundee 282/3/506, names Patrick Canning and Bridget Burns as his parents."
+sources = [["Westport marriage register, filed under Aughaval","https://registers.nli.ie/registers/vtls000631991?locale=en"],["Index to the Scottish births","https://www.familysearch.org/en/search/record/results?q.surname=canning&q.fatherGivenName=edward&q.fatherSurname=canning&q.motherGivenName=mary&q.motherSurname=canning&q.birthLikePlace=scotland&q.birthLikeDate.from=1853&q.birthLikeDate.to=1876&count=60"],["Edward’s family stone in Dundee","https://www.findagrave.com/memorial/257063882"]]

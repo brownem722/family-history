@@ -8,3 +8,14 @@ father = "cecil-robson"
 mother = "alice-goldsmith"
 story = "milne-bay"
 text = "Born in Sydney on 14 October 1912 and raised there by his mother. In 1936 he married the actress Lila O’Brien at New Farm, Brisbane. He was a platoon commander with the 61st Battalion when he was shot in the leg at Milne Bay on 27 August 1942, and was on Bougainville in 1945 when the Japanese forces there surrendered."
+
+[picture]
+image = "edwin-robson-portrait.jpg"
+alt = "Army identity photograph of Edwin Robson in profile"
+caption = "Edwin’s Army identity photograph."
+credit = "National Archives of Australia, B883, QX36032"
+
+[evidence]
+question = "Could he have been given a Japanese sword?"
+answer = "Yes. The family remembers one in his attic. He was on Bougainville when the Japanese forces there surrendered in September 1945. That October an order let surplus swords be handed out to Australian troops. He is said to have traced the officer’s family later and sent it back. We have no name or letter to confirm that part."
+sources = [["The surrender on Bougainville, film record", "https://www.awm.gov.au/collection/F07300"], ["His wedding report, 1936", "https://trove.nla.gov.au/newspaper/article/184479912"]]

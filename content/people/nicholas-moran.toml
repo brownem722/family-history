@@ -5,4 +5,16 @@ place = "Ballymore, County Westmeath"
 branch = "browne"
 standing = "recorded"
 past = true
-text = "A farm labourer, named in the Ballymore register in 1836."
+text = "Nicholas and Bridget had their son Patrick baptised in Ballymore, Westmeath, on 12 March 1836. The family remembered Nicholas as a farm labourer. When Patrick left for South Australia around 1853 he was about seventeen. A year later the name Nicholas Moran appears in the valuation of Ballymore."
+
+[picture]
+image = "ballymore.jpg"
+alt = "A wide village street with trees and a church"
+caption = "Ballymore, County Westmeath, in 2007."
+credit = "Sarah777, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Ballymore,_County_Westmeath_-_geograph.org.uk_-_1783013.jpg"
+
+[evidence]
+question = "Can we find his house?"
+answer = "In the 1854 valuation a Nicholas Moran held land with Edward Clarke. Another entry gives a house, outbuilding and garden on Main or High Street. There is also a Nicholas Moran on Low Street. These could be separate holdings or namesakes. The valuation gives no wife or children to identify Patrick’s father."
+sources = [["Patrick’s baptism in Ballymore","https://registers.nli.ie/registers/vtls000635080?locale=en#page/63/mode/1up"],["The family account of Patrick’s departure","https://immigrationplace.com.au/story/patrick-moran/"],["Land at Ballymore, p. 21","https://griffiths.librariesireland.ie/page/283031?record=1356231"],["Main or High Street, p. 22","https://griffiths.librariesireland.ie/page/283032?record=1356275"],["Main or Low Street, p. 31","https://griffiths.librariesireland.ie/page/283041?record=1356797"]]

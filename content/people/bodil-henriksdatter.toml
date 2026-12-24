@@ -4,4 +4,16 @@ died = "1849"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "recorded"
-text = "She married Christen on 26 November 1813."
+text = "Bodil married Christen Moltsen in 1813. Their daughter Kirsten was born on 10 May 1816. By the time Hjørring counted its inhabitants in 1825, the children’s names filled a single line, Marie Cathrine, Kirsten and Jens Henrik."
+
+[picture]
+image = "jutland-farmhouse.jpg"
+alt = "Painting of a dim farmhouse room with a wooden chair and an open door"
+caption = "A farmhouse room in Jutland, painted by Hans Smidth in 1903. Bodil and Christen were farming outside Hjørring in 1825."
+credit = "Statens Museum for Kunst, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Hans_Smidth,_Interi%C3%B8r_fra_et_bondehus,_1903,_KMS4174,_Statens_Museum_for_Kunst.jpg"
+
+[evidence]
+question = "Where is Bodil’s name?"
+answer = "The clerk wrote down all three children’s names but called their mother simply Christen’s wife. The editors of the town list supply Bodil’s name. It also appears in the church record for Kirsten."
+sources = [["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"]]

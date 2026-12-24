@@ -6,4 +6,16 @@ branch = "browne"
 standing = "recorded"
 father = "john-moran"
 mother = "eliza-bennett"
-text = "Born at Ravenswood, where her father had the Railway Hotel and kept snakes. The family story is that she eloped with John Francis in 1919. By 1925 she held the licence of the Post Office Hotel at Mossman, and gave it up in 1929. Later she ran the Cash Store at Edge Hill, Cairns. In 1967, living at Machans Beach, she applied for John Francis’s Anzac medallion so that she could leave it to her son."
+text = "Hazel grew up at the Railway Hotel in Ravenswood, where her father kept snakes. The family remembers her eloping with John Francis Browne in 1919. In September 1925 she took over Mossman’s Post Office Hotel, next door to the picture theatre. Later she ran the Cash Store at Edge Hill in Cairns. In 1967 she wrote to the Army for John’s Anzac medallion so she could leave it to their son."
+
+[picture]
+image = "hotel-mossman.jpg"
+alt = "A two-storey timber hotel with Post Office Hotel painted across the top, behind a white rail fence"
+caption = "Hazel’s hotel at Mossman in about 1930, just after she gave up the licence. The name is painted above the verandah."
+credit = "Douglas Shire Council Library Screen"
+source = "https://libraryscreen.douglas.qld.gov.au/"
+
+[evidence]
+question = "When did Hazel run the Post Office Hotel?"
+answer = "The Douglas Shire Historical Society dates the handover from Dick Lunn to Hazel Browne to 29 September 1925. Lunn stayed next door to run the pictures. In a notice dated 19 February 1929 Hazel announced her intention to transfer the licence to James Robb Dawson. It appeared in the Cairns Post on 9 March."
+sources = [["Mossman cinema timeline, under 1925","https://www.douglashistory.org.au/mossman-cinemas/timeline"],["Dick Lunn and the Post Office Hotel","https://www.douglashistory.org.au/mossman-cinemas/richard-lunn"],["Hazel’s notice in the Cairns Post, 1929","https://trove.nla.gov.au/newspaper/article/40662836"],["Queensland birth entry, 1898","https://www.familyhistory.bdm.qld.gov.au/details/35059f670148b54f95cc6c56000f805b699e82f46ff8cbb0cc2d9f4601252cde"]]

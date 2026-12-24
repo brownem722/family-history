@@ -4,4 +4,16 @@ died = "before 1875"
 place = "Ireland"
 branch = "svendsen"
 standing = "recorded"
-text = "A farmer."
+text = "Patrick farmed in Ireland. His son Edward made a living in a different trade, travelling as a hawker in Scotland. When Edward died in Dundee in 1875, his widow Mary gave the registrar Patrick’s name and occupation and the name of his wife, Bridget Burns. Both had died by then."
+
+[picture]
+image = "irish-farmer.jpg"
+alt = "Colour print of an old farmer in a tall hat, leaning at a half-door beside a spade"
+caption = "An Irish farmer, from a colour print sold in the 1890s. Patrick farmed two generations earlier."
+credit = "Library of Congress, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Irish_peasant_farmer-LCCN2002717320.jpg"
+
+[evidence]
+question = "Was his farm in County Mayo?"
+answer = "The family reported a wedding at Westport. The 1850s valuation lists a Patrick Canning at Fahy and Drumsleed in Kilcommon, well away from Westport. No record so far connects that tenant to Edward. Patrick’s occupation comes from the Dundee death register, St Clement district, entry 506 of 1875."
+sources = [["Canning entries in the Mayo valuation","https://griffiths.librariesireland.ie/search/name/results?surname=Canning&firstname=&county=MAYO&barony=&union=&parish="],["Edward’s death, Scottish index","https://www.familysearch.org/en/search/record/results?q.givenName=edward&q.surname=canning&q.spouseGivenName=mary&q.spouseSurname=canning&q.anyPlace=scotland&count=60"],["How to read a Scottish death entry","https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths"]]

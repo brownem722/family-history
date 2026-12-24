@@ -5,4 +5,16 @@ place = "Newcastle upon Tyne"
 branch = "robson"
 standing = "strong"
 past = true
-text = "A pitman of Newcastle upon Tyne."
+text = "William was a pitman on Tyneside in the 1790s. In February 1795 he and Eleanor had their son Matthew baptised at Carlisle, sixty miles west of the Newcastle pits. Matthew went back to the Tyne, and mined coal there himself."
+
+[picture]
+image = "carlisle-cathedral.jpg"
+alt = "Watercolour of a cathedral with a square tower, pinkish in the evening light"
+caption = "Carlisle Cathedral, painted by Thomas Girtin in about 1795. William and Eleanor had Matthew baptised in the city that February."
+credit = "Thomas Girtin, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Thomas_Girtin_-_Carlisle_Cathedral,_Cumberland,_from_the_South-west_-_Google_Art_Project.jpg"
+
+[evidence]
+question = "Why Carlisle?"
+answer = "We don’t know. There were coal pits in Cumberland too, so he may have gone there for work. William’s own name comes from his son’s death record of 1884. His baptism, marriage and burial are still to be found."
+sources = [["The Robsons in England, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]

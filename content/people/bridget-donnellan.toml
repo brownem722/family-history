@@ -5,4 +5,16 @@ place = "Ballymore, County Westmeath"
 branch = "browne"
 standing = "recorded"
 past = true
-text = "“Biddy Donlon” in the parish register."
+text = "At her son Patrick’s baptism in Ballymore in March 1836 the priest wrote her name as Biddy Donlon. The names of the sponsors follow hers on the next line. We can make out Thomas and Eliza, though their surnames are harder to read. Seventy-five years later, when Patrick died in Queensland, his mother’s name was recorded as Bridget Donnellan."
+
+[picture]
+image = "lough-sewdy.jpg"
+alt = "Reeds at the edge of a small blue lake"
+caption = "Lough Sewdy, beside Ballymore, in 2010."
+credit = "Piotr Miskowicz, CC BY-SA 4.0"
+source = "https://commons.wikimedia.org/wiki/File:Loch_Sewdy.jpg"
+
+[evidence]
+question = "How do we recognise Biddy?"
+answer = "Biddy is a familiar form of Bridget. Both Patrick’s baptism and his Queensland death registration, 1912/C/2278, pair her with Nicholas Moran. A descendant also used the spelling Donlan. We have no address for Bridget beyond the parish of her son’s baptism."
+sources = [["Ballymore register, p. 63, entry for 12 March","https://registers.nli.ie/registers/vtls000635080?locale=en#page/63/mode/1up"],["Margaret Lewis on the family in Westmeath","https://immigrationplace.com.au/story/patrick-moran/"]]

@@ -18,7 +18,7 @@ svendsen = "Svendsen"
 # Voyages belong to a side through their branch. Stories say which side they are on. Questions without a side appear on both.
 [side.browne]
 title = "The Brownes and the Svendsens"
-short = "Browne and Svendsen side"
+menu = "Brownes"
 intro = "Six families left Clare, Westmeath, Mayo, Cornwall and Jutland, and met in North Queensland."
 treehead = "back to a wedding in 1570"
 treetext = "Brownes, Morans, Bennetts, Svendsens, Cannings and Guthries: farmers, miners, a cabinetmaker, a shipmaster and a snake expert."
@@ -28,7 +28,7 @@ share = "ravenswood-street.jpg"
 
 [side.robson]
 title = "The Robsons and the O’Briens"
-short = "Robson and O’Brien side"
+menu = "Robsons"
 intro = "Pitmen from the Tyne, three sisters from Tyrone, and a young couple from Clare. Their families met in Brisbane in the 1930s."
 treehead = "back to a baptism in 1774"
 treetext = "Robsons, Elliotts, O’Briens and Monaghans: pitmen, farmers, a hotelkeeper, a policeman with a lantern and an actress."
@@ -43,6 +43,7 @@ year = "1841"
 family = "Robson"
 branch = "robson"
 person = "william-robson"
+who = "William and Ann Robson"
 from = "Wallsend, on the Tyne"
 to = "Sydney"
 ship = "Emerald Isle"
@@ -50,40 +51,44 @@ kind = "barque"
 at = 12
 text = "A pitman of the Tyne, his wife Ann, and a son born on the way. They called him Matthew Emerald, after the ship."
 facts = "501 tons. She left Plymouth on 3 September 1841 and reached Sydney two days before Christmas, 111 days out."
-route = [[-1.5, 55.0], [3, 52.2], [-6, 48.5], [-20, 25], [-20, -10], [0, -34], [20, -40], [70, -42], [120, -41], [148, -40], [151.2, -33.9]]
+route = [[-4.15, 50.26], [-4.35, 49.85], [-5.7, 49.5], [-7.3, 49.1], [-10, 47.2], [-15, 39], [-20, 25], [-20, -10], [0, -34], [20, -40], [70, -42], [120, -41], [143, -39.35], [147, -39.25], [149, -39.3], [151.6, -34]]
 
 [[voyage]]
 year = "1852"
 family = "Elliott"
 branch = "robson"
 person = "anne-elliott"
+who = "Anne Elliott and two sisters"
 from = "County Tyrone"
 to = "New South Wales"
 ship = "Agincourt"
 kind = "barque"
 at = 33
 text = "Anne, 13, and two of her sisters. Their father was dead. Their mother followed two years later on the Lady Elgin."
-facts = "A former convict transport, 130 feet long, with 228 immigrants. She came in on 1 March 1852 with fever aboard and was put straight into quarantine inside Sydney Heads."
-route = [[-7.3, 54.6], [-10, 51], [-20, 28], [-17, -8], [1, -35], [22, -42.5], [72, -44.5], [122, -43], [149, -42.5], [151.2, -33.9]]
+facts = "The Agincourt, a former convict transport 130 feet long, sailed from Plymouth with 228 immigrants. She came in on 1 March 1852 with fever aboard and was put straight into quarantine inside Sydney Heads."
+route = [[-4.15, 50.26], [-4.35, 49.85], [-5.7, 49.5], [-7.3, 49.1], [-11, 47.9], [-16, 40], [-20, 28], [-17, -8], [1, -35], [22, -42.5], [72, -44.5], [122, -43], [144, -44.6], [150, -44.2], [152.5, -39], [151.6, -34]]
 
 [[voyage]]
 year = "1853"
 family = "Moran"
 branch = "browne"
 person = "patrick-moran"
+who = "Patrick Moran"
 from = "Ballymore, County Westmeath"
 to = "South Australia"
 kind = "ship"
 at = 54
 text = "A farm labourer’s son who reached South Australia in about 1853 and followed the mines north. His son John kept snakes at the Railway Hotel, Ravenswood."
 facts = "We don’t know his ship."
-route = [[-7.7, 53.5], [-11, 50], [-21, 20], [-18, -12], [2, -36], [24, -41.5], [75, -43.5], [120, -39], [138.5, -35]]
+route = [[-10.9, 51.3], [-12, 49], [-16, 41], [-21, 20], [-18, -12], [2, -36], [24, -41.5], [75, -43.5], [120, -39], [138.5, -35]]
 
 [[voyage]]
 year = "1854"
 family = "Monaghan"
 branch = "obrien"
 person = "patrick-monaghan"
+who = "Patrick and Mary Monaghan"
+scene = { image = "place-ipswich.jpg", title = "Ipswich, 31 July 1865", alt = "Opening of the first stretch of railway from Ipswich to Grandchester", caption = "Patrick drove a dray in East Ipswich. Eleven years after the Monaghans reached Moreton Bay, the railway opened here.", credit = "State Library of Queensland · 167623", source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_167623_Official_opening_of_the_first_section_of_the_Ipswich_to_Grandchester_railway,_Ipswich,_1865.jpg" }
 from = "Parteen, County Clare"
 to = "Moreton Bay"
 ship = "Monsoon"
@@ -91,13 +96,15 @@ kind = "ship"
 at = 75
 text = "Patrick, 25, Mary, 24, and baby Ellen, from Liverpool. Afterwards he drove a dray in East Ipswich."
 facts = "She landed 393 people in August 1854. They signed a letter thanking their surgeon, Dr Cumming, for his care on “a long and dreary voyage”. Three years later he traced them, and reported 66 couples still in the district and doing well."
-route = [[-8.6, 52.7], [-3, 53.4], [-9, 48], [-19, 22], [-16, -14], [4, -37.5], [28, -43], [80, -45], [130, -44.5], [150, -43], [155, -34], [153.2, -27.4]]
+route = [[-3.25, 53.48], [-4.5, 53.58], [-5.25, 53.08], [-5.65, 52.35], [-6.4, 51.55], [-7.8, 50.6], [-10, 48], [-15, 39], [-19, 22], [-16, -14], [4, -37.5], [28, -43], [80, -45], [130, -44.5], [150, -43], [156, -34], [154.4, -30], [153.65, -27.4]]
 
 [[voyage]]
 year = "1857"
 family = "Bennett"
 branch = "browne"
 person = "william-bennett"
+who = "William Bennett"
+scene = { image = "place-cornwall.jpg", title = "Cornwall, about 1890", alt = "The Cornish mining district seen from Dolcoath mine looking towards Redruth", caption = "William grew up in a copper miner’s family in Camborne. J. C. Burrow photographed the district more than thirty years after William left.", credit = "J. C. Burrow · Pictorial England and Wales", source = "https://commons.wikimedia.org/wiki/File:Tin-mining-cornwall-c1890.jpg" }
 from = "Camborne, Cornwall"
 to = "Victoria"
 ship = "Turon"
@@ -105,13 +112,14 @@ kind = "ship"
 at = 96
 text = "A copper miner’s son, probably on this ship. He married at Ballarat and mined his way to Ravenswood."
 facts = "1,200 tons, from Liverpool. She reached Melbourne on 4 January 1858."
-route = [[-5.3, 50.2], [-13, 44], [-22, 14], [-14, -18], [6, -39], [32, -44.5], [85, -46.5], [128, -42.5], [144.9, -38]]
+route = [[-3.25, 53.48], [-4.5, 53.58], [-5.25, 53.08], [-5.65, 52.35], [-6.4, 51.55], [-7.8, 50.6], [-11, 47.8], [-15, 40], [-22, 14], [-14, -18], [6, -39], [32, -44.5], [85, -46.5], [128, -42.5], [139, -40.3], [143, -39.5], [144.6, -38.52]]
 
 [[voyage]]
 year = "1881"
 family = "Guthrie"
 branch = "svendsen"
 person = "thomas-guthrie-elder"
+who = "Thomas and Kate Guthrie"
 from = "Fanore, County Clare"
 to = "Queensland"
 ship = "Glamis"
@@ -122,13 +130,15 @@ facts = "An iron barque built in Dundee in 1876. She was 91 days from Plymouth t
 image = "ship-glamis.jpg"
 alt = "A three-masted barque at anchor with her sails furled"
 caption = "The Glamis, about 1888. State Library of South Australia, PRG 1373/22/90"
-route = [[-9.3, 53.1], [-4.1, 50.3], [-14, 40], [-21.5, 8], [-11, -22], [8, -40.5], [36, -46], [90, -48], [134, -46], [152, -44], [157, -33], [153.4, -27]]
+route = [[-4.15, 50.26], [-4.35, 49.85], [-5.7, 49.5], [-7.3, 49.1], [-10, 46], [-14, 40], [-21.5, 8], [-11, -22], [8, -40.5], [36, -46], [90, -48], [134, -46], [152, -44], [157, -33], [153.4, -27]]
 
 [[voyage]]
 year = "1883"
 family = "Svendsen"
 branch = "svendsen"
 person = "henry-svendsen"
+who = "Henry Svendsen"
+scene = { image = "place-maryborough.jpg", title = "Maryborough, late 1880s", alt = "The sailing ship Eastminster at Walker’s Wharf on the Mary River", caption = "Henry landed in Maryborough in January 1883. This is the Eastminster at Walker’s Wharf a few years later. We still don’t know which ship brought Henry.", credit = "State Library of Queensland · 108812", source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_108812_Eastminster_(ship).jpg" }
 from = "Hjørring, Denmark"
 to = "Maryborough"
 kind = "steamer"
@@ -138,13 +148,14 @@ facts = "We don’t know his ship. This is the Quetta, a mail steamer on the Que
 image = "ship-quetta.jpg"
 alt = "A steamer with three masts and one funnel passing through the Suez Canal"
 caption = "The Quetta in the 1880s. State Library of Queensland"
-route = [[10, 57.5], [6, 56], [2, 51.5], [-8, 47], [-9.5, 37], [3, 38], [18, 35.5], [32, 31.5], [38, 21], [44, 12], [60, 9], [80, 4], [97, -2], [106, -7], [128, -10], [142.5, -10.4], [147, -18], [152.8, -25.4]]
+route = [[8.85, 57.5], [5, 55], [2.8, 52.5], [1.94, 51.48], [1.65, 51.13], [1.21, 50.76], [0, 50.29], [-1.7, 50.07], [-3.45, 49.94], [-5.7, 49.44], [-7, 48.65], [-8.6, 46.3], [-10.1, 43], [-10.25, 39], [-9.75, 36.5], [-7.5, 35.95], [-5.6, 35.96], [-3.2, 36.1], [0, 37.3], [5, 38], [9, 38.5], [11, 37.8], [12.6, 36.2], [15, 35.1], [20, 34.4], [26, 33.3], [30, 32.3], [32.25, 31.6], [32.3, 31.22], [32.33, 30.5], [32.55, 29.87], [32.85, 29], [33.2, 28.5], [33.67, 28], [34.18, 27.43], [36.7, 23.7], [39.5, 19], [41.9, 15], [43.3, 12.7], [44.6, 12.15], [48, 12.3], [52, 12.65], [60, 10], [80, 4], [91, 1], [99, -6], [108, -10.5], [118, -12.3], [126, -11.6], [129, -10.6], [134, -10.3], [139, -10.2], [142.5, -10.28], [145, -11.7], [147.7, -17], [152, -23], [152.86, -25.1]]
 
 [[voyage]]
 year = "1885"
 family = "Canning"
 branch = "svendsen"
 person = "honoria-canning"
+who = "Honoria and Sarah Canning"
 from = "Mayo, by way of Fife"
 to = "Townsville"
 ship = "Cloncurry"
@@ -155,26 +166,38 @@ facts = "Launched at Sunderland the year before. She left London with 431 emigra
 image = "ship-cloncurry.jpg"
 alt = "A steamer with two masts and one funnel in harbour"
 caption = "The Cloncurry, 1890 to 1904. Australian National Maritime Museum, ANMS0047[629]"
-route = [[-9.5, 53.8], [-3, 56.3], [2.5, 53], [-7, 45.5], [-8, 36], [4, 37], [19, 34.3], [32.4, 31], [39, 19], [45.5, 11.4], [61, 6.5], [80, 1.5], [96, -5], [106, -9], [127, -11.5], [142.5, -10.8], [146.8, -19.2]]
+route = [[1.15, 51.52], [1.6, 51.59], [1.94, 51.48], [1.65, 51.13], [1.21, 50.76], [0, 50.29], [-1.7, 50.07], [-3.45, 49.94], [-5.7, 49.44], [-7, 48.65], [-8.6, 46.3], [-10.1, 43], [-10.25, 39], [-9.75, 36.5], [-7.5, 35.95], [-5.6, 35.96], [-3.2, 36.1], [0, 37.3], [5, 38], [9, 38.5], [11, 37.8], [12.6, 36.2], [15, 35.1], [20, 34.4], [26, 33.3], [30, 32.3], [32.25, 31.6], [32.3, 31.22], [32.33, 30.5], [32.55, 29.87], [32.85, 29], [33.2, 28.5], [33.67, 28], [34.18, 27.43], [36.7, 23.7], [39.5, 19], [41.9, 15], [43.3, 12.7], [44.6, 12.15], [48, 12.3], [52, 12.65], [62, 7], [80, 2], [91, 1], [99, -6], [108, -10.5], [118, -12.3], [126, -11.6], [129, -10.6], [134, -10.3], [139, -10.2], [142.5, -10.28], [145, -11.7], [147.7, -17], [147.3, -19.12]]
 
 [[voyage]]
 year = "1905"
 family = "Browne"
 branch = "browne"
 person = "john-francis-browne"
+who = "John Francis Browne"
+scene = { image = "place-brisbane.jpg", title = "Brisbane, about 1898", alt = "Pedestrians on Queen Street between Albert and Edward streets", caption = "Seven years after this photograph of Queen Street, John Francis arrived in Brisbane a week before Christmas. He was nineteen.", credit = "State Library of Queensland · 113348", source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_113348_View_of_Queen_Street,_Brisbane,_ca._1898.jpg" }
 from = "Clonross, County Clare"
 to = "Brisbane"
 ship = "Orotava"
 kind = "liner"
 at = 101
 text = "John Francis, 19, a farmer’s son, his fare part-paid by someone already in Queensland. Ten years later he was at Gallipoli."
-facts = "An Orient liner of 5,857 tons, launched in 1889. He changed at Sydney and landed in Brisbane a week before Christmas."
+facts = "The Orotava sailed from London. She was an Orient liner of 5,857 tons, launched in 1889. John changed at Sydney and landed in Brisbane a week before Christmas."
 image = "ship-orotava.jpg"
 alt = "A long steamer with four masts and two funnels"
 caption = "The Orotava, photographed for a passenger’s album in 1894 or 1895. National Library of Australia, nla.obj-138604770"
-route = [[-9.1, 52.7], [-3, 51], [-10, 43], [-7, 35], [5, 38.5], [16, 37], [32.6, 30], [40, 17], [47, 12.6], [62, 11], [79, 5.5], [90, -12], [112, -33], [130, -38], [146, -40.5], [152.5, -34], [153.5, -27.5]]
+route = [[1.15, 51.52], [1.6, 51.59], [1.94, 51.48], [1.65, 51.13], [1.21, 50.76], [0, 50.29], [-1.7, 50.07], [-3.45, 49.94], [-5.7, 49.44], [-7, 48.65], [-8.6, 46.3], [-10.1, 43], [-10.25, 39], [-9.75, 36.5], [-7.5, 35.95], [-5.6, 35.96], [-3.2, 36.1], [0, 37.3], [5, 38], [9, 38.5], [11, 37.8], [12.6, 36.2], [15, 35.1], [20, 34.4], [26, 33.3], [30, 32.3], [32.25, 31.6], [32.3, 31.22], [32.33, 30.5], [32.55, 29.87], [32.85, 29], [33.2, 28.5], [33.67, 28], [34.18, 27.43], [36.7, 23.7], [39.5, 19], [41.9, 15], [43.3, 12.7], [44.6, 12.15], [48, 12.3], [52, 12.65], [55, 13.2], [62, 11], [79, 5.5], [90, -12], [112, -33], [130, -38], [144, -39.4], [147, -39.3], [149, -39.3], [151.8, -34], [154.4, -30], [153.5, -27.45]]
 
 # Stories. "file" makes the card live; without it the card shows as still being written. "both = true" puts a story on both sides.
+[[story]]
+file = "blood-and-dysentery"
+both = true
+go = "Open the map"
+image = "manunda.jpg"
+alt = "The white hospital ship Manunda at anchor"
+title = "Blood and dysentery"
+who = "Five men in two world wars, 1915 to 1942"
+text = "Gallipoli, the Western Front and Papua: one map of where the family was shot, gassed, sick and killed."
+
 [[story]]
 file = "same-ship"
 both = true
@@ -233,7 +256,7 @@ image = "roy-robson.jpg"
 alt = "Newspaper portrait of a young soldier in a peaked cap"
 title = "Sixteen hours"
 who = "Roy Robson, France, 1916 to 1918"
-text = "Cecil’s younger brother won the Military Medal with a machine gun. He was 20 when he was killed."
+text = "Cecil’s younger brother won the Military Medal with a machine gun. He was 21 when he was killed."
 
 [[story]]
 file = "tunneller"
@@ -275,6 +298,36 @@ go = "Take your seat"
 image = "lila.jpg"
 alt = "Newspaper portrait of a dark-haired young woman resting her chin on her hands"
 
+[[story]]
+file = "sweet-shops"
+side = "browne"
+title = "Two sweet shops and a wedding"
+who = "Mary Canning and her daughters, 1846 to 1891"
+text = "A hawker’s widow, a street of confectioners in Dundee, and a voyage to Cairns to deliver a granddaughter."
+go = "Ring the bell"
+image = "dundee-harbour.jpg"
+alt = "Hand-coloured view of ships’ masts and the Dundee skyline"
+
+[[story]]
+file = "seven-women"
+side = "browne"
+title = "Sixty miners and seven women"
+who = "Mary Ann Thomas, 1829 to 1919"
+text = "Three husbands, five mining towns, and a walk across Queensland in the wet."
+go = "Walk with them"
+image = "copperfield-street-1876.jpg"
+alt = "A loaded bullock cart in a wide stony street of low timber shops"
+
+[[story]]
+file = "another-wallsend"
+side = "robson"
+title = "Another Wallsend"
+who = "William Robson, 1817 to 1888"
+text = "A pitman’s son from the Tyne signs on for seven years in New South Wales, and ends up with a mountain."
+go = "Go down the pit"
+image = "pitmen-at-work.jpg"
+alt = "Engraving of pitmen and a boy by lamplight on underground rails"
+
 [[question]]
 side = "robson"
 ask = "Did you ever see the Japanese sword Edwin kept in his attic?"
@@ -285,8 +338,8 @@ ask = "Do you have a photograph of John Francis Browne?"
 why = "He went to Gallipoli and France. Not one picture of him has turned up."
 [[question]]
 side = "browne"
-ask = "Which Moran girl wore the cobra?"
-why = "One of John Moran’s daughters won a skating carnival prize wrapped in its coils. The newspaper didn’t name her."
+ask = "Could we have a copy of the photograph of Hazel with the snake?"
+why = "One of John Moran’s daughters won a skating carnival prize wrapped in the coils of a cobra. The newspaper didn’t name her, but the family’s photograph of Hazel suggests it was her."
 [[question]]
 side = "robson"
 ask = "Do you know the O’Briens of Pampoolah?"
@@ -294,7 +347,7 @@ why = "Daniel came from the Manning River in New South Wales. He had five brothe
 [[question]]
 side = "browne"
 ask = "Who smuggled John Francis out of Ireland?"
-why = "It is a good story, and so far it is only a story. Who told it to you?"
+why = "The story probably came down through his son John: hospital, then home to Kilrush, then smuggled back to England. We have found no record of it. Did you hear any more?"
 [[question]]
 ask = "Is there a box of photographs?"
 why = "Medals, letters, prayer cards, a family Bible. Names on the back matter most."

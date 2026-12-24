@@ -212,6 +212,60 @@ at = [2.5320, 49.8900]
 dx = 14
 dy = -14
 
+[[layer]]
+id = "mouquet"
+plate = "somme"
+kind = "shells"
+points = [[2.7175, 50.0465], [2.722, 50.0435], [2.711, 50.0425], [2.7285, 50.0465]]
+
+[[layer]]
+id = "marseilles"
+plate = "oceans"
+kind = "names"
+names = [["Tel-el-Kebir", 31.78, 30.55, "dot", 9, 14], ["Marseilles", 5.4, 43.3, "dot", 0, -12]]
+
+[[layer]]
+id = "fermoy"
+plate = "channel"
+kind = "route"
+points = [[-1.63, 51.24], [-4.6, 51.75], [-8.275, 52.137]]
+
+[[layer]]
+id = "shelled"
+plate = "hebuterne"
+kind = "shells"
+points = [[2.6322, 50.1258], [2.6355, 50.1242], [2.6345, 50.1272], [2.6305, 50.1238], [2.6405, 50.1212]]
+
+[[layer]]
+id = "allonville"
+plate = "somme"
+kind = "ring"
+at = [2.364, 49.94]
+
+[[layer]]
+id = "barrage"
+plate = "hamel"
+kind = "shells"
+points = [[2.5488, 49.8785], [2.5535, 49.8812], [2.5558, 49.8862], [2.5592, 49.8902], [2.5605, 49.8952]]
+
+[[layer]]
+id = "gassed"
+plate = "hamel"
+kind = "gas"
+points = [[2.538, 49.8862], [2.533, 49.8905], [2.5415, 49.8815], [2.529, 49.886]]
+
+[[layer]]
+id = "gassed"
+plate = "hamel"
+kind = "shells"
+points = [[2.538, 49.8862], [2.533, 49.8905], [2.5635, 49.8843], [2.5648, 49.8885], [2.5688, 49.894]]
+
+[[layer]]
+id = "gassed"
+plate = "hamel"
+kind = "names"
+names = [["Gas in the valley", 2.533, 49.8905, "own", -14, -20]]
+
 [[step]]
 date = "Dec 1915"
 place = "Sydney"
@@ -306,7 +360,7 @@ source = "13th Battalion war diary, March and April 1918"
 date = "28 Mar 1918"
 place = "Hébuterne"
 view = "cemetery"
-show = ["bombers"]
+show = ["blines", "bombers", "shelled"]
 night = true
 title = "Lance corporal"
 text = "At twenty past one in the morning, bombing sections of B and C Companies worked along the trenches to the cemetery and cleared it. Eight prisoners were taken. The village was shelled heavily from eleven and B Company lost a few men in the front line. Roy was made a lance corporal that day."
@@ -325,7 +379,7 @@ source = "Sun, Sydney, 11 August 1918; 13th Battalion war diaries, April to June
 date = "26 May 1918"
 place = "Allonville"
 view = "river"
-show = []
+show = ["allonville"]
 title = "Church, medals, cricket"
 text = "General Birdwood came to present the medals and ribbons on a Sunday. Roy is last on B Company’s list, for the Military Medal. The diary gives the day as church parade, medals, march past, cricket match."
 image = "medal-list.jpg"
@@ -337,7 +391,7 @@ source = "13th Battalion war diary, May 1918"
 date = "4 Jul 1918"
 place = "Vaire Wood"
 view = "wood"
-show = ["before", "advance"]
+show = ["before", "barrage", "advance"]
 title = "Hamel"
 text = "The barrage opened at ten past three in the morning. With tanks, and a platoon of Americans attached to each company, the battalion went round the south of Vaire Wood. B Company followed behind and came into the line on the final objective, a little after four. Aeroplanes dropped ammunition by parachute."
 image = "vaire-parachute.jpg"
@@ -349,7 +403,7 @@ source = "13th Battalion report on Vaire Wood, 8 July 1918"
 date = "6 Jul 1918"
 place = "Vaire Wood"
 view = "wood"
-show = ["won"]
+show = ["won", "gassed"]
 night = true
 title = "Holding it"
 text = "The battalion stayed in the new line for two more days. Before dawn on the 6th the valley behind was shelled with gas, and then the forward posts were bombarded. Of the battalion’s 200 Lewis gunners, 55 were casualties in the operation."

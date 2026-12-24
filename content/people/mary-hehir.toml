@@ -1,7 +1,19 @@
 name = "Mary Hehir"
 born = "about 1844"
-died = "after 1911"
-place = "Carrowreagh, County Clare"
+died = "1931"
+place = "Carrowreagh East and Clonross, County Clare"
 branch = "browne"
 standing = "recorded"
-text = "Daughter of John Hehir. In 1911 she was a widow of 67, still at Clonross with Katherine and Patrick."
+text = "Mary spoke Irish and English. In 1911 she headed the household at Clonross, where her daughter Katherine worked as a dressmaker. Of Mary’s nine children, eight were still living. When Mary died there on 27 September 1931, her grandson J. Browne was present. The register gives her occupation as farmer."
+
+[picture]
+image = "labasheeda-quay.jpg"
+alt = "A quay across green fields, on a wide estuary"
+caption = "Labasheeda Quay on the Shannon in 2010, on the stretch of Clare shore nearest Clonross."
+credit = "Graham Horn, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Labasheeda_Quay_-_geograph.org.uk_-_1866125.jpg"
+
+[evidence]
+question = "How old was Mary?"
+answer = "She gave her age as 23 at her wedding in 1870. The censuses put her at 56 in 1901 and 67 in 1911. Her death entry gives 89. We use about 1844 because the two censuses agree most closely."
+sources = [["Mary and Patrick’s marriage", "https://www.irishgenealogy.ie/view/?record_id=cima-2724985"], ["The family in 1901", "https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1901&surname__icontains=Browne&county=Clare&townland__icontains=Clon&limit=30"], ["1911 census, Cloonarass", "https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1911&surname__icontains=Brown&county=Clare&townland__icontains=Cloonarass&limit=100"], ["Mary’s death, entry 23", "https://www.irishgenealogy.ie/view/?record_id=cide-1567889"]]

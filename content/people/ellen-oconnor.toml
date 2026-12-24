@@ -4,4 +4,16 @@ died = "1878"
 place = "Fanoremore, County Clare"
 branch = "svendsen"
 standing = "strong"
-text = "She died at Fanoremore in June 1878, with a Thomas Guthrie beside her."
+text = "Ellen was with John Guthrie when he died at Fanoremore in 1868. Ten years later the Ballyvaughan register describes her as a labourer’s widow. She died there on 9 June 1878, aged 73. A Thomas Guthrie was present."
+
+[picture]
+image = "fanore-washing.jpg"
+alt = "A line of washing between a white house and the sea"
+caption = "Washing day at Fanore in 1989, more than a century after Ellen."
+credit = "Gerd Eichmann, CC BY-SA 4.0"
+source = "https://commons.wikimedia.org/wiki/File:Fanore-10-Waesche-1989-gje.jpg"
+
+[evidence]
+question = "Was Thomas her son?"
+answer = "Ellen’s death entry gives his name without settling the relationship. The likely match is the Thomas who sailed to Queensland with Kate and four children in 1881. A Queensland death entry four years later gives Ellen O’Connor as his mother."
+sources = [["Glamis passenger register, p. 566", "https://www.archivessearch.qld.gov.au/items/ITM18478"], ["Queensland death entry, 1885", "https://www.familyhistory.bdm.qld.gov.au/details/51226328e5a7fb251fd425aa1a68279352ee71d64c9a5ce95e76348dce8076c6"]]

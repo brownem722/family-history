@@ -6,4 +6,16 @@ branch = "obrien"
 standing = "recorded"
 father = "thomas-moore"
 mother = "mary-lawless"
-text = "Eldest of the Moore children, born in November 1862."
+text = "Mary Jane was the eldest of at least eight Moore children, born in November 1862. She had ten children of her own at Mount Perry, where her husband kept the Exchange Hotel. When he died in January 1915 she took over the licence. That June she lost her mother too. She lived until 1946."
+
+[picture]
+image = "mount-perry-tennis.jpg"
+alt = "Men and women with rackets on both sides of a tennis net"
+caption = "A tennis party at Mount Perry in 1913. Mary Jane’s husband kept the Exchange Hotel then."
+credit = "State Library of Queensland 125395"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_125395_Tennis_party_at_Mount_Perry.jpg"
+
+[evidence]
+question = "Did she really run the hotel?"
+answer = "Yes. The licence passed to her after John’s death in January 1915. It was a common way for a publican’s widow to keep her family. She wasn’t the only hotelkeeper among these women: Eliza Moran ran the Railway Hotel at Ravenswood with her husband, and her daughter Hazel held a licence of her own at Mossman."
+sources = [["Her birth entry, 1862", "https://www.familyhistory.bdm.qld.gov.au/details/c5a1cb3d5d098b561405c368b1fd4971e67a854fc1ee10984f4d23f32ad2a0f7"], ["Her death entry, 1946", "https://www.familyhistory.bdm.qld.gov.au/details/966ebc1292d7a8c650d637ca5c4c1685a6cb7dc542e6c17ec556abf80b794576"], ["John’s obituary, 1915", "https://trove.nla.gov.au/newspaper/article/215695395"]]

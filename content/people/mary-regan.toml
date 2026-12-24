@@ -4,4 +4,16 @@ died = "before 1891"
 place = "Ireland"
 branch = "svendsen"
 standing = "recorded"
-text = "Two indexes copied her name as Ryan and Rogan. The original entry says Regan."
+text = "Mary and Thomas Canning, a shipmaster, had a daughter also named Mary. The younger Mary married Edward Canning, so she kept the same surname through marriage. When she died at 8 Victoria Square in Dundee in 1891, her daughter Rose gave the registrar the names of both grandparents. That is how we know Mary Regan’s name."
+
+[picture]
+image = "westport-quay.jpg"
+alt = "A fishing boat at an old stone quay"
+caption = "Westport Quay in 2018. Mary’s husband was a shipmaster, and their daughter married at Westport."
+credit = "Mick Garratt, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Westport_Quay_-_geograph.org.uk_-_5813565.jpg"
+
+[evidence]
+question = "Why Regan, Rogan or Ryan?"
+answer = "On page 238 of the Dundee St Mary death register, entry 712, her name follows the initials for maiden surname. We read it as Regan. One index has Rogan and another Ryan. All three readings refer to the same entry, reported by Rose M. Linden."
+sources = [["Scottish death registers and their indexes","https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths"],["The family’s Dundee memorial","https://www.findagrave.com/memorial/257063882"]]

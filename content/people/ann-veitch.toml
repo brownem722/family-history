@@ -4,4 +4,16 @@ died = "1853"
 place = "Tyneside to Maitland"
 branch = "robson"
 standing = "strong"
-text = "She gave birth to Matthew at sea on the voyage out. She died at East Maitland at 36."
+text = "Ann was a keelman’s daughter from Blaydon. Her father worked the coal boats down the Tyne, and she married a miner. She gave birth to Matthew Emerald on 11 September 1841, eight days out from Plymouth. Four more children followed in the Hunter Valley. She died at East Maitland in September 1853, aged 36."
+
+[picture]
+image = "tyne-keelboats.jpg"
+alt = "Coloured print of small boats on a river below a crowded town and bridge"
+caption = "Keelboats on the Tyne at Newcastle in 1801. Ann’s father worked one."
+credit = "Carles Muss and Joseph Constantine Stadler, public domain"
+source = "https://commons.wikimedia.org/wiki/File:A_View_of_Newcastle_Upon_Tyne.jpg"
+
+[evidence]
+question = "Why does her burial record give a different age?"
+answer = "Virginia Rundle puts it down to a mistake by the minister. Ann was baptised at Ryton, near Blaydon, on 18 December 1816, which makes her 36. DNA matches with descendants of her brother George support that being the right baptism. The birth at sea is in the ship surgeon’s report."
+sources = [["The surgeon’s report and Ann’s burial", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"], ["Ann’s baptism and the Veitch family", "https://www.relativesmatter.com/2017/12/13/the-robson-family-of-sydney/"]]

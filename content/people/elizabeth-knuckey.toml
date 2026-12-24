@@ -6,4 +6,16 @@ branch = "browne"
 standing = "recorded"
 father = "richard-knuckey"
 mother = "mary-ann-thomas"
-text = "She made the voyage from Cornwall to South Australia as a child."
+text = "Elizabeth was baptised on Christmas Day 1845 at St Day in Cornwall. At nine she sailed to South Australia with her family. By sixteen she was working in Ballarat, where she married William Bennett. Years later, when William went north to Ravenswood, Elizabeth stayed in Sydney with the younger children and ran a boarding house in Macquarie Street South."
+
+[picture]
+image = "st-day-church.jpg"
+alt = "A stone church tower with a spire, seen across a graveyard"
+caption = "Holy Trinity, the old church at St Day, in 2014. Elizabeth was baptised at St Day on Christmas Day 1845."
+credit = "Paul Barnett, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church_(disused)_-_geograph.org.uk_-_7407637.jpg"
+
+[evidence]
+question = "Which Elizabeth sailed to Australia?"
+answer = "Two Elizabeth Knuckeys appear in the passenger index. The clue is her sister Caroline. The St Day baptisms name the same parents, Richard and Mary Ann, for both girls. Elizabeth, Caroline, Richard and Mary all appear on voyage 54/23 of the Lord Raglan in 1854. The other Elizabeth sailed in 1849."
+sources = [["Elizabeth’s baptism, 1845", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7110019"], ["Caroline’s baptism, 1853", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7110446"], ["South Australian passenger index, p. 89 (PDF)", "https://www.archives.sa.gov.au/__data/assets/pdf_file/0010/982045/GRG35-48-1-Index-J-L-FINAL.pdf#page=89"], ["Margaret Lewis’s account of Elizabeth", "https://immigrationplace.com.au/story/elizabeth-knuckey/"], ["The boarding house in Sydney", "https://immigrationplace.com.au/story/william-bennett/"]]

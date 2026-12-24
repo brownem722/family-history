@@ -6,4 +6,17 @@ branch = "robson"
 standing = "strong"
 father = "matthew-robson"
 mother = "margaret-miller"
-text = "A pitman of Wallsend on the Tyne, hired by the Australian Agricultural Company. He landed in Sydney in December 1841, became a Primitive Methodist preacher and leased the Mount Keira colliery."
+text = "A pitman of Wallsend on the Tyne, hired by the Australian Agricultural Company. He landed in Sydney two days before Christmas 1841 with Ann, a small daughter and a son born on the way. He preached for the Primitive Methodists and bought land around Newcastle. In 1857 he opened a mine on Mount Keira for its owner, then took over the lease with three partners. He was one of Wollongong’s first nine aldermen and later its mayor."
+story = "another-wallsend"
+
+[picture]
+image = "wallsend-drops.jpg"
+alt = "Engraving of a tall timber staith lowering coal wagons to sailing ships"
+caption = "Coal going aboard at Wallsend, drawn by Thomas Hair. William worked in the pits here until he was hired for Australia in 1841."
+credit = "Thomas Harrison Hair, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Drops_at_Wallsend.jpg"
+
+[evidence]
+question = "How did a pitman come to run a coal mine?"
+answer = "He knew coal, and he bought land early. Descendants say the profits from his land at Tighes Hill helped pay for the lease at Mount Keira, which he gave up in 1871. His obituary says he was the first to put the Illawarra coal trade on a marketable basis, and that he built the tramway from the mountain to the harbour. Descendants also say Robsons Road in Wollongong is named after him."
+sources = [["His obituary, Illawarra Mercury, 7 April 1888", "https://trove.nla.gov.au/newspaper/article/135872418"], ["His obituary, Newcastle Morning Herald, 17 April 1888", "https://trove.nla.gov.au/newspaper/article/134052979"], ["William at Newcastle and Mount Keira, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]

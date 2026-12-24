@@ -1,8 +1,20 @@
 name = "Patrick Browne"
 born = "about 1835"
-died = "before 1911"
+died = "1909"
 place = "Clonross, County Clare"
 branch = "browne"
 standing = "recorded"
 father = "thomas-browne"
-text = "A farmer at Clonross. He married Mary Hehir in the parish of Kilfiddane on 20 February 1870."
+text = "Patrick farmed at Clonross. He married Mary Hehir at Cranny chapel on 20 February 1870. In 1901 four of their children were still at home. John, the youngest listed, was a schoolboy of fourteen. Patrick died at Clonross on 4 December 1909, aged 74."
+
+[picture]
+image = "kilrush-square.jpg"
+alt = "Carts, donkeys and shawled women in a broad market square"
+caption = "The Square at Kilrush, the market town west of Clonross, between 1903 and 1914. Patrick died in 1909."
+credit = "National Library of Ireland, L_ROY_04258"
+source = "https://commons.wikimedia.org/wiki/File:The_Square,_Kilrush,_Co.Clare_(5436106639).jpg"
+
+[evidence]
+question = "Why do some records say Brown?"
+answer = "The marriage register calls him Pat Brown. John’s birth entry has Patt Brown and the 1901 census has Browne. The farm at Clonross and Mary’s maiden name let us follow the couple across the different spellings."
+sources = [["The marriage at Cranny, entry 20", "https://www.irishgenealogy.ie/view/?record_id=cima-2724985"], ["John’s birth, entry 96", "https://www.irishgenealogy.ie/view/?record_id=cibi-11135240"], ["1901 census, Coolmeen", "https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1901&surname__icontains=Browne&county=Clare&townland__icontains=Clon&limit=30"], ["Patrick’s death, entry 146", "https://www.irishgenealogy.ie/view/?record_id=cide-5070038"]]

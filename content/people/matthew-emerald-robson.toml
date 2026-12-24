@@ -6,4 +6,16 @@ branch = "robson"
 standing = "strong"
 father = "william-robson"
 mother = "ann-veitch"
-text = "Born on the emigrant ship Emerald Isle, which gave him his middle name. He was an alderman in the Illawarra in 1869 and later worked for Customs."
+text = "Born on the emigrant ship Emerald Isle, which gave him his middle name. He married Anne Elliott at Wollongong in 1859. He was an alderman in the Illawarra in 1869 and insolvent in 1880. In 1881 he spent three days in gaol for deserting Anne, and then went back to her. Later he worked for Customs. He died in 1899 at Mount Keira, in a house called Wallsend Cottage."
+
+[picture]
+image = "customs-house-sydney.jpg"
+alt = "A large sandstone building with a clock, and rowing boats at the steps in front"
+caption = "Customs House, Sydney, in about 1900. Matthew worked for Customs in his later years."
+credit = "Tyrrell Collection, Powerhouse Museum"
+source = "https://commons.wikimedia.org/wiki/File:Custom_House,_Sydney,_NSW_(2362671311).jpg"
+
+[evidence]
+question = "How do we know which ship?"
+answer = "Family researchers trace Matthew to the ship’s surgeon’s report and a baptism in 1842. A Sydney newspaper puts the Emerald Isle in port on 23 December 1841. That fixes the arrival date. We still need to check the surgeon’s report and baptism ourselves."
+sources = [["Sydney shipping news, 25 December 1841", "https://nla.gov.au/nla.news-article228064266"], ["Matthew’s family research and references", "https://www.wikitree.com/wiki/Robson-2829"]]

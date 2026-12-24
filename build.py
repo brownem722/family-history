@@ -22,6 +22,14 @@ world = json.loads((ROOT / 'static/maps/world.json').read_text(encoding='utf-8')
 # ---------- checks: stop the build rather than publish a mistake ----------
 bad = []
 for i, p in people.items():
+    if note := p.get('evidence'):
+        if not all(note.get(k) for k in ('question', 'answer', 'sources')) or any(
+                not title or not url.startswith('https://') for title, url in note['sources']):
+            bad.append(f'{i}: incomplete evidence note or source link')
+    if pic := p.get('picture'):
+        if not all(pic.get(k) for k in ('image', 'alt', 'caption', 'credit')) or not (ROOT / 'static/img' / pic['image']).is_file():
+            bad.append(f'{i}: incomplete picture, or no file {pic.get("image")}')
+        if pic.get('source') and not pic['source'].startswith('https://'): bad.append(f'{i}: picture source is not a web address')
     year = int((re.findall(r'\d{4}', p['born']) or [9999])[0])
     if not (p['died'] or p.get('death') or (p.get('past') and (year < 1910 or not p['born']))):
         bad.append(f'{i}: no death recorded, so may be living. Do not publish.')
@@ -30,8 +38,16 @@ for i, p in people.items():
     for k in ('father', 'mother'):
         if p.get(k) and p[k] not in people: bad.append(f'{i}: no file for {k} {p[k]}')
     if p.get('story') and p['story'] not in stories: bad.append(f'{i}: no story {p["story"]}')
+bad += [f'voyage {v["family"]}: no who, the full names' for v in site['voyage'] if not v.get('who')]
 bad += [f'voyage {v["family"]}: no person {v["person"]}' for v in site['voyage'] if v['person'] not in people]
+for v in site['voyage']:
+    if 'scene' in v and not (ROOT / 'static/img' / v['scene']['image']).is_file():
+        bad.append(f'Missing photograph for {v["family"]}')
 entry = {s['file']: s for s in site['story'] if s.get('file')}   # each story's card, which says its side
+for n, s in stories.items():
+    for h in s.get('hurt', []):
+        if h['kind'] not in ('shot', 'sick', 'gas', 'killed', 'wrong') or h['map'] not in ('world', 'front'): bad.append(f'{n}: unknown kind or map for {h["title"]}')
+        if h['story'] not in stories or not (ROOT / 'static/img' / h['image']).is_file(): bad.append(f'{n}: no story {h["story"]} or picture {h["image"]}')
 bad += [f'story {n}: no card in site.toml with a side, or both = true' for n in stories if entry.get(n, {}).get('side', 'none') not in site['side'] and not entry.get(n, {}).get('both')]
 bad += [f'story {s["title"]}: no file' for s in site['story'] if s.get('file') and s['file'] not in stories]
 for n, s in stories.items():
@@ -70,13 +86,20 @@ def life(p):
     return f'born {p["born"]}' if p['born'] else (f'died {p["died"]}' if p['died'] else 'dates unknown')
 def questions(qs):
     return ''.join(f'<li><h3>{e(q["ask"])}</h3><p>{e(q["why"])}</p><a href="{e(mail(q["ask"]))}">Tell us what you know</a></li>' for q in qs)
+MODES = {'': ('index.html', 'tree.html', 'Both sides'), **{k: (f'{k}.html', f'{k}-tree.html', s['menu']) for k, s in site['side'].items()}}
+def outside(t):
+    """Links to other sites open in a new tab, so the reader keeps their place here."""
+    return re.sub(r'<a ((?:[^>]*? )?href="https?://[^>]*)>', r'<a \1 target="_blank" rel="noopener">', t)
 def page(name, tpl, title, desc, css, side=None, share=None, onward='', **kw):
     """side keeps the links on a page within that side of the family."""
-    home, tree, me = (f'{side}.html', f'{side}-tree.html', site['side'][side]) if side else ('index.html', 'tree.html', site)
+    home, tree, _ = MODES[side or '']; me = site['side'][side] if side else site
+    kind = 'home' if name in [m[0] for m in MODES.values()] else 'tree' if name in [m[1] for m in MODES.values()] else 'page'
+    modes = ''.join(f'<a href="{m[kind == "tree"]}" data-side="{k}"{" aria-current=true" if k == (side or "") else ""}>{e(m[2])}</a>' for k, m in MODES.items())
+    here = lambda k: ' aria-current="page"' if kind == k else ''
     body = Template((ROOT / 'templates' / tpl).read_text(encoding='utf-8')).substitute(kw).replace('"tree.html', f'"{tree}')
     out = Template((ROOT / 'templates/base.html').read_text(encoding='utf-8')).substitute(
-        title=e(title), desc=e(desc), css=css, version=VERSION, onward=onward, body=body, site=e(me['title']), home=home, tree=tree, url=site['url'] + ('' if name == 'index.html' else name), share=site['url'] + 'static/img/' + (share or me['share']),
-        other='<p>This is one side of the family. <a href="index.html">See both sides</a></p>' if side else '', mail=e(mail('Family history')), address=e(site['email']))
+        title=e(title), desc=e(desc), css=css, version=VERSION, onward=onward, body=outside(body), modes=modes, kind=kind, side=side or '', at_home=here('home'), at_tree=here('tree'), home=home, tree=tree, url=site['url'] + ('' if name == 'index.html' else name), share=site['url'] + 'static/img/' + (share or me['share']),
+        mail=e(mail('Family history')), address=e(site['email']))
     (DIST / name).write_text(out, encoding='utf-8')
 
 DIST.mkdir(exist_ok=True)   # empty it rather than replace it, so a preview server can keep running
@@ -102,29 +125,50 @@ def on_line(P, x):
             t = i / 40; w = ((1 - t) ** 3, 3 * t * (1 - t) ** 2, 3 * t * t * (1 - t), t ** 3); px, py = (sum(w[j] * q[j][z] for j in range(4)) for z in (0, 1))
             if abs(px - x) < 5: return py
     sys.exit(f'No line at {x:.0f} for a ship')
-grid = ''.join(f'<path d="M{(x - W0) * SX:.0f} 0V{world["size"][1]}"/>' for x in range(0, 171, 30)) + ''.join(f'<path d="M0 {(N0 - y) * SY:.0f}H{world["size"][0]}"/>' for y in range(-30, 61, 30))
+# Leave room for the southernmost ship's date and the ruled margin.
+chart_w, chart_h = world['size'][0], world['size'][1] + 44
+grid = ''
+for lon in range(-15, 171, 15):
+    x = (lon - W0) * SX
+    grid += f'<path d="M{x:g} 0V{chart_h}"/>'
+    if lon % 30 == 0:
+        grid += f'<text x="{x:g}" y="{chart_h - 19}">{lon}°{" E" if lon else ""}</text>'
+for lat in range(-45, 61, 15):
+    y = (N0 - lat) * SY
+    grid += f'<path d="M0 {y:.1f}H{chart_w}"/>'
+    if lat % 30 == 0 and lat < 60:
+        grid += f'<text x="{chart_w - 39}" y="{y - 6:.1f}">{abs(lat)}°{" N" if lat > 0 else " S" if lat else ""}</text>'
 def ancestors(i): return [i] + [y for k in ('father', 'mother') if people[i].get(k) for y in ancestors(people[i][k])]
 def front(side):
     me = site['side'][side] if side else site; mine = lambda x: not side or x.get('side', side) == side
-    routes = fleet = buttons = ''
+    routes = fleet = buttons = album = ''
     for n, v in enumerate(v for v in site['voyage'] if not side or v['branch'] in me['branches']):
+        if scene := v.get('scene'):
+            photo = 'static/img/' + e(scene['image'])
+            album += f'''<figure><a href="{photo}" aria-label="Enlarge photograph: {e(scene['title'])}"><img loading="lazy" src="{photo}" alt="{e(scene['alt'])}"></a>
+<figcaption><h3>{e(scene['title'])}</h3><p>{e(scene['caption'])}</p>
+<a href="tree.html#{v['person']}">{e(people[v['person']]['name'])}</a>
+<small><a href="{e(scene['source'])}">{e(scene['credit'])}</a></small></figcaption></figure>'''
         P = [((x - W0) * SX, (N0 - y) * SY) for x, y in v['route']]; path, a, b = curve(P), P[0], P[-1]
         x = (v['at'] - W0) * SX; y = on_line(P, x)
-        routes += f'<g class="voyage" data-n="{n}"><path class="hit" d="{path}"/><path class="line" pathLength="1" d="{path}"/><circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="4"/><circle cx="{b[0]:.1f}" cy="{b[1]:.1f}" r="4"/></g>'
-        fleet += f'<g class="vessel" data-n="{n}" transform="translate({x:.1f} {y:.1f})"><g><rect x="-36" y="-46" width="72" height="68"/><use href="#{v["kind"]}" x="-36" y="-43" width="72" height="45.6"/><text y="19">{v["year"]}</text></g></g>'
+        routes += f'<g class="voyage" data-n="{n}"><path class="hit" d="{path}"/><path class="line" pathLength="1" d="{path}"/></g>'
+        if v.get('ship'):
+            fleet += f'<circle class="departure" cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="1.7"/>'
+        fleet += f'<circle class="arrival" cx="{b[0]:.1f}" cy="{b[1]:.1f}" r="2.4"/>'
+        fleet += f'<g class="vessel" data-n="{n}" transform="translate({x:.1f} {y:.1f})"><title>{e(v["who"])}</title><g><rect x="-36" y="-46" width="72" height="68"/><use href="#{v["kind"]}" x="-36" y="-43" width="72" height="45.6"/><text y="19">{v["year"]}</text></g></g>'
         shown = f'<img src="static/img/{v["image"]}" alt="{e(v["alt"])}" loading="lazy"><figcaption>{e(v["caption"])}</figcaption>' if v.get('image') else f'<svg class="drawn" viewBox="-14 -6 148 92" role="img" aria-label="Drawing of a sailing ship"><path class="swell" d="M-14 74Q-4 71 6 74T26 74T46 74T66 74T86 74T106 74T126 74T146 74M0 79Q8 77 16 79T32 79M60 80Q70 78 80 80T100 80"/><use href="#{v["kind"]}" width="120" height="76"/></svg><figcaption>{"A drawing. We haven’t found a picture of her." if v.get("ship") else "A drawing of the kind of ship he came on."}</figcaption>'
-        buttons += f'''<li><details name="voyage" data-n="{n}"><summary><b>{v["year"]}</b> <span>{e(v["family"])}</span>{f' <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</summary>
-<div class="ticket"><figure>{shown}</figure><div><h2>{e(v["family"])}{f', on the <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</h2><p class="leg">{e(v["from"])} to {e(v["to"])}, {v["year"]}</p><p>{e(v["text"])}</p><p>{e(v["facts"])}</p><a href="tree.html#{v["person"]}">Find them in the tree</a></div></div></details></li>'''
+        buttons += f'''<li><details name="voyage" data-n="{n}"><summary><b>{v["year"]}</b> <span>{e(v["who"])}</span>{f' <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</summary>
+<div class="ticket"><figure>{shown}</figure><div><h2>{e(v["who"])}{f', on the <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</h2><p class="leg">{e(v["from"])} to {e(v["to"])}, {v["year"]}</p><p>{e(v["text"])}</p><p>{e(v["facts"])}</p><a href="tree.html#{v["person"]}">Find them in the tree</a></div></div></details></li>'''
     tales = [s for s in site['story'] if mine(s)]
     pairs = [me['roots'][i:i + 2] for i in range(0, len(me['roots']), 2)]; couples = list(pairs)   # couples to look for, oldest last
     for _ in range(2 if side else 1):
         pairs = [[people[i]['father'], people[i]['mother']] for c in pairs for i in c if people[i].get('father') and people[i].get('mother')]; couples += pairs
-    couples = ''.join(f'<li><a href="tree.html#{a}">{e(people[a]["name"])} and {e(people[b]["name"])}</a></li>' for a, b in couples)
-    live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h2>{e(s["title"])}</h2><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in tales if s.get('file'))
+    couples = ''.join(f'<li><a href="tree.html#{a}">{e(people[a]["name"])}</a> and <a href="tree.html#{b}">{e(people[b]["name"])}</a></li>' for a, b in couples)
+    live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in tales if s.get('file'))
     soon = ''.join(f'<li><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in tales if not s.get('file'))
-    sides = '' if side else '<p class="sides">Just one side: ' + ' or '.join(f'<a href="{k}.html">{e(x["short"].removesuffix(" side"))}</a>' for k, x in site['side'].items()) + '</p>'
     page(f'{side or "index"}.html', 'index.html', me['title'], me['intro'], 'front', side,
-         w=world['size'][0], h=world['size'][1], land=world['land'], grid=grid, routes=routes + fleet, ships=(ROOT / 'templates/ships.svg').read_text(encoding='utf-8'), buttons=buttons, site=e(me['title']), intro=e(me['intro']), sides=sides,
+         album=f'<section class="voyage-album"><h2>Places in the family story</h2><div>{album}</div></section>' if album else '',
+         w=chart_w, h=chart_h, land=world['land'], grid=grid, routes=routes, fleet=fleet, ships=(ROOT / 'templates/ships.svg').read_text(encoding='utf-8'), buttons=buttons, site=e(me['title']), intro=e(me['intro']),
          live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', couples=couples, treehead=e(me['treehead']), treetext=e(me['treetext']),
          count=len({y for i in me['roots'] for y in ancestors(i)}), questions=questions(q for q in site['question'] if mine(q)))
 for side in (None, *site['side']): front(side)
@@ -142,7 +186,7 @@ for side in (None, *site['side']):
                 'parents': [[people[p[k]]['name'], p[k]] for k in ('father', 'mother') if p.get(k)],
                 'children': [[q['name'], j] for j, q in people.items() if i in (q.get('father'), q.get('mother'))],
                 'story': [stories[p['story']]['title'], p['story'] + '.html'] if p.get('story') else None,
-                'mail': mail(f'About {p["name"]}')} for i, p in people.items() if i in ids}
+                'picture': p.get('picture'), 'evidence': p.get('evidence'), 'mail': mail(f'About {p["name"]}')} for i, p in people.items() if i in ids}
     page(f'{side}-tree.html' if side else 'tree.html', 'tree.html', 'The family tree · ' + me['title'], f'{len(ids)} ancestors, {me["treehead"]}.', 'pedigree', side,
          tree=''.join(f'<li>{card(i, 0)}</li>' for i in me['roots']), data=json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
 
@@ -155,29 +199,42 @@ def arrow(cls, pts):
 mx, my = P['motieau']; kx, ky = P['mission']; gx, gy = P['gama']; ex, ey = P['creek_east']; fx, fy = P['far']; wx, wy = P['waga']; lx, ly = P['lilihoa']; sx, sy = P['ships']
 layers = {
  'ships': ''.join(f'<g class="ship" transform="translate({sx + dx} {sy + dy}) scale(1.5)"><path d="M-22 0L-15 8H15L24 0Z M-6 0V-9H7V0Z"/></g>' for dx, dy in ((0, 0), (95, 45), (170, -30), (60, 120))),
- 'landing': f'<ellipse class="zone" cx="{(wx + lx) // 2}" cy="{(wy + ly) // 2 - 6}" rx="235" ry="62"/>' + label('waga', 'Landing area', 60, -85, 'enemy'),
+ 'landing': f'<ellipse class="zone" cx="{(wx + lx) // 2}" cy="{(wy + ly) // 2 - 6}" rx="235" ry="62"/>' + label('waga', 'Landing area', 180, -110, 'enemy', 'middle'),
  'advance1': arrow('jap', [(wx, wy - 14), (wx - 110, wy - 30), (ex + 30, ey - 12)]),
  'bcoy': f'<path class="aus" d="M{ex} {ey - 45}V{ey - 2}"/>' + label('creek_east', 'B Company', 0, -62, 'own', 'middle'),
  'attack': arrow('ausarrow', [(kx + 5, ky - 10), (fx - 6, fy - 12)]),
  'japline': f'<path class="japline" d="M{fx + 6} {fy - 48}V{fy}"/>',
- 'line': f'<path class="aus" d="M{mx - 8} {my - 4}L{mx + 6} {my - 26}L{mx + 30} {my - 42}"/>' + label('motieau', '61st Battalion', -58, 58, 'own'),
+ 'line': f'<path class="aus" d="M{mx - 8} {my - 4}L{mx + 6} {my - 26}L{mx + 30} {my - 42}"/>' + label('motieau', '61st Battalion', -12, 51, 'own', 'middle'),
  'japattack': arrow('jap', [(kx - 8, ky + 4), (mx + 146, my + 50), (mx + 99, my + 33), (mx + 44, my - 10)]),
  'forward': arrow('ausarrow', [(mx + 34, my - 34), (mx + 100, my + 8), (kx - 34, ky - 4)]),
  'flame': f'<g class="flame" transform="translate({kx - 22} {ky - 8})"><circle r="11"/><circle r="6"/><circle r="2.5"/></g>',
  'mortar': ''.join(f'<circle class="burst" style="--d:{i * .35}s" cx="{mx + dx}" cy="{my + dy}" r="6"/>' for i, (dx, dy) in enumerate(((-20, -34), (4, -44), (-10, -14), (20, -20)))),
  'flank': arrow('jap thin', [(mx + 118, my + 78), (mx + 62, my + 60), (mx + 8, my + 34), (mx - 16, my + 10)]) + arrow('jap thin', [(mx + 96, my - 44), (mx + 50, my - 74), (mx - 4, my - 58)]) + label('motieau', 'by sea', 50, 74, 'enemy small') + label('motieau', 'by swamp', 56, -76, 'enemy small'),
  'withdraw': arrow('ausarrow', [(mx - 4, my - 14), (gx + 14, gy + 14)]),
+ 'arrive': arrow('ausarrow', [(2950, 1500), (2350, 1340), (1805, 1118)]) + label('giligili', 'The 61st land, from Townsville', 560, 300, 'own'),
+ 'foothills': arrow('ausarrow loose', [(2640, 925), (2560, 850), (2440, 772), (2250, 760), (2100, 790), (2062, 850)]) + label('mission', 'Men still coming back', 62, -150, 'own'),
 }
 views = {'bay': [1650, 640, 2250, 1150], 'coast': [2000, 720, 1330, 480], 'mission': [gx - 40, gy - 60, 400, 230], 'creek': [mx - 60, my - 95, 285, 200]}
 def milne_plate():
-    names = ''.join([label('giligili', 'Gili Gili', -30, -26, 'town', 'end'), label('ahioma', 'Ahioma', 0, -30, 'town'), label('strip3', 'No. 3 Strip', 0, -46, 'town mid', 'middle'),
-        label('rabi', 'Rabi', 0, -14, 'place', 'middle'), label('gama', 'Gama River', 6, -70, 'water'), label('motieau', 'Motieau Creek', 40, -50, 'water tiny'), label('mission', 'KB Mission', 0, 40, 'place', 'middle')])
+    names = ''.join([label('giligili', 'Gili Gili', 0, 104, 'town harbour', 'middle'),
+        label('ahioma', 'Ahioma', 0, -64, 'town harbour', 'middle'),
+        label('strip3', 'No. 3 Strip', 0, -90, 'town', 'middle'),
+        label('rabi', 'Rabi', 0, -60, 'place village-name', 'middle'),
+        label('gama', 'Gama River', 11, -40, 'stream gama-name'),
+        label('motieau', 'Motieau Creek', 51, -47, 'stream creek-name'),
+        label('mission', 'KB Mission', 0, 55, 'place', 'middle')])
     dots = ''.join(f'<circle class="dot" cx="{P[k][0]}" cy="{P[k][1]}" style="--r:{r}"/>' for k, r in (('giligili', 5), ('ahioma', 5), ('mission', 3.5), ('rabi', 3.5)))
-    mk = ''.join(f'<marker id="{i}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="{i}head" d="M0 0L10 5L0 10Z"/></marker>' for i in ('jap', 'ausarrow'))
+    mk = ''.join(f'<marker id="{i}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="{i}head" d="M0 1L10 5L0 9L2 5Z"/></marker>' for i in ('jap', 'ausarrow'))
+    # One map unit is ten metres. The grid is a distance guide, not wartime coordinates.
+    mk += ''.join(f'<pattern id="{name}" width="{size}" height="{size}" patternUnits="userSpaceOnUse"><path d="M0 {size}V0H{size}" stroke="#586359" stroke-width="{weight}"/></pattern>' for name, size, weight in [('km', 100, 1.4), ('fifth', 20, .42)])
+    mk += f'<path id="bay-shore" vector-effect="non-scaling-stroke" d="{milne["land"]}"/><path id="coast-track" fill="none" vector-effect="non-scaling-stroke" d="{milne["track"]}"/>'
     hills = plate('milne')
-    return (f'<defs>{mk}</defs><path class="land" d="{milne["land"]}"/><path class="contour" d="{hills["contour"]}"/><path class="contour five" d="{hills["contour5"]}"/>' + ''.join(f'<path class="river" d="{r}"/>' for r in milne['rivers'].values()) +
-        f'<path class="river" d="{milne["motieau"]}"/><path class="track" d="{milne["track"]}"/><path class="strip" d="{milne["strip1"]}"/><path class="strip" d="{milne["strip3"]}"/>{dots}{names}'
-        f'<text class="sea" x="2500" y="1420">Milne Bay</text>' + ''.join(f'<g class="layer" data-layer="{k}">{v}</g>' for k, v in layers.items()))
+    return (f'<defs>{mk}</defs><use href="#bay-shore" class="shoal"/><use href="#bay-shore" class="coast-edge"/><use href="#bay-shore" class="shoreline"/>'
+        f'<path class="contour" d="{hills["contour"]}"/><path class="contour five" d="{hills["contour5"]}"/>'
+        '<rect width="6572" height="2765" fill="url(#km)" class="km-grid"/><rect width="6572" height="2765" fill="url(#fifth)" class="detail-grid"/>'
+        + ''.join(f'<path class="river" d="{r}"/>' for r in milne['rivers'].values()) +
+        f'<path class="river" d="{milne["motieau"]}"/><use href="#coast-track" class="track-bed"/><use href="#coast-track" class="track"/><path class="strip" d="{milne["strip1"]}"/><path class="strip" d="{milne["strip3"]}"/>{dots}{names}'
+        f'<text class="sea" x="2790" y="1440" text-anchor="middle">Milne Bay</text>' + ''.join(f'<g class="layer" data-layer="{k}">{v}</g>' for k, v in layers.items()))
 
 # Plates drawn from a story file: every point is longitude, latitude
 def plate(name):
@@ -187,15 +244,16 @@ def plate(name):
 def draw(l, d):
     lon0, lat0, kx, ky = d['proj']; xy = lambda p: ((p[0] - lon0) * kx, (lat0 - p[1]) * ky)
     k, side = l['kind'], l.get('side', 'own')
+    start, last = l.get('timing', (.5, 1.1 if k == 'arrow' else 2.6)); when = f' style="--at:{start:.1f}s;--for:{last}s;--tip:{start + last - .1:.1f}s"'
     at = lambda x, y, inner, cls='': f'<g transform="translate({x:.1f} {y:.1f})"><g class="px {cls}">{inner}</g></g>'
     def head(a, b, cls):
-        return f'<g transform="translate({b[0]:.1f} {b[1]:.1f}) rotate({math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])):.0f})"><path class="px tip {cls}" d="M6 0L-14 -9L-9 0L-14 9Z"/></g>'
+        return f'<g transform="translate({b[0]:.1f} {b[1]:.1f}) rotate({math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])):.0f})"{when}><path class="px tip {cls}" d="M6 0L-14 -9L-9 0L-14 9Z"/></g>'
     if k in ('route', 'arrow'):
         q = [xy(p) for p in l['points']]; cls = f'{k} {side}' + (' doubt' if l.get('doubt') else '')
-        return f'<path class="{cls}" pathLength="1" d="{curve(q)}"/>' + head(q[-2], q[-1], side)
+        return f'<path class="{cls}"{when} pathLength="1" d="{curve(q)}"/>' + head(q[-2], q[-1], side)
     if k == 'snake':
         q = [xy(p) for p in l['points']]; c = curve(q); draw.n = getattr(draw, 'n', 0) + 1; w, h = d['size']
-        body = f'<mask id="sn{draw.n}" maskUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}"><path class="reveal" pathLength="1" d="{c}"/></mask><g class="snake {side}" mask="url(#sn{draw.n})"><path d="{c}"/><path class="band" d="{c}"/></g>'
+        body = f'<mask id="sn{draw.n}" maskUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}"><path class="reveal"{when if "timing" in l else ""} pathLength="1" d="{c}"/></mask><g class="snake {side}" mask="url(#sn{draw.n})"><path d="{c}"/><path class="band" d="{c}"/></g>'
         a, b = q[-2:]
         if l.get('head'): body += f'<g transform="translate({b[0]:.1f} {b[1]:.1f}) rotate({math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])):.0f})"><g class="px snakehead"><path class="tongue" d="M15 0H24L29 -4M24 0L29 4"/><path d="M-6 -5C0 -9 8 -9 14 -4Q18 0 14 4C8 9 0 9 -6 5Z"/><circle cx="8" cy="-4" r="1.5"/><circle cx="8" cy="4" r="1.5"/></g></g>'
         return body
@@ -207,6 +265,12 @@ def draw(l, d):
     if k == 'march': return ''.join(at(x, y, '<path d="M-6 6.5V-6H6V6.5"/>', 'dug s3') for x, y in d['march3'])
     if k == 'camp': return at(*d['camp'], '<path class="flag" d="M0 0V-20L13 -15L0 -10"/><text x="8" y="-22" text-anchor="middle">The camp</text>')
     if k == 'gas': return '<defs><radialGradient id="haze"><stop offset="0" stop-color="#d6c94e" stop-opacity=".4"/><stop offset=".45" stop-color="#c2b545" stop-opacity=".19"/><stop offset="1" stop-color="#b5a93f" stop-opacity="0"/></radialGradient></defs>' + ''.join('<circle class="gas" cx="%.0f" cy="%.0f" r="%d" style="--d:%ds"/>' % (*xy(p), 58 + n * 23 % 50, -n) for n, p in enumerate(l['points']))
+    if k == 'shells':   # shell bursts, one at each point, going off in turn
+        return ''.join(at(*xy(p), f'<g class="boom" style="--d:{n * .37 % 2.2:.2f}s"><path d="M0 -15L3 -6L11 -11L7 -3L16 0L7 4L10 12L2 7L-2 15L-4 6L-13 10L-7 2L-16 -2L-7 -4L-9 -12L-3 -6Z"/><circle r="4"/></g>') for n, p in enumerate(l['points']))
+    if k == 'fire': return ''.join(f'<path class="fire {side}" d="M{"L".join("%.1f %.1f" % xy(p) for p in a)}"/>' for a in l['lines'])   # rifle and machine-gun fire
+    if k == 'crater': return ''.join(at(*xy(p), '<path class="crater" d="M-10 0A10 7 0 1 0 10 0A10 7 0 1 0 -10 0M-5 0A5 3 0 1 0 5 0A5 3 0 1 0 -5 0"/>') for p in l['points'])
+    if k == 'ring': return at(*xy(l['at']), '<g class="ring"><circle r="13"/><circle class="wave" r="13"/></g>')   # the place this card is about
+    if k == 'flag': return at(*xy(l['at']), f'<path class="flag" d="M0 0V-20L13 -15L0 -10"/><text x="{l.get("dx", 8)}" y="{l.get("dy", -22)}" text-anchor="middle">{e(l["text"])}</text>')
     if k == 'text': return at(*xy(l['at']), f'<text class="{l.get("class", "")}" x="{l.get("dx", 0)}" y="{l.get("dy", 0)}">{e(l["text"])}</text>')
     if k == 'names':
         out = ''
@@ -215,8 +279,19 @@ def draw(l, d):
             out += at(*xy((lon, lat)), ('<circle r="3.5"/>' if c == 'dot' else '') + f'<text class="{c}" x="{dx}" y="{dy}" text-anchor="{anchor}">{e(t)}</text>')
         return out
     sys.exit(f'Unknown layer kind {k}')
+def in_turn(layers):
+    """Where one leg of a journey starts at the end of the one before, draw them one after the other."""
+    chains = []
+    for l in layers:
+        if l['kind'] not in ('route', 'arrow', 'snake') or l.get('doubt'): continue
+        (a, b), P = l['points'][0], l['points']; near = .12 * sum(math.dist(p, q) for p, q in zip(P, P[1:]))
+        if chains and chains[-1][-1]['id'] == l['id'] and math.dist(chains[-1][-1]['points'][-1], (a, b)) <= near: chains[-1].append(l)
+        else: chains.append([l])
+    for c in chains:
+        if len(c) > 1:
+            for n, l in enumerate(c): last = 1.5 if l['kind'] == 'snake' else .8; l['timing'] = (.4 + n * last, last)
 def drawn_plate(name, layers):
-    d = plate(name); out = ''
+    d = plate(name); out = ''; in_turn(layers)
     for k in ('land', 'wood', 'village', 'contour', 'contour5', 'water', 'grid', 'grid6', 'road', 'rail'):
         if d.get(k): out += f'<path class="{"contour five" if k == "contour5" else k}" d="{d[k]}"/>'
     at = lambda t, x, y, c: f'<g transform="translate({x} {y})"><text class="px {c}" text-anchor="middle" y="9">{t}</text></g>'
@@ -234,7 +309,36 @@ def stage(s):
         plates.setdefault(name, (plate(name)['size'], drawn_plate(name, [l for l in s.get('layer', []) if l['plate'] == name])))
     first = V[s['step'][0]['view']]
     svg = ''.join(f'<svg class="plate {n}{" on" if n == first[0] else ""}" data-plate="{n}" viewBox="{" ".join(map(str, first[1:])) if n == first[0] else f"0 0 {z[0]} {z[1]}"}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{b}</svg>' for n, (z, b) in plates.items())
-    return svg, {'views': V, 'sizes': {n: z for n, (z, _) in plates.items()}}
+    return svg, {'views': V, 'sizes': {n: z for n, (z, _) in plates.items()}, 'open': [n for n in plates if n != 'milne' and plate(n).get('open')], 'inland': [n for n in plates if n != 'milne' and (n == 'channel' or not plate(n).get('land'))]}   # west of Ireland is open sea
+
+# One map of who was hurt and where: pins on two maps, and a card for each
+FRAMES = {'world': ('world', -12, -42, 158, 58), 'front': ('channel', 1.5, 49.6, 4.0, 51.35)}
+SYMBOLS = {'shot': 'M9.5 21V11C9.5 7 10.5 4.500 12 3C13.500 4.500 14.500 7 14.500 11V21Z M8.500 17.500H15.500', 'sick': 'M12 3C15.500 8 18 11.500 18 15A6 6 0 0 1 6 15C6 11.500 8.500 8 12 3Z',
+           'gas': 'M3 8C6 5 9 11 12 8S18 5 21 8M3 13C6 10 9 16 12 13S18 10 21 13M3 18C6 15 9 21 12 18S18 15 21 18', 'killed': 'M12 3V21M6.500 9H17.500', 'wrong': 'M8 8.500C8 2.500 16.500 2.500 16.500 8.500C16.500 12 12 12 12 15.500M12 19V20.500'}
+def frame(k):
+    name, w, so, ea, no = FRAMES[k]; d = plate(name); lon0, lat0, kx, ky = d['proj']
+    return d, (w - lon0) * kx, (lat0 - no) * ky, (ea - w) * kx, (no - so) * ky
+def wounds(s):
+    if not s.get('hurt'): return {}
+    out = {}
+    symbol = lambda k: f'<svg viewBox="0 0 24 24" class="{k}" aria-hidden="true"><path d="{SYMBOLS[k]}"/></svg>'
+    def spot(x):
+        _, w, so, ea, no = FRAMES[x['map']]; lon, lat = x['at']
+        return f'left:{(lon - w) / (ea - w) * 100:.2f}%;top:{(no - lat) / (no - so) * 100:.2f}%;--dx:{x.get("dx", 0)}px;--dy:{x.get("dy", 0)}px'
+    for k in FRAMES:
+        d, x, y, w, h = frame(k)
+        tie = ''
+        if k == 'world':   # a small box round the Western Front, tied to its enlargement in the corner
+            _, fw, fs, fe, fn = FRAMES['front']; lon0, lat0, kx, ky = d['proj']
+            a, b, c, e2 = (fw - lon0) * kx, (lat0 - fn) * ky, (fe - lon0) * kx, (lat0 - fs) * ky
+            top = y + h - w * .33 * frame('front')[4] / frame('front')[3]
+            tie = f'<path class="tie" d="M{a:.1f} {b:.1f}H{c:.1f}V{e2:.1f}H{a:.1f}ZM{a:.1f} {e2:.1f}L{x:.1f} {top:.1f}M{c:.1f} {e2:.1f}L{x + w * .33:.1f} {top:.1f}"/>'
+        out['map_' + k] = (f'<svg viewBox="{x:.1f} {y:.1f} {w:.1f} {h:.1f}" aria-hidden="true"><path class="land" d="{d["land"]}"/>{tie}</svg>'
+            + ''.join(f'<span class="spot {m.get("side", "right")}" style="{spot(m)}">{e(m["text"])}</span>' for m in s['mapname'] if m['map'] == k)
+            + ''.join(f'<a class="pin{" unsure" if m.get("unsure") else ""}" href="#hurt-{i}" style="{spot(m)}" aria-label="{e(m["who"])}, {e(m["place"])}, {e(m["date"])}: {e(m["title"])}">{symbol(m["kind"])}</a>' for i, m in enumerate(s['hurt'], 1) if m['map'] == k))
+    out['cards'] = ''.join(f'''<li><details name="hurt" id="hurt-{i}"{" open" if i == 1 else ""}><summary>{symbol(m["kind"])}<span><b>{e(m["who"])}</b> {e(m["title"])}<small>{e(m["place"])}, {e(m["date"])}</small></span></summary>
+<div><figure><img src="static/img/{m["image"]}" alt="{e(m["alt"])}" loading="lazy"><figcaption>{e(m["credit"])}</figcaption></figure>{paras(m["text"])}<a class="more" href="{m["story"]}.html">Read: {e(stories[m["story"]]["title"])}</a></div></details></li>''' for i, m in enumerate(s['hurt'], 1))
+    return out
 
 for n, s in stories.items():
     svg, V = stage(s) if s.get('step') else ('', {}); known = set(layers) if s.get('milne') else set(); known |= {l['id'] for l in s.get('layer', [])}
@@ -246,7 +350,12 @@ for n, s in stories.items():
         img = f'<figure><a href="static/img/{x["image"]}"><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"></a><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
         if s['look'].split()[0] in ('tunnel', 'snake', 'lantern', 'serge'): top = f'<p class="date"><span>Date</span>{e(x["date"])}</p><p><span>Place</span>{e(x["place"])}</p>'
         else: top = f'<p>{e(x.get("unit", "61 Aust. Inf. Bn."))}</p><p class="date"><span>Date</span>{e(x.get("date", "1942"))}</p>' + (f'<p class="time"><span>Time</span>{e(x["time"])}</p>' if x.get('time') else '')
-        steps += f'''<li class="step" data-view="{x["view"]}" data-show="{" ".join(x["show"])}"{" data-night" if x.get("night") else ""}><article class="form"><header>{top}</header>
+        stamp = ''
+        if s.get('milne') and x['view'] != 'coral':
+            day = x.get('date', x.get('time'))
+            hour = ' · ' + x['time'] if 'date' in x else ''
+            stamp = f' data-stamp="{e(day + " 1942" + hour)}"'
+        steps += f'''<li class="step"{stamp} data-view="{x["view"]}" data-show="{" ".join(x["show"])}"{" data-night" if x.get("night") else ""}><article class="form"><header>{top}</header>
 {f'<p class="mark">{e(x["mark"])}</p>' if x.get("mark") else ""}<h2>{e(x["title"])}</h2><p>{e(x["text"])}</p>{"<p><a href=%s.html>%s</a></p>" % (x["story"], e(x["link"])) if x.get("story") else ""}{img}{f'<p class="from">{e(x["source"])}</p>' if x.get("source") else ""}{know(x)}</article></li>'''
     after = ''
     for x in s.get('after', []):
@@ -269,7 +378,7 @@ for n, s in stories.items():
     other = next((x for x in cards[k + 1:] + cards[:k] if not side or x.get('side', side) == side), None)
     onward = f'<p class="onward">Next story: <a href="{other["file"]}.html">{e(other["title"])}</a></p>' if other else ''
     page(n + '.html', s['template'] + '.html', f'{s["title"]} · {(site["side"][side] if side else site)["title"]}', s['standfirst'], s['look'], side, entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
-         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], **{'note_' + x['id']: know(x) for x in s.get('note', [])})
+         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], **wounds(s), **{'note_' + x['id']: know(x) for x in s.get('note', [])})
 
 # ---------- transcripts ----------
 def inline(t):
@@ -302,4 +411,5 @@ for f, p in papers.items():
     page(f + '.html', 'paper.html', f'{p["title"]} · {site["title"]}', p['text'], 'paper', heading=e(p['title']), standfirst=e(p['text']), items=items, text=body)
 page('papers.html', 'papers.html', 'The old files · ' + site['title'], 'Old files about the family, typed out page by page.', 'paper',
      papers=''.join(f'<li><p class="who">{e(p["who"])}</p><h2><a href="{f}.html">{e(p["title"])}</a></h2><p>{e(p["text"])}</p></li>' for f, p in papers.items()))
+if bare := [i for i, p in people.items() if not p.get('picture')]: print(f'{len(bare)} people have no picture:', ', '.join(bare))
 print(f'Built {len(list(DIST.glob("*.html")))} pages, {len(people)} people, into {DIST}')

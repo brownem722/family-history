@@ -8,3 +8,15 @@ father = "daniel-obrien"
 mother = "may-monaghan"
 text = "On stage she was Lila, and once Lila Barry, her grandmother’s maiden name. She acted with the Leonard-Parish Shakespearian Academy, appeared in the musical comedy Slightly Mixed, wrote short pieces for the press, and in 1935 was cast as Robin in The Merry Wives of Windsor."
 story = "lila"
+
+[picture]
+image = "lila.jpg"
+alt = "Lila O’Brien, dark curled hair, chin resting on her folded hands"
+caption = "Lila in Truth, 21 April 1935. Photograph by Olaf M. Walsoe."
+credit = "Trove"
+source = "https://trove.nla.gov.au/newspaper/article/203191222"
+
+[evidence]
+question = "When was her birthday?"
+answer = "Her birth entry says 3 December 1915 and her death entry says 3 November. We follow the birth entry, because it was made at the time. The registrar also wrote Francis there. Her marriage and death entries have Frances."
+sources = [["Her birth entry, 1915", "https://www.familyhistory.bdm.qld.gov.au/details/32fa22a0d9782d09369447c3535faf8ffcf21e5a745001d3c7a8c9bb84a25701"], ["Her death entry, 1965", "https://www.familyhistory.bdm.qld.gov.au/details/0a73e3f7bf3940101285ea2befd06d6306114c869ebf768bef5b13cb5e07df85"], ["“Amateur player married”, 1936", "https://trove.nla.gov.au/newspaper/article/184479912"]]

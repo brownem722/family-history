@@ -4,4 +4,16 @@ died = "before 1891"
 place = "Ireland"
 branch = "svendsen"
 standing = "recorded"
-text = "A shipmaster, according to his daughter’s death entry. No ship has been found yet."
+text = "Thomas was a shipmaster. His granddaughter Rose recorded the occupation in Dundee in 1891 when she reported the death of her mother, Mary Canning. Mary had sailed to Queensland four years earlier, accompanying a granddaughter of her own. The family has yet to identify a vessel that Thomas commanded."
+
+[picture]
+image = "westport-bay-chart.jpg"
+alt = "Printed sea chart of Westport Bay, thick with islands"
+caption = "The Navy’s chart of Westport Bay, published in 1851. Thomas was a shipmaster, and his daughter married at Westport."
+credit = "United Kingdom Hydrographic Office, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2057_Westport_Bay,_Published_1851.jpg"
+
+[evidence]
+question = "Did Thomas sail from Westport?"
+answer = "His daughter’s family gave Westport as the place of her marriage. That gives us a port to investigate. The only direct evidence for Thomas’s work so far is Mary’s death entry, Dundee St Mary, 1891, number 712. It names no port, ship or shipping company."
+sources = [["Mary’s burial memorial in Dundee","https://www.findagrave.com/memorial/257063882"],["Westport parish register","https://registers.nli.ie/registers/vtls000631991?locale=en"],["Scottish statutory death registers","https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths"]]

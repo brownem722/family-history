@@ -5,4 +5,16 @@ place = "Newcastle upon Tyne"
 branch = "robson"
 standing = "strong"
 past = true
-text = "A pitman, named at Eleanor’s baptism in 1774. He is the earliest known person on the Robson side."
+text = "Matthew is the earliest person we can name on the Robson side. He was a pitman, a coal miner, in Newcastle upon Tyne. On 17 April 1774 his daughter Eleanor was baptised at St Andrew’s, the old church just inside the town wall."
+
+[picture]
+image = "tyne-staith-1790.jpg"
+alt = "Engraving of coal being tipped down chutes into a ship and a small boat"
+caption = "Loading coal on the Tyne in about 1790. Matthew was a pitman in Newcastle in 1774."
+credit = "Unknown engraver, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Newcastle_staith_1790.jpg"
+
+[evidence]
+question = "Is one line in a register enough?"
+answer = "It is all we have. The baptism gives his name, his trade and his daughter. Family researchers matched it to Eleanor because her son Matthew’s death record, made in New South Wales in 1884, says his mother was called Ellenor. We haven’t checked the Newcastle register ourselves."
+sources = [["The Robsons in England, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"], ["Matthew Emerald Robson and his forebears on WikiTree", "https://www.wikitree.com/wiki/Robson-2829"]]

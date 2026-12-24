@@ -4,4 +4,16 @@ died = "1803"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "strong"
-text = "Named beside Jens at Christiane’s baptism."
+text = "Kirsten appears as Lausdatter in the Hjørring marriage index for December 1755 and Larsdatter at her daughter’s baptism in April 1764. The little girl, written down as Christianna, grew up to marry Niels Svendsen."
+
+[picture]
+image = "hjorring-1768-town.jpg"
+alt = "Close view of an engraved town, its gabled roofs crowded around a church tower"
+caption = "The houses and church of Hjørring, from an engraving of 1768. Kirsten was in her early thirties."
+credit = "Jonas Haas, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
+
+[evidence]
+question = "Did two sisters turn up at the same baptism?"
+answer = "A godmother at Christiane’s son Svend’s baptism was Magrethe Jensdatter Kok. The later probate abstract names both Christiane and Margrethe as daughters of Jens Madsen Koch. That makes the baby’s aunt a good match for the godmother."
+sources = [["Christianna’s baptism, 8 April 1764", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-7ZK6"], ["Svend’s baptism, 12 July 1795", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-7DZZ"], ["Hjørring probate abstracts, no. 275", "https://www.brejl.dk/hjorring.html#:~:text=275%20Jens%20Madsen%20Koch"]]

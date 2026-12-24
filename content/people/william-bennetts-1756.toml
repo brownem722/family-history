@@ -6,4 +6,16 @@ branch = "browne"
 standing = "strong"
 father = "william-bennetts-1720"
 mother = "eleanor-vivian"
-text = "His will mentions a silver watch and a mahogany table, and leaves threepence to each of his late son William’s children."
+text = "The Camborne marriage register calls William a tinner. In 1833 he left his interest in the house at Cairn Entral to his daughter Keturah Jewell, along with most of its furniture. He singled out a large mahogany table and his silver watch. Keturah and her brother James were to share them, along with the gardens and land."
+
+[picture]
+image = "brea-hill.jpg"
+alt = "A lane running down past a wall to a cluster of cottages"
+caption = "Brea, beside Carn Entral, in 2026. William left his house at Carn Entral to his daughter."
+credit = "David Medcalf, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Chapel_Hill_in_Brea_-_geograph.org.uk_-_8324549.jpg"
+
+[evidence]
+question = "How does the will link three generations?"
+answer = "William made his mark on 3 September 1833. He left threepence to each child of his late son William, to be paid six months after his own death. Those grandchildren are described as a group. The register of baptisms is where we find their names."
+sources = [["The 1756 baptism under Bennatts", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6215303"], ["Marriage to Mary Bennetts, 1784", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1689283"], ["The will, proved at Redruth in 1834", "https://www.thesignsofthetimes.com.au/6/15082.htm"], ["Burial at Camborne, 1833", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=5058004"]]

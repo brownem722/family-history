@@ -6,4 +6,16 @@ branch = "browne"
 standing = "recorded"
 father = "james-bennetts"
 mother = "mary-bennetts"
-text = "A Camborne miner who sailed in 1857, married at Ballarat in 1861, and mined at Carngham, Copperfield, Cobar and Ravenswood."
+text = "William and his father were both copper miners in Camborne by the time William was sixteen. He probably sailed for Victoria on the Turon in 1857. After marrying Elizabeth Knuckey in Ballarat he followed mining work from Carngham to Copperfield and Cobar. In Ravenswood he and his son-in-law John Moran built a wattle and daub hut. William died at John’s Railway Hotel in 1922."
+
+[picture]
+image = "cornwall-dolcoath.jpg"
+alt = "A wide district of engine houses, sheds and chimneys"
+caption = "The mining country between Camborne and Redruth in about 1890. William was a copper miner here at sixteen."
+credit = "J. C. Burrow, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Tin-mining-cornwall-c1890.jpg"
+
+[evidence]
+question = "Was his name Bennett or Bennetts?"
+answer = "His parents married as James and Mary Bennetts. Their son was baptised William Bennett at Camborne on 28 February 1835. The entry gives their address as Cairn Entral. His Queensland death entry names James and Mary too. One account of his marriage calls his father William, a discrepancy still to check in the original register."
+sources = [["James and Mary’s marriage, 1834", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1862662"], ["William’s baptism, 1835", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6692152"], ["Queensland death registration 1923/C/508", "https://www.familyhistory.bdm.qld.gov.au/details/ac60d4417d6eb1c67c940a751e3608b99704c910f2c8452b5550bc401a728780"], ["Bennett family notes on the marriage", "https://www.thesignsofthetimes.com.au/9/7601.htm"], ["Margaret Lewis on the move to Ravenswood", "https://immigrationplace.com.au/story/william-bennett/"]]

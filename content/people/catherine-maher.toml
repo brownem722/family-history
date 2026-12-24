@@ -5,4 +5,15 @@ place = "Fanore, County Clare"
 branch = "svendsen"
 standing = "strong"
 past = true
-text = "“Kate” in the Glamis passenger list."
+text = "The Fanore birth registers call her Kate when Mary was born in 1865 and Peg in 1866, and Catherine when Bridget arrived in 1868. On the Glamis passenger list of 1881 a Kate Guthrie, aged forty, appears with Thomas and four children bound for Queensland."
+
+[picture]
+image = "ship-glamis.jpg"
+alt = "A three-masted barque at anchor with her sails furled"
+caption = "The Glamis, which very probably carried Kate, Thomas and four children to Queensland in 1881. Photographed in about 1888."
+credit = "State Library of South Australia, PRG 1373/22/90"
+
+[evidence]
+question = "What happened after the voyage?"
+answer = "In April 1890 her son Thomas asked the police commissioner to let him live in Toowoomba with his widowed mother and an unwell sister. A Catherine Guthrie died in Queensland in 1915, but the index names neither parent. We can’t yet give Kate that death date."
+sources = [["Glamis passenger register, p. 566", "https://www.archivessearch.qld.gov.au/items/ITM18478"], ["Thomas’s death entry naming his parents", "https://www.familyhistory.bdm.qld.gov.au/details/b33b00e9507514730fc1594109d8b7d3bed5a41b69732a3f4bebc0b32123fa7c"], ["Possible death entry, 1915", "https://www.familyhistory.bdm.qld.gov.au/details/0dbbbda836e90523c6b2204cab98c3e49472f3a8b8568274370e2a6b6ba9f66e"]]

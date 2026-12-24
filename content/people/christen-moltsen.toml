@@ -4,4 +4,16 @@ died = "1857"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "recorded"
-text = "A farmer."
+text = "The first household in Hjørring’s March 1825 count was Christen’s. He farmed outside the town. At home with him and Bodil were Marie Cathrine, Kirsten and Jens Henrik. Kirsten’s son Henry would take up cabinetmaking in Cairns."
+
+[picture]
+image = "vendsyssel-lane.jpg"
+alt = "Painting of cattle on a sandy lane under a wide sky"
+caption = "A lane in Vendsyssel, the country around Hjørring, painted by Thorvald Niss in 1876. Christen was farming there fifty years before."
+credit = "Nivaagaard Collection, CC0"
+source = "https://commons.wikimedia.org/wiki/File:Thorvald_Niss,_En_markvej_i_Vendsyssel,_1876,_0130NMK,_Nivaagaards_Malerisamling.jpg"
+
+[evidence]
+question = "Where was the farm?"
+answer = "Kirsten’s baptism describes her father as a farmer. The museum’s editors place the family outside Hjørring on their own ground, no. 104, using later records. The number belongs to that later description."
+sources = [["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"]]

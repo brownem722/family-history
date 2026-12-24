@@ -68,7 +68,7 @@ points = [[147.6, -22.87], [148.3, -25.8], [147.9, -28.8], [145.84, -31.5]]
 id = "bennettnames"
 plate = "goldfields"
 kind = "names"
-names = [["Snake Valley", 143.58, -37.61, "dot", 10, 18], ["Copperfield, 1871 to 1878", 147.6, -22.87, "dot", 10, -8], ["Cobar, 1880", 145.84, -31.5, "dot", -10, 20]]
+names = [["Snake Valley", 143.58, -37.61, "dot", -10, 5], ["Copperfield, 1871 to 1878", 147.6, -22.87, "dot", 10, -8], ["Cobar, 1880", 145.84, -31.5, "dot", -10, 20]]
 [[layer]]
 id = "cobar"
 plate = "goldfields"
@@ -116,6 +116,12 @@ id = "walk"
 plate = "ravenswood"
 kind = "arrow"
 points = [[146.8896, -20.1003], [146.8887, -20.0997], [146.8878, -20.0995]]
+
+[[layer]]
+id = "shaft"
+plate = "ravenswood"
+kind = "names"
+names = [["A shaft on the goldfield. The stories don’t say which", 146.8885, -20.1045, "", 0, 0]]
 
 [[step]]
 date = "1860"
@@ -169,7 +175,7 @@ text = "Copper gave way to gold. John and his father-in-law built a hut of wattl
 date = "About 1890"
 place = "Ravenswood"
 view = "town"
-show = []
+show = ["shaft"]
 title = "The boy at the windlass"
 text = "A small boy who lived by the shaft used to come and keep John company. A snake bit him, and nobody knew what to do. In one telling John ran to town with the child in his arms. The boy died. John began to study snakes. He taught his own children what to do about a bite, and as a boy his son Bert saved a friend’s life."
 image = "ravenswood-back.jpg"
@@ -201,8 +207,8 @@ title = "A short walk"
 text = "John Francis lived at one hotel. Hazel, John Moran’s daughter, grew up at the other. He came back from the war with ruined lungs, and that September they were married in Townsville. The family says they eloped."
 
 [[question]]
-ask = "Which daughter wore the cobra?"
-why = "The newspaper didn’t say. It was Lola, Inez or Hazel."
+ask = "Could we have a copy of the photograph of Hazel with the snake?"
+why = "It shows her as a girl in Ravenswood. We would like to put it on this page."
 [[question]]
 ask = "Is there a picture of John Moran?"
 why = "More than six feet tall, and known to every child in town, yet no photograph has turned up."

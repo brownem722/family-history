@@ -4,4 +4,16 @@ died = "1884"
 place = "Clonross, County Clare"
 branch = "browne"
 standing = "strong"
-text = "He was farming at “Cloneross” when the tithe list was made in 1834."
+text = "Patrick’s wedding entry describes his father Thomas as a farmer. In 1834 a Thomas Browne shared land at Cloneross with a man called Cleary. He was the only Browne on the townland’s tithe list that year."
+
+[picture]
+image = "shannon-chart.jpg"
+alt = "Chart of the Shannon showing a long inlet and a rocky headland"
+caption = "The Clare shore of the Shannon, from the Navy’s chart first published in 1845. Clonross is inland, north of the inlet."
+credit = "United Kingdom Hydrographic Office, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_1541_The_Shannon_Glin_to_Foynes,_Published_1845.jpg"
+
+[evidence]
+question = "Is he the Thomas who died at Ballygeery?"
+answer = "Ballygeery borders Clonross. A farmer called Thomas Brown died there aged 88 in June 1884. The places, occupation and family witnesses make him a good candidate. The dates here belong to that man. We still lack a record naming Patrick as his son."
+sources = [["Killofin tithe list, 1834", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/tithe-applotment-books-1820s-1840s/parish-of-killofin/"], ["Patrick’s marriage, 1870", "https://www.irishgenealogy.ie/view/?record_id=cima-2724985"], ["Ballygeery death register, entry 123", "https://www.irishgenealogy.ie/view/?record_id=cide-6718991"]]

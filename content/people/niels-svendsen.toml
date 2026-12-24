@@ -4,4 +4,16 @@ died = "1833"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "strong"
-text = "A labourer. He stood godfather to his grandson Jens in 1819."
+text = "Niels was a labourer. In 1819 he stood godfather to his grandson Jens. Six years later the Hjørring count found him living with that same boy, the boy’s two brothers and their parents."
+
+[picture]
+image = "hjorring-1768-fields.jpg"
+alt = "Engraved figures walking and riding beside the fields, one with a dog"
+caption = "People in the fields outside Hjørring in 1768, when Niels was a young man."
+credit = "Jonas Haas, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
+
+[evidence]
+question = "How do we know which Niels this was?"
+answer = "The clerk identified the older couple as the parents of the head of the household, Svend Nielsen, and named his father Niels Svendsen. The names agree with the baptismal entries for both Svend and Jens."
+sources = [["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["Svend’s baptism, 12 July 1795", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-7DZZ"], ["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"]]

@@ -1,7 +1,19 @@
 name = "Ingeborg Jensdatter"
 born = "1791"
 died = "1879"
-place = "Rakkeby, Denmark"
+place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "recorded"
-text = "She outlived her husband Svend by 46 years."
+text = "Ingeborg married Svend Nielsen in November 1818. Their eldest boy Jens was born the following May. In 1825 her household numbered seven, with two more boys, Niels Christian and Simon Christian, and Svend’s parents under the same roof."
+
+[picture]
+image = "hjorring-1899-map.jpg"
+alt = "Printed street map of Hjørring"
+caption = "Hjørring in 1899, twenty years after Ingeborg died there."
+credit = "V. F. A. Berggreen, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Hj%C3%B8rring_1899.jpg"
+
+[evidence]
+question = "Was she born at Rakkeby?"
+answer = "A girl of this name was baptised at Rakkeby on 17 July 1791. The date fits, but we still need a record connecting that child to the woman in Hjørring. Jens’s baptism securely names his mother."
+sources = [["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["The museum’s notes on Strømgaden (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=51"]]

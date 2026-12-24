@@ -6,3 +6,15 @@ branch = "robson"
 standing = "recorded"
 past = true
 text = "She married Cecil in 1912. He deserted her, and in April 1920 there was a warrant out for him. She brought up Edwin, her only son. In 1936 she was living at Rozelle. Her own parents are the biggest gap on this side of the tree."
+
+[picture]
+image = "rozelle-post-office.jpg"
+alt = "A brick post office with a tower"
+caption = "Rozelle Post Office in 1901. Alice was living in the suburb in 1936."
+credit = "Public domain"
+source = "https://commons.wikimedia.org/wiki/File:Rozelle,_New_South_Wales_-_Post_Office_1901.jpg"
+
+[evidence]
+question = "Who were her parents?"
+answer = "We don’t know yet. The New South Wales index is closed until January 2027. A George Goldsmith lived in Beattie Street, Balmain, in 1912, the year Alice married in that district, but nothing ties him to her. Edwin’s wedding report of 1936 calls him the only son of Mrs A. Robson of Rozelle, and his death entry gives her full name, Alice Ettie Goldsmith."
+sources = [["Edwin’s wedding report, 1936", "https://trove.nla.gov.au/newspaper/article/184479912"], ["Edwin’s death entry", "https://www.familyhistory.bdm.qld.gov.au/details/ab79821d01393275cf03833bafbf550aa04b46121a8b6320a94667fa01dc862c"]]

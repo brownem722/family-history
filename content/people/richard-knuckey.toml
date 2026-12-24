@@ -3,5 +3,17 @@ born = "1822"
 died = "1860"
 place = "Stithians, Cornwall"
 branch = "browne"
-standing = "lead"
-text = "An engine driver at the Burra copper mine. He drowned in a puddle in June 1860 after his horse threw him."
+standing = "strong"
+text = "Richard was the son of a miner and was working in the Cornish copper mines himself by 1841. He and Mary Ann Thomas both made their marks in the Gwennap marriage register in 1844. Ten years later they sailed from Plymouth with their daughters. At Kooringa, Richard drove an engine at the Burra copper mine. The family account says he drowned in shallow water after a fall from his horse in June 1860."
+
+[picture]
+image = "burra-1847.jpg"
+alt = "Dark watercolour of miners with candles, a ladder and a high cavern"
+caption = "Underground at the Burra in April 1847, painted by S. T. Gill. Richard drove an engine at the mine in the 1850s."
+credit = "S. T. Gill, public domain"
+source = "https://commons.wikimedia.org/wiki/File:S._T._Gill_-_Neales%27s_Stopes,_Burra_Burra_Mine,_April_12th_1847_-_Google_Art_Project.jpg"
+
+[evidence]
+question = "How do we know which Richard was Elizabeth’s father?"
+answer = "Richard gave his address as Crofthandy when he married Mary Ann. On Christmas Day 1845, Elizabeth’s baptism names Richard, a miner, and Mary Ann of Croft Handy. The family’s names recur on the same voyage to South Australia. The baptism and marriage are parish transcripts. The account of Richard’s death comes from a descendant."
+sources = [["Stithians baptism under Knucky, 1822", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6663980"], ["Gwennap marriage, 1844", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2001672"], ["Elizabeth’s baptism, 1845", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7110019"], ["The Lord Raglan passengers, p. 89 (PDF)", "https://www.archives.sa.gov.au/__data/assets/pdf_file/0010/982045/GRG35-48-1-Index-J-L-FINAL.pdf#page=89"], ["Margaret Lewis on Richard’s life at Burra", "https://immigrationplace.com.au/story/richard-knuckey/"]]

@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "recorded"
 father = "svend-nielsen"
 mother = "ingeborg-jensdatter"
-text = "A master shoemaker."
+text = "As a boy Jens shared a home with two younger brothers and both his father’s parents. By 1880 he was a widower and a master shoemaker. His son Kristian was a ship’s mate, Henrik a journeyman cabinetmaker. Their sister Marie Caroline was at home too."
+
+[picture]
+image = "hjorring-st-hans-street.jpg"
+alt = "A narrow cobbled street of low white and red houses"
+caption = "Sankt Hans Stræde in the old part of Hjørring, in 2008. Jens was a shoemaker in the town."
+credit = "Västgöten, CC BY-SA 3.0"
+source = "https://commons.wikimedia.org/wiki/File:Sanct_Hans_Str%C3%A6de,_Hj%C3%B8rring_30_april_2008.jpg"
+
+[evidence]
+question = "Where was his future wife in 1825?"
+answer = "Hjørring’s unofficial count lists Jens Nicolay with his parents in household 120. Kirsten, the farmer’s daughter who became his wife, is in the very first household. Nineteen years later their names appear together in the marriage book."
+sources = [["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["Marriage register, entry 60", "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94W-8C45"], ["Hjørring census, 1 February 1880", "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS21-R71N-R"]]

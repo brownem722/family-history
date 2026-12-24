@@ -4,4 +4,16 @@ died = "1885"
 place = "County Tyrone"
 branch = "robson"
 standing = "strong"
-text = "She followed her daughters to New South Wales on the Lady Elgin in 1854."
+text = "Jane was a widow in her forties when she left County Tyrone on the Lady Elgin in 1854. Three of her daughters had gone ahead of her two years before. She lived another thirty years in New South Wales and died in 1885."
+
+[picture]
+image = "emigrants-1868.jpg"
+alt = "Engraving of a family waving from the shore to a ship under sail"
+caption = "Emigrants leaving Ireland, drawn by Henry Doyle and published in 1868. Jane had left fourteen years before."
+credit = "Henry Edward Doyle, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Emigrants_Leave_Ireland_by_Henry_Doyle_1868.jpg"
+
+[evidence]
+question = "Who were her parents?"
+answer = "Robert Irwin and Catherine Cunningham, both of Tyrone and both dead by 1854. Assisted immigrants were asked for their parents’ names and whether they were living, which is how so many people on this tree can be taken back one more step."
+sources = [["Her daughter Anne on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"]]

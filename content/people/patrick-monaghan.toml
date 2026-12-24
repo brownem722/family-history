@@ -4,4 +4,16 @@ died = "1902"
 place = "County Clare to Ipswich"
 branch = "obrien"
 standing = "recorded"
-text = "He reached Moreton Bay on the Monsoon in August 1854 with his wife Mary and their baby Ellen, and became a drayman at East Ipswich."
+text = "Patrick was a labourer from Blackwater, on the Clare side of the Shannon above Limerick. He reached Moreton Bay on the Monsoon in August 1854 with his wife Mary and their baby Ellen. He became a drayman at East Ipswich, carting goods with a horse and dray, and died there in February 1902."
+
+[picture]
+image = "place-ipswich.jpg"
+alt = "Crowds at the opening of the first railway from Ipswich"
+caption = "The opening of the railway at Ipswich on 31 July 1865. Patrick drove a dray in East Ipswich."
+credit = "State Library of Queensland 167623"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_167623_Official_opening_of_the_first_section_of_the_Ipswich_to_Grandchester_railway,_Ipswich,_1865.jpg"
+
+[evidence]
+question = "Why look for Minahan in Ireland?"
+answer = "In Parteen, Patrick Minahan married Mary Hickey on 6 February 1853. Their daughter Ellen was baptised on 29 June. Both entries put the family in Blackwater. The names and Ellen’s age fit the family who sailed the following year and used Monaghan in Queensland."
+sources = [["Parteen marriages, page 8", "https://registers.nli.ie/pages/vtls000634993_008"], ["Ellen’s baptism, page 117", "https://registers.nli.ie/pages/vtls000634992_117"]]

@@ -1,0 +1,138 @@
+# Mary Canning and her daughters, Westport to Dundee to Cairns, 1846 to 1891. Told in the "shop" layout: one [[after]] block per chapter.
+title = "Two sweet shops and a wedding"
+standfirst = "Mary Canning came from Mayo with a travelling hawker, buried him in Dundee, and set up her daughters selling sweets. In her sixties she sailed to Queensland with her granddaughter, and then she went home."
+person = "mary-canning"
+template = "shop"
+look = "shop"
+
+[[after]]
+title = "On the road"
+text = """
+Edward Canning sold goods on the road, with a licence. He said he and Mary were married at Westport, County Mayo, in March 1846. It was the first spring of the Famine. She was a Canning before she married him, a shipmaster’s daughter, and he was a farmer’s son.
+
+Their first daughter was born in Ireland. The rest were born along the road in Scotland: Ellen in Perth, Honoria and six more in Cupar, Mary Theresa in Arbroath, Agnes and Josephine in and around Dundee.
+"""
+image = "westport-bridge.jpg"
+alt = "A stone bridge and lamp post at the bottom of a sloping street"
+caption = "The bottom of Bridge Street, Westport, in the 1880s. Robert French, Lawrence Collection, National Library of Ireland"
+know = "Was the wedding really at Westport?"
+how = """
+That is what Edward told the registrar at Cupar in 1861, when he registered Rose Ann. The Catholic register for Westport survives for those years and we couldn’t find them in it, though some entries are very faint.
+
+The marriage may be in another church or a nearby parish. Fifteen years later he may also have had the year wrong.
+"""
+
+[[after]]
+title = "Three days in August"
+text = """
+Little Edward died at Cupar in October 1861, aged two. In August 1863 the family was in Arbroath. Mary Theresa was born there on the 18th. Three days later her brother Patrick William died. He was eighteen months old.
+
+Agnes died in Dundee in April 1866, before her first birthday. Mary was seven months pregnant with Josephine.
+
+The family stone in Dundee says five children had died earlier. We can name these three.
+"""
+
+[[after]]
+title = "Paterson Street"
+text = """
+On 4 November 1875, at seven in the evening, Edward died in Paterson Street. It was sudden enough for the procurator fiscal to look into it. A doctor made a post-mortem and found a burst artery.
+
+He was in his fifties. Mary had daughters from nine years old to grown women, and a home on the Overgate.
+"""
+know = "How old was he?"
+how = "His death entry says about 56. The fiscal’s report and the gravestone both say 54. That puts his birth somewhere between 1819 and 1821."
+
+[[after]]
+title = "10 Barrack Street, 217 Overgate"
+text = """
+Three years later the Dundee directory has Mrs Canning, confectioner, at 18 Barrack Street. By 1880 there were two shops. Mary was at 10 Barrack Street and Ellen had 217 Overgate. In the evening they both went home to number 187.
+
+It must have been a full house. In the census of April 1881 Mary has eight daughters at home. Theresa, 17, is a pupil teacher. Honoria is there with two children of her own, Maria and Lewis Thomson, both born in Glasgow. Their father isn’t.
+
+Margaret died in August 1882. By 1884 there was a Canning at 15 Barrack Street too: B. M., probably Bridget, the one born in Ireland.
+"""
+image = "canning-directory-1882.jpg"
+alt = "Printed directory lines: Canning, Helen, confectioner, 217 Overgate; h. 187. Canning, Mary, confectioner, 10 Barrack street; h. 187 Overgate"
+caption = "Helen is Ellen, and “h.” is home. The Dundee Directory for 1882–83, page 125, National Library of Scotland"
+
+[[after]]
+title = "Honoria, single"
+text = """
+In July 1885 Honoria and her sister Sarah were on the Cloncurry, bound for Townsville. The register has them as domestic servants from Fife, travelling free. Honoria used her maiden name and was put down as single. Her daughter Maria stayed behind in Dundee.
+
+She married Henry Svendsen, a Danish cabinetmaker in Cairns, on 1 September 1886. This time she gave her name as Thomson.
+
+Henry was in partnership with a man named Lawsen. In August 1887 Sarah married Frederick Lawsen, who was very probably the same man. If so, the two partners had married two sisters.
+"""
+image = "lawsen-svendsen.jpg"
+alt = "A timber shop with a verandah and a tall gable reading Estd A.D. 1884, Lawsen & Svendsen, Cabinetmakers"
+caption = "The partners’ shop in Cairns in about 1892. State Library of Queensland 102224"
+know = "What happened to Mr Thomson?"
+how = "He was William James Thomson. Maria’s death entry in 1966 names him. He isn’t with Honoria and the children in 1881. A man of that name died in Queensland in January 1882, which would have left her free to marry, but nothing yet ties him to Dundee. We have lost sight of their son Lewis after 1881 as well."
+
+[[after]]
+title = "Remittance number 9874"
+text = """
+In 1887 Mary brought Honoria’s daughter out to her. On the Almora’s register she is Mary Canning, 54, of County Mayo. She was about 61. Ellen is with her. Over the page is Maria Stella Thompson, nine years old. One remittance number, 9874, covers all three.
+
+The register is dated 15 August, nine days after Sarah’s wedding. Two more Cannings, Catherine and Josephine, had come on the Jumna in June, and they were probably sisters as well.
+
+Honoria’s first Queensland baby was born that October. She called him Edward.
+"""
+
+[[after]]
+title = "8 Victoria Square"
+text = """
+Mary didn’t stay. We haven’t found the voyage, but she and Ellen both went back to Dundee. In 1890 Ellen was selling sweets at 15 Barrack Street and living at 8 Victoria Square.
+
+Mary died there on 30 November 1891, at a quarter to ten at night. She was 65, and it was cancer. Her daughter Rose, whose address was in London, gave the registrar the names of the shipmaster and his wife, Thomas Canning and Mary Regan. Without her we wouldn’t have them.
+
+Ellen was still in the directory the next year. She died in 1908 and is on the family stone in the Western Cemetery, with her mother and father.
+
+Maria stayed in Queensland. She died in 1966.
+"""
+image = "dundee-harbour.jpg"
+alt = "Hand-coloured view of ships’ masts and the Dundee skyline"
+caption = "Dundee harbour in about 1880. Wikimedia Commons, public domain"
+know = "Why might Ellen’s shop appear in 1887 if she was at sea?"
+how = "The directories from 1887 list Ellen at 15 Barrack Street. A directory was made up some months before it was used, so her entry can overlap with the voyage. It could also mean that a sister kept the shop open for her."
+
+[[question]]
+ask = "Do you know what became of Lewis Thomson?"
+why = "He was a small boy in Dundee in 1881, Honoria’s son and Maria’s brother. We can’t find him in Queensland."
+[[question]]
+ask = "Do you have anything from the Dundee shops?"
+why = "A photograph, a letter or a tin with the name on it. One sister, Catherine, lived until 1941."
+[[question]]
+ask = "Which ship did Thomas Canning command?"
+why = "His granddaughter called him a shipmaster. Westport would make sense, and we have nothing else to go on."
+
+[[source]]
+label = "Dundee directory, 1880–81, page 121"
+url = "https://archive.org/details/dundeedirectory188081dund/page/121/mode/1up"
+[[source]]
+label = "Dundee directory, 1882–83, page 125"
+url = "https://archive.org/details/dundeedirectory188283dund/page/125/mode/1up"
+[[source]]
+label = "Dundee directory, 1891–92, page 164"
+url = "https://archive.org/details/dundeedirectory189192dund/page/164/mode/1up"
+[[source]]
+label = "The household at 187 Overgate, census of 1881"
+url = "https://www.findmypast.co.uk/1881-census/mary-canning-0026989775"
+[[source]]
+label = "Register entries at ScotlandsPeople: Rose Ann’s birth, Cupar 1861, 420/12; Edward’s death, Dundee 1875, 282/3/506; Mary’s death, Dundee 1891, number 712"
+[[source]]
+label = "Honoria and Sarah on the Cloncurry, 1885, page 214"
+url = "https://www.archivessearch.qld.gov.au/items/ITM18482"
+[[source]]
+label = "Mary, Ellen and Maria on the Almora, 1887, pages 185 and 186"
+url = "https://www.archivessearch.qld.gov.au/items/ITM18484"
+[[source]]
+label = "Honoria and Henry’s marriage, 1886"
+url = "https://www.familyhistory.bdm.qld.gov.au/details/cbbb850345f59fc324e0d70d51f9a5fc30b6bfa80516ed00c7b23130bc9333a4"
+[[source]]
+label = "Sarah and Frederick Lawsen’s marriage, 1887"
+url = "https://www.familyhistory.bdm.qld.gov.au/details/41ec018642c200e4f12f4f1b12d6d0e93e4589513ba3dc036be93f94e3e5a9d6"
+[[source]]
+label = "The family stone in Dundee"
+url = "https://www.findagrave.com/memorial/257063882"

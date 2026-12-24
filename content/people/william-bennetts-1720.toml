@@ -5,4 +5,16 @@ place = "Camborne, Cornwall"
 branch = "browne"
 standing = "strong"
 past = true
-text = "Research by other descendants takes his line back to Edward Bennett, born in about 1607."
+text = "At Camborne on 11 June 1748 William married Eleanor Vivian. They gave two of their children the names Christopher and Eleanor. A son named after William was baptised there in August 1756. In that entry the clerk gave the father’s name and left us no name for the mother."
+
+[picture]
+image = "camborne-church-2008.jpg"
+alt = "A long granite church with a battlemented tower"
+caption = "Camborne parish church in 2008. William and Eleanor married at Camborne in 1748."
+credit = "Rod Allday, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Camborne_Parish_Church_-_geograph.org.uk_-_1017183.jpg"
+
+[evidence]
+question = "How many ways can you spell Bennetts?"
+answer = "The December 1720 baptism reads William Benats, son of Christepher. A transcript of the marriage has Bennatts and another gives Bennetts. The later family history brings these entries together and traces William’s line back to Edward Bennett, born about 1607."
+sources = [["Baptism, 10 December 1720", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6960347"], ["Marriage transcript under Bennatts", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688647"], ["Marriage transcript under Bennetts", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=366067"], ["His son William’s baptism, 1756", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6215303"], ["The Camborne family reconstruction", "https://www.thesignsofthetimes.com.au/8/19315.htm"]]

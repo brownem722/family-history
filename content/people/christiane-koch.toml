@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "strong"
 father = "jens-koch"
 mother = "kirsten-larsdatter"
-text = "Baptised on 8 April 1764. The register page survives."
+text = "Christiane was baptised in Hjørring in April 1764. Forty years later she appears among eight children in her father’s probate papers. Her sister Karen had married a baker and Margrethe a tailor. Christiane’s husband was Niels Svendsen."
+
+[picture]
+image = "hjorring-st-catherine.jpg"
+alt = "Drawing of a whitewashed church with a stepped gable among trees"
+caption = "St Catherine’s, one of the old churches of Hjørring, in a later drawing. We haven’t confirmed that Christiane was baptised in this one."
+credit = "Wikimedia Commons, public domain"
+source = "https://commons.wikimedia.org/wiki/File:StKatharine_hj%C3%B8rring_jth_1899.jpg"
+
+[evidence]
+question = "What connects the girl in the baptism book to Svend’s mother?"
+answer = "The 1764 register names the baby Christianna and her father Jens Madsen. The abstract of Jens Madsen Koch’s estate names Christiane Jensdatter and her husband Niels Svendsen, the couple in Svend’s 1795 baptism."
+sources = [["Christianna’s baptism, 8 April 1764", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-7ZK6"], ["Hjørring probate abstracts, no. 275", "https://www.brejl.dk/hjorring.html#:~:text=275%20Jens%20Madsen%20Koch"], ["Svend’s baptism, 12 July 1795", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-7DZZ"]]

@@ -100,6 +100,38 @@ at = [26.2914, 40.2407]
 dx = 14
 dy = 0
 
+[[layer]]
+id = "ourfire"
+plate = "anzac"
+kind = "fire"
+lines = [[[26.2884, 40.2424], [26.2899, 40.2427]], [[26.289, 40.2417], [26.2907, 40.2416]], [[26.2887, 40.2408], [26.2914, 40.2403]]]
+
+[[layer]]
+id = "theirfire"
+plate = "anzac"
+kind = "fire"
+side = "enemy"
+lines = [[[26.2899, 40.2427], [26.2884, 40.2424]], [[26.2907, 40.2416], [26.289, 40.2417]], [[26.2914, 40.2403], [26.2887, 40.2408]]]
+
+[[layer]]
+id = "shelling"
+plate = "anzac"
+kind = "shells"
+points = [[26.2876, 40.2433], [26.2881, 40.2412], [26.2866, 40.2421]]
+
+[[layer]]
+id = "sick"
+plate = "anzac"
+kind = "route"
+doubt = true
+points = [[26.2872, 40.2414], [26.2845, 40.2418], [26.2815, 40.2432], [26.2799, 40.2418]]
+
+[[layer]]
+id = "sick"
+plate = "anzac"
+kind = "names"
+names = [["To the beach", 26.2815, 40.2432, "own", 0, -14]]
+
 [[step]]
 date = "26 Jun 1915"
 place = "Sydney"
@@ -149,7 +181,7 @@ source = "20th Battalion war diary, August 1915; Australian War Memorial"
 date = "27 Aug 1915"
 place = "Russell’s Top"
 view = "top"
-show = ["lines"]
+show = ["lines", "ourfire", "theirfire"]
 title = "Satisfactory result"
 text = "Two companies held the firing line, with two in support. At a quarter to two on the first night they made a demonstration, which meant making enough fuss to get shot at. It drew plenty of fire. They did it again before dawn, and the diary called the result satisfactory."
 image = "russells-top-map.jpg"
@@ -161,7 +193,7 @@ source = "20th Battalion war diary, August 1915"
 date = "To 5 Sep 1915"
 place = "Russell’s Top"
 view = "top"
-show = ["lines"]
+show = ["lines", "shelling", "sick"]
 title = "Mostly sickness"
 text = "In the first ten days the diary sends about forty men to hospital sick. In the same days bullets and shells wounded eight and killed one, Private W. G. Baker, who was buried on Russell’s Top."
 image = "woodhill-meal.jpg"
@@ -173,7 +205,7 @@ source = "20th Battalion war diary, August and September 1915"
 date = "3 to 5 Sep 1915"
 place = "Russell’s Top"
 view = "top"
-show = ["lines"]
+show = ["lines", "theirfire", "shelling"]
 title = "Two wounded, nine sick"
 text = "The diary counts men and seldom names them. Three wounded on the 3rd. None on the 4th. Two on the 5th, with nine sick, and a demonstration by the Turks at five in the afternoon. One of those wounded men was almost certainly Cecil, shot through the lower back or the buttock. His file says both."
 image = "woodhill-sunken-trench.jpg"

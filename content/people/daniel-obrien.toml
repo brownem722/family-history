@@ -6,5 +6,16 @@ branch = "obrien"
 standing = "recorded"
 father = "james-obrien"
 mother = "bridget-barry"
-text = "A farmer’s son from the Manning River in New South Wales. Policeman, Labor candidate for Cooroora in 1915, factory inspector, author and lecturer. He wrote The Thrilling Adventures of Stephen Kelly on Land and Sea and led expeditions to the Carnarvon ranges."
+text = "A farmer’s son from the Manning River in New South Wales. He was a policeman for seven years, stood for Labor in Cooroora in 1915, and then inspected factories and shops all over Queensland. He was Burnett River fishing champion in 1922 and won the eisteddfod prize for impromptu speaking. He wrote The Thrilling Adventures of Stephen Kelly on Land and Sea, and from 1937 he led expeditions to the Carnarvon ranges."
 story = "lila"
+
+[picture]
+image = "daniel-lecture.jpg"
+alt = "Daniel O’Brien, white-haired and in a dinner suit, reading from his notes at a microphone"
+caption = "Daniel lecturing at Brisbane City Hall in November 1946."
+credit = "State Library of Queensland"
+
+[evidence]
+question = "Did he really do all that?"
+answer = "Most of it comes from a long newspaper profile, “An Active Life”, printed in Longreach in 1935. He was probably the source, so allow for some polish. His police file survives, dated 1907 to 1915, and the Carnarvon expeditions were widely reported."
+sources = [["“An Active Life”, Longreach Leader, 1935", "https://trove.nla.gov.au/newspaper/article/39320909"], ["His police file", "https://www.archivessearch.qld.gov.au/items/ITM565406"], ["His account of the 1937 expedition", "https://nla.gov.au/nla.news-article290143075"]]

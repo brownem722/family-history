@@ -5,4 +5,16 @@ place = "Manning River"
 branch = "obrien"
 standing = "recorded"
 past = true
-text = "He and Bridget lived at Redbank, on the Manning, until about 1916, then at Dumaresq Island and Cundletown. He outlived her."
+text = "James and Bridget lived at Redbank, on the Manning River, until about 1916. They then spent two years on Dumaresq Island, in the middle of the river, before moving to Cundletown. Two of their seven children went to Queensland. James outlived Bridget, who died in 1924."
+
+[picture]
+image = "manning-harrington.jpg"
+alt = "A wide river with an island and sandbanks under a blue sky"
+caption = "The Manning near its mouth at Harrington, in 2013. James and Bridget lived at Redbank, on Dumaresq Island and at Cundletown, all a little way upstream."
+credit = "Peterdownunder, CC BY-SA 3.0"
+source = "https://commons.wikimedia.org/wiki/File:Manning_River_at_Harrington.JPG"
+
+[evidence]
+question = "What happened to him after 1924?"
+answer = "We haven’t found his death. The New South Wales index is closed until January 2027. In 1937 a local paper still knew his son Daniel as “a member of the Pampoolah family”, and said that his brothers Jim and Dave lived nearby. Dave died in 1960 and is buried at Dawson River, where Bridget was to be buried. The cemetery index has no entry there for either parent, so the graves may be unmarked."
+sources = [["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"], ["Daniel, a native of the Manning, 1937", "https://nla.gov.au/nla.news-article171470258"], ["David O’Brien’s grave, 1960", "https://austcemindex.com/inscription?id=8246039"]]

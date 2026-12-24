@@ -6,5 +6,16 @@ branch = "robson"
 standing = "recorded"
 father = "edwin-arthur-robson"
 mother = "matilda-riley"
-text = "Born at Woollahra on 11 May 1894. He was a horse driver in Balmain when he joined the 20th Battalion in 1915. He was shot at Gallipoli that September and came home with a weakened right leg, on the same voyage of the hospital ship Kanowna as John Francis Browne. By 1918 he was a recruiting sergeant. In 1920 Alice took out a warrant against him for desertion. He died in Melbourne in 1949."
+text = "Born at Woollahra on 11 May 1894. He was a horse driver in Balmain when he joined the 20th Battalion in 1915. He was shot at Gallipoli that September and came home with a weakened right leg, on the same voyage of the hospital ship Kanowna as John Francis Browne. By 1918 he was a recruiting sergeant. In 1920 Alice took out a warrant against him for desertion. He made another life in Melbourne, where he ran the social club of the South Melbourne Cricket Club, and died there in 1949."
 story = "russells-top"
+
+[picture]
+image = "woodhill-trench.jpg"
+alt = "Soldiers in a sandbagged trench, one watching through a periscope"
+caption = "Men of Cecil’s battalion, the 20th, in a trench at Gallipoli in 1915. None of them is named as Cecil."
+credit = "Australian War Memorial P12414.021.003"
+
+[evidence]
+question = "Is the Melbourne man really the same Cecil?"
+answer = "Yes. The First World War rolls have only one Cecil Edwin Robson, and the Melbourne death notice says he was late of the 20th Battalion. The index of his death names Edwin Arthur and Matilda as his parents. His obituary says his father and brother were both killed in the war. That was true only of his brother Roy."
+sources = [["Death notice, June 1949", "https://trove.nla.gov.au/newspaper/article/22735523"], ["Obituary, 1949", "https://trove.nla.gov.au/newspaper/article/162545756"], ["Cecil on WikiTree", "https://www.wikitree.com/wiki/Robson-5332"]]

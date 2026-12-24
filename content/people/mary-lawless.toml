@@ -5,4 +5,16 @@ place = "Bundaberg"
 branch = "obrien"
 standing = "recorded"
 past = true
-text = "Mrs Moore of Bourbong Street, Bundaberg, who gave her granddaughter May’s wedding breakfast in 1911."
+text = "Mary married Thomas Moore in Queensland early in 1862, and Mary Jane was born that November. In August 1911 she was Mrs Moore of Bourbong Street, Bundaberg, and gave the breakfast when her granddaughter May married a policeman. She very probably died in June 1915."
+
+[picture]
+image = "bundaberg-1907.jpg"
+alt = "Rooftops and wide streets seen from a tower"
+caption = "Bundaberg from the post office tower in 1907. Mary was living in Bourbong Street in 1911."
+credit = "State Library of Queensland 395601"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_2_395601_View_overlooking_Bundaberg_from_the_post_office,_1907.jpg"
+
+[evidence]
+question = "Where did she come from?"
+answer = "We can’t find her arriving. The Queensland list of assisted immigrants has no one called Lawless before 1862, so she may have come through New South Wales. Her death entry gives her father’s surname and leaves her mother blank."
+sources = [["May’s wedding, Bundaberg Mail, 1911", "https://trove.nla.gov.au/newspaper/article/215655676"], ["A likely death entry, 1915", "https://www.familyhistory.bdm.qld.gov.au/details/7d4918630aec1df0e615c78cd1eb7c4536960c9c1d67ff4182a62ed7a660a876"], ["One of two marriage entries, 1862", "https://www.familyhistory.bdm.qld.gov.au/details/e4605a015e2949514e3d55e91e9c06a94916a43d7630818cde9af53ef8b4a87e"]]

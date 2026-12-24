@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "strong"
 father = "thomas-guthrie"
 mother = "annie-omara"
-text = "A police sergeant’s daughter, from two County Clare families."
+text = "Jane was born on 8 July 1896, the younger of the police sergeant’s two daughters. She married Carl Christian Svendsen on 15 December 1917. By the time their daughter Nance married in Cairns in 1950, Carl and Jane were living at Stratford. Jane died on 19 June 1968."
+
+[picture]
+image = "cairns-church-1896.jpg"
+alt = "A timber church, convent and belltower with mountains behind"
+caption = "The Catholic church and convent in Cairns in about 1896, the year Jane was born."
+credit = "State Library of Queensland 112436"
+source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_112436_View_from_behind_the_Roman_Catholic_Church_in_Cairns,_ca._1896.jpg"
+
+[evidence]
+question = "Mary, Marie or Monica?"
+answer = "Her birth entry reads Jane Mary Monica Guthrie, the marriage entry Jane Marie Monica Guthrie, and the death entry Jane Marie Svendsen. Thomas Guthrie and Annie O’Mara appear as her parents at both ends of her life."
+sources = [["Birth, 1896", "https://www.familyhistory.bdm.qld.gov.au/details/0a2e67eab6348cbd3fb60424b122a1ab688bb451052f916199a70bd7128e805f"], ["Marriage, 1917", "https://www.familyhistory.bdm.qld.gov.au/details/58cf21a04a83ae8ce71d80a8f57740b255be9c4cd642a775d4a3206a816fe80c"], ["Nance’s wedding, Cairns Post", "https://trove.nla.gov.au/newspaper/article/42684665"], ["Death, 1968", "https://www.familyhistory.bdm.qld.gov.au/details/cdad25836b42aa7c8b3a8821a53bb95b64939d65aae792cf0a8bee1f09306d47"]]

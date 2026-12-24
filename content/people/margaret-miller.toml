@@ -4,4 +4,16 @@ died = "1825"
 place = "Newcastle upon Tyne"
 branch = "robson"
 standing = "strong"
-text = "She died after the birth of a daughter."
+text = "Margaret married Matthew Robson in Newcastle upon Tyne on 4 May 1816. They had their children baptised at St Peter’s, Wallsend, the pit village where he worked. She died in the first days of 1825, after the birth of a daughter. She was buried on the day the baby was christened Margaret. The baby lived seven weeks. William, her eldest, was seven."
+
+[picture]
+image = "wallsend-shaft.jpg"
+alt = "Engraving of smoking chimneys and winding gear on a mound, with a man sitting on the slope"
+caption = "An air shaft at Wallsend, drawn by Thomas Hair and published in 1844. Margaret and Matthew lived in the pit village."
+credit = "Thomas Harrison Hair, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Air_shaft,_Wallsend.jpg"
+
+[evidence]
+question = "How do we know she was William’s mother?"
+answer = "William was baptised at Wallsend in June 1817 as the son of Matthew and Margaret, and his death record of 1888 names his parents as Matthew and Margaret Robson. The surname Miller comes from the marriage of 1816 and from a family tree handed down among William’s descendants."
+sources = [["William’s parents, on Virginia Rundle’s page", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]

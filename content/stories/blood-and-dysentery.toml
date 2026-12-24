@@ -1,0 +1,210 @@
+# Everyone in the family who was hurt in the two world wars, on one map.
+# Each [[hurt]] is a pin and a card. map is "world" or "front" (the enlarged Western Front), at is longitude and latitude,
+# dx and dy nudge the pin in pixels where two would overlap, and kind picks the symbol: shot, sick, gas, killed or wrong.
+title = "Blood and dysentery"
+standfirst = "Four Robsons from three generations and one Browne were sent to the world wars. All five were wounded, gassed or sent home sick. One was killed."
+person = "john-francis-browne"
+template = "wounds"
+look = "blues"
+
+[[hurt]]
+map = "world"
+at = [26.28, 40.24]
+dx = -17
+dy = -8
+kind = "sick"
+who = "John Francis Browne"
+date = "August 1915"
+place = "Anzac, Gallipoli"
+title = "Dysentery"
+text = "He lasted ten weeks. By August there were 130 men on one morning’s sick parade and his battalion had almost run out of drugs. He reached Alexandria on 1 September and was sent home to Queensland. In February he signed up again."
+image = "shrapnel-valley.jpg"
+alt = "Dugouts and canvas shelters in Shrapnel Valley, Gallipoli, 1915"
+credit = "Shrapnel Valley, 1915. Australian War Memorial H03934"
+story = "tunneller"
+
+[[hurt]]
+map = "world"
+at = [26.28, 40.24]
+dx = 17
+dy = -8
+kind = "shot"
+who = "Cecil Robson"
+date = "September 1915"
+place = "Russell’s Top, Gallipoli"
+title = "Shot in the buttock, or lower back"
+text = "He was shot after about ten days in the trenches. His battalion and the hospital ship disagreed about where. The bullet left his right leg partly paralysed. He was 21, with a wife and a small son, and he went home on the same ship as John Francis."
+image = "woodhill-sunken-trench.jpg"
+alt = "Four soldiers resting in a deep sandbagged trench"
+credit = "Men of Cecil’s battalion. Australian War Memorial P12414.020.004"
+story = "russells-top"
+
+[[hurt]]
+map = "world"
+at = [31.22, 30.06]
+kind = "shot"
+unsure = true
+who = "Edwin Arthur Robson"
+date = "January 1916"
+place = "Hospital in Cairo"
+title = "Shot in the shoulder"
+text = "The Army never wrote down where or when he was hit. This is where the hospital was. The wound was mild and he was out in three days. He was father to Cecil and Roy, and had joined up at 43."
+image = "shell-green.jpg"
+alt = "Shell Green at Gallipoli, a slope of open ground with dugouts"
+credit = "Shell Green, Gallipoli, where he had spent the winter. Australian War Memorial C01524"
+story = "unofficially-killed"
+
+[[hurt]]
+map = "front"
+at = [2.729, 50.045]
+dx = -2
+kind = "shot"
+who = "Roy Robson"
+date = "13 August 1916"
+place = "Between Pozières and Mouquet Farm"
+title = "Shot in both arms and the scrotum"
+text = "Cecil’s younger brother went forward in a night attack. The Army recorded gunshot wounds, and both arms were broken. A doctor later added shell shock. He was 19, and it took him thirteen months to get back to his battalion."
+image = "roy-robson.jpg"
+alt = "Newspaper portrait of a young soldier in a peaked cap"
+credit = "Roy, from the Sun, 11 August 1918"
+story = "sixteen-hours"
+
+[[hurt]]
+map = "front"
+at = [2.885, 50.851]
+kind = "wrong"
+who = "Edwin Arthur Robson"
+date = "24 October 1917"
+place = "Near Ypres"
+title = "Killed, but not really"
+text = "His nephew, a sapper, wrote home to say he had seen his uncle’s body. Edwin Arthur was building light railways at the time. He was sent home in 1918 with dermatitis and what the Army called premature senility."
+image = "card-killed.jpg"
+alt = "Typed Red Cross card headed Unoff: K/Action"
+credit = "Red Cross Wounded and Missing Enquiry Bureau. Australian War Memorial"
+story = "unofficially-killed"
+
+[[hurt]]
+map = "front"
+at = [3.092, 50.09]
+dx = 10
+kind = "gas"
+who = "John Francis Browne"
+date = "12 March 1918"
+place = "Trescault"
+title = "Gassed"
+text = "The shells started at seven in the evening and fell until the early hours. Two officers and 74 sappers of his company were gassed. The Army called his case mild. He was in and out of hospital until they sent him home a year later, with influenza and then bronchitis on top."
+image = "gas-diary.jpg"
+alt = "Typed war diary entry for 12 March 1918 describing the gas bombardment of Trescault"
+credit = "His company’s diary. Australian War Memorial, AWM4 16/3/16"
+story = "tunneller"
+
+[[hurt]]
+map = "front"
+at = [2.45, 49.905]
+dx = -14
+dy = 6
+kind = "killed"
+who = "Roy Robson"
+date = "7 July 1918"
+place = "Near Daours"
+title = "Killed by a shell"
+text = "He had won the Military Medal that spring for holding a machine-gun post for sixteen hours, and had come through the attack at Hamel three days before. He was 21. His father had been home a month."
+image = "daours-poppies.jpg"
+alt = "Soldiers’ graves with wooden crosses among poppies"
+credit = "Graves near Daours, June 1918. Australian War Memorial E02648"
+story = "sixteen-hours"
+
+[[hurt]]
+map = "world"
+at = [150.45, -10.35]
+kind = "shot"
+who = "Edwin Robson"
+date = "27 August 1942"
+place = "Milne Bay, Papua"
+title = "Shot in the shin"
+text = "Cecil’s son, a lieutenant in the 61st Battalion, was shot, probably in the dark at Motieau Creek. The bullet broke the bone. Eleven days later a hospital ship took him out. His father had been shot at Gallipoli twenty-seven years before, almost to the week."
+image = "manunda.jpg"
+alt = "The white hospital ship Manunda at anchor"
+credit = "The Manunda in 1944. Australian War Memorial 075272"
+story = "milne-bay"
+
+[[mapname]]
+map = "world"
+text = "Gallipoli"
+at = [26.28, 40.24]
+dx = 38
+dy = -8
+[[mapname]]
+map = "world"
+text = "Cairo"
+at = [31.22, 30.06]
+dx = 21
+[[mapname]]
+map = "world"
+text = "Milne Bay"
+at = [150.45, -10.35]
+dx = -21
+side = "left"
+[[mapname]]
+map = "front"
+text = "Ypres"
+at = [2.885, 50.851]
+dx = 21
+[[mapname]]
+map = "front"
+text = "Pozières"
+at = [2.729, 50.045]
+dx = -2
+dy = -27
+side = "middle"
+[[mapname]]
+map = "front"
+text = "Trescault"
+at = [3.092, 50.09]
+dx = 31
+[[mapname]]
+map = "front"
+text = "Daours"
+at = [2.45, 49.905]
+dx = -14
+dy = 32
+side = "middle"
+
+[[after]]
+title = "What came home with them"
+text = """In 1922 John Francis was drawing the full disability pension. The family remembers him as a man who suffered badly from what the war had done to him, and thinks it is probably the main reason his marriage to Hazel fell apart. He died in 1948. Someone at the Army wrote “War Service” across the front of his file.
+
+Cecil came home with a pension and a bad leg. By 1920 there was a warrant out for him for deserting his wife. In February 1945 the Army still rated Edwin unfit for marching because of his leg. He was on Bougainville by September.
+
+We can’t say how much of the rest was the war."""
+
+[[after]]
+title = "The one who wasn’t hurt"
+text = """John Browne, John Francis’s son, was an Air Force clerk. He was posted to Milne Bay thirteen months after Edwin was shot there, and then to New Guinea and the island of Noemfoor.
+
+The box on his record for casualties and hospitals is blank."""
+image = "john-browne-raaf.jpg"
+alt = "A young man in a dark suit and striped tie, holding a board that reads Browne, 78663"
+caption = "John’s Air Force photograph. He joined at eighteen, in 1942. National Archives of Australia, A9301, 78663"
+
+[[question]]
+ask = "Did any of them talk about it?"
+why = "Even one sentence that somebody remembers would be worth writing down."
+[[question]]
+ask = "Who have we left out?"
+why = "We have followed these six so far. There were Morans, Svendsens, O’Briens and Guthries of the right age as well."
+
+[[source]]
+label = "John Francis Browne’s Army file"
+url = "john-francis-file.html"
+[[source]]
+label = "Cecil Robson’s Army file"
+url = "cecil-file.html"
+[[source]]
+label = "Edwin Arthur Robson’s Army file"
+url = "edwin-arthur-file.html"
+[[source]]
+label = "Roy Robson’s Army file"
+url = "roy-file.html"
+[[source]]
+label = "The war diaries, newspapers and other records are listed at the end of each person’s own story"

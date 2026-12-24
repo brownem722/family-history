@@ -6,4 +6,17 @@ branch = "svendsen"
 standing = "recorded"
 father = "thomas-canning"
 mother = "mary-regan"
-text = "A Canning who married a Canning. In 1887 she sailed to Queensland with her granddaughter, and then went home to Dundee."
+text = "Mary was a confectioner in Dundee. In 1882 she sold sweets at 10 Barrack Street and her daughter had a shop at 217 Overgate. Both went home to 187 Overgate. Five years later Mary sailed for Queensland with her daughter Ellen and her nine-year-old granddaughter Maria Stella. She returned to Dundee and died at 8 Victoria Square in 1891."
+story = "sweet-shops"
+
+[picture]
+image = "dundee-harbour.jpg"
+alt = "Hand-coloured view of ships’ masts and the Dundee skyline"
+caption = "Dundee harbour in about 1880, when Mary was selling sweets in the town."
+credit = "Wikimedia Commons, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Dundee_Harbour,_late_19th_century_(imp-cswc-GB-237-CSWC47-LS2-005).jpg"
+
+[evidence]
+question = "How do the shops connect to this family?"
+answer = "The 1881 census puts the widowed Mary at 187 Overgate with her daughters. The 1880 directory lists Mrs Canning and Ellen at that address. In 1882 the names are Mary and Helen. The 1891 directory gives Ellen’s home as 8 Victoria Square, the address on Mary’s death entry."
+sources = [["Dundee directory, 1880–81, p. 121","https://archive.org/details/dundeedirectory188081dund/page/121/mode/1up"],["The 1881 household","https://www.findmypast.co.uk/1881-census/mary-canning-0026989775"],["Dundee directory, 1882–83, p. 125","https://archive.org/details/dundeedirectory188283dund/page/125/mode/1up"],["Passengers on the Almora, pp. 185–186","https://www.archivessearch.qld.gov.au/items/ITM18484"],["Dundee directory, 1891–92, p. 164","https://archive.org/details/dundeedirectory189192dund/page/164/mode/1up"]]

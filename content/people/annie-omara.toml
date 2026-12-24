@@ -6,4 +6,16 @@ branch = "svendsen"
 standing = "strong"
 father = "james-omara"
 mother = "jane-burke"
-text = "Born near Kilkee on the Atlantic edge of Clare. She married Thomas in 1892."
+text = "Born at Moveen on 16 February 1866, Annie was baptised as Nance that day. In Queensland she married Thomas Guthrie on 18 May 1892. Her brothers John and Edward settled in Warwick. When Annie died in 1940, both her daughters were living in Cairns."
+
+[picture]
+image = "kilkee-bathing-machine.jpg"
+alt = "Men and horses beside a bathing hut on wheels"
+caption = "A bathing machine on the road at Kilkee, the resort nearest Moveen, in about 1880. Annie was in her teens."
+credit = "National Library of Ireland"
+source = "https://commons.wikimedia.org/wiki/File:At_Kilkee,_Co._Clare_(5473817019).jpg"
+
+[evidence]
+question = "Why are there two fathers’ names?"
+answer = "The baptismal register says Thomas Mara. The civil birth entry for the same day and townland says James Mara. Both name Jane Burke as the mother. Her sister Kate’s baptism and Annie’s death entry also give James. The priest probably made a slip."
+sources = [["Nance’s baptism at Carrigaholt", "https://registers.nli.ie/pages/vtls000634671_083"], ["Annie’s birth, entry 228", "https://www.irishgenealogy.ie/view/?record_id=cibi-8251107"], ["Kate’s baptism, 1870", "https://registers.nli.ie/pages/vtls000634671_108"], ["Annie’s Queensland death entry", "https://www.familyhistory.bdm.qld.gov.au/details/8c4da8a163fa987a4ebecadf41ef7de5ad858e1fee11d4255869b2750134138b"], ["Cairns Post, 14 November 1940", "https://trove.nla.gov.au/newspaper/article/42260507"]]

@@ -115,7 +115,8 @@ b = Plate('milne', 150.20, -10.47, 150.80, -10.22, 10); b.kx, b.ky = 111320 * ma
 b.contours(100, 500, 1.6, tol=2, least=60); b.save()
 
 # ---------- The oceans ----------
-o = Plate('oceans', -88, -52, 178, 64, 1); o.kx, o.ky = 7, 7.56; o.out = {'size': [round(v) for v in o.xy(178, -52)], 'proj': [-88, 64, 7, 7.56]}
+# The whole world without Antarctica, so no edge is ever cut. 'open' lets a view run past the plate into plain sea.
+o = Plate('oceans', -180, -60, 180, 84, 1); o.kx, o.ky = 7, 7.56; o.out = {'size': [round(v) for v in o.xy(180, -60)], 'proj': [-180, 84, 7, 7.56], 'open': True}
 o.out['land'] = o.path([g for f in json.loads((SRC / 'ne50.json').read_text(encoding='utf-8'))['features'] for g in parts(shape(f['geometry']).buffer(0))], .5, 9); o.save()
 
 # ---------- Ravenswood, 5 m to the unit ----------
