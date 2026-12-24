@@ -8,6 +8,7 @@ look = "tunnel"
 
 [views]
 ocean = ["oceans", 14, -44, 166, 46]
+queensland = ["oceans", 134, -30.5, 161, -13.5]
 north = ["oceans", -24, -46, 168, 58]
 anzac = ["anzac", 26.268, 40.2175, 26.302, 40.244]
 south = ["anzac", 26.2745, 40.2195, 26.2935, 40.2335]
@@ -240,6 +241,12 @@ at = [3.06, 50.118]
 dy = -14
 
 # ================= the story =================
+[[layer]]
+id = "queensland"
+plate = "oceans"
+kind = "names"
+names = [["Mossman", 145.37, -16.46, "dot", 9, 0], ["Townsville", 146.82, -19.26, "dot", 9, 4], ["Brisbane", 153.03, -27.47, "dot", -9, 4]]
+
 [[step]]
 date = "16 Apr 1915"
 place = "Brisbane"
@@ -382,6 +389,15 @@ title = "The same ship"
 text = "They sent him home as an invalid on the Shropshire, the ship that had brought him. He landed at Melbourne on 16 May and was discharged in June, medically unfit."
 source = "Army file, cover and page 5"
 
+[[step]]
+date = "31 Oct 1948"
+place = "Brisbane"
+view = "queensland"
+show = ["queensland"]
+title = "Grave 31"
+text = "He married Hazel Moran three months after his discharge. By 1925 she held the licence of the Post Office Hotel at Mossman. He died at the Repatriation Hospital, Greenslopes, and is buried in the war cemetery at Lutwyche. The plaque has his number, 1914, and the tunnelling company. It takes a year off his age."
+source = "Courier-Mail, 2 November 1948; Cairns Post, 9 March 1929; tunnellers.net"
+
 [[question]]
 ask = "Who told you the Ireland story?"
 why = "Did they name a town, or say who got him out? Did it come before the gas, or after?"
@@ -401,6 +417,15 @@ url = "https://aif.adfa.edu.au/showPerson?pid=36376"
 label = "9th Battalion war diaries, June to August 1915, Australian War Memorial"
 [[source]]
 label = "2nd Australian Tunnelling Company war diaries, January to March 1918, Australian War Memorial, AWM4 16/3/14 to 16/3/16"
+[[source]]
+label = "Donna Baldey’s profile of him, tunnellers.net (a Word document)"
+url = "https://www.tunnellers.net/profiles___photos/browne_john_francis_r1914.doc"
+[[source]]
+label = "Death and funeral notices, Courier-Mail, 2 November 1948"
+url = "https://trove.nla.gov.au/newspaper/article/49910435"
+[[source]]
+label = "Hazel’s licence notice, Cairns Post, 9 March 1929"
+url = "https://trove.nla.gov.au/newspaper/article/40662836"
 [[source]]
 label = "Repatriation file, National Archives of Australia, A2487, 1922/1705"
 [[source]]
