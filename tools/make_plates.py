@@ -134,5 +134,16 @@ for name, b, m, step, bold, sm in (('carnarvon', (146.1, -26.8, 150.7, -23.95), 
 
 # ---------- Small scale: Britain and France, the Coral Sea ----------
 ne = [shape(f['geometry']).buffer(0) for f in json.loads((SRC / 'ne10.json').read_text(encoding='utf-8'))['features']]
-for name, b, m, tol, small in (('channel', (-18, 45.5, 9.5, 58), 600, .7, 12), ('goldfields', (126, -45, 166, -11), 2000, .5, 9), ('coral-sea', (128, -38, 172, 1), 2000, .6, 9)):
+for name, b, m, tol, small in (('channel', (-18, 45.5, 9.5, 58), 600, .7, 12), ('goldfields', (126, -45, 166, -11), 2000, .5, 9), ('coral-sea', (128, -38, 172, 1), 2000, .6, 9), ('queensland', (136, -31, 157, -9), 1000, .5, 6)):
     p = Plate(name, *b, m); p.out['land'] = p.path([g for f in ne for g in parts(f.intersection(p.box))], tol, small); p.save()
+
+# ---------- Moreton Bay, 50 m to the unit: coast, the Cleveland line and the rivers ----------
+b = Plate('moreton', 152.45, -27.80, 153.60, -27.20, 50); els = [e for e in osm('moreton-osm.json') if e.get('geometry')]
+shore = [line(e) for e in els if tag(e, 'natural') == 'coastline']; dry = []
+from shapely import STRtree
+near = STRtree(shore)
+for f in polygonize(unary_union([*[c.intersection(b.box) for c in shore], b.box.boundary])):
+    q = f.representative_point(); c = shore[near.nearest(q)]; k = c.project(q); a, z = c.interpolate(max(k - 1e-5, 0)), c.interpolate(k + 1e-5)
+    if (z.x - a.x) * (q.y - a.y) - (z.y - a.y) * (q.x - a.x) > 0: dry.append(f)   # OpenStreetMap keeps land on the left
+b.out['land'] = b.path(dry, .6, 8); b.out['water'] = b.path([line(e) for e in els if tag(e, 'waterway') == 'river'], 1)
+b.out['rail'] = b.path([line(e) for e in els if tag(e, 'railway')], .6); b.save()

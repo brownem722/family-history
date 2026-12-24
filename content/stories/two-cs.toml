@@ -1,0 +1,466 @@
+# Thomas Guthrie, Queensland Police, 1887 to 1914.
+title = "Constables and criminals"
+standfirst = "Thomas Guthrie was a Queensland policeman for twenty-seven years. In 1902 some of the people of Aramac signed a petition to be rid of him. It said he looked upon the world “to consist of two C’s, constables and criminals”."
+person = "thomas-guthrie"
+template = "beat"
+look = "serge"
+
+[views]
+state = ["queensland", 141.5, -29.2, 154.5, -15.5]
+downs = ["queensland", 148.6, -29.2, 154.0, -25.0]
+west = ["queensland", 142.0, -25.4, 150.8, -20.6]
+bay = ["moreton", 153.00, -27.68, 153.48, -27.34]
+valley = ["moreton", 152.97, -27.56, 153.30, -27.38]
+north = ["queensland", 143.6, -18.4, 147.4, -14.5]
+
+[[layer]]
+id = "base"
+plate = "queensland"
+kind = "names"
+names = [["Brisbane", 153.025, -27.47, "dot", 10, 5]]
+[[layer]]
+id = "warwick"
+plate = "queensland"
+kind = "names"
+names = [["Warwick", 152.035, -28.215, "dot", -10, 14]]
+[[layer]]
+id = "toowoomba"
+plate = "queensland"
+kind = "names"
+names = [["Toowoomba", 151.953, -27.56, "dot", -10, 2]]
+[[layer]]
+id = "goondiwindi"
+plate = "queensland"
+kind = "names"
+names = [["Goondiwindi", 150.31, -28.547, "dot", -10, 5]]
+[[layer]]
+id = "taroom"
+plate = "queensland"
+kind = "names"
+names = [["Taroom", 149.80, -25.64, "dot", -10, 5]]
+[[layer]]
+id = "aramac"
+plate = "queensland"
+kind = "names"
+names = [["Aramac", 145.24, -22.97, "dot", -10, 5]]
+[[layer]]
+id = "aramacnear"
+plate = "queensland"
+kind = "names"
+names = [["Barcaldine", 145.29, -23.555, "dot", 10, 6], ["Clermont", 147.64, -22.824, "dot", 10, 5], ["Rockhampton", 150.51, -23.38, "dot", -10, 5]]
+[[layer]]
+id = "innisfail"
+plate = "queensland"
+kind = "names"
+names = [["Innisfail", 146.03, -17.525, "dot", 10, 6]]
+[[layer]]
+id = "cairns"
+plate = "queensland"
+kind = "names"
+names = [["Cairns", 145.775, -16.92, "dot", 10, 5]]
+[[layer]]
+id = "mossman"
+plate = "queensland"
+kind = "names"
+names = [["Mossman", 145.372, -16.46, "dot", -10, 5]]
+[[layer]]
+id = "flattery"
+plate = "queensland"
+kind = "names"
+names = [["Cape Flattery", 145.35, -14.97, "dot", 10, 5]]
+[[layer]]
+id = "m1"
+plate = "queensland"
+kind = "route"
+points = [[152.035, -28.215], [151.90, -27.90], [151.953, -27.56]]
+[[layer]]
+id = "m2"
+plate = "queensland"
+kind = "route"
+points = [[151.953, -27.56], [151.20, -28.20], [150.31, -28.547]]
+[[layer]]
+id = "m3"
+plate = "queensland"
+kind = "route"
+points = [[150.31, -28.547], [149.70, -27.10], [149.80, -25.64]]
+[[layer]]
+id = "m4"
+plate = "queensland"
+kind = "route"
+points = [[153.125, -27.452], [149.8, -24.6], [145.24, -22.97]]
+[[layer]]
+id = "m5"
+plate = "queensland"
+kind = "route"
+points = [[145.24, -22.97], [149.4, -25.4], [153.27, -27.525]]
+[[layer]]
+id = "m6"
+plate = "queensland"
+kind = "route"
+points = [[153.17, -27.36], [153.45, -26.6], [153.4, -24.6], [151.3, -22.4], [149.2, -20.3], [147.3, -19.0], [146.4, -18.2], [146.15, -17.2], [145.80, -16.88]]
+[[layer]]
+id = "mkuranda"
+plate = "queensland"
+kind = "route"
+points = [[145.80, -16.88], [145.75, -16.65], [145.40, -16.44]]
+[[layer]]
+id = "mqueen"
+plate = "queensland"
+kind = "route"
+points = [[145.37, -15.02], [145.55, -15.6], [145.65, -16.3], [145.80, -16.88]]
+[[layer]]
+id = "m7"
+plate = "queensland"
+kind = "route"
+points = [[145.80, -16.88], [146.15, -17.15], [146.05, -17.50]]
+
+[[layer]]
+id = "base"
+plate = "moreton"
+kind = "names"
+names = [["Cleveland", 153.272, -27.525, "dot", -10, 14], ["Brisbane", 153.025, -27.47, "dot", -10, 12], ["Moreton Bay", 153.33, -27.40, "sea", 0, 0]]
+[[layer]]
+id = "beat"
+plate = "moreton"
+kind = "names"
+names = [["Capalaba", 153.19, -27.53, "dot", -10, 5], ["Redland Bay", 153.30, -27.61, "dot", -10, 5]]
+[[layer]]
+id = "wellington"
+plate = "moreton"
+kind = "names"
+names = [["Wellington Point", 153.238, -27.478, "dot", -10, -4]]
+[[layer]]
+id = "hemmant"
+plate = "moreton"
+kind = "names"
+names = [["Hemmant", 153.125, -27.452, "dot", 0, -14]]
+[[layer]]
+id = "valleyname"
+plate = "moreton"
+kind = "names"
+names = [["Fortitude Valley", 153.035, -27.457, "dot", 10, -6]]
+[[layer]]
+id = "m8"
+plate = "moreton"
+kind = "route"
+points = [[153.272, -27.525], [153.15, -27.50], [153.04, -27.459]]
+
+[[step]]
+date = "15 March 1887"
+place = "Toowoomba"
+view = "state"
+show = ["toowoomba"]
+title = "Number 693"
+text = "He was born at Fanore on the coast of Clare and came out on the Glamis at 18 with his parents and sisters. They settled at Toowoomba and he laboured on the railway. He applied to the police in January 1887 and was sworn in that March, aged 23."
+source = "Queensland Police Museum, from his personnel file."
+
+[[step]]
+date = "January 1890"
+place = "Warwick"
+view = "downs"
+show = ["warwick"]
+title = "One blue cattle dog"
+text = "The earliest arrest of his we’ve found. William Geary was wanted at Inglewood for stealing a blue cattle dog from Thomas Lake, and Constable T. Guthrie picked him up at the old Royal Hotel. By March he had been moved to Toowoomba. He would be moved fourteen times in all, and had only asked for two of them."
+source = "Warwick Examiner and Times, 1 February and 15 March 1890."
+
+[[step]]
+date = "11 April 1890"
+place = "Toowoomba"
+view = "downs"
+show = ["toowoomba", "m1", "warwick"]
+title = "Permission to live with his mother"
+text = "He couldn’t live away from the station without permission. He wrote to the Commissioner asking to stay with his widowed mother, a short walk off. He was her sole support, his sister was “very delicate” and couldn’t work, and he had no other friend in the colony. Somebody wrote “Granted” in the margin."
+image = "guthrie-letter-1890.jpg"
+alt = "Handwritten letter on ruled paper with the oval stamp of the Commissioner of Police and Granted written in the margin"
+credit = "The letter, stamped by the Commissioner’s office. Queensland Police Museum, CC BY 2.5 AU."
+know = "When did his father die?"
+how = """The museum says his father died in 1890, while Thomas was stationed at Toowoomba.
+
+The letter only says his mother was a widow. A Thomas Guthrie whose parents were John Guthrie and Ellen O’Connor died in Queensland on 20 September 1885. Those names match an older couple in Fanoremore, so we think that was him, two years before his son joined the police."""
+
+[[step]]
+date = "3 October 1890"
+place = "Brisbane"
+view = "downs"
+show = ["warwick", "toowoomba"]
+title = "A sailor in a borrowed cart"
+text = "A cart came round from Felix Street into Mary Street too fast for Constable Guthrie’s liking. The driver was a sailor put out of work by the strike. He said a friend with a black eye had lent it to him, and he was off to the bush for a week. Its owner, Ah Sin, had left it outside a boarding house for a few minutes. The magistrate decided it was a sailor’s joke and fined him £1."
+source = "The Telegraph, 4 October 1890. The paper gives no first name, so this could be another Constable Guthrie."
+
+[[step]]
+date = "1891"
+place = "Toowoomba"
+view = "downs"
+show = ["toowoomba"]
+title = "Three whole blank coppers"
+text = "In February he ran to the Spring Hill Hotel, where some jockeys had broken the door down on the landlady, and found they had gone. In May he gave evidence for a shop whose large black dog had bitten a woman. It wasn’t the shop’s dog, he explained. It had moved in a year before and refused to leave. In July John Kynock was heard offering to knock the works out of three policemen. When two of them walked up to him, he tried to pass the honour to his friends."
+source = "Darling Downs Gazette, 23 February, 30 May and 25 July 1891."
+
+[[step]]
+date = "18 May 1892"
+place = "Married"
+view = "downs"
+show = ["warwick", "toowoomba"]
+title = "Permission to marry"
+text = "Annie O’Mara was from Clare too, and had brothers at Warwick. A constable had to serve four or five years before he could ask to marry, and Thomas had done five. A man who got himself into a position where marriage became “a duty to him and others” was dismissed and never taken back. Catherine was born in March 1893 and Jane in July 1896."
+source = "Queensland Police Museum, quoting General Order 725."
+
+[[step]]
+date = "February 1895"
+place = "Goondiwindi"
+view = "downs"
+show = ["m2", "toowoomba", "goondiwindi"]
+title = "The Goondiwindi bushranger"
+text = "A man named Webber was supposed to have shot at another near Boolarwell, and the Warwick paper had started calling him a bushranger. He gave himself up, unarmed. Constables Guthrie and Bell brought him in."
+source = "Warwick Argus, 2 March 1895. No first name given."
+
+[[step]]
+date = "December 1897"
+place = "Taroom"
+view = "downs"
+show = ["m3", "goondiwindi", "taroom"]
+title = "Elsie"
+text = "Forty miles from Taroom, at two on a Monday morning, he arrested an Aboriginal woman the paper calls Elsie for stealing a carrier’s horse on the Miles road. She pleaded guilty and was given three months in Roma Gaol. The Queenslander’s correspondent thought the capture very clever. It’s the only thing we know about her."
+source = "The Queenslander, 25 December 1897."
+night = true
+
+[[step]]
+date = "January 1902"
+place = "Aramac"
+view = "state"
+show = ["m4", "aramac", "taroom", "goondiwindi", "toowoomba", "warwick"]
+title = "116 degrees"
+text = "From Hemmant, outside Brisbane, he was sent to take charge of Aramac, about seven hundred miles away by road. It was the worst of the great drought. The shops had recorded 116 degrees, 47 on our scale, and at night grasshoppers hit the iron roofs like hail. The local correspondent was sorry to lose Sergeant Quilter, and hoped the new man would be as genial."
+image = "aramac-1906.jpg"
+alt = "A wide empty dirt street with a general store, a saloon and a hotel along one side"
+credit = "Aramac in about 1906. Wikimedia Commons, public domain."
+source = "Western Champion, 20 January 1902."
+
+[[step]]
+date = "April 1902"
+place = "Aramac"
+view = "west"
+show = ["aramac", "aramacnear"]
+title = "Not the Kenniffs"
+text = "Patrick and James Kenniff were wanted for the murder of a constable and a station manager in the ranges to the south-east. Guthrie was ordered to look into a sighting on the Clermont road. They turned out to be two well-known scalpers, men who hunted for the bounty, both young and about six feet tall. The correspondent couldn’t see where the resemblance came in."
+source = "Western Champion, 28 April 1902."
+
+[[step]]
+date = "September 1902"
+place = "Aramac"
+view = "west"
+show = ["aramac", "aramacnear"]
+title = "The Department sends a bicycle"
+text = "He was told to turn out all the police horses, and the Department sent him a bicycle instead. “I do not know how the police are going to do their work on a bicycle,” the correspondent wrote. The roads just then were “frightfully heavy”, and riding across country was impossible."
+source = "Western Champion, 7 September 1902."
+
+[[step]]
+date = "7 February 1903"
+place = "Aramac"
+view = "west"
+show = ["aramac", "aramacnear"]
+title = "Three tins of turtle soup"
+text = "On his eleven o’clock rounds one Saturday night he found three tins of turtle soup hidden behind Brown’s store. He hid a few yards off and watched them for an hour. Then John Muller came along for his soup, and ran. He was caught with two of the tins and a key that fitted the store. Things had been going missing for two years. The soup was worth 4s 6d and the sentence was six months, suspended."
+source = "Western Champion, 15 and 22 February 1903. Morning Bulletin, 24 February 1903."
+night = true
+
+[[step]]
+date = "October 1905"
+place = "Cleveland"
+view = "bay"
+show = ["beat", "wellington"]
+title = "The seaside"
+text = "After nearly four years of Aramac he got Moreton Bay. Cleveland had a pier, a train from Brisbane and a scatter of boarding houses. His district took in the fruit farms at Wellington Point, Capalaba and Redland Bay."
+image = "cleveland-1905.jpg"
+alt = "Timber houses among gum trees behind a paling fence, with the bay beyond"
+credit = "Cleveland in about 1905. State Library of Queensland 121244."
+know = "Was he the family’s policeman on the horse?"
+how = """The family remembered an ancestor who was the police at Cleveland or Wellington Point, went about on a horse, and worked from an old building that’s now a restaurant.
+
+He was at Cleveland from October 1905 to February 1908, he covered Wellington Point, and the horse was called Zoe. The restaurant is probably the old courthouse in Paxton Street. It’s a brick building of about 1853, and the police had used it, but they moved to a new station in Passage Street in about 1880. So it was the old police station before his time. His own was replaced in the 1930s."""
+
+[[step]]
+date = "March 1906"
+place = "Wellington Point"
+view = "bay"
+show = ["wellington"]
+title = "A ton of pumpkins"
+text = "A farmer’s cottage burned down on the day he was served with a writ for debt. It was insured for £35. The farmer said it had held timber for four hundred fruit cases, ten bags of chaff and about a ton of pumpkins. Guthrie went through the ashes and reported a few pumpkins. The farmer had paid the debt, he said, before the insurance came. He put his questions to everybody at the inquiry in Cleveland, which was adjourned and, as far as we can find, never finished."
+source = "Brisbane Courier, 6 April 1906. The Telegraph, 5 April 1906."
+
+[[step]]
+date = "August 1907"
+place = "Capalaba"
+view = "bay"
+show = ["beat"]
+title = "Eighty-nine rails"
+text = "A fence on the Redland Bay road lost its rails. Guthrie found some like them beside a half-built shed at Capalaba, and the owner picked out four he said he had trimmed himself. In court the sergeant agreed that he’d never looked at the fence until it was gone, and that the two men accused were of good character. The jury acquitted them without leaving the box."
+source = "The Telegraph, 26 September 1907."
+
+[[step]]
+date = "About 1908"
+place = "Cleveland"
+view = "bay"
+show = ["beat", "wellington"]
+title = "Zoe"
+text = "He was out serving a summons when the police horse Zoe bucked him off and broke his ankle. It never came right. In February 1908 he was moved again, and Cleveland gave him a farewell in the Oddfellows’ Hall with songs and dancing. He got a Gladstone bag. Annie got a purse with money in it for the children."
+source = "Queensland Police Museum. Brisbane Courier, 22 February 1908."
+
+[[step]]
+date = "1 March 1909"
+place = "Fortitude Valley"
+view = "valley"
+show = ["valleyname", "m8"]
+title = "Off the tram"
+text = "A baker’s pony bolted down Wickham Street with an empty sulky behind it. Guthrie, 45, with the bad ankle, was going by on a tram. He jumped off, came up on the pony from behind, got hold of the reins and stopped it."
+image = "valley-tram.jpg"
+alt = "Coloured postcard of a busy corner with an electric tram, horse-drawn carts and an ornate two-storey building"
+credit = "Brunswick and Wickham streets in about 1905, with trams and horses sharing the corner. State Library of Queensland 256127."
+source = "The Telegraph, 1 March 1909."
+
+[[step]]
+date = "17 March 1911"
+place = "Cairns"
+view = "state"
+show = ["m6", "cairns", "aramac", "taroom", "goondiwindi", "toowoomba", "warwick"]
+title = "North on the Wyreema"
+text = "The whole family went up by steamer and landed on St Patrick’s Day. Cairns was a sugar port and it was the year of the big sugar strike. He’d live there, on and off, for the rest of his life."
+image = "wyreema.jpg"
+alt = "A steamer with one tall funnel at anchor, with a small launch alongside"
+credit = "The Wyreema off Cairns. State Library of Queensland 270133."
+source = "Cairns Post, 16 and 18 March 1911."
+
+[[step]]
+date = "August 1911"
+place = "Cairns wharf"
+view = "north"
+show = ["cairns", "mossman", "mkuranda"]
+title = "A man under a coil of rope"
+text = "Eighty cane cutters were aboard the Kuranda for Mossman, and there was a man hidden under a coil of rope. The crowd hooted the police, and Guthrie was kicked."
+source = "Daily Mercury, 24 August 1911."
+
+[[step]]
+date = "17 October 1911"
+place = "Cairns wharf"
+view = "north"
+show = ["cairns", "flattery", "mqueen"]
+title = "The wrong bones"
+text = "A pleasure boat called the Valda had vanished with a party of boys. A search party brought a box of bones back from the sand near Cape Flattery, and Guthrie met them on the wharf with two doctors. A crowd was waiting. By evening the doctors had put together a man in his forties and two children. They were thought to be Hannah, a lighthouse keeper from Low Isles who had put to sea with his children and never been seen again. The Valda’s boys weren’t found."
+source = "Cairns Post, 18 October 1911."
+
+[[step]]
+date = "March 1912"
+place = "Cairns Prison"
+view = "north"
+show = ["cairns"]
+title = "Superintendent and matron"
+text = "He was put in charge of Cairns Prison and Annie was appointed matron. He kept the watch-house too. In June a man came in and asked to be locked up because people were shadowing him. He came back and asked again, so Guthrie locked him up. That October he was made a full sergeant."
+source = "Townsville Daily Bulletin, 8 March 1912. Cairns Post, 28 June 1912. Northern Miner, 29 October 1912."
+
+[[step]]
+date = "December 1913"
+place = "Innisfail"
+view = "north"
+show = ["m7", "cairns", "innisfail"]
+title = "The last move"
+text = "He sailed for Innisfail eight days before Christmas to take over the station. The next August he was on holiday in Cairns when war was declared. He retired that year."
+image = "cairns-troops-1914.jpg"
+alt = "A crowd filling a wide Cairns street under big trees, marked Troops leaving Cairns"
+credit = "Seeing off the troops in Cairns, August 1914. State Library of Queensland 111112."
+source = "Cairns Post, 18 December 1913. Northern Miner, 7 August 1914."
+know = "When did he retire?"
+how = """The museum gives 1 January 1914. The papers have him still working after that. He brought a prisoner up from Innisfail in July 1914, and in August he was “at present spending a holiday in Cairns”.
+
+His own letter to the Commissioner counts twenty-seven and a half years, which from March 1887 comes to about September 1914."""
+
+[[note]]
+id = "petition"
+know = "How do we know both sides?"
+how = """His police file has the petition, the counter-petition and the inspector’s report. The file is closed until 2056, but the Queensland Police Museum could read it and quoted from all three in 2023. The museum took the page down later. The Internet Archive kept a copy.
+
+The Truth letter is separate. It’s unsigned, and Truth liked a story about a bad policeman. It says he had been at Aramac about a year when he’d been there nearly three."""
+
+[[note]]
+id = "papers"
+know = "Who sent the museum his photographs?"
+how = "The museum says his descendants passed on information about him. It doesn’t say who, and we don’t know. The two photographs have come from its page."
+
+[[question]]
+ask = "Who sent Thomas’s photographs to the Police Museum?"
+why = "One of his descendants gave the museum information about him before 2023. They may have more: letters, a medal, the full group photograph his police portrait was cut from."
+[[question]]
+ask = "Which building were you shown?"
+why = "If somebody pointed out the old police station at Cleveland to you, was it the restaurant in Paxton Street? And who told you about the horse?"
+[[question]]
+ask = "What was he like at home?"
+why = "We have what the police, the papers and Aramac thought of him. He lived until 1943, and he had grandchildren in Cairns. We don’t have a word from any of them."
+[[question]]
+ask = "Do you have a picture of Annie?"
+why = "She moved house with every transfer for twenty-two years and was matron of a prison. We haven’t found a photograph."
+
+[[source]]
+label = "Debra Austin, “Plucky Courage Part 2: Thomas Guthrie”, Queensland Police Museum, 14 February 2023 (archived copy). CC BY 2.5 AU"
+url = "https://web.archive.org/web/20230302043327/https://mypolice.qld.gov.au/museum/2023/02/14/from-the-vault-plucky-courage-part-2-thomas-guthrie/"
+[[source]]
+label = "“Aramac’s Infliction: A ‘Siberian’ Sergeant”, Truth, 1 January 1905"
+url = "https://trove.nla.gov.au/newspaper/article/199301214"
+[[source]]
+label = "Aramac: the new sergeant and the heat, January 1902"
+url = "https://trove.nla.gov.au/newspaper/article/76363366"
+[[source]]
+label = "Aramac: the Kenniff alarm, April 1902"
+url = "https://trove.nla.gov.au/newspaper/article/76365249"
+[[source]]
+label = "Aramac: the bicycle, September 1902"
+url = "https://trove.nla.gov.au/newspaper/article/76367122"
+[[source]]
+label = "Aramac: the turtle soup, February 1903"
+url = "https://trove.nla.gov.au/newspaper/article/76368701"
+[[source]]
+label = "Aramac: the hospital committee and the court house, July 1903"
+url = "https://trove.nla.gov.au/newspaper/article/76369822"
+[[source]]
+label = "Aramac: the missing fence, August 1903"
+url = "https://trove.nla.gov.au/newspaper/article/76370020"
+[[source]]
+label = "Double drowning off Redland Bay, The Telegraph, 1 January 1906"
+url = "https://trove.nla.gov.au/newspaper/article/174718668"
+[[source]]
+label = "Fire at Wellington Point, Brisbane Courier, 6 April 1906"
+url = "https://trove.nla.gov.au/newspaper/article/19443234"
+[[source]]
+label = "The fence rails, The Telegraph, 26 September 1907"
+url = "https://trove.nla.gov.au/newspaper/article/174930976"
+[[source]]
+label = "The farewell at Cleveland, Brisbane Courier, 22 February 1908"
+url = "https://trove.nla.gov.au/newspaper/article/19525533"
+[[source]]
+label = "The runaway pony, The Telegraph, 1 March 1909"
+url = "https://trove.nla.gov.au/newspaper/article/185327914"
+[[source]]
+label = "The street fight, Cairns Post, 10 July 1911"
+url = "https://trove.nla.gov.au/newspaper/article/39870627"
+[[source]]
+label = "The one-armed man, Cairns Post, 4 August 1911"
+url = "https://trove.nla.gov.au/newspaper/article/39867526"
+[[source]]
+label = "The bones from Cape Flattery, Cairns Post, 18 October 1911"
+url = "https://trove.nla.gov.au/newspaper/article/40041695"
+[[source]]
+label = "“A Christmas Cut-Up in Cairns”, Truth, 21 January 1912"
+url = "https://trove.nla.gov.au/newspaper/article/201742967"
+[[source]]
+label = "The Cosgrove case, Cairns Post, 6 September 1912"
+url = "https://trove.nla.gov.au/newspaper/article/39907965"
+[[source]]
+label = "The Cosgrove case, Cairns Post, 20 September 1912"
+url = "https://trove.nla.gov.au/newspaper/article/39915207"
+[[source]]
+label = "Elsie’s arrest, The Queenslander, 25 December 1897"
+url = "https://trove.nla.gov.au/newspaper/article/24472843"
+[[source]]
+label = "Christmas in Cairns, The Evening Telegraph, 2 January 1914"
+url = "https://trove.nla.gov.au/newspaper/article/214871401"
+[[source]]
+label = "His obituary, Cairns Post, 18 March 1943"
+url = "https://trove.nla.gov.au/newspaper/article/42381607"

@@ -246,6 +246,16 @@ who = "John Francis Browne, 1915 to 1919"
 text = "Gallipoli, gas, and the family’s story of a man smuggled out of Ireland."
 
 [[story]]
+file = "two-cs"
+side = "browne"
+title = "Constables and criminals"
+who = "Thomas Guthrie, Queensland Police, 1887 to 1914"
+text = "Turtle soup, a runaway pony, a horse called Zoe, and a town that wanted him gone."
+go = "Walk his beat"
+image = "thomas-guthrie-police.jpg"
+alt = "Sepia portrait of a policeman with a moustache in a tall white helmet"
+
+[[story]]
 file = "ravenswood"
 side = "browne"
 title = "£300 and a deaf adder"
