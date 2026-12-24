@@ -45,7 +45,11 @@ branch = "robson"
 person = "william-robson"
 from = "Wallsend, on the Tyne"
 to = "Sydney"
-text = "A pitman, his wife and a son born on the way. The ship was the Emerald Isle, so they called him Matthew Emerald."
+ship = "Emerald Isle"
+kind = "barque"
+at = 12
+text = "A pitman of the Tyne, his wife Ann, and a son born on the way. They called him Matthew Emerald, after the ship."
+facts = "501 tons. She left Plymouth on 3 September 1841 and reached Sydney two days before Christmas, 111 days out."
 route = [[-1.5, 55.0], [3, 52.2], [-6, 48.5], [-20, 25], [-20, -10], [0, -34], [20, -40], [70, -42], [120, -41], [148, -40], [151.2, -33.9]]
 
 [[voyage]]
@@ -55,7 +59,11 @@ branch = "robson"
 person = "anne-elliott"
 from = "County Tyrone"
 to = "New South Wales"
-text = "Anne, 13, and two of her sisters on the Agincourt. Their father was dead. Their mother followed them two years later on the Lady Elgin."
+ship = "Agincourt"
+kind = "barque"
+at = 33
+text = "Anne, 13, and two of her sisters. Their father was dead. Their mother followed two years later on the Lady Elgin."
+facts = "A former convict transport, 130 feet long, with 228 immigrants. She came in on 1 March 1852 with fever aboard and was put straight into quarantine inside Sydney Heads."
 route = [[-7.3, 54.6], [-10, 51], [-20, 28], [-17, -8], [1, -35], [22, -42.5], [72, -44.5], [122, -43], [149, -42.5], [151.2, -33.9]]
 
 [[voyage]]
@@ -65,7 +73,10 @@ branch = "browne"
 person = "patrick-moran"
 from = "Ballymore, County Westmeath"
 to = "South Australia"
+kind = "ship"
+at = 54
 text = "A farm labourer’s son who reached South Australia in about 1853 and followed the mines north. His son John kept snakes at the Railway Hotel, Ravenswood."
+facts = "We don’t know his ship."
 route = [[-7.7, 53.5], [-11, 50], [-21, 20], [-18, -12], [2, -36], [24, -41.5], [75, -43.5], [120, -39], [138.5, -35]]
 
 [[voyage]]
@@ -75,7 +86,11 @@ branch = "obrien"
 person = "patrick-monaghan"
 from = "Parteen, County Clare"
 to = "Moreton Bay"
-text = "Patrick, 25, Mary, 24, and baby Ellen, on the Monsoon from Liverpool. Three months at sea, then a dray in East Ipswich."
+ship = "Monsoon"
+kind = "ship"
+at = 75
+text = "Patrick, 25, Mary, 24, and baby Ellen, from Liverpool. Afterwards he drove a dray in East Ipswich."
+facts = "She landed 393 people in August 1854. They signed a letter thanking their surgeon, Dr Cumming, for his care on “a long and dreary voyage”. Three years later he traced them, and reported 66 couples still in the district and doing well."
 route = [[-8.6, 52.7], [-3, 53.4], [-9, 48], [-19, 22], [-16, -14], [4, -37.5], [28, -43], [80, -45], [130, -44.5], [150, -43], [155, -34], [153.2, -27.4]]
 
 [[voyage]]
@@ -85,7 +100,11 @@ branch = "browne"
 person = "william-bennett"
 from = "Camborne, Cornwall"
 to = "Victoria"
-text = "A copper miner’s son, probably on the Turon. He married at Ballarat and mined his way to Ravenswood."
+ship = "Turon"
+kind = "ship"
+at = 96
+text = "A copper miner’s son, probably on this ship. He married at Ballarat and mined his way to Ravenswood."
+facts = "1,200 tons, from Liverpool. She reached Melbourne on 4 January 1858."
 route = [[-5.3, 50.2], [-13, 44], [-22, 14], [-14, -18], [6, -39], [32, -44.5], [85, -46.5], [128, -42.5], [144.9, -38]]
 
 [[voyage]]
@@ -95,7 +114,14 @@ branch = "svendsen"
 person = "thomas-guthrie-elder"
 from = "Fanore, County Clare"
 to = "Queensland"
-text = "Very probably our family: Thomas, Kate and four children on the Glamis, Plymouth to Queensland, September to December."
+ship = "Glamis"
+kind = "barque"
+at = 117
+text = "Very probably our family: Thomas, Kate and four children."
+facts = "An iron barque built in Dundee in 1876. She was 91 days from Plymouth to Moreton Bay with more than 300 people, 122 of them Irish."
+image = "ship-glamis.jpg"
+alt = "A three-masted barque at anchor with her sails furled"
+caption = "The Glamis, about 1888. State Library of South Australia, PRG 1373/22/90"
 route = [[-9.3, 53.1], [-4.1, 50.3], [-14, 40], [-21.5, 8], [-11, -22], [8, -40.5], [36, -46], [90, -48], [134, -46], [152, -44], [157, -33], [153.4, -27]]
 
 [[voyage]]
@@ -105,7 +131,13 @@ branch = "svendsen"
 person = "henry-svendsen"
 from = "Hjørring, Denmark"
 to = "Maryborough"
+kind = "steamer"
+at = 89
 text = "A journeyman cabinetmaker of 26, alone, ten weeks out on a ship built for the Indian trade. He landed in January and was in Cairns the next year."
+facts = "We don’t know his ship. This is the Quetta, a mail steamer on the Queensland run, in the Suez Canal."
+image = "ship-quetta.jpg"
+alt = "A steamer with three masts and one funnel passing through the Suez Canal"
+caption = "The Quetta in the 1880s. State Library of Queensland"
 route = [[10, 57.5], [6, 56], [2, 51.5], [-8, 47], [-9.5, 37], [3, 38], [18, 35.5], [32, 31.5], [38, 21], [44, 12], [60, 9], [80, 4], [97, -2], [106, -7], [128, -10], [142.5, -10.4], [147, -18], [152.8, -25.4]]
 
 [[voyage]]
@@ -115,7 +147,14 @@ branch = "svendsen"
 person = "honoria-canning"
 from = "Mayo, by way of Fife"
 to = "Townsville"
-text = "Honoria and her sister Sarah on the Cloncurry. Their mother followed two years later, delivered Honoria’s daughter, and went home."
+ship = "Cloncurry"
+kind = "steamer"
+at = 117
+text = "Honoria and her sister Sarah. Their mother followed two years later, delivered Honoria’s daughter, and went home."
+facts = "Launched at Sunderland the year before. She left London with 431 emigrants and set them down port by port along the Queensland coast."
+image = "ship-cloncurry.jpg"
+alt = "A steamer with two masts and one funnel in harbour"
+caption = "The Cloncurry, 1890 to 1904. Australian National Maritime Museum, ANMS0047[629]"
 route = [[-9.5, 53.8], [-3, 56.3], [2.5, 53], [-7, 45.5], [-8, 36], [4, 37], [19, 34.3], [32.4, 31], [39, 19], [45.5, 11.4], [61, 6.5], [80, 1.5], [96, -5], [106, -9], [127, -11.5], [142.5, -10.8], [146.8, -19.2]]
 
 [[voyage]]
@@ -125,7 +164,14 @@ branch = "browne"
 person = "john-francis-browne"
 from = "Clonross, County Clare"
 to = "Brisbane"
+ship = "Orotava"
+kind = "liner"
+at = 101
 text = "John Francis, 19, a farmer’s son, his fare part-paid by someone already in Queensland. Ten years later he was at Gallipoli."
+facts = "An Orient liner of 5,857 tons, launched in 1889. He changed at Sydney and landed in Brisbane a week before Christmas."
+image = "ship-orotava.jpg"
+alt = "A long steamer with four masts and two funnels"
+caption = "The Orotava, photographed for a passenger’s album in 1894 or 1895. National Library of Australia, nla.obj-138604770"
 route = [[-9.1, 52.7], [-3, 51], [-10, 43], [-7, 35], [5, 38.5], [16, 37], [32.6, 30], [40, 17], [47, 12.6], [62, 11], [79, 5.5], [90, -12], [112, -33], [130, -38], [146, -40.5], [152.5, -34], [153.5, -27.5]]
 
 # Stories. "file" makes the card live; without it the card shows as still being written.

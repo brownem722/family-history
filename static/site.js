@@ -4,14 +4,16 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Front page: link the chart lines and the list
 const chart = $('.chart');
 if (chart) {
-  const items = $$('.voyages details'), lines = $$('.voyage');
-  const pick = n => { chart.classList.toggle('picked', n !== null); lines.forEach(l => l.classList.toggle('on', l.dataset.n === n)); };
+  const items = $$('.voyages details'), lines = $$('.voyage'), ships = $$('.vessel');
+  const pick = n => { chart.classList.toggle('picked', n !== null); [...lines, ...ships].forEach(l => l.classList.toggle('on', l.dataset.n === n)); };
+  const hover = n => { if (!$('.voyages details[open]')) pick(n); };
   items.forEach(d => {
-    d.addEventListener('toggle', () => pick($('.voyages details[open]')?.dataset.n ?? null));
-    d.addEventListener('mouseenter', () => { if (!$('.voyages details[open]')) pick(d.dataset.n); });
-    d.addEventListener('mouseleave', () => { if (!$('.voyages details[open]')) pick(null); });
+    d.addEventListener('toggle', () => { const now = $('.voyages details[open]'); pick(now?.dataset.n ?? null); chart.classList.toggle('reading', !!now); if (d.open) $('.ticket', d).scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' }); });
+    const shut = document.createElement('button'); shut.className = 'close'; shut.textContent = '×'; shut.setAttribute('aria-label', 'Close'); shut.onclick = () => { d.open = false; $('summary', d).focus({ preventScroll: true }); }; $('.ticket', d).append(shut);
+    d.addEventListener('mouseenter', () => hover(d.dataset.n));
+    d.addEventListener('mouseleave', () => hover(null));
   });
-  lines.forEach(l => l.addEventListener('click', () => { const d = items[l.dataset.n]; d.open = !d.open; }));
+  [...lines, ...ships].forEach(l => { l.addEventListener('click', () => { const d = items[l.dataset.n]; d.open = !d.open; }); l.addEventListener('mouseenter', () => hover(l.dataset.n)); l.addEventListener('mouseleave', () => hover(null)); });
 }
 
 // Tree

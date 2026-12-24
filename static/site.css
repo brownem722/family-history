@@ -21,6 +21,9 @@ h1,h2{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;line-heig
 .voyage .line{fill:none;stroke:var(--magenta);stroke-width:1.7;stroke-dasharray:1;animation:sail 3.2s ease-out both;transition:opacity .25s,stroke-width .25s}
 .voyage:nth-of-type(even) .line{animation-delay:.5s}.voyage circle{fill:var(--sea);stroke:var(--magenta);stroke-width:1.6;transition:opacity .25s}
 .picked .voyage{opacity:.16}.picked .voyage.on{opacity:1}.voyage.on .line{stroke-width:3.6}.voyage.on circle{fill:var(--magenta)}
+.defs{position:absolute;width:0;height:0}.h{fill:var(--ink)}.c{fill:#f7f1dc;stroke:var(--ink);stroke-width:.9}.r{fill:none;stroke:var(--ink);stroke-width:1.2}.f{fill:none;stroke:var(--ink);stroke-width:.4}.s{fill:none;stroke:var(--sea);stroke-width:.8}.m{fill:var(--ink);opacity:.35}
+.vessel{cursor:pointer;transition:opacity .25s;animation:hove .8s 2.2s ease-out both}.vessel rect{fill:transparent}.vessel text{font:600 19px Archivo,sans-serif;fill:var(--magenta);text-anchor:middle;stroke:var(--sea);stroke-width:5px;paint-order:stroke;stroke-linejoin:round}
+.picked .vessel{opacity:.2}.picked .vessel.on{opacity:1}@keyframes hove{from{opacity:0}}
 @keyframes sail{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .cartouche{position:absolute;left:41%;top:4%;width:min(35rem,40vw)}
 .cartouche h1{font-size:clamp(2rem,4.6vw,4.4rem)}.cartouche p{margin-top:.8rem;max-width:30rem}
@@ -30,7 +33,12 @@ h1,h2{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;line-heig
 .voyages{display:grid;grid-template-columns:repeat(4,1fr);gap:0 1.5rem;padding:1rem clamp(1rem,3vw,2.5rem) 0;align-items:start}
 .voyages li{border-bottom:1px solid var(--line)}.voyages summary{cursor:pointer;padding:.7rem 0;list-style:none;display:flex;gap:.7em;align-items:baseline}.voyages summary::-webkit-details-marker{display:none}
 .voyages b{font:600 1rem Archivo,sans-serif;color:var(--magenta);font-variant-numeric:tabular-nums}.voyages span{font-size:1.2rem}.voyages summary:hover span{text-decoration:underline;text-decoration-color:var(--magenta)}
-.voyages details>:not(summary){margin-bottom:.7rem;font-size:.97rem}.voyages .leg{font-style:italic}.voyages a{display:inline-block}
+.voyages summary i{color:#4d666c}.voyages details[open] summary span{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:2px}
+.ticket{position:relative;font-size:.97rem;line-height:1.5;padding-bottom:1.2rem}.ticket h2{font-size:1.7rem}.ticket div>*+*{margin-top:.55rem}.ticket .leg{font-style:italic}.ticket a{display:inline-block}
+.ticket figure{margin-bottom:.9rem}.ticket img{width:100%;filter:grayscale(1) contrast(1.05);mix-blend-mode:multiply}.ticket figcaption{font:400 .8rem/1.4 Archivo,sans-serif;color:#4d666c;margin-top:.4rem}.drawn{width:100%}.swell{fill:none;stroke:var(--line);stroke-width:.8}
+.ticket .close{position:absolute;right:0;top:0;width:2.2rem;height:2.2rem;border:0;background:var(--sea);color:inherit;font-size:1.5rem;line-height:1;cursor:pointer}.ticket .close:hover{background:var(--ink);color:#fff}
+@media(min-width:1001px){.ticket{position:absolute;z-index:3;right:clamp(1rem,3vw,2.5rem);top:1.6rem;width:min(52rem,62vw);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1.3rem;padding:1.2rem 1.4rem;background:var(--sea);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:4px;scroll-margin:2rem}.ticket figure{margin:0}.ticket h2{padding-right:1.6rem}.ticket .close{right:.3rem;top:.3rem}.reading .cartouche{visibility:hidden}}
+@media(max-width:800px){.vessel>g{transform:translateY(-16.5px) scale(1.75)}.voyages summary{flex-wrap:wrap;row-gap:0}.voyages summary i{flex-basis:100%}.vessel text{font-size:21px}}
 .note{padding:.8rem clamp(1rem,3vw,2.5rem) 0;font-size:.85rem;font-style:italic;color:#4d666c}
 .stories{padding:clamp(3rem,7vw,6rem) clamp(1rem,3vw,2.5rem);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.2rem,2.5vw,2.2rem)}.soon{grid-column:1/-1;margin-top:1.5rem}.soon ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:0 2.5rem}
 .lead.tunnel{background:#f2cdc8;color:#23262b}.lead.tunnel .who{color:#6a2c78}.lead.tunnel h2{font:400 clamp(2rem,3.8vw,3.7rem)/.95 "Goudy Bookletter 1911",serif}.lead.tunnel img{mix-blend-mode:multiply;filter:none}.lead.tunnel .go{border-color:#c5273a}.lead.tunnel:hover .go{background:#c5273a;color:#fff}
@@ -177,7 +185,7 @@ body.lantern{--sheet:#cfdcc6;--land:#efe0b4;--coast:#a4906020;--contour:#cfa566;
 .plate .dug path{transform:scale(.7)}.plate .letter{font-size:56px}
 .plan .head{grid-template-columns:minmax(0,1fr);margin-top:0}.plan h1{grid-row:auto}.sheet img{width:190%;max-width:none}.ireland thead{display:none}.ireland :is(table,tbody,tr,th,td){display:block;width:auto!important;border:0}.ireland tr{border-bottom:2px solid var(--red);padding:.6rem 0}.ireland :is(th,td){padding:.35rem 1rem}.ireland td::before{font:600 .82rem Archivo,sans-serif;display:block;color:#7a5656}.ireland td:nth-child(2)::before{content:"For"}.ireland td:nth-child(3)::before{content:"Against"}
 .cartouche{position:static;width:auto;border:0;outline:0;background:none;padding:1.4rem 1rem .2rem}.cartouche p{max-width:none}.chart{display:flex;flex-direction:column}.chart .cartouche{order:-1}.chart>svg{margin-top:1rem}
-.voyages{grid-template-columns:1fr 1fr}.voyages li:has([open]){grid-column:1/-1}.stories,.after section{grid-template-columns:minmax(0,1fr)}.after section:nth-child(even) div{order:0}
+.voyages{grid-template-columns:repeat(2,minmax(0,1fr))}.voyages li:has([open]){grid-column:1/-1}.stories,.after section{grid-template-columns:minmax(0,1fr)}.after section:nth-child(even) div{order:0}
 .opening{grid-template-columns:minmax(0,1fr);min-height:0}.opening img{max-height:62vh}
 .stage{height:52vh;height:52svh;z-index:1;border-bottom:3px solid #15181a}.steps{margin-top:0;padding:4vh 0 20vh}.step{min-height:62vh}.form{width:100%}
 .scroller{height:62vh}#card{left:.5rem;right:.5rem;width:auto;max-height:52vh}}

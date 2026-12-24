@@ -70,22 +70,34 @@ def curve(P):
         a, b, c, d = P[max(k - 1, 0)], P[k], P[k + 1], P[min(k + 2, len(P) - 1)]
         out += 'C%.1f %.1f %.1f %.1f %.1f %.1f' % (b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6, c[0] - (d[0] - b[0]) / 6, c[1] - (d[1] - b[1]) / 6, *c)
     return out
+def on_line(P, x):
+    """Height of the smooth line where it last crosses x, so a ship can sit on it."""
+    for k in range(len(P) - 2, -1, -1):
+        a, b, c, d = P[max(k - 1, 0)], P[k], P[k + 1], P[min(k + 2, len(P) - 1)]
+        q = [b, (b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6), (c[0] - (d[0] - b[0]) / 6, c[1] - (d[1] - b[1]) / 6), c]
+        for i in range(41):
+            t = i / 40; w = ((1 - t) ** 3, 3 * t * (1 - t) ** 2, 3 * t * t * (1 - t), t ** 3); px, py = (sum(w[j] * q[j][z] for j in range(4)) for z in (0, 1))
+            if abs(px - x) < 5: return py
+    sys.exit(f'No line at {x:.0f} for a ship')
 grid = ''.join(f'<path d="M{(x - W0) * SX:.0f} 0V{world["size"][1]}"/>' for x in range(0, 171, 30)) + ''.join(f'<path d="M0 {(N0 - y) * SY:.0f}H{world["size"][0]}"/>' for y in range(-30, 61, 30))
 def ancestors(i): return [i] + [y for k in ('father', 'mother') if people[i].get(k) for y in ancestors(people[i][k])]
 def front(side):
     me = site['side'][side] if side else site; mine = lambda x: not side or x.get('side', side) == side
-    routes = buttons = ''
+    routes = fleet = buttons = ''
     for n, v in enumerate(v for v in site['voyage'] if not side or v['branch'] in me['branches']):
         P = [((x - W0) * SX, (N0 - y) * SY) for x, y in v['route']]; path, a, b = curve(P), P[0], P[-1]
+        x = (v['at'] - W0) * SX; y = on_line(P, x)
         routes += f'<g class="voyage" data-n="{n}"><path class="hit" d="{path}"/><path class="line" pathLength="1" d="{path}"/><circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="4"/><circle cx="{b[0]:.1f}" cy="{b[1]:.1f}" r="4"/></g>'
-        buttons += f'''<li><details name="voyage" data-n="{n}"><summary><b>{v["year"]}</b> <span>{e(v["family"])}</span></summary>
-<p class="leg">{e(v["from"])} to {e(v["to"])}</p><p>{e(v["text"])}</p><a href="tree.html#{v["person"]}">Find them in the tree</a></details></li>'''
+        fleet += f'<g class="vessel" data-n="{n}" transform="translate({x:.1f} {y:.1f})"><g><rect x="-36" y="-46" width="72" height="68"/><use href="#{v["kind"]}" x="-36" y="-43" width="72" height="45.6"/><text y="19">{v["year"]}</text></g></g>'
+        shown = f'<img src="static/img/{v["image"]}" alt="{e(v["alt"])}" loading="lazy"><figcaption>{e(v["caption"])}</figcaption>' if v.get('image') else f'<svg class="drawn" viewBox="-14 -6 148 92" role="img" aria-label="Drawing of a sailing ship"><path class="swell" d="M-14 74Q-4 71 6 74T26 74T46 74T66 74T86 74T106 74T126 74T146 74M0 79Q8 77 16 79T32 79M60 80Q70 78 80 80T100 80"/><use href="#{v["kind"]}" width="120" height="76"/></svg><figcaption>{"A drawing. We haven’t found a picture of her." if v.get("ship") else "A drawing of the kind of ship he came on."}</figcaption>'
+        buttons += f'''<li><details name="voyage" data-n="{n}"><summary><b>{v["year"]}</b> <span>{e(v["family"])}</span>{f' <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</summary>
+<div class="ticket"><figure>{shown}</figure><div><h2>{e(v["family"])}{f', on the <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</h2><p class="leg">{e(v["from"])} to {e(v["to"])}, {v["year"]}</p><p>{e(v["text"])}</p><p>{e(v["facts"])}</p><a href="tree.html#{v["person"]}">Find them in the tree</a></div></div></details></li>'''
     tales = [s for s in site['story'] if mine(s)]
     live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h2>{e(s["title"])}</h2><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in tales if s.get('file'))
     soon = ''.join(f'<li><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in tales if not s.get('file'))
     sides = '' if side else '<p class="sides">Just one side: ' + ' or '.join(f'<a href="{k}.html">{e(x["short"].removesuffix(" side"))}</a>' for k, x in site['side'].items()) + '</p>'
     page(f'{side or "index"}.html', 'index.html', me['title'], me['intro'], 'front', side,
-         w=world['size'][0], h=world['size'][1], land=world['land'], grid=grid, routes=routes, buttons=buttons, site=e(me['title']), intro=e(me['intro']), sides=sides,
+         w=world['size'][0], h=world['size'][1], land=world['land'], grid=grid, routes=routes + fleet, ships=(ROOT / 'templates/ships.svg').read_text(encoding='utf-8'), buttons=buttons, site=e(me['title']), intro=e(me['intro']), sides=sides,
          live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', treehead=e(me['treehead']), treetext=e(me['treetext']),
          count=len({y for i in me['roots'] for y in ancestors(i)}), questions=questions(q for q in site['question'] if mine(q)))
 for side in (None, *site['side']): front(side)

@@ -7,6 +7,7 @@ A family history site. Everything readers see comes from plain text files in `co
 - **A person:** edit or add a file in `content/people/`. The file name is their id, and `father` and `mother` are other people’s ids. `standing` is `recorded`, `strong` or `lead`.
 - **A question, voyage or front-page story:** edit `content/site.toml`.
 - **A story:** add a file to `content/stories/`, then give its entry in `site.toml` a `file` line. `template` picks the page layout and `look` the styling.
+- **A ship on the chart:** each voyage has a `kind` of drawing (`ship`, `barque`, `steamer` or `liner`) and `at`, the longitude where it sits on its line. `ship`, `image`, `alt` and `caption` are optional. `tools/draw_ships.py` makes the drawings.
 - **One side of the family:** `browne.html` and `robson.html` are front pages for relatives on one side, each with its own tree. They are built from the same files. A story’s entry in `site.toml` needs a `side`; a question with no `side` appears on both; a voyage goes by its `branch`.
 - **A map in a story:** under `[views]`, name an area as `[plate, west, south, east, north]`. Add `[[layer]]` entries for routes, arrows, lines and place names, using longitude and latitude. Each `[[step]]` says which view and layers to show.
 - **Pictures:** put them in `static/img/`. Use only pictures that are public domain or that we have permission to use.
