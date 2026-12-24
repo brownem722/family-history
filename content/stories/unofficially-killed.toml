@@ -165,13 +165,19 @@ plate = "channel"
 kind = "names"
 names = [["London", -0.12, 51.51, "dot", 0, -12], ["Étaples", 1.64, 50.52, "dot", 9, 14]]
 
+[[layer]]
+id = "bulford"
+plate = "channel"
+kind = "names"
+names = [["London", -0.12, 51.51, "dot", 0, -12], ["Bulford", -1.76, 51.19, "dot", -9, 14]]
+
 [[step]]
 date = "14 Jul 1915"
 place = "Sydney"
 view = "ocean"
 show = ["orsova"]
 title = "Forty-four, near enough"
-text = "He was 43, a labourer, five foot four and three quarters and nine stone. He told the Army he was 44. His son Cecil had sailed eighteen days before him. His son Roy enlisted a month after."
+text = "He was 43, a labourer, five foot four and three quarters and nine stone. He told the Army he was 44 and named Matilda as his wife. She had left him about three years before, over his drinking. His son Cecil had sailed eighteen days before him. His son Roy enlisted a month after."
 source = "Army file; AIF Project"
 
 [[step]]
@@ -306,6 +312,15 @@ text = "Six weeks after his death he was made a batman at brigade headquarters a
 source = "Army file"
 
 [[step]]
+date = "8 Feb 1918"
+place = "Bulford"
+view = "channel"
+show = ["bulford"]
+title = "“Delete complete entry”"
+text = "He had crossed to England on leave on 24 January. On 8 February he was admitted to the Army’s hospital for venereal disease at Bulford. The card says balanitis, an inflammation, caught in London from a prostitute ten days before. He was out in five days. In August, when he was already home, the Army decided it hadn’t been venereal after all and ordered the entry deleted. The order is in the file, and so is the entry."
+source = "Army file, pages 9 to 11 and 17"
+
+[[step]]
 date = "19 Mar 1918"
 place = "London"
 view = "channel"
@@ -365,6 +380,12 @@ url = "https://aif.adfa.edu.au/showPerson?pid=259120"
 [[source]]
 label = "Harry Cecil Witton, AIF Project, UNSW Canberra"
 url = "https://aif.adfa.edu.au/showPerson?pid=330138"
+[[source]]
+label = "Matilda’s interview and the search for Edwin Arthur, 1919, in Roy’s Army file, B2455, item 8037149"
+url = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037149&S=34"
+[[source]]
+label = "A Black Swan, Truth, Sydney, 26 February 1911, page 10"
+url = "https://trove.nla.gov.au/newspaper/article/168733253"
 [[source]]
 label = "Death notice, 1937, Trove"
 url = "https://trove.nla.gov.au/newspaper/article/17443930"

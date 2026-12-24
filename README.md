@@ -13,6 +13,10 @@ A family history site. Everything readers see comes from plain text files in `co
 - **A map in a story:** under `[views]`, name an area as `[plate, west, south, east, north]`. Add `[[layer]]` entries for routes, arrows, lines and place names, using longitude and latitude. Each `[[step]]` says which view and layers to show.
 - **Pictures:** put them in `static/img/`. Use only pictures that are public domain or that we have permission to use.
 
+## Warts and all
+
+The site is for the family and doesn’t leave out the hard or embarrassing parts: drinking, desertions, separations, illness. Say what the record says and who said it.
+
 ## Living people
 
 Do not name anyone who may be living, in any text. The build stops if a person’s file has no recorded death and they were born in 1910 or later. If the family has confirmed a death but not the year, say so in a `death` line. It cannot check names typed into stories, so read those before publishing.

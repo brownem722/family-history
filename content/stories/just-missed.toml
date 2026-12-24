@@ -14,7 +14,7 @@ cecil = ["sea", "At sea"]
 roy = ["sydney", "Sydney"]
 mark = ["cecil"]
 title = "Cecil goes first"
-text = "He is 21, a horse driver from Balmain with a wife and a small son. His father enlisted three weeks before he did."
+text = "He is 21, a horse driver from Balmain with a wife and a small son. His father enlisted three weeks before he did. His parents have been apart for about three years."
 [[strand]]
 date = "14 July 1915"
 ea = ["sea", "At sea"]
