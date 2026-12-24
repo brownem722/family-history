@@ -292,11 +292,11 @@ place = "Egypt"
 view = "ocean"
 show = ["kanowna"]
 title = "Home, the first time"
-text = "Three hospitals, then the Kanowna to Australia. He could have been finished with it. In February 1916 he signed up again, and spent the rest of that year teaching other men to throw bombs."
+text = "Three hospitals, then the Kanowna to Australia. Also aboard was Cecil Robson of the 20th Battalion, shot at Gallipoli in September, whose family would later join this one by marriage. John could have been finished with it. In February 1916 he signed up again, and spent the rest of that year teaching other men to throw bombs."
 image = "kanowna.jpg"
 alt = "The white hospital ship Kanowna"
 credit = "The Kanowna. Australian War Memorial H04222"
-source = "Army file, pages 3 and 6 to 9"
+source = "Army file, pages 3 and 6 to 9; Cecil Robson’s Army file, pages 4 and 5"
 
 [[step]]
 date = "11 May 1917"
@@ -410,6 +410,8 @@ why = "He lived until 1948. Did his chest trouble him? Did he ever talk about th
 
 [[source]]
 label = "Army file, National Archives of Australia, B2455, item 3131318"
+[[source]]
+label = "Cecil Robson’s Army file, National Archives of Australia, B2455, item 8037152"
 [[source]]
 label = "AIF Project, UNSW"
 url = "https://aif.adfa.edu.au/showPerson?pid=36376"
