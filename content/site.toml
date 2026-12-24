@@ -206,6 +206,16 @@ who = "Cecil Robson, Gallipoli, 1915"
 text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
 
 [[story]]
+file = "just-missed"
+side = "robson"
+go = "Follow all three"
+image = "patches.jpg"
+alt = "Three cloth colour patches: brown over green, a white and green diamond, and light blue over dark blue"
+title = "Just missed"
+who = "Edwin Arthur, Cecil and Roy Robson, 1915 to 1918"
+text = "A father and two sons went to the same war. We looked for a day when any two of them were in the same place."
+
+[[story]]
 file = "unofficially-killed"
 side = "robson"
 go = "Read his card"

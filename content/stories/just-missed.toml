@@ -1,0 +1,158 @@
+# Edwin Arthur, Cecil and Roy Robson side by side, 1915 to 1918.
+# Each strand is a row. ea, cecil and roy are [colour, label] for where each man was from that date; leave one out if he hadn't moved.
+# mark says who the row is about. Colours: sydney, sea, egypt, gallipoli, france, england, blank, end.
+title = "Just missed"
+standfirst = "Edwin Arthur Robson and his sons Cecil and Roy all went to the war between June and December 1915. We have followed the three of them through their files, looking for a day when any two were in the same place."
+person = "edwin-arthur-robson"
+template = "strands"
+look = "wool"
+
+[[strand]]
+date = "26 June 1915"
+ea = ["sydney", "Sydney"]
+cecil = ["sea", "At sea"]
+roy = ["sydney", "Sydney"]
+mark = ["cecil"]
+title = "Cecil goes first"
+text = "He is 21, a horse driver from Balmain with a wife and a small son. His father enlisted three weeks before he did."
+[[strand]]
+date = "14 July 1915"
+ea = ["sea", "At sea"]
+mark = ["ea"]
+title = "Eighteen days behind"
+text = "Edwin Arthur sails on the Orsova. Roy enlists a month later, at 19."
+[[strand]]
+date = "22 August 1915"
+ea = ["blank", "Not known"]
+cecil = ["gallipoli", "Gallipoli"]
+mark = ["cecil"]
+title = "Cecil lands at Anzac"
+text = "The Osmanieh brings his battalion over from Lemnos. Four days later it takes over the trenches at Russell’s Top."
+[[strand]]
+date = "5 September 1915"
+cecil = ["egypt", "Egypt"]
+mark = ["ea", "cecil"]
+title = "Hospital at Heliopolis"
+text = "Cecil has been shot. He is in hospital in Egypt for six weeks. His father’s file is blank from July to the end of October. New men usually trained in Egypt first, so he may have been a short ride away. Nothing says he visited."
+[[strand]]
+date = "30 October 1915"
+ea = ["gallipoli", "Gallipoli"]
+cecil = ["sea", "At sea"]
+mark = ["ea", "cecil"]
+title = "Eight weeks late"
+text = "Edwin Arthur joins his battalion at Anzac. It has just been landed there by the Osmanieh. Cecil left Suez for home ten days ago."
+[[strand]]
+date = "20 December 1915"
+ea = ["sea", "Lemnos"]
+cecil = ["sydney", "Sydney"]
+roy = ["sea", "At sea"]
+mark = ["ea", "roy"]
+title = "One out, one in"
+text = "At ten to three in the morning the last of Edwin Arthur’s battalion leave their trenches at Gallipoli. The same day Roy sails from Sydney on the Suevic."
+[[strand]]
+date = "4 March 1916"
+ea = ["egypt", "Egypt"]
+roy = ["egypt", "Egypt"]
+mark = ["ea", "roy"]
+title = "Thirty-five miles"
+text = "Roy joins the 13th Battalion at Tel-el-Kebir. The 3rd has moved from there to Serapeum, on the Suez Canal, and his father with it. In Sydney four days later the Army discharges Cecil on a pension."
+[[strand]]
+date = "28 March 1916"
+ea = ["france", "France"]
+mark = ["ea", "roy"]
+title = "Serapeum, a week too late"
+text = """
+The 13th marches to Serapeum. It takes three days over heavy sand, and the diary says the men finish very fatigued. The 3rd left the camp a week ago, and lands at Marseilles the same day.
+
+The 3rd has left something behind for them: 44 men, part of a quota from its brigade. The 13th’s diary calls them the rejects. “Physique & training very bad.”
+"""
+[[strand]]
+date = "July and August 1916"
+roy = ["france", "France"]
+mark = ["ea", "roy"]
+title = "Three weeks apart at Pozières"
+text = "The 3rd attacks on 23 July and comes out on the 26th. The 13th goes forward from the same village on the night of 12 August, and Roy is wounded. We don’t know if his father was there in July."
+[[strand]]
+date = "To September 1917"
+roy = ["england", "England"]
+mark = ["ea", "roy"]
+title = "Thirteen months"
+text = "Roy is in hospitals and depots in England. His father stays in France, some of the time as a cook."
+[[strand]]
+date = "24 October 1917"
+ea = ["france", "Belgium"]
+roy = ["france", "Belgium"]
+mark = ["ea", "roy"]
+title = "Ypres"
+text = """
+This is as close as we can get them. The 3rd is camped by the canal near Ypres. The 13th comes out of the line, spends the night of the 23rd at the infantry barracks in the town, and leaves by bus on the 24th.
+
+That is the day Edwin Arthur’s nephew Harry Witton says his uncle was killed. We don’t know if Roy heard. He may have seen his father that week and known better.
+"""
+image = "ypres-railway.jpg"
+alt = "A small steam engine under a tarpaulin pulls open trucks full of soldiers past a flooded crater"
+credit = "Australian pioneers on a light railway near Ypres. Australian War Memorial E01216"
+[[strand]]
+date = "26 March 1918"
+ea = ["england", "England"]
+roy = ["france", "France"]
+mark = ["ea", "roy"]
+title = "Changing places"
+text = "Edwin Arthur is in England, waiting for a ship home. Roy’s battalion is rushed to Hébuterne to stop the German advance. He probably wins his medal there."
+[[strand]]
+date = "26 May 1918"
+ea = ["sea", "At sea"]
+mark = ["ea", "roy"]
+title = "The Suevic again"
+text = "Roy’s name is on the list for the Military Medal ribbon, presented by General Birdwood near Amiens. His father is on his way home in the ship that took Roy to the war."
+image = "suevic-dazzle.jpg"
+alt = "A four-masted steamship painted in jagged black and white shapes"
+credit = "The Suevic in wartime dazzle paint. State Library of New South Wales"
+[[strand]]
+date = "7 July 1918"
+ea = ["sydney", "Sydney"]
+roy = ["end", ""]
+mark = ["roy"]
+title = "Vaire Wood"
+text = "Roy is killed in France, aged 20. His father has been home for a month."
+[[strand]]
+date = "11 August 1918"
+mark = ["ea", "cecil", "roy"]
+title = "Page 15"
+text = "The Sun prints Roy’s picture. It says his brother is a recruiting sergeant and his father, Private E. A. Robson, “recently returned wounded”. It is the only place we have found all three of them together."
+image = "sun-1918.jpg"
+alt = "Newspaper cutting with an oval portrait of Roy Robson"
+credit = "Sun, Sydney, 11 August 1918"
+
+[[question]]
+ask = "Did Roy and his father ever meet at the war?"
+why = "Egypt in early 1916 and Ypres in October 1917 are the best chances. A letter, a postcard or a photograph of the two in uniform would settle it."
+[[question]]
+ask = "Did they write to each other?"
+why = "Roy’s last letter to his mother was quoted in the Sun. We haven’t heard of any others."
+[[question]]
+ask = "Is there a picture of Cecil in uniform?"
+why = "Roy’s is the only photograph we have of the three."
+
+[[source]]
+label = "Army files, National Archives of Australia, B2455: Edwin Arthur 8037166, Cecil 8037152, Roy 8037149"
+[[source]]
+label = "3rd Battalion war diaries, Australian War Memorial, AWM4 23/20"
+url = "https://www.awm.gov.au/collection/RCDIG1007915"
+[[source]]
+label = "13th Battalion war diary, March 1916, AWM4 23/30/17"
+url = "https://www.awm.gov.au/collection/RCDIG1004141"
+[[source]]
+label = "13th Battalion war diary, October 1917, AWM4 23/30/36"
+url = "https://www.awm.gov.au/collection/RCDIG1004552"
+[[source]]
+label = "20th Battalion war diary, July and August 1915, AWM4 23/37/1"
+[[source]]
+label = "Red Cross Wounded and Missing file, Australian War Memorial, 1DRL/0428"
+url = "https://www.awm.gov.au/collection/RCDIG1051618"
+[[source]]
+label = "M.M.’s Sacrifice, Sun, Sydney, 11 August 1918, page 15"
+url = "https://trove.nla.gov.au/newspaper/article/221422642"
+[[source]]
+label = "Colour patch of the 3rd Battalion, Australian War Memorial"
+url = "https://www.awm.gov.au/collection/C352074"
