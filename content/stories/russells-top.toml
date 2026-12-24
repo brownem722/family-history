@@ -108,6 +108,12 @@ show = ["berrima"]
 title = "A horse driver from Balmain"
 text = "He told the Army he was 22. He was 21, with a wife and a son of two. He sailed on the Berrima with D Company of the 20th Battalion, one month after his medical."
 source = "Army file, page 1; embarkation roll"
+know = "Where did his wife go?"
+how = """To her mother-in-law, by the look of it. Cecil gave Alice’s address as 76 Mansfield Street, Balmain. Somebody crossed it out and wrote care of Mrs Robson, Gladesville. That was Matilda. Cecil also signed over at least three-fifths of his pay to Alice and the children."""
+see = [["The form", "cecil-file", 2]]
+clip = "clip-alice-address.jpg"
+clip_alt = "Handwritten answer: wife, Alice Robson, with an address in Balmain crossed out and Gladesville written below"
+clip_credit = "National Archives of Australia, B2455"
 
 [[step]]
 date = "16 Aug 1915"
@@ -174,6 +180,9 @@ image = "woodhill-sunken-trench.jpg"
 alt = "Four soldiers resting in a deep trench, their rifles leaning against the sandbags"
 credit = "Men of the 20th Battalion, from the album of Geoffrey Woodhill of D Company. Australian War Memorial P12414.020.004"
 source = "20th Battalion war diary, September 1915; Army file, pages 5 and 7"
+know = "Why are there two answers?"
+how = """His battalion reported the lower back. The hospital ship, which had him in front of it, reported the buttock. The battalion also dated it the 6th, a day after the ship says he came aboard."""
+see = [["Both reports", "cecil-file", 6]]
 
 [[step]]
 date = "5 Sep 1915"
@@ -187,6 +196,14 @@ alt = "Army medical men crowded on the deck of a ship, some smoking pipes"
 credit = "Medical staff on the Salta. Australian War Memorial C00515"
 source = "Army file, pages 4, 5 and 14"
 
+[[note]]
+id = "pension"
+know = "How do we know what he was paid?"
+how = """The pension office sent the Army a slip each time it changed. He started on £52 a year. In June 1916 that went up to £3 a fortnight, with more for Alice and the children. In July 1917 everybody’s was cut by a quarter.
+
+The last page to be added is from April 1949, when the Repatriation Commission in Melbourne asked for his papers by telegram. He died seven weeks later."""
+see = [["1916", "cecil-file", 12], ["1917", "cecil-file", 11], ["1949", "cecil-file", 10]]
+
 [[question]]
 ask = "Did Cecil limp?"
 why = "His right leg was still weak when he was sent home. We don’t know if it ever recovered."
@@ -199,6 +216,7 @@ why = "He belonged to the Army and Navy Club at St Kilda in the 1940s."
 
 [[source]]
 label = "Army file, National Archives of Australia, B2455, item 8037152"
+url = "cecil-file.html"
 [[source]]
 label = "20th Battalion war diary, July to August 1915, Australian War Memorial, AWM4 23/37/1"
 url = "https://www.awm.gov.au/collection/C1356708"

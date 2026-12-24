@@ -1,12 +1,13 @@
 # Roy Robson, 13th Battalion, 1915 to 1918.
 # Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
 title = "Sixteen hours"
-standfirst = "Roy Robson of Gladesville, Cecil’s younger brother, manned a machine gun for sixteen hours in the spring of 1918. He was killed that July, aged 20."
+standfirst = "Roy Robson of Gladesville, Cecil’s younger brother, manned a machine gun for sixteen hours in the spring of 1918. He was killed that July, aged 21."
 person = "edwin-arthur-robson"
 template = "sixteen"
 look = "tunnel cutting"
 
 [views]
+ireland = ["channel", -13.2, 49.7, 4.2, 54.0]
 ocean = ["oceans", 0, -46, 166, 50]
 pozieres = ["somme", 2.60, 49.965, 2.86, 50.085]
 march = ["somme", 2.44, 50.085, 2.80, 50.235]
@@ -15,6 +16,11 @@ cemetery = ["hebuterne", 2.618, 50.109, 2.670, 50.1325]
 river = ["somme", 2.24, 49.82, 2.68, 50.00]
 wood = ["hamel", 2.503, 49.871, 2.596, 49.913]
 
+[[layer]]
+id = "fermoy"
+plate = "channel"
+kind = "names"
+names = [["Fermoy", -8.275, 52.137, "dot", 9, 5], ["Perham Down", -1.63, 51.24, "dot", 9, 14], ["London", -0.12, 51.51, "dot", 9, -4]]
 [[layer]]
 id = "suevic"
 plate = "oceans"
@@ -207,13 +213,16 @@ dx = 14
 dy = -14
 
 [[step]]
-date = "20 Dec 1915"
+date = "Dec 1915"
 place = "Sydney"
 view = "ocean"
 show = ["suevic"]
-title = "A storeman, aged 19"
-text = "He enlisted in August 1915 and sailed on the Suevic five days before Christmas. His brother Cecil had just been brought home wounded from Gallipoli."
+title = "A storeman, nearly 19"
+text = "He enlisted in August 1915. He was five foot three, weighed eight stone five and was pale, according to the Army. He sailed on the Suevic a few days before Christmas. His brother Cecil had just been brought home wounded from Gallipoli."
 source = "Army file; embarkation roll"
+know = "What day did he sail?"
+how = """The embarkation roll says 20 December. A card in his Army file says the 22nd. Another page says what looks like the 23rd. We have gone with “a few days before Christmas”."""
+see = [["The card", "roy-file", 72], ["The other page", "roy-file", 10]]
 
 [[step]]
 date = "8 Jun 1916"
@@ -231,8 +240,33 @@ view = "pozieres"
 show = ["mouquet"]
 night = true
 title = "Until half past two"
-text = "At half past ten on the night of the 12th the battalion went forward from Pozières towards Mouquet Farm and took a German dugout full of shells. The German guns replied until half past two. About eighty of the battalion were wounded over the two days, and Roy was one of them. He was shot in the scrotum, and the Army called it severe. It was thirteen months before he saw his battalion again, on 10 September 1917."
+text = "At half past ten on the night of the 12th the battalion went forward from Pozières towards Mouquet Farm and took a German dugout full of shells. The German guns replied until half past two. About eighty of the battalion were wounded over the two days, and Roy was one of them. He was hit in both arms and the scrotum. It was thirteen months before he saw his battalion again."
 source = "13th Battalion war diary, August 1916; Army file"
+know = "How do we know where he was hit?"
+how = """It depends which doctor you read. The hospital ship put down gunshot wounds of the arms. Newcastle put down a severe gunshot wound of the scrotum, after somebody wrote “thigh” and crossed it out. In January a depot doctor wrote shell shock, with both arms fractured and wounded.
+
+Matilda was told about the scrotum by telegram."""
+see = [["The depot’s list", "roy-file", 16], ["The telegrams", "roy-file", 27]]
+clip = "clip-shell-shock.jpg"
+clip_alt = "Handwritten hospital table: Shell shock, fract and wds both arms, 14.8.16"
+clip_credit = "National Archives of Australia, B2455"
+
+[[step]]
+date = "29 May 1917"
+place = "Fermoy, Ireland"
+view = "ireland"
+show = ["fermoy"]
+title = "Absent without leave"
+text = "His depot in Wiltshire reported him missing. He was in the military hospital at Fermoy, in County Cork, having an operation. He was there for 41 days. The Army wrote to ask what punishment he had been given, and took until the next May to cross the entry out. He rejoined his battalion on 10 September."
+source = "Army file, pages 4, 5 and 18"
+know = "How do we know he wasn’t absent?"
+how = """The hospital’s own record has him admitted on 29 May 1917, the day he was reported missing. It was for a fistula, his third operation that year, and he “made a good recovery”. Nothing says why he was in Ireland.
+
+Nine days earlier he had made a will in his pay book, leaving everything to his mother."""
+see = [["The crossed-out entry", "roy-file", 4], ["The hospital record", "roy-file", 18], ["The will", "roy-file", 64]]
+clip = "clip-absent-error.jpg"
+clip_alt = "Army form with the line Absent without leave ruled out in red, and Reported in error written across it"
+clip_credit = "National Archives of Australia, B2455"
 
 [[step]]
 date = "26 Mar 1918"
@@ -330,8 +364,16 @@ place = "Pioneer Switch"
 view = "wood"
 show = ["won", "relief"]
 title = "Killed in action"
-text = "They were relieved at ten past midnight. Most of the battalion went back to rest, with baths at Corbie, clean underclothing and a visit from the French Prime Minister. B Company was left in a trench nearer the front, Pioneer Switch. Roy’s Army file says he was killed on the 7th. The Sun said the 6th. Nothing we have found says how."
+text = "They were relieved at ten past midnight. Most of the battalion went back to rest, with baths at Corbie, clean underclothing and a visit from the French Prime Minister. B Company was left in a trench nearer the front, Pioneer Switch. Roy was killed that day by a shell. The Sun said it was the 6th."
 source = "13th Battalion war diary, July 1918; Army file"
+know = "How do we know it was a shell?"
+how = """His commanding officer, Lieutenant Colonel Marks, said so on a form. He also says it was near Daours, where Roy is buried. That is about four miles west of the trench where B Company was left, so either Roy wasn’t with them or the colonel was naming the nearest place anyone would know.
+
+Matilda was sent the details in February 1919, seven months later."""
+see = [["The form", "roy-file", 21], ["The letter to Matilda", "roy-file", 57]]
+clip = "clip-killed-by-shell.jpg"
+clip_alt = "Typed form: L/Cpl Robson was killed by shell-fire on the 7th July 1918 near Daours"
+clip_credit = "National Archives of Australia, B2455"
 
 [[step]]
 date = "July 1918"
@@ -344,13 +386,30 @@ image = "daours-poppies.jpg"
 alt = "Wooden crosses standing in long grass and poppies under dark trees"
 credit = "Soldiers’ graves near Daours, June 1918. Australian War Memorial E02648"
 source = "Army file"
+know = "What did his mother get?"
+how = """Photographs of the grave, twice, with an apology that the cross left out his medal. In 1924 the printed register of the cemetery left it out too. The Army in Melbourne wrote to London to have it put in.
+
+It also sent her an order form, in case she wanted to buy a copy."""
+see = [["The photographs", "roy-file", 53], ["The register", "roy-file", 47], ["London’s reply", "roy-file", 43]]
+
+[[note]]
+id = "parcel"
+know = "How do we know what he had?"
+how = """The Army’s kit store in Hammersmith listed everything in the sealed parcel that came from the field. It went by sea to Melbourne and on to Gladesville by parcel post, with a warning to check the seals before opening it. She sent back the receipt."""
+see = [["The list", "roy-file", 58], ["The receipt", "roy-file", 54]]
+clip = "clip-matilda-receipt.jpg"
+clip_alt = "Printed receipt for one package, signed Matilda Robson, 24/3/19 March"
+clip_credit = "National Archives of Australia, B2455"
 
 [[question]]
+ask = "Who has Roy’s diary?"
+why = "Matilda signed for it on 24 March 1919, with his notebook, his photographs and an American soldier’s ballad book."
+[[question]]
 ask = "Where did Roy’s medal go?"
-why = "In January 1920 the Army recommended giving it to his mother, Matilda, at Gladesville."
+why = "The Army posted it to Sydney for Matilda in January 1920. By 1923 she had been sent his other two medals, a scroll and a bronze plaque with his name on it."
 [[question]]
 ask = "Did anyone keep his letters?"
-why = "The Sun quoted the last one, so Matilda had it in August 1918."
+why = "The Sun quoted the last one he sent, and there were others in the parcel."
 [[question]]
 ask = "Is there a better photograph?"
 why = "The newspaper worked from a studio portrait. We only have the printed copy."
@@ -360,6 +419,7 @@ label = "M.M.’s Sacrifice, Sun, Sydney, 11 August 1918, page 15"
 url = "https://trove.nla.gov.au/newspaper/article/221422642"
 [[source]]
 label = "Army file, National Archives of Australia, B2455, item 8037149"
+url = "roy-file.html"
 [[source]]
 label = "13th Battalion war diary, August 1916, Australian War Memorial, AWM4 23/30/22"
 url = "https://www.awm.gov.au/collection/RCDIG1004147"

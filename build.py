@@ -3,6 +3,7 @@
 content/site.toml        front page, voyages, questions
 content/people/*.toml    one file per ancestor; the file name is their id
 content/stories/*.toml   one file per story
+content/papers/*.md      transcripts of old files, listed under [[paper]] in site.toml
 """
 import html, json, math, re, shutil, sys, tomllib
 from pathlib import Path
@@ -36,6 +37,20 @@ bad += [f'story {s["title"]}: no file' for s in site['story'] if s.get('file') a
 for n, s in stories.items():
     for x in s.get('step', []) + s.get('after', []) + s.get('row', []) + s.get('strand', []):
         if x.get('image') and not (ROOT / 'static/img' / x['image']).exists(): bad.append(f'{n}: missing {x["image"]}')
+papers = {p['file']: p for p in site['paper']}
+anchors = {f: set(re.findall(r'^## Pages? (\d+)', (ROOT / f'content/papers/{f}.md').read_text(encoding='utf-8'), re.M)) for f in papers}
+def notes_in(x):
+    if isinstance(x, dict):
+        if x.get('know'): yield x
+        for v in x.values(): yield from notes_in(v)
+    elif isinstance(x, list):
+        for v in x: yield from notes_in(v)
+for n, s in [*stories.items(), *people.items()]:
+    for x in notes_in(s):
+        if not x.get('how'): bad.append(f'{n}: “{x["know"]}” has no answer')
+        if x.get('clip') and not (ROOT / 'static/img' / x['clip']).exists(): bad.append(f'{n}: missing {x["clip"]}')
+        for text, f, *pg in x.get('see', []):
+            if f not in papers or (pg and str(pg[0]) not in anchors[f]): bad.append(f'{n}: no transcript {f} {pg}')
 if bad: sys.exit('Not built:\n  ' + '\n  '.join(bad))
 
 # ---------- pieces ----------
@@ -43,6 +58,12 @@ import hashlib
 VERSION = hashlib.md5(b''.join((ROOT / 'static' / f).read_bytes() for f in ('site.css', 'site.js'))).hexdigest()[:8]   # so browsers fetch new styles and script after a change
 def mail(subject): return f'mailto:{site["email"]}?subject={quote(subject)}'
 def paras(t): return ''.join(f'<p>{e(x.strip())}</p>' for x in t.strip().split('\n\n'))
+def know(x):
+    """A small question the reader can open, with how we know and where to read it."""
+    if not x.get('know'): return ''
+    see = ''.join(f'<a href="{f}.html{f"#page-{pg[0]}" if pg else ""}">{e(text)}</a>' for text, f, *pg in x.get('see', []))
+    shown = f'<figure><img src="static/img/{x["clip"]}" alt="{e(x["clip_alt"])}" loading="lazy"><figcaption>{e(x["clip_credit"])}</figcaption></figure>' if x.get('clip') else ''
+    return f'<details class="know"><summary>{e(x["know"])}</summary><div>{shown}{paras(x["how"])}{f"<p class=see>{see}</p>" if see else ""}</div></details>'
 def life(p):
     if p['born'] and p['died']: return f'{p["born"]} – {p["died"]}'
     if p.get('death'): return f'{p["born"]} – year not recorded'
@@ -226,16 +247,16 @@ for n, s in stories.items():
         if s['look'].split()[0] in ('tunnel', 'snake', 'lantern'): top = f'<p class="date"><span>Date</span>{e(x["date"])}</p><p><span>Place</span>{e(x["place"])}</p>'
         else: top = f'<p>{e(x.get("unit", "61 Aust. Inf. Bn."))}</p><p class="date"><span>Date</span>{e(x.get("date", "1942"))}</p>' + (f'<p class="time"><span>Time</span>{e(x["time"])}</p>' if x.get('time') else '')
         steps += f'''<li class="step" data-view="{x["view"]}" data-show="{" ".join(x["show"])}"{" data-night" if x.get("night") else ""}><article class="form"><header>{top}</header>
-{f'<p class="mark">{e(x["mark"])}</p>' if x.get("mark") else ""}<h2>{e(x["title"])}</h2><p>{e(x["text"])}</p>{"<p><a href=%s.html>%s</a></p>" % (x["story"], e(x["link"])) if x.get("story") else ""}{img}{f'<p class="from">{e(x["source"])}</p>' if x.get("source") else ""}</article></li>'''
+{f'<p class="mark">{e(x["mark"])}</p>' if x.get("mark") else ""}<h2>{e(x["title"])}</h2><p>{e(x["text"])}</p>{"<p><a href=%s.html>%s</a></p>" % (x["story"], e(x["link"])) if x.get("story") else ""}{img}{f'<p class="from">{e(x["source"])}</p>' if x.get("source") else ""}{know(x)}</article></li>'''
     after = ''
     for x in s.get('after', []):
         fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["caption"])}</figcaption></figure>' if x.get('image') else ''
-        after += f'<section class="{"plain" if not fig else ""}"><div><h2>{e(x["title"])}</h2>{"<p class=tag>Family memory</p>" if x.get("kind") == "family" else ""}{paras(x["text"])}</div>{fig}</section>'
+        after += f'<section class="{"plain" if not fig else ""}"><div><h2>{e(x["title"])}</h2>{"<p class=tag>Family memory</p>" if x.get("kind") == "family" else ""}{paras(x["text"])}{know(x)}</div>{fig}</section>'
     src = ''.join(f'<li><a href="{e(x["url"])}">{e(x["label"])}</a></li>' if x.get('url') else f'<li>{e(x["label"])}</li>' for x in s['source'])
     rows = ''   # a story told as two lives side by side: who is one of the two, or both
     for i, x in enumerate(s.get('row', []), 1):
         fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
-        rows += f'<li class="{x["who"]}{" pictured" if fig else ""}" style="--n:{i}"><div><p class="when">{e(x["date"])}</p><h3>{e(x["title"])}</h3>{paras(x["text"])}</div>{fig}</li>'
+        rows += f'<li class="{x["who"]}{" pictured" if fig else ""}" style="--n:{i}"><div><p class="when">{e(x["date"])}</p><h3>{e(x["title"])}</h3>{paras(x["text"])}{know(x)}</div>{fig}</li>'
     strands, now = '', {}   # three lives as ribbons: a man keeps his last place until a row moves him
     for x in s.get('strand', []):
         lanes = ''
@@ -243,10 +264,42 @@ for n, s in stories.items():
             moved = k in x; now[k] = x.get(k, now.get(k)); lanes += f'<span class="{now[k][0]}{" on" if k in x["mark"] else ""}">{e(now[k][1]) if moved else ""}</span>'
         cols = [('ea', 'cecil', 'roy').index(k) for k in x['mark']]
         fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
-        strands += f'<li><div class="lanes" style="--a:{min(cols)};--b:{max(cols)}">{lanes}</div><div class="tell"><p class="when">{e(x["date"])}</p><h2>{e(x["title"])}</h2>{paras(x["text"])}{fig}</div></li>'
+        strands += f'<li><div class="lanes" style="--a:{min(cols)};--b:{max(cols)}">{lanes}</div><div class="tell"><p class="when">{e(x["date"])}</p><h2>{e(x["title"])}</h2>{paras(x["text"])}{know(x)}{fig}</div></li>'
     side = entry[n].get('side'); cards = [x for x in site['story'] if x.get('file')]; k = [x['file'] for x in cards].index(n)
     other = next((x for x in cards[k + 1:] + cards[:k] if not side or x.get('side', side) == side), None)
     onward = f'<p class="onward">Next story: <a href="{other["file"]}.html">{e(other["title"])}</a></p>' if other else ''
     page(n + '.html', s['template'] + '.html', f'{s["title"]} · {(site["side"][side] if side else site)["title"]}', s['standfirst'], s['look'], side, entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
-         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'])
+         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], **{'note_' + x['id']: know(x) for x in s.get('note', [])})
+
+# ---------- transcripts ----------
+def inline(t):
+    t = e(t); t = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'<a href="\2">\1</a>', t); t = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', t)
+    for a, b in ((r'\*\*(.+?)\*\*', r'<b>\1</b>'), (r'\*(\[.+?\])\*', r'<i class="ed">\1</i>'), (r'\*(.+?)\*', r'<i>\1</i>'), (r'~~(.+?)~~', r'<s>\1</s>'), (r'`(.+?)`', r'<code>\1</code>')): t = re.sub(a, b, t)
+    return t
+def markdown(t, scan='', shift=0):
+    """Just the Markdown the transcripts use. Each '## Page 3' gets an address and a link to the scan."""
+    out, items = '', ''
+    for b in re.split(r'\n\s*\n', t.strip()):
+        rows = b.strip().split('\n')
+        if rows[0].startswith('#'):
+            h = rows[0].lstrip('# '); m = re.match(r'Pages? (\d+)', h); at = f' id="page-{m[1]}"' if m else ''
+            link = f' <a class="scan" href="{e(scan)}{int(m[1]) + shift}">See the scan</a>' if m and scan and int(m[1]) + shift > 0 else ''
+            level = 'h3' if rows[0].startswith('###') else 'h2'
+            out += f'<{level}{at}>{inline(h)}</{level}>{link}'; items += f'<li><a href="#page-{m[1]}">{inline(h)}</a></li>' if m else ''
+            rows = rows[1:]
+            if not rows: continue
+        if rows[0].startswith('|'):
+            cells = [[inline(c.strip()) for c in re.split(r'(?<!\\)\|', r.strip().strip('|'))] for r in rows if not re.fullmatch(r'[|\s:-]+', r)]
+            cells = [[c.replace('\\|', '|') for c in r] for r in cells]
+            out += '<div class="grid-table"><table><thead><tr>' + ''.join(f'<th>{c}</th>' for c in cells[0]) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in cells[1:]) + '</tbody></table></div>'
+        elif rows[0].startswith('- '): out += '<ul>' + ''.join(f'<li>{inline(r[2:])}</li>' for r in rows) + '</ul>'
+        elif rows[0].startswith('>'): out += '<blockquote>' + '<br>'.join(inline(r.lstrip('> ')) for r in rows) + '</blockquote>'
+        else: out += '<p>' + '<br>'.join(map(inline, rows)) + '</p>'
+    return out, items
+for f, p in papers.items():
+    text = (ROOT / f'content/papers/{f}.md').read_text(encoding='utf-8').split('\n', 1)[1]
+    body, items = markdown(text, p.get('scan', ''), p.get('shift', 0))
+    page(f + '.html', 'paper.html', f'{p["title"]} · {site["title"]}', p['text'], 'paper', heading=e(p['title']), standfirst=e(p['text']), items=items, text=body)
+page('papers.html', 'papers.html', 'The old files · ' + site['title'], 'Old files about the family, typed out page by page.', 'paper',
+     papers=''.join(f'<li><p class="who">{e(p["who"])}</p><h2><a href="{f}.html">{e(p["title"])}</a></h2><p>{e(p["text"])}</p></li>' for f, p in papers.items()))
 print(f'Built {len(list(DIST.glob("*.html")))} pages, {len(people)} people, into {DIST}')

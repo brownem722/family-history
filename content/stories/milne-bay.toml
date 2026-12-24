@@ -152,6 +152,11 @@ view = "coral"
 show = ["evacuated"]
 title = "South, on a white ship"
 text = "Eleven days after he was shot, the hospital ship took him out of the bay. He was in a Brisbane hospital by the 14th. His battle had lasted two days."
+know = "What did his family get?"
+how = """In April 1943 the Army sent a Female Relative’s Badge to his wife Lila, at Woody Point, and another to his mother Alice, in Sydney. Both signed for them. Alice blotted hers and had to write Robson again."""
+clip = "clip-alice-badge.jpg"
+clip_alt = "Typed receipt for a female relative’s badge, signed Mrs A E Robson, with a large ink blot over the surname"
+clip_credit = "National Archives of Australia, B883, QX36032"
 
 [[step]]
 date = "8 SEP 45"
@@ -172,6 +177,8 @@ text = """The bullet had broken his shin bone. A field ambulance took him in on 
 The night before, Japanese ships had come into the bay, sunk the Anshun at the wharf and turned their searchlights on the Manunda. They did not fire on her. His file doesn’t say if he was already on board.
 
 He was in Brisbane by the 14th. The leg never fully recovered, and in 1945 the Army still rated him unfit for marching."""
+know = "Which leg was it?"
+how = """The right. The field ambulance wrote right on the day he was shot. The clerk who sent him to hospital in Brisbane wrote left. When he left the Army a doctor found the scars on his right shin and calf. The same form says he was six feet tall with red hair."""
 
 [[after]]
 title = "Bougainville, 1945"

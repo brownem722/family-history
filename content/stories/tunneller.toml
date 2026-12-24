@@ -363,6 +363,9 @@ image = "gas-diary.jpg"
 alt = "Typed war diary entry for 12 March 1918 describing the gas bombardment of Trescault"
 credit = "The company’s diary. Australian War Memorial, AWM4 16/3/16"
 source = "War diary, 12 March 1918; Army file, page 21"
+know = "How badly was he gassed?"
+how = """The Army’s word for it was “mild”. He was in hospital or a convalescent camp for most of the next seven months, and in hospital again with bronchitis at Christmas."""
+see = [["The entries", "john-francis-file", 22], ["“Mild”", "john-francis-file", 25]]
 
 [[step]]
 date = "21 Mar 1918"
@@ -388,7 +391,7 @@ place = "England"
 view = "north"
 show = ["home"]
 title = "The same ship"
-text = "They sent him home as an invalid on the Shropshire, the ship that had brought him. He landed at Melbourne on 16 May and was discharged in June, medically unfit."
+text = "They sent him home as an invalid on the Shropshire, the ship that had brought him. He landed at Melbourne on 16 May and was discharged in June."
 source = "Army file, cover and page 5"
 
 [[step]]
@@ -399,6 +402,17 @@ show = ["queensland"]
 title = "Grave 31"
 text = "He married Hazel Moran three months after his discharge. By 1925 she held the licence of the Post Office Hotel at Mossman. He died at the Repatriation Hospital, Greenslopes, and is buried in the war cemetery at Lutwyche. The plaque has his number, 1914, and the tunnelling company. It takes a year off his age."
 source = "Courier-Mail, 2 November 1948; Cairns Post, 9 March 1929; tunnellers.net"
+know = "Did the war kill him?"
+how = """The Army thought so, thirty years on. Across the front of his file someone has written in red that he died on 31 October 1948 of “War Service”. That is why he is in a war cemetery. The file doesn’t say what he died of."""
+see = [["The front of the file", "john-francis-file", 25]]
+
+[[note]]
+id = "hazel"
+know = "Did she get it?"
+how = """Probably. The letter reached Melbourne on 3 April 1967. The Army sent her a form, she filled it in, and somebody wrote OK on the letter in July. She died in 1969.
+
+She told them that after Gallipoli he “was granted leave”. He had been sent home with dysentery."""
+see = [["The letter", "john-francis-file", 14], ["The form", "john-francis-file", 18]]
 
 [[question]]
 ask = "Who told you the Ireland story?"
@@ -407,11 +421,15 @@ why = "Did they name a town, or say who got him out? Did it come before the gas,
 ask = "Is there a photograph of him anywhere?"
 why = "Not one has turned up, in uniform or out of it."
 [[question]]
+ask = "Who has the Anzac medallion?"
+why = "Hazel applied for it in 1967 so that she could leave it to her son John."
+[[question]]
 ask = "What was he like afterwards?"
 why = "He lived until 1948. Did his chest trouble him? Did he ever talk about the tunnels?"
 
 [[source]]
 label = "Army file, National Archives of Australia, B2455, item 3131318"
+url = "john-francis-file.html"
 [[source]]
 label = "Cecil Robson’s Army file, National Archives of Australia, B2455, item 8037152"
 [[source]]

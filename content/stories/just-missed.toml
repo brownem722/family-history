@@ -20,7 +20,7 @@ date = "14 July 1915"
 ea = ["sea", "At sea"]
 mark = ["ea"]
 title = "Eighteen days behind"
-text = "Edwin Arthur sails on the Orsova. Roy enlists a month later, at 19."
+text = "Edwin Arthur sails on the Orsova. Roy enlists a month later, at 18."
 [[strand]]
 date = "22 August 1915"
 ea = ["blank", "Not known"]
@@ -48,7 +48,10 @@ cecil = ["sydney", "Sydney"]
 roy = ["sea", "At sea"]
 mark = ["ea", "roy"]
 title = "One out, one in"
-text = "At ten to three in the morning the last of Edwin Arthur’s battalion leave their trenches at Gallipoli. The same day Roy sails from Sydney on the Suevic."
+text = "At ten to three in the morning the last of Edwin Arthur’s battalion leave their trenches at Gallipoli. Roy sails from Sydney on the Suevic that day, or a day or two after."
+know = "Which day was it?"
+how = """The embarkation roll says the 20th. Roy’s Army file says the 22nd in one place and probably the 23rd in another."""
+see = [["The 22nd", "roy-file", 72], ["The 23rd", "roy-file", 10]]
 [[strand]]
 date = "4 March 1916"
 ea = ["egypt", "Egypt"]
@@ -77,7 +80,7 @@ date = "To September 1917"
 roy = ["england", "England"]
 mark = ["ea", "roy"]
 title = "Thirteen months"
-text = "Roy is in hospitals and depots in England. His father stays in France, some of the time as a cook."
+text = "Roy is in hospitals and depots in England, and for six weeks in Ireland, where he is having an operation while his depot reports him absent without leave. His father stays in France, some of the time as a cook."
 [[strand]]
 date = "24 October 1917"
 ea = ["france", "Belgium"]
@@ -113,8 +116,11 @@ date = "7 July 1918"
 ea = ["sydney", "Sydney"]
 roy = ["end", ""]
 mark = ["roy"]
-title = "Vaire Wood"
-text = "Roy is killed in France, aged 20. His father has been home for a month."
+title = "Three days after Hamel"
+text = "Roy is killed by a shell in France, aged 21. His father has been home for a month."
+know = "How do we know his age?"
+how = """He told the Army he was 18 years and 11 months when he joined in August 1915. We haven’t found his birth certificate, and his father and brother both gave ages that were out by a few months."""
+see = [["Roy’s form", "roy-file", 1]]
 [[strand]]
 date = "11 August 1918"
 mark = ["ea", "cecil", "roy"]
@@ -134,6 +140,9 @@ why = "Roy’s last letter to his mother was quoted in the Sun. We haven’t hea
 ask = "Is there a picture of Cecil in uniform?"
 why = "Roy’s is the only photograph we have of the three."
 
+[[source]]
+label = "All three Army files, typed out"
+url = "papers.html"
 [[source]]
 label = "Army files, National Archives of Australia, B2455: Edwin Arthur 8037166, Cecil 8037152, Roy 8037149"
 [[source]]

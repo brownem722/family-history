@@ -17,6 +17,14 @@ A family history site. Everything readers see comes from plain text files in `co
 
 The site is for the family and doesn’t leave out the hard or embarrassing parts: drinking, desertions, separations, illness. Say what the record says and who said it.
 
+## How do we know?
+
+Any step, strand, table row or `[[after]]` section can carry a fold-out note: `know` is the question, `how` the answer (a blank line starts a paragraph), and `see = [["Link text", "roy-file", 58]]` links to a page of an old file. `clip`, `clip_alt` and `clip_credit` add a cutting from the document, saved in `static/img/` as `clip-….jpg`, about 1,100 pixels wide and cropped to the few words that matter. For a note inside a template, add a `[[note]]` with an `id` to the story and put `$note_<id>` in the template. The build stops if a link or picture is missing.
+
+## The old files
+
+`content/papers/` holds copies of the transcripts in `../records/transcripts/`, each with a `[[paper]]` entry in `site.toml`. The transcripts are the masters. Headings must start `## Page N` to be linkable. The copy of Cecil’s file has his daughter’s name replaced, because we don’t know when she died. The two Second World War files are not published.
+
 ## Living people
 
 Do not name anyone who may be living, in any text. The build stops if a person’s file has no recorded death and they were born in 1910 or later. If the family has confirmed a death but not the year, say so in a `death` line. It cannot check names typed into stories, so read those before publishing.

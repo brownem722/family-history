@@ -301,6 +301,9 @@ image = "ypres-railway.jpg"
 alt = "A small steam engine under a tarpaulin pulls open trucks full of soldiers past a flooded crater"
 credit = "Australian pioneers riding home by light railway near Ypres. Australian War Memorial E01216"
 source = "3rd Battalion war diary, October 1917; Red Cross file"
+know = "How do we know what Harry wrote?"
+how = """His letter is lost. The Red Cross typed a summary of it on a card: he had seen his uncle after he had been killed, and knew him well. The card says it was written shortly after 24 October. It doesn’t give the year."""
+see = [["The Red Cross file", "red-cross-file", 7]]
 
 [[step]]
 date = "8 Dec 1917"
@@ -319,6 +322,12 @@ show = ["bulford"]
 title = "“Delete complete entry”"
 text = "He had crossed to England on leave on 24 January. On 8 February he was admitted to the Army’s hospital for venereal disease at Bulford. The card says balanitis, an inflammation, caught in London from a prostitute ten days before. He was out in five days. In August, when he was already home, the Army decided it hadn’t been venereal after all and ordered the entry deleted. The order is in the file, and so is the entry."
 source = "Army file, pages 9 to 11 and 17"
+know = "How do we know, if it was deleted?"
+how = """The order to delete it came in August 1918, after a typed copy had already gone to Melbourne. So the clerks sent a second form after the first, to say what should be taken out. It quotes the whole entry. The hospital’s pink card was never touched."""
+see = [["The order", "edwin-arthur-file", 9], ["The second form", "edwin-arthur-file", 11], ["The pink card", "edwin-arthur-file", 17]]
+clip = "clip-delete-entry.jpg"
+clip_alt = "Red handwriting: Delete complete entry, non venereal"
+clip_credit = "National Archives of Australia, B2455"
 
 [[step]]
 date = "19 Mar 1918"
@@ -355,6 +364,34 @@ story = "sixteen-hours"
 link = "Read Roy’s story"
 source = "Army files"
 
+[[note]]
+id = "matilda"
+know = "How did the Army come to ask her?"
+how = """It was about Roy’s medal. Under a law of 1918 the Army had to find out whether a dead soldier’s father was alive before it gave his medals to his mother.
+
+Melbourne wrote to Matilda in May and August 1919 and asked if the father was living. Neither letter said why. She didn’t answer, so Private Jackson went to see her. That report wasn’t enough either, and a month later a constable came. She told him she had been about to reply."""
+see = [["The two letters", "roy-file", 51], ["Private Jackson’s report", "roy-file", 34], ["The constable’s report", "roy-file", 24]]
+clip = "clip-matilda-report.jpg"
+clip_alt = "Typed report of an interview with Mrs Robson"
+clip_credit = "National Archives of Australia, B2455"
+
+[[note]]
+id = "found"
+know = "How did the police find him?"
+how = """It took them five days in November 1919. Gladesville had heard he worked for Cameron and Sutherland and sent the file to Pyrmont. Pyrmont found the firm’s stores had been demolished and sent it to Ultimo. The manager there said Robson was on a job at the old Paddington Laundry. A sergeant finally spoke to him at 1 Cottinham Street, Glebe.
+
+Each of them wrote his report on the same papers and passed them on."""
+see = [["Gladesville and Pyrmont", "roy-file", 24], ["Ultimo and Glebe", "roy-file", 23]]
+clip = "clip-promised-to-call.jpg"
+clip_alt = "Handwriting: He promised to call at Victoria Barracks"
+clip_credit = "National Archives of Australia, B2455"
+
+[[note]]
+id = "medal"
+know = "Did Matilda get the medal?"
+how = """Almost certainly. It went to Sydney by registered post on 30 January 1920 to be given to her, and Sydney confirmed it had arrived. A slip in the file says to wait for her receipt. The receipt isn’t there."""
+see = [["The approval", "roy-file", 22], ["The medal is posted", "roy-file", 37], ["The slip", "roy-file", 38]]
+
 [[question]]
 ask = "Does anyone have a photograph of him?"
 why = "We have his height, his weight and the colour of his eyes, which were brown. We don’t have a picture."
@@ -366,8 +403,14 @@ ask = "Did the family believe it?"
 why = "Any story about a Robson who came back from the dead would help, however unlikely it sounds."
 
 [[source]]
+label = "His Army file, typed out"
+url = "edwin-arthur-file.html"
+[[source]]
 label = "Army file, National Archives of Australia, B2455, item 8037166"
 url = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037166"
+[[source]]
+label = "The Red Cross file, typed out"
+url = "red-cross-file.html"
 [[source]]
 label = "Red Cross Wounded and Missing file, Australian War Memorial, 1DRL/0428"
 url = "https://www.awm.gov.au/collection/RCDIG1051618"

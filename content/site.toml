@@ -288,3 +288,36 @@ why = "It is a good story, and so far it is only a story. Who told it to you?"
 [[question]]
 ask = "Is there a box of photographs?"
 why = "Medals, letters, prayer cards, a family Bible. Names on the back matter most."
+
+# Old files typed out. scan is the address of the original, which gets the page number; shift corrects for a cover sheet.
+[[paper]]
+file = "roy-file"
+title = "Roy Robson’s Army file"
+who = "Roy Robson, 1915 to 1924"
+text = "Seventy-five pages. Most of them are the Army writing to his mother."
+scan = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037149&S="
+[[paper]]
+file = "edwin-arthur-file"
+title = "Edwin Arthur Robson’s Army file"
+who = "Edwin Arthur Robson, 1915 to 1937"
+text = "Three years as an infantryman, cook and batman, and an entry the Army tried to delete."
+scan = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037166&S="
+[[paper]]
+file = "red-cross-file"
+title = "The Red Cross file"
+who = "Edwin Arthur Robson, 1918"
+text = "The cards from the enquiry into whether he was dead."
+[[paper]]
+file = "cecil-file"
+title = "Cecil Robson’s Army file"
+who = "Cecil Robson, 1915 to 1949"
+text = "A short war, a wound and a pension."
+scan = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037152&S="
+shift = -1
+[[paper]]
+file = "john-francis-file"
+title = "John Francis Browne’s Army file"
+who = "John Francis Browne, 1915 to 1967"
+text = "Two enlistments, two absences, gas, and a letter from his widow."
+scan = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=3131318&S="
+shift = -1
