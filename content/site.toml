@@ -1,0 +1,147 @@
+# Site-wide settings. Edit, then run: python build.py
+title = "The Brownes and the Robsons"
+email = "matthewbrowne.secure+family@gmail.com"
+
+[branches]
+robson = "Robson"
+obrien = "O’Brien"
+browne = "Browne"
+svendsen = "Svendsen"
+
+# Voyages on the front-page chart, oldest first.
+# route points are longitude, latitude. They are drawn for the eye, not from ships' logs.
+[[voyage]]
+year = "1841"
+family = "Robson"
+branch = "robson"
+person = "william-robson"
+from = "Wallsend, on the Tyne"
+to = "Sydney"
+text = "A pitman, his wife and a son born on the way. The ship was the Emerald Isle, so they called him Matthew Emerald."
+route = [[-1.5, 55.0], [3, 52.2], [-6, 48.5], [-20, 25], [-20, -10], [0, -34], [20, -40], [70, -42], [120, -41], [148, -40], [151.2, -33.9]]
+
+[[voyage]]
+year = "1853"
+family = "Moran"
+branch = "browne"
+person = "patrick-moran"
+from = "Ballymore, County Westmeath"
+to = "South Australia"
+text = "A farm labourer’s son who reached South Australia in about 1853 and followed the mines north. His son John kept snakes at the Railway Hotel, Ravenswood."
+route = [[-7.7, 53.5], [-11, 50], [-21, 20], [-18, -12], [2, -36], [24, -41.5], [75, -43.5], [120, -39], [138.5, -35]]
+
+[[voyage]]
+year = "1854"
+family = "Monaghan"
+branch = "obrien"
+person = "patrick-monaghan"
+from = "Parteen, County Clare"
+to = "Moreton Bay"
+text = "Patrick, 25, Mary, 24, and baby Ellen, on the Monsoon from Liverpool. Three months at sea, then a dray in East Ipswich."
+route = [[-8.6, 52.7], [-3, 53.4], [-9, 48], [-19, 22], [-16, -14], [4, -37.5], [28, -43], [80, -45], [130, -44.5], [150, -43], [155, -34], [153.2, -27.4]]
+
+[[voyage]]
+year = "1857"
+family = "Bennett"
+branch = "browne"
+person = "william-bennett"
+from = "Camborne, Cornwall"
+to = "Victoria"
+text = "A copper miner’s son, probably on the Turon. He married at Ballarat and mined his way to Ravenswood."
+route = [[-5.3, 50.2], [-13, 44], [-22, 14], [-14, -18], [6, -39], [32, -44.5], [85, -46.5], [128, -42.5], [144.9, -38]]
+
+[[voyage]]
+year = "1881"
+family = "Guthrie"
+branch = "svendsen"
+person = "thomas-guthrie-elder"
+from = "Fanore, County Clare"
+to = "Queensland"
+text = "Very probably our family: Thomas, Kate and four children on the Glamis, Plymouth to Queensland, September to December."
+route = [[-9.3, 53.1], [-4.1, 50.3], [-14, 40], [-21.5, 8], [-11, -22], [8, -40.5], [36, -46], [90, -48], [134, -46], [152, -44], [157, -33], [153.4, -27]]
+
+[[voyage]]
+year = "1883"
+family = "Svendsen"
+branch = "svendsen"
+person = "henry-svendsen"
+from = "Hjørring, Denmark"
+to = "Maryborough"
+text = "A journeyman cabinetmaker of 26, alone, ten weeks out on a ship built for the Indian trade. He landed in January and was in Cairns the next year."
+route = [[10, 57.5], [6, 56], [2, 51.5], [-8, 47], [-9.5, 37], [3, 38], [18, 35.5], [32, 31.5], [38, 21], [44, 12], [60, 9], [80, 4], [97, -2], [106, -7], [128, -10], [142.5, -10.4], [147, -18], [152.8, -25.4]]
+
+[[voyage]]
+year = "1885"
+family = "Canning"
+branch = "svendsen"
+person = "honoria-canning"
+from = "Mayo, by way of Fife"
+to = "Townsville"
+text = "Honoria and her sister Sarah on the Cloncurry. Their mother followed two years later, delivered Honoria’s daughter, and went home."
+route = [[-9.5, 53.8], [-3, 56.3], [2.5, 53], [-7, 45.5], [-8, 36], [4, 37], [19, 34.3], [32.4, 31], [39, 19], [45.5, 11.4], [61, 6.5], [80, 1.5], [96, -5], [106, -9], [127, -11.5], [142.5, -10.8], [146.8, -19.2]]
+
+[[voyage]]
+year = "1905"
+family = "Browne"
+branch = "browne"
+person = "john-francis-browne"
+from = "Clonross, County Clare"
+to = "Brisbane"
+text = "John Francis, 19, a farmer’s son, his fare part-paid by someone already in Queensland. Ten years later he was at Gallipoli."
+route = [[-9.1, 52.7], [-3, 51], [-10, 43], [-7, 35], [5, 38.5], [16, 37], [32.6, 30], [40, 17], [47, 12.6], [62, 11], [79, 5.5], [90, -12], [112, -33], [130, -38], [146, -40.5], [152.5, -34], [153.5, -27.5]]
+
+# Stories. "file" makes the card live; without it the card shows as still being written.
+[[story]]
+file = "milne-bay"
+go = "Follow the battle"
+image = "edwin-robson-portrait.jpg"
+alt = "Army identity photograph of Edwin Robson in profile"
+title = "The night at Motieau Creek"
+who = "Edwin Robson, Milne Bay, 1942"
+text = "Rain, a tank, a flame-thrower, and voices in the dark calling in English for the Australians to fall back."
+
+[[story]]
+file = "tunneller"
+go = "Follow him to France"
+image = "tunneller-card.jpg"
+alt = "Hand-drawn plan of a platoon dugout, hatched in green, red and blue"
+title = "The tunneller"
+who = "John Francis Browne, 1915 to 1919"
+text = "Gallipoli, gas, and the family’s story of a man smuggled out of Ireland."
+
+[[story]]
+file = "ravenswood"
+title = "£300 and a deaf adder"
+who = "John Moran, Ravenswood, 1885 to 1931"
+text = "A gold town, two brick hotels, and the best burglar alarm in North Queensland."
+go = "Open the safe"
+image = "adder.jpg"
+alt = "Old engraving of a death adder with its head raised"
+
+[[story]]
+file = "lila"
+title = "Lila and the lantern man"
+who = "Eileen and Daniel O’Brien, Brisbane, 1935 to 1946"
+text = "She was on the stage. Her father had a box of coloured slides and a waterfall to his credit."
+go = "Take your seat"
+image = "lila.jpg"
+alt = "Newspaper portrait of a dark-haired young woman resting her chin on her hands"
+
+[[question]]
+ask = "Did you ever see the Japanese sword Edwin kept in his attic?"
+why = "The family says he found the officer’s relatives and sent it back. We have no name, date or letter."
+[[question]]
+ask = "Do you have a photograph of John Francis Browne?"
+why = "He went to Gallipoli and France. Not one picture of him has turned up."
+[[question]]
+ask = "Which Moran girl wore the cobra?"
+why = "One of John Moran’s daughters won a skating carnival prize wrapped in its coils. The newspaper didn’t name her."
+[[question]]
+ask = "Do you know the O’Briens of Pampoolah?"
+why = "Daniel came from the Manning River in New South Wales. He had five brothers and a sister, so there should be cousins."
+[[question]]
+ask = "Who smuggled John Francis out of Ireland?"
+why = "It is a good story, and so far it is only a story. Who told it to you?"
+[[question]]
+ask = "Is there a box of photographs?"
+why = "Medals, letters, prayer cards, a family Bible. Names on the back matter most."

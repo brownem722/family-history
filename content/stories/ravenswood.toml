@@ -1,0 +1,233 @@
+# John Moran, his snakes, and two families of miners.
+title = "£300 and a deaf adder"
+standfirst = "John Moran kept a hotel in a gold town in North Queensland. He also kept snakes."
+person = "john-moran"
+template = "snake"
+look = "snake"
+
+[views]
+victoria = ["goldfields", 142.2, -38.8, 146.6, -36.0]
+nsw = ["goldfields", 143.0, -38.6, 152.4, -30.6]
+east = ["goldfields", 141.0, -39.2, 153.8, -20.5]
+cobar = ["goldfields", 142.6, -35.0, 152.2, -29.0]
+north = ["goldfields", 141.0, -35.4, 154.0, -18.0]
+town = ["ravenswood", 146.8785, -20.1115, 146.8985, -20.0935]
+street = ["ravenswood", 146.8842, -20.1035, 146.8928, -20.0965]
+
+[[layer]]
+id = "base"
+plate = "goldfields"
+kind = "names"
+names = [["Melbourne", 144.96, -37.81, "dot", 9, 14], ["Sydney", 151.2, -33.87, "dot", 10, 5], ["Brisbane", 153.02, -27.47, "dot", 10, 5], ["Townsville", 146.8, -19.26, "dot", 10, -6]]
+[[layer]]
+id = "moran1"
+plate = "goldfields"
+kind = "snake"
+side = "moran"
+points = [[144.96, -37.81], [144.73, -37.58], [144.68, -37.46], [144.45, -37.05], [144.28, -36.76]]
+[[layer]]
+id = "moran1"
+plate = "goldfields"
+kind = "names"
+names = [["Jackson’s Creek, 1860", 144.73, -37.58, "dot", 12, 0], ["Riddells Creek, 1862", 144.68, -37.46, "dot", 12, -10], ["Bendigo, 1863", 144.28, -36.76, "dot", 12, 4]]
+[[layer]]
+id = "bennett1"
+plate = "goldfields"
+kind = "snake"
+side = "bennett"
+points = [[144.96, -37.81], [144.4, -37.72], [143.86, -37.56], [143.58, -37.61]]
+[[layer]]
+id = "bennett1"
+plate = "goldfields"
+kind = "names"
+names = [["Ballarat", 143.86, -37.56, "dot", 0, -14], ["Snake Valley, 1862", 143.58, -37.61, "dot", -8, 24]]
+[[layer]]
+id = "moran2"
+plate = "goldfields"
+kind = "snake"
+side = "moran"
+points = [[144.28, -36.76], [147.2, -35.6], [150.45, -34.45], [150.15, -33.48], [150.88, -31.9], [149.42, -33.03], [148.83, -34.27], [147.3, -32.7], [145.84, -31.5]]
+[[layer]]
+id = "morannames"
+plate = "goldfields"
+kind = "names"
+names = [["Bendigo, 1863", 144.28, -36.76, "dot", 0, 24], ["Mittagong, 1867", 150.45, -34.45, "dot", 10, 14], ["Lithgow, 1869", 150.15, -33.48, "dot", 12, 0], ["Wingen, 1871", 150.88, -31.9, "dot", 10, -8], ["Hill End, 1873", 149.42, -33.03, "dot", -10, -10], ["Frogmore, 1878", 148.83, -34.27, "dot", -8, 22], ["Cobar, 1882", 145.84, -31.5, "dot", 0, -16]]
+[[layer]]
+id = "bennett2"
+plate = "goldfields"
+kind = "snake"
+side = "bennett"
+points = [[143.58, -37.61], [142.8, -34], [143.2, -29.5], [145.2, -25.6], [147.6, -22.87]]
+[[layer]]
+id = "bennett2"
+plate = "goldfields"
+kind = "snake"
+side = "bennett"
+points = [[147.6, -22.87], [148.3, -25.8], [147.9, -28.8], [145.84, -31.5]]
+[[layer]]
+id = "bennettnames"
+plate = "goldfields"
+kind = "names"
+names = [["Snake Valley", 143.58, -37.61, "dot", 10, 18], ["Copperfield, 1871 to 1878", 147.6, -22.87, "dot", 10, -8], ["Cobar, 1880", 145.84, -31.5, "dot", -10, 20]]
+[[layer]]
+id = "cobar"
+plate = "goldfields"
+kind = "names"
+names = [["Cobar, 1882", 145.84, -31.5, "dot", -12, 5]]
+[[layer]]
+id = "north"
+plate = "goldfields"
+kind = "snake"
+side = "moran"
+head = true
+points = [[145.84, -31.5], [148.6, -32.4], [151.35, -33.9], [153.6, -30.5], [154.2, -26.6], [152.3, -22.6], [149.4, -20.0], [147.2, -19.15], [146.89, -20.1]]
+[[layer]]
+id = "north"
+plate = "goldfields"
+kind = "names"
+names = [["Cobar", 145.84, -31.5, "dot", -10, 4], ["Ravenswood, 1885", 146.89, -20.1, "dot", -16, 8]]
+
+[[layer]]
+id = "base"
+plate = "ravenswood"
+kind = "names"
+names = [["Elphinstone Creek", 146.8835, -20.1027, "water", 0, 0], ["Cemetery", 146.8883, -20.1100, "dot", 9, 5], ["Railway station", 146.8851, -20.0991, "", -4, -8], ["Macrossan Street", 146.8893, -20.10005, "", 12, -8]]
+[[layer]]
+id = "railwayhotel"
+plate = "ravenswood"
+kind = "hotel"
+text = "Railway Hotel"
+sub = "John Moran"
+at = [146.8874, -20.0996]
+[[layer]]
+id = "imperial"
+plate = "ravenswood"
+kind = "hotel"
+text = "Imperial Hotel"
+sub = "Anne Delaney"
+at = [146.8899, -20.1006]
+[[layer]]
+id = "london"
+plate = "ravenswood"
+kind = "names"
+names = [["London mine", 146.8877, -20.0990, "mine", 12, -4]]
+[[layer]]
+id = "walk"
+plate = "ravenswood"
+kind = "arrow"
+points = [[146.8896, -20.1003], [146.8887, -20.0997], [146.8878, -20.0995]]
+
+[[step]]
+date = "1860"
+place = "Jackson’s Creek, Victoria"
+view = "victoria"
+show = ["moran1"]
+title = "Born at a digging"
+text = "Patrick Moran was from Westmeath and Ann Manny was a servant in Melbourne. They married there in December 1859. John was born the next September beside a creek near Sunbury. After that, a child arrived nearly everywhere they stopped."
+
+[[step]]
+date = "1862"
+place = "Snake Valley, Victoria"
+view = "victoria"
+show = ["moran1", "bennett1"]
+title = "Yes, really"
+text = "Eliza Bennett, whom John would marry, was born about a hundred kilometres away in a place called Snake Valley. Her father William was a copper miner from Camborne in Cornwall. He had come out at 22."
+
+[[step]]
+date = "1863 to 1878"
+place = "New South Wales"
+view = "nsw"
+show = ["moran2", "morannames"]
+title = "Follow the cradles"
+text = "You can trace the Morans by their children’s births: Mittagong, Lithgow, Wingen, Hill End, Frogmore. Patrick mined, laboured, and perhaps worked on the railway. One baby is buried at Hartley. A boy of three died at Cobar."
+
+[[step]]
+date = "1871 to 1880"
+place = "Copperfield, Queensland"
+view = "east"
+show = ["bennett2", "moran2", "bennettnames"]
+title = "Copper, a long way off"
+text = "The Bennetts went north instead, more than fifteen hundred kilometres, to the copper at Copperfield. Five children were born there. Then both families were drawn to the same new copper town, far out on the western plains."
+
+[[step]]
+date = "7 Nov 1882"
+place = "Cobar, New South Wales"
+view = "cobar"
+show = ["moran2", "bennett2", "cobar"]
+title = "Where the lines cross"
+text = "John Moran, 22, married Eliza Bennett, 20. Two miners’ children who had each grown up at half a dozen diggings."
+
+[[step]]
+date = "1885"
+place = "Ravenswood, Queensland"
+view = "north"
+show = ["north"]
+title = "One more town"
+text = "Copper gave way to gold. John and his father-in-law built a hut of wattle and daub at Ravenswood. They had moved all their lives. Apart from a spell at Charters Towers, John never left again."
+
+[[step]]
+date = "About 1890"
+place = "Ravenswood"
+view = "town"
+show = []
+title = "The boy at the windlass"
+text = "A small boy who lived by the shaft used to come and keep John company. A snake bit him, and nobody knew what to do. In one telling John ran to town with the child in his arms. The boy died. John began to study snakes. He taught his own children what to do about a bite, and as a boy his son Bert saved a friend’s life."
+image = "ravenswood-back.jpg"
+alt = "Iron-roofed cottages and yards in the back streets of Ravenswood"
+credit = "Back streets, 1905. State Library of Queensland 84508"
+
+[[step]]
+date = "1901"
+place = "Ravenswood"
+view = "street"
+show = ["railwayhotel", "london"]
+title = "The Railway Hotel"
+text = "He had the licence from 1893, and in about 1901 he rebuilt in brick. He was part owner of the London mine, across the street. Later he took a party down to pump it out, 600 feet deep. They worked it for eleven months. Guests at the hotel got to know the snakes."
+
+[[step]]
+date = "1901"
+place = "Ravenswood"
+view = "street"
+show = ["railwayhotel", "imperial"]
+title = "And the Imperial"
+text = "The same year, up the street, James Delaney built his hotel in brick as well. Within two years he was dead and his widow Anne was running it. She was a Browne, from County Clare. In 1905 her younger brother John Francis turned up."
+
+[[step]]
+date = "1919"
+place = "Ravenswood"
+view = "street"
+show = ["railwayhotel", "imperial", "walk"]
+title = "A short walk"
+text = "John Francis lived at one hotel. Hazel, John Moran’s daughter, grew up at the other. He came back from the war with ruined lungs, and that September they were married in Townsville. The family says they eloped."
+
+[[question]]
+ask = "Which daughter wore the cobra?"
+why = "The newspaper didn’t say. It was Lola, Inez or Hazel."
+[[question]]
+ask = "Is there a picture of John Moran?"
+why = "More than six feet tall, and known to every child in town, yet no photograph has turned up."
+[[question]]
+ask = "Are these Brownes ours?"
+why = "The 1909 photograph shows a Browne’s Hotel and Browne’s Buildings in the main street. We don’t know whose they were."
+
+[[source]]
+label = "“A Prince Among Men”, Johnstone River Advocate, 3 March 1931"
+url = "https://nla.gov.au/nla.news-article215479903"
+[[source]]
+label = "Obituary, Cairns Post, 20 February 1931"
+url = "https://nla.gov.au/nla.news-article41107585"
+[[source]]
+label = "Bert Moran’s snakes, Johnstone River Advocate, 10 April 1941"
+url = "https://nla.gov.au/nla.news-article212540896"
+[[source]]
+label = "Patrick Moran, at Immigration Place"
+url = "https://immigrationplace.com.au/story/patrick-moran/"
+[[source]]
+label = "William Bennett, at Immigration Place"
+url = "https://immigrationplace.com.au/story/william-bennett/"
+[[source]]
+label = "Railway Hotel, Ravenswood, on Wikipedia, from the Queensland Heritage Register"
+url = "https://en.wikipedia.org/wiki/Railway_Hotel,_Ravenswood"
+[[source]]
+label = "Imperial Hotel, Ravenswood, on Wikipedia, from the Queensland Heritage Register"
+url = "https://en.wikipedia.org/wiki/Imperial_Hotel,_Ravenswood"

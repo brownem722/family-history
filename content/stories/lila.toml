@@ -1,0 +1,167 @@
+# Eileen O'Brien, on stage as Lila, and her father Daniel's lantern lectures.
+title = "Lila and the lantern man"
+standfirst = "She was nineteen and on the stage. Her father had a box of coloured slides and could fill the City Hall."
+person = "eileen-obrien"
+template = "lantern"
+look = "lantern"
+
+[views]
+rail = ["goldfields", 144.6, -29.6, 154.6, -22.6]
+road = ["carnarvon", 147.75, -26.7, 149.1, -25.45]
+range = ["carnarvon", 147.72, -25.75, 148.75, -24.85]
+gorge = ["gorge", 148.02, -25.16, 148.30, -24.95]
+canyon = ["gorge", 148.13, -25.095, 148.27, -25.0]
+home = ["carnarvon", 147.2, -26.7, 149.6, -24.0]
+
+[[layer]]
+id = "base"
+plate = "goldfields"
+kind = "names"
+names = [["Rockhampton", 150.51, -23.38, "dot", 10, 5], ["Brisbane", 153.02, -27.47, "dot", 10, 5]]
+[[layer]]
+id = "train"
+plate = "goldfields"
+kind = "route"
+points = [[153.02, -27.47], [152.0, -27.5], [150.6, -26.75], [148.79, -26.57]]
+[[layer]]
+id = "train"
+plate = "goldfields"
+kind = "names"
+names = [["Roma", 148.79, -26.57, "dot", -10, 5], ["Carnarvon Range", 148.2, -25.05, "", 0, 0]]
+[[layer]]
+id = "base"
+plate = "carnarvon"
+kind = "names"
+names = [["Roma", 148.787, -26.573, "dot", 10, 5], ["Injune", 148.565, -25.844, "dot", 10, 5], ["Westgrove", 148.482, -25.585, "dot", 10, 5], ["Merivale", 148.15, -25.64, "dot", 0, 22], ["Clydes Creek", 148.115, -25.15, "dot", 10, 20], ["Carnarvon Gorge", 148.235, -25.06, "dot", 10, 0], ["Lake Nuga Nuga", 148.67, -25.0, "dot", 10, 5], ["Rolleston", 148.624, -24.462, "dot", 10, 5], ["Springsure", 148.089, -24.117, "dot", 10, 5]]
+[[layer]]
+id = "car"
+plate = "carnarvon"
+kind = "route"
+points = [[148.787, -26.573], [148.66, -26.2], [148.565, -25.844]]
+[[layer]]
+id = "station"
+plate = "carnarvon"
+kind = "route"
+points = [[148.565, -25.844], [148.482, -25.585], [148.15, -25.64], [148.02, -25.4], [148.115, -25.15]]
+[[layer]]
+id = "horses"
+plate = "carnarvon"
+kind = "arrow"
+points = [[148.115, -25.15], [148.2, -25.15], [148.27, -25.1], [148.24, -25.065]]
+[[layer]]
+id = "home"
+plate = "carnarvon"
+kind = "route"
+points = [[148.482, -25.585], [148.6, -25.3], [148.67, -25.0], [148.7, -24.75], [148.624, -24.462], [148.35, -24.3], [148.089, -24.117]]
+[[layer]]
+id = "base"
+plate = "gorge"
+kind = "names"
+names = [["Mount Percy", 148.0935, -25.0132, "dot", 10, 5], ["Battleship Spur", 148.1457, -25.0334, "dot", -8, -10], ["Boolimba Bluff", 148.2346, -25.055, "dot", 10, -6], ["Carnarvon Creek", 148.252, -25.0665, "water", 0, 22]]
+[[layer]]
+id = "creek"
+plate = "gorge"
+kind = "route"
+points = [[148.2434, -25.0566], [148.2316, -25.0603], [148.2273, -25.0557], [148.2169, -25.0514], [148.2126, -25.0533], [148.2112, -25.0492], [148.2072, -25.0476], [148.2059, -25.0442], [148.2006, -25.0469], [148.1929, -25.0415], [148.1875, -25.0441], [148.1814, -25.0435], [148.1816, -25.0361], [148.1786, -25.0397], [148.1776, -25.0361], [148.1721, -25.0358], [148.1708, -25.0334], [148.1668, -25.0339], [148.1642, -25.0276], [148.1565, -25.0239], [148.1534, -25.0187], [148.1498, -25.0183], [148.1479, -25.0129], [148.1427, -25.0123], [148.1439, -25.0101], [148.1426, -25.0084], [148.1348, -25.0069], [148.1345, -25.0089], [148.1309, -25.0068], [148.1289, -25.0082], [148.1239, -25.0054], [148.1151, -25.0049], [148.1097, -24.9993], [148.1021, -24.9981], [148.099, -24.9941], [148.0941, -24.9926], [148.0929, -24.9871], [148.0993, -24.9745], [148.0986, -24.9711], [148.0962, -24.9669], [148.0911, -24.9635], [148.0881, -24.9526], [148.0831, -24.9441], [148.0734, -24.9378], [148.0698, -24.9316]]
+[[layer]]
+id = "falls"
+plate = "gorge"
+kind = "names"
+names = [["Aljon Falls", 148.2022, -25.0422, "dot", 12, 16]]
+
+[[step]]
+date = "6 July 1937"
+place = "Brisbane"
+view = "rail"
+show = ["train"]
+title = "Slide 1. The train west"
+text = "Daniel O’Brien was a factory inspector by day. By night he was the Royal Geographical Society’s best salesman. In July 1937 he took a party into the Carnarvon Range with a priest, a naturalist and a movie camera. The government gave them the train to Roma for nothing."
+
+[[step]]
+date = "8 July"
+place = "Injune"
+view = "road"
+show = ["car"]
+title = "Slide 2. Sixty-three miles by car"
+text = "First camp was on Injune Creek. Father Leo Hayes was looking for rocks. J. Edgar Young was looking for birds."
+
+[[step]]
+date = "9 to 11 July"
+place = "Clydes Creek"
+view = "range"
+show = ["car", "station"]
+title = "Slide 3. The last telephone"
+text = "After Westgrove there was no telephone and no news of the world. The stations lent them horses. At Clydes Creek they left the cars behind."
+
+[[step]]
+date = "12 July"
+place = "Over the Divide"
+view = "range"
+show = ["station", "horses"]
+title = "Slide 4. Nine men, fifteen horses"
+text = "By Snake Mountain the ground rang hollow under the hooves, and they went round in case it gave way. Then came the drop: three thousand feet by Daniel’s reckoning, down a brumby track, three hours, with the camera turning."
+image = "slide-lunch.jpg"
+alt = "Hand-coloured lantern slide of pack horses resting beneath a huge overhanging cliff"
+credit = "Lunch under the cliff, 1937. State Library of Queensland 33656"
+
+[[step]]
+date = "13 July"
+place = "Carnarvon Creek"
+view = "gorge"
+show = ["creek"]
+title = "Slide 5. The gorge"
+text = "They rode up the bed of the creek for eighteen miles. In places the walls came in to ten feet apart. Phyllis Wells, from Early Storms station, joined them and helped show the way."
+image = "slide-narrow.jpg"
+alt = "Hand-coloured lantern slide of Carnarvon Creek running between high sandstone walls"
+credit = "Carnarvon Creek, undated. State Library of Queensland 33656"
+
+[[step]]
+date = "13 July"
+place = "Aljon Falls"
+view = "canyon"
+show = ["creek", "falls"]
+title = "Slide 6. A name on the map"
+text = "Up a side gorge they found a waterfall in a place so dim that the camera failed. They called it Aljon Falls. Daniel was proud that the name went onto the state map."
+image = "slide-ferns.jpg"
+alt = "Hand-coloured lantern slide of tree ferns and palms over a rocky creek"
+credit = "Near Aljon Falls, undated. State Library of Queensland 33656"
+
+[[step]]
+date = "Late July"
+place = "Springsure"
+view = "home"
+show = ["car", "station", "horses", "home"]
+title = "Slide 7. The long way home"
+text = "They came back past Lake Nuga Nuga and through Rolleston to Springsure. Some of the time they carried the gear themselves, to take the weight off the car. By the end they had covered well over a thousand miles."
+image = "slide-hike.jpg"
+alt = "Hand-coloured lantern slide of men on foot in the bush carrying cases and bundles"
+credit = "Between Rolleston and Injune, 1937. State Library of Queensland 33656"
+
+[[question]]
+ask = "Is Daniel in the camp photograph?"
+why = "Fourteen people outside the tents in 1937, and the library has no names."
+[[question]]
+ask = "Do you have a theatre programme?"
+why = "Anything with Lila O’Brien or Lila Barry on it, or her sister Mona."
+[[question]]
+ask = "Do you know the Manning River O’Briens?"
+why = "Daniel’s brothers were Joseph, James, John, Jacob and David. His sister was Mrs Styles of Cundletown."
+
+[[source]]
+label = "“Brisbane ‘Goes Back’ to Shakespeare”, Truth, 21 April 1935"
+url = "https://nla.gov.au/nla.news-article203191222"
+[[source]]
+label = "“Amateur player married”, Daily Standard, 27 April 1936"
+url = "https://nla.gov.au/nla.news-article184479912"
+[[source]]
+label = "“Carnarvon Range Expedition 1937”, by D. A. O’Brien, Peak Downs Telegram, 2 July 1938"
+url = "https://nla.gov.au/nla.news-article290143075"
+[[source]]
+label = "“Mainly About People”, Manning River Times, 18 December 1937"
+url = "https://nla.gov.au/nla.news-article171470258"
+[[source]]
+label = "Obituary of Bridget O’Brien, Northern Champion, 27 August 1924"
+url = "https://nla.gov.au/nla.news-article158438263"
+[[source]]
+label = "Carnarvon Expedition lantern slides, State Library of Queensland"
+url = "https://www.flickr.com/photos/statelibraryqueensland/albums/72177720327611210"

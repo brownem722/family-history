@@ -1,0 +1,21 @@
+# The Brownes and the Robsons
+
+A family history site. Everything readers see comes from plain text files in `content/`. Run `python build.py` (Python 3.11 or later, nothing to install) and open `dist/index.html`.
+
+## Changing things
+
+- **A person:** edit or add a file in `content/people/`. The file name is their id, and `father` and `mother` are other people’s ids. `standing` is `recorded`, `strong` or `lead`.
+- **A question, voyage or front-page story:** edit `content/site.toml`.
+- **A story:** add a file to `content/stories/`, then give its entry in `site.toml` a `file` line. `template` picks the page layout and `look` the styling.
+- **A map in a story:** under `[views]`, name an area as `[plate, west, south, east, north]`. Add `[[layer]]` entries for routes, arrows, lines and place names, using longitude and latitude. Each `[[step]]` says which view and layers to show.
+- **Pictures:** put them in `static/img/`. Use only pictures that are public domain or that we have permission to use.
+
+## Living people
+
+Do not name anyone who may be living, in any text. The build stops if a person’s file has no recorded death and they were born in 1910 or later. If the family has confirmed a death but not the year, say so in a `death` line. It cannot check names typed into stories, so read those before publishing.
+
+## Maps
+
+`tools/make_maps.py` and `tools/make_plates.py` made the files in `static/maps/` from OpenStreetMap, Natural Earth and survey height data. They don’t need running again unless the geography changes. The plates are `oceans`, `channel` (Britain, Ireland and France), `coral-sea`, `anzac`, `trescault`, `somme` and `milne`.
+
+Story layouts: `story` (Milne Bay), `tunneller`, `snake` (Ravenswood, with the safe) and `lantern` (Lila). A new story can reuse any of them by setting `template` and `look` in its file.

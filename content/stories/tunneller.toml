@@ -1,0 +1,408 @@
+# John Francis Browne, 1915 to 1919.
+# Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
+title = "The tunneller"
+standfirst = "John Francis Browne left Queensland for one war and came home from two: ten weeks at Gallipoli, then a year of digging under France."
+person = "john-francis-browne"
+template = "tunneller"
+look = "tunnel"
+
+[views]
+ocean = ["oceans", 14, -44, 166, 46]
+north = ["oceans", -24, -46, 168, 58]
+anzac = ["anzac", 26.268, 40.2175, 26.302, 40.244]
+south = ["anzac", 26.2745, 40.2195, 26.2935, 40.2335]
+france = ["channel", -4.6, 49.2, 4.4, 51.6]
+ireland = ["channel", -13.2, 49.7, 4.2, 54.0]
+hospitals = ["channel", -3.4, 49.1, 3.9, 51.8]
+sector = ["trescault", 2.978, 50.045, 3.155, 50.135]
+trescault = ["trescault", 3.055, 50.076, 3.122, 50.112]
+somme = ["somme", 2.42, 49.91, 3.13, 50.15]
+
+# ---- the oceans ----
+[[layer]]
+id = "kyarra"
+plate = "oceans"
+kind = "route"
+points = [[153.4, -27.4], [155, -34], [148, -41], [130, -38], [113, -33], [88, -10], [62, 8], [46, 12.3], [39, 20], [32.6, 30], [29.9, 31.2], [26.5, 36], [26.2, 40.1]]
+[[layer]]
+id = "kyarra"
+plate = "oceans"
+kind = "text"
+text = "Kyarra, April 1915"
+at = [92, -13]
+dx = 14
+dy = 20
+[[layer]]
+id = "kanowna"
+plate = "oceans"
+kind = "route"
+points = [[26.2, 40.1], [28, 35], [29.9, 31.2], [32.6, 30], [39.5, 18.5], [46, 11.8], [62, 5], [84, -12], [108, -34], [128, -39.5], [147, -42.5], [153, -36], [153.6, -27.6]]
+[[layer]]
+id = "kanowna"
+plate = "oceans"
+kind = "text"
+text = "Kanowna, October 1915"
+at = [92, -20]
+dx = 14
+dy = -8
+[[layer]]
+id = "shropshire"
+plate = "oceans"
+kind = "route"
+points = [[145, -38], [141, -41], [112, -39], [70, -37], [34, -36.5], [17, -35], [-4, -14], [-19, 9], [-20, 30], [-12, 46], [-4.2, 50.3]]
+[[layer]]
+id = "shropshire"
+plate = "oceans"
+kind = "text"
+text = "Shropshire, May 1917"
+at = [66, -37]
+dy = 24
+[[layer]]
+id = "home"
+plate = "oceans"
+kind = "route"
+points = [[-1, 50.7], [-8, 47], [-15, 30], [-15, 8], [-3, -16], [16, -36], [36, -39], [72, -41], [114, -42], [139, -40.5], [144.9, -38.3]]
+[[layer]]
+id = "home"
+plate = "oceans"
+kind = "text"
+text = "Shropshire, April 1919"
+at = [66, -41]
+dy = 26
+
+# ---- Anzac ----
+[[layer]]
+id = "base"
+plate = "anzac"
+kind = "names"
+names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Shrapnel Valley", 26.2815, 40.2345, "", 0, 0], ["Shell Green", 26.2801, 40.2257, "", 0, 18], ["Lone Pine", 26.2871, 40.2304, "", 0, -10], ["Quinn’s Post", 26.2916, 40.2383, "", 10, 4], ["Chatham’s Post", 26.2793, 40.2227, "", -12, 14], ["Russell’s Top", 26.2875, 40.2408, "", 0, 0], ["Ægean Sea", 26.2708, 40.2285, "water", 0, 0]]
+[[layer]]
+id = "front1915"
+plate = "anzac"
+kind = "line"
+side = "own"
+points = [[26.2790, 40.2222], [26.2806, 40.2240], [26.2822, 40.2262], [26.2836, 40.2285], [26.2852, 40.2303], [26.2862, 40.2322], [26.2879, 40.2340], [26.2893, 40.2358], [26.2908, 40.2377], [26.2912, 40.2390]]
+[[layer]]
+id = "front1915"
+plate = "anzac"
+kind = "line"
+side = "own"
+points = [[26.2893, 40.2420], [26.2876, 40.2426], [26.2848, 40.2434], [26.2834, 40.2443]]
+[[layer]]
+id = "landed"
+plate = "anzac"
+kind = "arrow"
+side = "own"
+points = [[26.2722, 40.2352], [26.2772, 40.2334], [26.2800, 40.2341]]
+[[layer]]
+id = "june28"
+plate = "anzac"
+kind = "arrow"
+side = "own"
+points = [[26.2822, 40.2258], [26.2843, 40.2252], [26.2861, 40.2256]]
+[[layer]]
+id = "june28"
+plate = "anzac"
+kind = "arrow"
+side = "own"
+points = [[26.2809, 40.2241], [26.2832, 40.2233], [26.2852, 40.2236]]
+[[layer]]
+id = "june28"
+plate = "anzac"
+kind = "text"
+text = "28 June"
+class = "own"
+at = [26.2861, 40.2246]
+dx = 12
+dy = 4
+
+# ---- Britain, Ireland and France ----
+[[layer]]
+id = "base"
+plate = "channel"
+kind = "names"
+names = [["London", -0.12, 51.5, "dot", 8, -4], ["Dublin", -6.26, 53.35, "dot", 9, 4], ["Rouen", 1.09, 49.44, "dot", 8, 14], ["Ireland", -7.9, 53.45, "land", 0, 0], ["France", 2.0, 49.0, "land", 0, 0]]
+[[layer]]
+id = "toFrance"
+plate = "channel"
+kind = "route"
+points = [[-4.15, 50.35], [-3.0, 50.9], [-1.75, 51.2]]
+[[layer]]
+id = "toFrance"
+plate = "channel"
+kind = "route"
+points = [[-1.75, 51.2], [-0.4, 50.95], [1.1, 51.05], [2.75, 51.13]]
+[[layer]]
+id = "toFrance"
+plate = "channel"
+kind = "route"
+points = [[2.75, 51.13], [2.55, 50.6], [2.99, 50.07]]
+[[layer]]
+id = "toFrance"
+plate = "channel"
+kind = "names"
+names = [["Plymouth", -4.15, 50.37, "dot", 8, -6], ["Salisbury Plain", -1.75, 51.2, "dot", -8, -8], ["Nieuport", 2.75, 51.13, "dot", 10, -2], ["Ytres", 2.99, 50.07, "dot", 10, 5]]
+[[layer]]
+id = "leave"
+plate = "channel"
+kind = "route"
+doubt = true
+points = [[2.99, 50.07], [1.6, 50.9], [-0.2, 51.5], [-3.5, 52.9], [-6.2, 53.3], [-9.3, 52.75]]
+[[layer]]
+id = "leave"
+plate = "channel"
+kind = "names"
+names = [["Home, in Clare", -9.3, 52.72, "dot", -4, 22], ["?", -4.4, 53.05, "query", 0, -12], ["Ytres", 2.99, 50.07, "dot", -8, 18]]
+[[layer]]
+id = "wards"
+plate = "channel"
+kind = "route"
+points = [[3.09, 50.09], [2.2, 49.7], [1.09, 49.44]]
+[[layer]]
+id = "wards"
+plate = "channel"
+kind = "route"
+points = [[1.09, 49.44], [0.0, 49.7], [-0.6, 50.3], [-1.09, 50.78]]
+[[layer]]
+id = "wards"
+plate = "channel"
+kind = "route"
+points = [[-1.09, 50.8], [-0.4, 51.1], [0.2, 51.42]]
+[[layer]]
+id = "wards"
+plate = "channel"
+kind = "route"
+points = [[0.2, 51.44], [-0.9, 51.45], [-1.98, 51.09], [-2.2, 51.17]]
+[[layer]]
+id = "wards"
+plate = "channel"
+kind = "names"
+names = [["Trescault", 3.09, 50.09, "dot", -4, -10], ["Portsmouth", -1.09, 50.8, "dot", -10, 18], ["Dartford", 0.22, 51.44, "dot", 10, 8], ["Fovant and Sutton Veny", -2.1, 51.12, "dot", -4, 20]]
+
+# ---- the sector ----
+[[layer]]
+id = "base"
+plate = "trescault"
+kind = "names"
+names = [["Trescault", 3.0921, 50.0902, "", 0, -8], ["Havrincourt", 3.0843, 50.1116, "", 0, -8], ["Flesquières", 3.1173, 50.1237, "", 0, -8], ["Ribécourt", 3.1295, 50.1111, "", 0, -8], ["Hermies", 3.0374, 50.1116, "", 0, -8], ["Metz", 3.0623, 50.0681, "", 0, -8], ["Ytres", 2.9939, 50.0641, "", 0, 18], ["Gouzeaucourt", 3.1241, 50.0557, "", 0, -8], ["Villers-Plouich", 3.1344, 50.0787, "", 0, -8], ["Havrincourt Wood", 3.062, 50.0915, "wood", 0, 0]]
+[[layer]]
+id = "front1918"
+plate = "trescault"
+kind = "front"
+[[layer]]
+id = "january"
+plate = "trescault"
+kind = "dugouts"
+[[layer]]
+id = "march"
+plate = "trescault"
+kind = "march"
+[[layer]]
+id = "camp"
+plate = "trescault"
+kind = "camp"
+[[layer]]
+id = "gas"
+plate = "trescault"
+kind = "gas"
+points = [[3.0921, 50.0902], [3.098, 50.0935], [3.086, 50.0925], [3.0965, 50.0868], [3.088, 50.0862], [3.103, 50.0895], [3.081, 50.0885], [3.0925, 50.0965], [3.1005, 50.0835]]
+
+# ---- the retreat ----
+[[layer]]
+id = "base"
+plate = "somme"
+kind = "names"
+names = [["Ytres", 2.9939, 50.0641, "dot", 8, -8], ["Le Transloy", 2.8880, 50.0570, "dot", 0, -10], ["Longueval", 2.8060, 50.0260, "dot", 0, 20], ["Pozières", 2.7290, 50.0390, "dot", 0, -10], ["Querrieu", 2.4830, 49.9390, "dot", 0, 22], ["Trescault", 3.0921, 50.0902, "dot", 0, -10], ["Le Sars", 2.7850, 50.0710, "dot", 0, -10]]
+[[layer]]
+id = "retreat"
+plate = "somme"
+kind = "route"
+points = [[2.9939, 50.0641], [2.945, 50.063], [2.888, 50.057], [2.845, 50.038], [2.806, 50.026], [2.765, 50.030], [2.729, 50.039], [2.655, 50.003], [2.57, 49.965], [2.483, 49.939]]
+[[layer]]
+id = "attack1918"
+plate = "somme"
+kind = "arrow"
+side = "enemy"
+points = [[3.15, 50.128], [3.06, 50.118], [2.98, 50.100]]
+[[layer]]
+id = "attack1918"
+plate = "somme"
+kind = "arrow"
+side = "enemy"
+points = [[3.155, 50.02], [3.08, 50.022], [2.99, 50.027]]
+[[layer]]
+id = "attack1918"
+plate = "somme"
+kind = "text"
+text = "German attack"
+class = "enemy"
+at = [3.06, 50.118]
+dy = -14
+
+# ================= the story =================
+[[step]]
+date = "16 Apr 1915"
+place = "Brisbane"
+view = "ocean"
+show = ["kyarra"]
+title = "Reinforcements"
+text = "He was a miner from County Clare, 28, living at his sister’s hotel in Ravenswood. He sailed on the Kyarra nine days before the landing at Anzac. By the time he got there, the Army was already refilling the battalions."
+source = "Army file, page 1; AIF Project"
+
+[[step]]
+date = "22 Jun 1915"
+place = "Gallipoli"
+view = "anzac"
+show = ["front1915", "landed"]
+title = "One hundred and thirteen men"
+text = "That is how many joined the 9th Battalion that day, and he was one. It was camped in the gully behind the lines. The new men began rifle training next morning, three hours a day. Shrapnel stopped it the day after."
+image = "shrapnel-valley.jpg"
+alt = "Dugouts and canvas shelters in Shrapnel Valley, Gallipoli, 1915"
+credit = "Shrapnel Valley, 1915. Australian War Memorial H03934"
+source = "9th Battalion war diary, June 1915"
+
+[[step]]
+date = "28 Jun 1915"
+place = "Gallipoli"
+view = "south"
+show = ["front1915", "june28"]
+title = "His sixth day"
+text = "Two companies of the 9th went over at the southern end of the line, partly to stop the Turks sending men elsewhere. The battalion counted 21 killed, 62 wounded and 22 missing. His company isn’t recorded, so we don’t know if he went with them."
+source = "9th Battalion war diary, June 1915"
+
+[[step]]
+date = "Aug 1915"
+place = "Gallipoli"
+view = "anzac"
+show = ["front1915"]
+title = "The other enemy"
+text = "Through July they dug saps and tunnels under shellfire. By August it was sickness that was emptying the trenches: 130 men on one morning’s sick parade, and drugs almost gone. He lasted ten weeks. On 1 September he was in Alexandria with dysentery."
+source = "9th Battalion war diary, July and August 1915; Army file, page 3"
+
+[[step]]
+date = "20 Oct 1915"
+place = "Egypt"
+view = "ocean"
+show = ["kanowna"]
+title = "Home, the first time"
+text = "Three hospitals, then the Kanowna to Australia. He could have been finished with it. In February 1916 he signed up again, and spent the rest of that year teaching other men to throw bombs."
+image = "kanowna.jpg"
+alt = "The white hospital ship Kanowna"
+credit = "The Kanowna. Australian War Memorial H04222"
+source = "Army file, pages 3 and 6 to 9"
+
+[[step]]
+date = "11 May 1917"
+place = "Melbourne"
+view = "north"
+show = ["shropshire"]
+title = "Out again, as a miner"
+text = "Ten weeks on the Shropshire to Plymouth. He went out as an acting sergeant and crossed to France as a sapper, the engineers’ private. The Army wanted men who could dig."
+source = "Army file, pages 3 and 9"
+
+[[step]]
+date = "2 Sep 1917"
+place = "France and Belgium"
+view = "france"
+show = ["toFrance"]
+title = "The 2nd Tunnelling Company"
+text = "He joined them among the dunes at Nieuport, where they were driving dugouts and subways through the sand. In November they moved inland to the chalk, on the front facing Cambrai."
+source = "Army file, page 5; Western Front Association"
+
+[[step]]
+date = "Jan 1918"
+place = "Ytres"
+view = "sector"
+show = ["front1918", "january", "camp"]
+title = "Eighty holes in the chalk"
+text = "Every mark is a dugout the company was working on that month, placed from the map references in its diary. Entrances six feet by four, going down at 45 degrees, then rooms for a platoon. The colours on the plans are each week’s digging."
+image = "dugout-39.jpg"
+alt = "Hand-drawn plans of platoon dugouts 39 and 41, with each week’s progress hatched in a different colour"
+credit = "No. 3 Section’s dugouts 39 and 41. Australian War Memorial, AWM4 16/3/14"
+source = "2nd Tunnelling Company war diary, January 1918"
+
+[[step]]
+date = "22 Jan 1918"
+place = "Not given"
+view = "ireland"
+show = ["leave"]
+title = "Seventeen days’ leave"
+text = "The purple stamp says he proceeded on leave. The form has a column for where, and nobody filled it in. Clare was in open unrest that winter. The family says he once had to be smuggled out of Ireland. If he went home during the war, this is the likeliest time."
+image = "casualty-form.jpg"
+alt = "Pink Army form with a purple stamp, Proceeded on leave, 22.1.18, and below it Wounded in Action, Gas, 12.3.18"
+credit = "His casualty form. National Archives of Australia, B2455"
+source = "Army file, page 21"
+
+[[step]]
+date = "10 Mar 1918"
+place = "Trescault"
+view = "trescault"
+show = ["front1918", "march"]
+title = "One orange per man"
+text = "Weather fine. Several cases of oranges came up in place of vegetables, one for each man. The next day’s entry says the enemy is expected to attack here any day. The marks are No. 3 Section’s jobs that month, almost certainly his."
+source = "2nd Tunnelling Company war diary, March 1918"
+
+[[step]]
+date = "12 Mar 1918"
+place = "Trescault"
+view = "trescault"
+show = ["front1918", "march", "gas"]
+night = true
+title = "Seven in the evening"
+text = "The gas shells fell on No. 3 Section’s billets until the early hours. Two officers and 74 sappers were gassed. The company guessed 40,000 shells on the corps front in a day and a night, most of them in and around this village."
+image = "gas-diary.jpg"
+alt = "Typed war diary entry for 12 March 1918 describing the gas bombardment of Trescault"
+credit = "The company’s diary. Australian War Memorial, AWM4 16/3/16"
+source = "War diary, 12 March 1918; Army file, page 21"
+
+[[step]]
+date = "21 Mar 1918"
+place = "The Somme"
+view = "somme"
+show = ["attack1918", "retreat"]
+title = "What he missed"
+text = "Nine days later the great German attack came. His company was shelled out of Ytres and fell back across the old Somme battlefield, about forty kilometres. He was in a hospital at Rouen, waiting for a ship."
+source = "2nd Tunnelling Company war diary, March 1918"
+
+[[step]]
+date = "24 Mar 1918"
+place = "Portsmouth"
+view = "hospitals"
+show = ["wards"]
+title = "Ward to ward"
+text = "Rouen, the hospital ship Panama, Portsmouth, Dartford, then the camps on Salisbury Plain, with influenza on top of the gas. He was sent back to France in November, ten days after the Armistice. By the end of December his lungs had him in hospital again."
+source = "Army file, pages 21 to 23"
+
+[[step]]
+date = "1 Apr 1919"
+place = "England"
+view = "north"
+show = ["home"]
+title = "The same ship"
+text = "They sent him home as an invalid on the Shropshire, the ship that had brought him. He landed at Melbourne on 16 May and was discharged in June, medically unfit."
+source = "Army file, cover and page 5"
+
+[[question]]
+ask = "Who told you the Ireland story?"
+why = "Did they name a town, or say who got him out? Did it come before the gas, or after?"
+[[question]]
+ask = "Is there a photograph of him anywhere?"
+why = "Not one has turned up, in uniform or out of it."
+[[question]]
+ask = "What was he like afterwards?"
+why = "He lived until 1948. Did his chest trouble him? Did he ever talk about the tunnels?"
+
+[[source]]
+label = "Army file, National Archives of Australia, B2455, item 3131318"
+[[source]]
+label = "AIF Project, UNSW"
+url = "https://aif.adfa.edu.au/showPerson?pid=36376"
+[[source]]
+label = "9th Battalion war diaries, June to August 1915, Australian War Memorial"
+[[source]]
+label = "2nd Australian Tunnelling Company war diaries, January to March 1918, Australian War Memorial, AWM4 16/3/14 to 16/3/16"
+[[source]]
+label = "Repatriation file, National Archives of Australia, A2487, 1922/1705"
+[[source]]
+label = "Western Front Association on the Australian tunnelling companies"
+url = "https://www.westernfrontassociation.com/world-war-i-articles/hades-henchmen-the-australian-tunnelling-companies-and-alphabet-company-1916-1919-by-damien-finlayson/"

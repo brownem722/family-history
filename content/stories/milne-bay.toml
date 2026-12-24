@@ -1,0 +1,199 @@
+title = "The night at Motieau Creek"
+standfirst = "On 27 August 1942, Lieutenant Edwin Robson of the 61st Battalion was shot in the leg at Milne Bay. This is the battle around him, hour by hour."
+person = "edwin-robson"
+
+# Each step moves the map. view = area shown; show = map layers switched on.
+template = "story"
+look = "war"
+milne = true
+
+[views]
+coral = ["coral-sea", 141, -29.2, 158.5, -5]
+
+[[layer]]
+id = "base"
+plate = "coral-sea"
+kind = "names"
+names = [["Milne Bay", 150.4, -10.35, "dot", 10, 14], ["Brisbane", 153.02, -27.47, "dot", 12, 5], ["Port Moresby", 147.18, -9.45, "dot", -8, 16], ["Cairns", 145.77, -16.92, "dot", -8, 5], ["Torokina", 155.05, -6.25, "dot", 10, -8], ["Coral Sea", 153.2, -16.2, "water", 0, 0], ["Queensland", 145.5, -22.8, "land", 0, 0]]
+[[layer]]
+id = "evacuated"
+plate = "coral-sea"
+kind = "route"
+points = [[150.6, -10.4], [151.4, -11.2], [152.6, -15], [154.6, -21], [154.3, -25.4], [153.35, -27.2]]
+[[layer]]
+id = "evacuated"
+plate = "coral-sea"
+kind = "text"
+text = "Hospital ship Manunda"
+at = [154.4, -20]
+dx = 14
+[[layer]]
+id = "north"
+plate = "coral-sea"
+kind = "route"
+points = [[153.02, -27.47], [152.2, -20], [153, -12], [155.0, -6.4]]
+
+[[step]]
+time = "5 AUG"
+view = "bay"
+show = ["base"]
+title = "A wharf at the end of New Guinea"
+text = "The 61st Battalion, the Queensland Cameron Highlanders, came from Townsville on a Dutch ship and unloaded at Gili Gili. They built roads and worked the docks in constant rain, and malaria began. The airstrips behind them were why they were there, and why the Japanese would come."
+
+[[step]]
+time = "2340"
+date = "25 AUG"
+view = "bay"
+show = ["base", "ships", "landing"]
+title = "Four ships in the bay"
+text = "An air force launch sighted four ships about eleven miles east of the wharf. Japanese troops came ashore along the north coast in the dark. There was one track from there to the airstrips, twelve feet wide and never more than a hundred yards from the sea. Captain Bicks’s B Company of the 61st was across it."
+
+[[step]]
+time = "0100"
+date = "26 AUG"
+view = "coast"
+show = ["base", "landing", "advance1", "bcoy"]
+title = "“They shot him”"
+text = "Private Whitton, the foremost sentry, challenged four figures in the rain, and they shot him. Behind them came about a hundred men and a tank. Fourteen Australians fell back towards the mission, turning to fight, until dawn. Lieutenant Robinson shot the tank’s commander from 150 yards as he stood up in his turret."
+
+[[step]]
+time = "1645"
+date = "26 AUG"
+view = "mission"
+show = ["base", "attack", "japline"]
+title = "Eight hundred yards"
+text = "With Kittyhawks firing along the track ahead of them, Bicks’s men attacked. They gained about 800 yards before heavy fire stopped them at a creek. They had no gun that could stop a tank, and night was coming. They pulled back through the mission."
+
+[[step]]
+time = "DUSK"
+date = "26 AUG"
+view = "creek"
+show = ["base", "line"]
+title = "Three companies on the west bank"
+text = "A, B and C Companies dug in where Motieau Creek crossed the track, with the sea on their right and a swamp on their left. Edwin commanded a platoon in this battalion. His company isn’t recorded, but he was most likely in this line."
+
+[[step]]
+time = "2200"
+date = "26 AUG"
+view = "creek"
+show = ["base", "line", "forward", "flame"]
+title = "A sheet of fire"
+text = "The Japanese attacked in dim moonlight. Two platoons went forward to meet them at the mission fence. Lieutenant King was shot through the neck and told the stretcher-bearers to take others first. A flame-thrower opened up beside Lieutenant Tomlinson, already wounded, who waited for its next burst and then smothered it with grenades."
+
+[[step]]
+time = "0105"
+date = "27 AUG"
+view = "creek"
+show = ["base", "line", "japattack", "mortar"]
+title = "Enemy mortar fire landing vicinity Motieau"
+text = "That is the pencilled signal the battalion sent at five past one: its own mortars were moving up to answer. Lieutenant Klingner was killed firing them."
+image = "signal-0105.jpg"
+alt = "Army message form in pencil, 0105 hours, reporting enemy mortar fire near the Motieau"
+credit = "Australian War Memorial, AWM52 8/3/96/4"
+
+[[step]]
+time = "0400"
+date = "27 AUG"
+view = "creek"
+show = ["base", "line", "japattack", "flank"]
+mark = "The likeliest hours"
+title = "Voices in English"
+text = "Japanese soldiers worked round through the sea, up to their necks, and through the swamp. Some called out in English to withdraw, and about fifty men believed them. Edwin’s records date his wound to the 27th, and there was little fighting after dawn. So he was probably shot here, between midnight and half past four."
+
+[[step]]
+time = "0430"
+date = "27 AUG"
+view = "mission"
+show = ["base", "withdraw"]
+title = "Back to the Gama"
+text = "Bicks’s men had gone two days without sleep, and tanks would come with the light. He took them back to the Gama River. In the afternoon fresh troops of the 2/10th Battalion passed through towards the mission."
+
+[[step]]
+time = "1800"
+date = "27 AUG"
+view = "coast"
+show = ["base"]
+title = "“King, Robson and Tomlinson”"
+text = "The battalion’s diary counted its dead and wounded that evening, with many men still finding their way back through the foothills. Three wounded officers are named. Edwin is the second. The brigade commander’s message that day began: “Well done Camerons.”"
+image = "war-diary-robson.jpg"
+alt = "Typed war diary page for 27 August 1942 listing Lieutenants King, Robson and Tomlinson as wounded"
+credit = "Australian War Memorial, AWM52 8/3/96/3"
+
+[[question]]
+ask = "Did Edwin ever talk about that night?"
+why = "We don’t know his company, who was with him or who carried him out. Anything he let slip would help."
+[[question]]
+ask = "Did you see the sword, or hear the officer’s name?"
+why = "A name or a town in Japan could be enough to find the family."
+[[question]]
+ask = "Do you have a photograph of him in uniform?"
+why = "The Army’s identity photograph is the only one found."
+
+[[source]]
+label = "61st Battalion war diary, June to August 1942"
+url = "https://www.awm.gov.au/collection/C1363751"
+[[source]]
+label = "61st Battalion war diary, September to October 1942, with the battle signals"
+url = "https://www.awm.gov.au/collection/C1367024"
+[[source]]
+label = "D. McCarthy, South-West Pacific Area – First Year, chapter 5"
+url = "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070134/document/5519460.PDF"
+[[source]]
+label = "G. Long, The Final Campaigns, chapter 23"
+[[source]]
+label = "Edwin Robson’s Army file, National Archives of Australia, item 4474376"
+[[source]]
+label = "3rd Division general staff diary, October 1945, AWM52 1/5/4/104"
+
+[[step]]
+date = "7 SEP"
+unit = "A.H.S. Manunda"
+view = "coral"
+show = ["evacuated"]
+title = "South, on a white ship"
+text = "Eleven days after he was shot, the hospital ship took him out of the bay. He was in a Brisbane hospital by the 14th. His battle had lasted two days."
+
+[[step]]
+date = "8 SEP 45"
+unit = "H.Q. 2 Aust. Corps"
+view = "coral"
+show = ["north"]
+title = "North again, three years on"
+text = "He left Brisbane for Bougainville as a captain on the staff. He reached the headquarters at Torokina on the day the Japanese commanders surrendered there."
+
+# What came next, shown below the map.
+[[after]]
+title = "Out on the Manunda"
+image = "manunda.jpg"
+alt = "The white hospital ship Manunda at anchor"
+caption = "The hospital ship Manunda, photographed in 1944. Australian War Memorial 075272."
+text = """The bullet had broken his shin bone. A field ambulance took him in on the 27th, then a casualty clearing station, and on 7 September he left on the hospital ship Manunda.
+
+The night before, Japanese ships had come into the bay, sunk the Anshun at the wharf and turned their searchlights on the Manunda. They did not fire on her. His file doesn’t say if he was already on board.
+
+He was in Brisbane by the 14th. The leg never fully recovered, and in 1945 the Army still rated him unfit for marching."""
+
+[[after]]
+title = "Bougainville, 1945"
+image = "kanda.jpg"
+alt = "Japanese officers walking under Australian escort at Torokina"
+caption = "Torokina, 8 September 1945. General Kanda, right, arrives to surrender. Leading the escort is Brigadier Field, who commanded Edwin’s brigade at Milne Bay. Australian War Memorial P00001.221."
+text = """Edwin became a staff captain, dealing with supply. On 8 September 1945 he joined the Australian corps headquarters on Bougainville. On the same day, at that headquarters, the Japanese commanders there surrendered.
+
+He stayed eight weeks, while more than 25,000 Japanese troops were gathered in to wait for ships home."""
+
+[[after]]
+title = "The sword in the attic"
+kind = "family"
+image = "sword-order.jpg"
+alt = "Typed diary entry of 23 October 1945 about the distribution of Japanese swords"
+caption = "The order of 23 October 1945: swords left over could be shared out as souvenirs. Australian War Memorial, AWM52 1/5/4/104."
+text = """Edwin’s daughter remembers a Japanese officer’s sword in the attic. He had accepted a surrender, she was told. Years later he found the officer’s family and sent it back.
+
+The records show how it could have happened. Swords were held in store until 23 October 1945, when an order let them be shared out. Edwin flew home twelve days later. An officer may have handed him the sword, or it may have been one of those.
+
+No record found names the officer. This part of the story belongs to whoever remembers it."""
+
+[[after]]
+title = "Thirteen months later"
+text = """In September 1943 a nineteen-year-old airman from Cairns was posted to Milne Bay. The two men had no connection then. Their children later married, and that is how one family comes to have two grandfathers who served in the same wet corner of New Guinea."""
