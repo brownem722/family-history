@@ -30,6 +30,8 @@ for i, p in people.items():
         if p.get(k) and p[k] not in people: bad.append(f'{i}: no file for {k} {p[k]}')
     if p.get('story') and p['story'] not in stories: bad.append(f'{i}: no story {p["story"]}')
 bad += [f'voyage {v["family"]}: no person {v["person"]}' for v in site['voyage'] if v['person'] not in people]
+entry = {s['file']: s for s in site['story'] if s.get('file')}   # each story's card, which says its side
+bad += [f'story {n}: no card in site.toml with a side' for n in stories if entry.get(n, {}).get('side') not in site['side']]
 bad += [f'story {s["title"]}: no file' for s in site['story'] if s.get('file') and s['file'] not in stories]
 for n, s in stories.items():
     for x in s['step'] + s.get('after', []):
@@ -45,10 +47,13 @@ def life(p):
     return f'born {p["born"]}' if p['born'] else (f'died {p["died"]}' if p['died'] else 'dates unknown')
 def questions(qs):
     return ''.join(f'<li><h3>{e(q["ask"])}</h3><p>{e(q["why"])}</p><a href="{e(mail(q["ask"]))}">Tell us what you know</a></li>' for q in qs)
-def page(name, tpl, title, desc, css, **kw):
-    body = Template((ROOT / 'templates' / tpl).read_text(encoding='utf-8')).substitute(kw)
+def page(name, tpl, title, desc, css, side=None, share=None, **kw):
+    """side keeps the links on a page within that side of the family."""
+    home, tree, me = (f'{side}.html', f'{side}-tree.html', site['side'][side]) if side else ('index.html', 'tree.html', site)
+    body = Template((ROOT / 'templates' / tpl).read_text(encoding='utf-8')).substitute(kw).replace('"tree.html', f'"{tree}')
     out = Template((ROOT / 'templates/base.html').read_text(encoding='utf-8')).substitute(
-        title=e(title), desc=e(desc), css=css, body=body, site=e(site['title']), mail=e(mail('Family history')), address=e(site['email']))
+        title=e(title), desc=e(desc), css=css, body=body, site=e(me['title']), home=home, tree=tree, url=site['url'] + ('' if name == 'index.html' else name), share=site['url'] + 'static/img/' + (share or me['share']),
+        other='<p>This is one side of the family. <a href="index.html">See both sides</a></p>' if side else '', mail=e(mail('Family history')), address=e(site['email']))
     (DIST / name).write_text(out, encoding='utf-8')
 
 DIST.mkdir(exist_ok=True)   # empty it rather than replace it, so a preview server can keep running
@@ -65,19 +70,25 @@ def curve(P):
         a, b, c, d = P[max(k - 1, 0)], P[k], P[k + 1], P[min(k + 2, len(P) - 1)]
         out += 'C%.1f %.1f %.1f %.1f %.1f %.1f' % (b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6, c[0] - (d[0] - b[0]) / 6, c[1] - (d[1] - b[1]) / 6, *c)
     return out
-routes = buttons = ''
-for n, v in enumerate(site['voyage']):
-    P = [((x - W0) * SX, (N0 - y) * SY) for x, y in v['route']]; path, a, b = curve(P), P[0], P[-1]
-    routes += f'<g class="voyage" data-n="{n}"><path class="hit" d="{path}"/><path class="line" pathLength="1" d="{path}"/><circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="4"/><circle cx="{b[0]:.1f}" cy="{b[1]:.1f}" r="4"/></g>'
-    buttons += f'''<li><details name="voyage" data-n="{n}"><summary><b>{v["year"]}</b> <span>{e(v["family"])}</span></summary>
-<p class="leg">{e(v["from"])} to {e(v["to"])}</p><p>{e(v["text"])}</p><a href="tree.html#{v["person"]}">Find them in the tree</a></details></li>'''
 grid = ''.join(f'<path d="M{(x - W0) * SX:.0f} 0V{world["size"][1]}"/>' for x in range(0, 171, 30)) + ''.join(f'<path d="M0 {(N0 - y) * SY:.0f}H{world["size"][0]}"/>' for y in range(-30, 61, 30))
-live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h2>{e(s["title"])}</h2><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in site['story'] if s.get('file'))
-soon = ''.join(f'<li><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in site['story'] if not s.get('file'))
-page('index.html', 'index.html', site['title'], 'Eight voyages, one family: an illustrated family history that is still being written.', 'front',
-     w=world['size'][0], h=world['size'][1], land=world['land'], grid=grid, routes=routes, buttons=buttons, site=e(site['title']),
-     live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '',
-     count=len(people), questions=questions(site['question']), address=e(site['email']), mail=e(mail('Family history')))
+def ancestors(i): return [i] + [y for k in ('father', 'mother') if people[i].get(k) for y in ancestors(people[i][k])]
+def front(side):
+    me = site['side'][side] if side else site; mine = lambda x: not side or x.get('side', side) == side
+    routes = buttons = ''
+    for n, v in enumerate(v for v in site['voyage'] if not side or v['branch'] in me['branches']):
+        P = [((x - W0) * SX, (N0 - y) * SY) for x, y in v['route']]; path, a, b = curve(P), P[0], P[-1]
+        routes += f'<g class="voyage" data-n="{n}"><path class="hit" d="{path}"/><path class="line" pathLength="1" d="{path}"/><circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="4"/><circle cx="{b[0]:.1f}" cy="{b[1]:.1f}" r="4"/></g>'
+        buttons += f'''<li><details name="voyage" data-n="{n}"><summary><b>{v["year"]}</b> <span>{e(v["family"])}</span></summary>
+<p class="leg">{e(v["from"])} to {e(v["to"])}</p><p>{e(v["text"])}</p><a href="tree.html#{v["person"]}">Find them in the tree</a></details></li>'''
+    tales = [s for s in site['story'] if mine(s)]
+    live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h2>{e(s["title"])}</h2><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in tales if s.get('file'))
+    soon = ''.join(f'<li><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in tales if not s.get('file'))
+    sides = '' if side else '<p class="sides">Just one side: ' + ' or '.join(f'<a href="{k}.html">{e(x["short"].removesuffix(" side"))}</a>' for k, x in site['side'].items()) + '</p>'
+    page(f'{side or "index"}.html', 'index.html', me['title'], me['intro'], 'front', side,
+         w=world['size'][0], h=world['size'][1], land=world['land'], grid=grid, routes=routes, buttons=buttons, site=e(me['title']), intro=e(me['intro']), sides=sides,
+         live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', treehead=e(me['treehead']), treetext=e(me['treetext']),
+         count=len({y for i in me['roots'] for y in ancestors(i)}), questions=questions(q for q in site['question'] if mine(q)))
+for side in (None, *site['side']): front(side)
 
 # ---------- tree ----------
 def card(i, depth):
@@ -85,16 +96,16 @@ def card(i, depth):
     up = ''.join(f'<li>{card(k, depth + 1)}</li>' for k in kids if k)
     btn = f'<button class="open" aria-expanded="{"true" if depth < 2 else "false"}" aria-label="Show the parents of {e(p["name"])}"></button>' if up else ''
     return f'<div class="node"><a class="person {p["branch"]} {p["standing"]}" id="{i}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span></a>{btn}</div>' + (f'<ul{"" if depth < 2 else " hidden"}>{up}</ul>' if up else '')
-tree = ''.join(f'<li>{card(i, 0)}</li>' for i in ('edwin-robson', 'eileen-obrien', 'john-browne', 'nancy-svendsen'))
-missing = [i for i in people if f'id="{i}"' not in tree]
-if missing: sys.exit(f'Not in the tree: {missing}')
-data = {i: {'name': p['name'], 'life': life(p), 'place': p['place'], 'branch': p['branch'], 'standing': p['standing'], 'text': p['text'],
-            'parents': [[people[p[k]]['name'], p[k]] for k in ('father', 'mother') if p.get(k)],
-            'children': [[q['name'], j] for j, q in people.items() if i in (q.get('father'), q.get('mother'))],
-            'story': [stories[p['story']]['title'], p['story'] + '.html'] if p.get('story') else None,
-            'mail': mail(f'About {p["name"]}')} for i, p in people.items()}
-page('tree.html', 'tree.html', 'The family tree · ' + site['title'], f'{len(people)} ancestors across four branches.', 'pedigree',
-     tree=tree, count=len(people), data=json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
+for side in (None, *site['side']):
+    me = site['side'][side] if side else site; ids = {y for i in me['roots'] for y in ancestors(i)}
+    if not side and set(people) - ids: sys.exit(f'Not in the tree: {set(people) - ids}')
+    data = {i: {'name': p['name'], 'life': life(p), 'place': p['place'], 'branch': p['branch'], 'standing': p['standing'], 'text': p['text'],
+                'parents': [[people[p[k]]['name'], p[k]] for k in ('father', 'mother') if p.get(k)],
+                'children': [[q['name'], j] for j, q in people.items() if i in (q.get('father'), q.get('mother'))],
+                'story': [stories[p['story']]['title'], p['story'] + '.html'] if p.get('story') else None,
+                'mail': mail(f'About {p["name"]}')} for i, p in people.items() if i in ids}
+    page(f'{side}-tree.html' if side else 'tree.html', 'tree.html', 'The family tree · ' + me['title'], f'{len(ids)} ancestors, {me["treehead"]}.', 'pedigree', side,
+         tree=''.join(f'<li>{card(i, 0)}</li>' for i in me['roots']), data=json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
 
 # ---------- stories ----------
 P = milne['places']
@@ -203,6 +214,6 @@ for n, s in stories.items():
         fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["caption"])}</figcaption></figure>' if x.get('image') else ''
         after += f'<section class="{"plain" if not fig else ""}"><div><h2>{e(x["title"])}</h2>{"<p class=tag>Family memory</p>" if x.get("kind") == "family" else ""}{paras(x["text"])}</div>{fig}</section>'
     src = ''.join(f'<li><a href="{e(x["url"])}">{e(x["label"])}</a></li>' if x.get('url') else f'<li>{e(x["label"])}</li>' for x in s['source'])
-    page(n + '.html', s['template'] + '.html', f'{s["title"]} · {site["title"]}', s['standfirst'], s['look'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
+    page(n + '.html', s['template'] + '.html', f'{s["title"]} · {site["side"][entry[n]["side"]]["title"]}', s['standfirst'], s['look'], entry[n]['side'], entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
          views=json.dumps(V), steps=steps, after=after, sources=src, questions=questions(s['question']), person=s['person'])
 print(f'Built {len(list(DIST.glob("*.html")))} pages, {len(people)} people, into {DIST}')

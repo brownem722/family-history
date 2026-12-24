@@ -1,5 +1,11 @@
 # Site-wide settings. Edit, then run: python build.py
 title = "The Brownes and the Robsons"
+url = "https://brownem722.github.io/family-history/"
+intro = "Nine families left Tyneside, Tyrone, Clare, Westmeath, Mayo, Cornwall and Jutland. This is how they came to be one."
+treehead = "back to a wedding in 1570"
+treetext = "Four branches, from coal miners and shoemakers to a shipmaster and a snake expert."
+roots = ["edwin-robson", "eileen-obrien", "john-browne", "nancy-svendsen"]
+share = "lila.jpg"
 email = "matthewbrowne.secure+family@gmail.com"
 
 [branches]
@@ -7,6 +13,28 @@ robson = "Robson"
 obrien = "O’Brien"
 browne = "Browne"
 svendsen = "Svendsen"
+
+# Each side of the family has its own front page and tree, for sharing with relatives on that side.
+# Voyages belong to a side through their branch. Stories say which side they are on. Questions without a side appear on both.
+[side.browne]
+title = "The Brownes and the Svendsens"
+short = "Browne and Svendsen side"
+intro = "Six families left Clare, Westmeath, Mayo, Cornwall and Jutland, and met in North Queensland."
+treehead = "back to a wedding in 1570"
+treetext = "Brownes, Morans, Bennetts, Svendsens, Cannings and Guthries: farmers, miners, a cabinetmaker, a shipmaster and a snake expert."
+branches = ["browne", "svendsen"]
+roots = ["john-browne", "nancy-svendsen"]
+share = "ravenswood-street.jpg"
+
+[side.robson]
+title = "The Robsons and the O’Briens"
+short = "Robson and O’Brien side"
+intro = "Pitmen from the Tyne, three sisters from Tyrone, and a young couple from Clare. Their families met in Brisbane in the 1930s."
+treehead = "back to a baptism in 1774"
+treetext = "Robsons, Elliotts, O’Briens and Monaghans: pitmen, farmers, a hotelkeeper, a policeman with a lantern and an actress."
+branches = ["robson", "obrien"]
+roots = ["edwin-robson", "eileen-obrien"]
+share = "lila.jpg"
 
 # Voyages on the front-page chart, oldest first.
 # route points are longitude, latitude. They are drawn for the eye, not from ships' logs.
@@ -19,6 +47,16 @@ from = "Wallsend, on the Tyne"
 to = "Sydney"
 text = "A pitman, his wife and a son born on the way. The ship was the Emerald Isle, so they called him Matthew Emerald."
 route = [[-1.5, 55.0], [3, 52.2], [-6, 48.5], [-20, 25], [-20, -10], [0, -34], [20, -40], [70, -42], [120, -41], [148, -40], [151.2, -33.9]]
+
+[[voyage]]
+year = "1852"
+family = "Elliott"
+branch = "robson"
+person = "anne-elliott"
+from = "County Tyrone"
+to = "New South Wales"
+text = "Anne, 13, and two of her sisters on the Agincourt. Their father was dead. Their mother followed them two years later on the Lady Elgin."
+route = [[-7.3, 54.6], [-10, 51], [-20, 28], [-17, -8], [1, -35], [22, -42.5], [72, -44.5], [122, -43], [149, -42.5], [151.2, -33.9]]
 
 [[voyage]]
 year = "1853"
@@ -93,6 +131,7 @@ route = [[-9.1, 52.7], [-3, 51], [-10, 43], [-7, 35], [5, 38.5], [16, 37], [32.6
 # Stories. "file" makes the card live; without it the card shows as still being written.
 [[story]]
 file = "milne-bay"
+side = "robson"
 go = "Follow the battle"
 image = "edwin-robson-portrait.jpg"
 alt = "Army identity photograph of Edwin Robson in profile"
@@ -102,6 +141,7 @@ text = "Rain, a tank, a flame-thrower, and voices in the dark calling in English
 
 [[story]]
 file = "tunneller"
+side = "browne"
 go = "Follow him to France"
 image = "tunneller-card.jpg"
 alt = "Hand-drawn plan of a platoon dugout, hatched in green, red and blue"
@@ -111,6 +151,7 @@ text = "Gallipoli, gas, and the family’s story of a man smuggled out of Irelan
 
 [[story]]
 file = "ravenswood"
+side = "browne"
 title = "£300 and a deaf adder"
 who = "John Moran, Ravenswood, 1885 to 1931"
 text = "A gold town, two brick hotels, and the best burglar alarm in North Queensland."
@@ -120,6 +161,7 @@ alt = "Old engraving of a death adder with its head raised"
 
 [[story]]
 file = "lila"
+side = "robson"
 title = "Lila and the lantern man"
 who = "Eileen and Daniel O’Brien, Brisbane, 1935 to 1946"
 text = "She was on the stage. Her father had a box of coloured slides and a waterfall to his credit."
@@ -128,18 +170,23 @@ image = "lila.jpg"
 alt = "Newspaper portrait of a dark-haired young woman resting her chin on her hands"
 
 [[question]]
+side = "robson"
 ask = "Did you ever see the Japanese sword Edwin kept in his attic?"
 why = "The family says he found the officer’s relatives and sent it back. We have no name, date or letter."
 [[question]]
+side = "browne"
 ask = "Do you have a photograph of John Francis Browne?"
 why = "He went to Gallipoli and France. Not one picture of him has turned up."
 [[question]]
+side = "browne"
 ask = "Which Moran girl wore the cobra?"
 why = "One of John Moran’s daughters won a skating carnival prize wrapped in its coils. The newspaper didn’t name her."
 [[question]]
+side = "robson"
 ask = "Do you know the O’Briens of Pampoolah?"
 why = "Daniel came from the Manning River in New South Wales. He had five brothers and a sister, so there should be cousins."
 [[question]]
+side = "browne"
 ask = "Who smuggled John Francis out of Ireland?"
 why = "It is a good story, and so far it is only a story. Who told it to you?"
 [[question]]
