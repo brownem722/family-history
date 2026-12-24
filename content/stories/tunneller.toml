@@ -297,6 +297,8 @@ image = "kanowna.jpg"
 alt = "The white hospital ship Kanowna"
 credit = "The Kanowna. Australian War Memorial H04222"
 source = "Army file, pages 3 and 6 to 9; Cecil Robson’s Army file, pages 4 and 5"
+story = "same-ship"
+link = "Read about the voyage"
 
 [[step]]
 date = "11 May 1917"

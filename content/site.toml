@@ -174,7 +174,17 @@ alt = "A long steamer with four masts and two funnels"
 caption = "The Orotava, photographed for a passenger’s album in 1894 or 1895. National Library of Australia, nla.obj-138604770"
 route = [[-9.1, 52.7], [-3, 51], [-10, 43], [-7, 35], [5, 38.5], [16, 37], [32.6, 30], [40, 17], [47, 12.6], [62, 11], [79, 5.5], [90, -12], [112, -33], [130, -38], [146, -40.5], [152.5, -34], [153.5, -27.5]]
 
-# Stories. "file" makes the card live; without it the card shows as still being written.
+# Stories. "file" makes the card live; without it the card shows as still being written. "both = true" puts a story on both sides.
+[[story]]
+file = "same-ship"
+both = true
+go = "Come aboard"
+image = "kanowna-ship.jpg"
+alt = "The white hospital ship Kanowna"
+title = "The same ship"
+who = "Cecil Robson and John Francis Browne, 1915"
+text = "Two great-grandfathers from opposite sides of the family, both sent home from Gallipoli. The Army files put them on one ship."
+
 [[story]]
 file = "milne-bay"
 side = "robson"
@@ -184,6 +194,16 @@ alt = "Army identity photograph of Edwin Robson in profile"
 title = "The night at Motieau Creek"
 who = "Edwin Robson, Milne Bay, 1942"
 text = "Rain, a tank, a flame-thrower, and voices in the dark calling in English for the Australians to fall back."
+
+[[story]]
+file = "russells-top"
+side = "robson"
+go = "Go up the ridge"
+image = "woodhill-sunken-trench.jpg"
+alt = "Four soldiers resting in a deep sandbagged trench"
+title = "Russell’s Top"
+who = "Cecil Robson, Gallipoli, 1915"
+text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
 
 [[story]]
 file = "tunneller"

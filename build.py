@@ -31,10 +31,10 @@ for i, p in people.items():
     if p.get('story') and p['story'] not in stories: bad.append(f'{i}: no story {p["story"]}')
 bad += [f'voyage {v["family"]}: no person {v["person"]}' for v in site['voyage'] if v['person'] not in people]
 entry = {s['file']: s for s in site['story'] if s.get('file')}   # each story's card, which says its side
-bad += [f'story {n}: no card in site.toml with a side' for n in stories if entry.get(n, {}).get('side') not in site['side']]
+bad += [f'story {n}: no card in site.toml with a side, or both = true' for n in stories if entry.get(n, {}).get('side', 'none') not in site['side'] and not entry.get(n, {}).get('both')]
 bad += [f'story {s["title"]}: no file' for s in site['story'] if s.get('file') and s['file'] not in stories]
 for n, s in stories.items():
-    for x in s['step'] + s.get('after', []):
+    for x in s.get('step', []) + s.get('after', []) + s.get('row', []):
         if x.get('image') and not (ROOT / 'static/img' / x['image']).exists(): bad.append(f'{n}: missing {x["image"]}')
 if bad: sys.exit('Not built:\n  ' + '\n  '.join(bad))
 
@@ -216,9 +216,9 @@ def stage(s):
     return svg, {'views': V, 'sizes': {n: z for n, (z, _) in plates.items()}}
 
 for n, s in stories.items():
-    svg, V = stage(s); known = set(layers) if s.get('milne') else set(); known |= {l['id'] for l in s.get('layer', [])}
+    svg, V = stage(s) if s.get('step') else ('', {}); known = set(layers) if s.get('milne') else set(); known |= {l['id'] for l in s.get('layer', [])}
     steps = ''
-    for x in s['step']:
+    for x in s.get('step', []):
         for l in x['show']:
             if l != 'base' and l not in known: sys.exit(f'{n}: unknown map layer {l}')
         if x['view'] not in V['views']: sys.exit(f'{n}: unknown view {x["view"]}')
@@ -226,14 +226,19 @@ for n, s in stories.items():
         if s['look'] in ('tunnel', 'snake', 'lantern'): top = f'<p class="date"><span>Date</span>{e(x["date"])}</p><p><span>Place</span>{e(x["place"])}</p>'
         else: top = f'<p>{e(x.get("unit", "61 Aust. Inf. Bn."))}</p><p class="date"><span>Date</span>{e(x.get("date", "1942"))}</p>' + (f'<p class="time"><span>Time</span>{e(x["time"])}</p>' if x.get('time') else '')
         steps += f'''<li class="step" data-view="{x["view"]}" data-show="{" ".join(x["show"])}"{" data-night" if x.get("night") else ""}><article class="form"><header>{top}</header>
-{f'<p class="mark">{e(x["mark"])}</p>' if x.get("mark") else ""}<h2>{e(x["title"])}</h2><p>{e(x["text"])}</p>{img}{f'<p class="from">{e(x["source"])}</p>' if x.get("source") else ""}</article></li>'''
+{f'<p class="mark">{e(x["mark"])}</p>' if x.get("mark") else ""}<h2>{e(x["title"])}</h2><p>{e(x["text"])}</p>{"<p><a href=%s.html>%s</a></p>" % (x["story"], e(x["link"])) if x.get("story") else ""}{img}{f'<p class="from">{e(x["source"])}</p>' if x.get("source") else ""}</article></li>'''
     after = ''
     for x in s.get('after', []):
         fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["caption"])}</figcaption></figure>' if x.get('image') else ''
         after += f'<section class="{"plain" if not fig else ""}"><div><h2>{e(x["title"])}</h2>{"<p class=tag>Family memory</p>" if x.get("kind") == "family" else ""}{paras(x["text"])}</div>{fig}</section>'
     src = ''.join(f'<li><a href="{e(x["url"])}">{e(x["label"])}</a></li>' if x.get('url') else f'<li>{e(x["label"])}</li>' for x in s['source'])
-    other = next((x for x in site['story'] if x.get('file') and x['side'] == entry[n]['side'] and x['file'] != n), None)
+    rows = ''   # a story told as two lives side by side: who is one of the two, or both
+    for i, x in enumerate(s.get('row', []), 1):
+        fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
+        rows += f'<li class="{x["who"]}{" pictured" if fig else ""}" style="--n:{i}"><div><p class="when">{e(x["date"])}</p><h3>{e(x["title"])}</h3>{paras(x["text"])}</div>{fig}</li>'
+    side = entry[n].get('side'); cards = [x for x in site['story'] if x.get('file')]; k = [x['file'] for x in cards].index(n)
+    other = next((x for x in cards[k + 1:] + cards[:k] if not side or x.get('side', side) == side), None)
     onward = f'<p class="onward">Next story: <a href="{other["file"]}.html">{e(other["title"])}</a></p>' if other else ''
-    page(n + '.html', s['template'] + '.html', f'{s["title"]} · {site["side"][entry[n]["side"]]["title"]}', s['standfirst'], s['look'], entry[n]['side'], entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
-         views=json.dumps(V), steps=steps, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'])
+    page(n + '.html', s['template'] + '.html', f'{s["title"]} · {(site["side"][side] if side else site)["title"]}', s['standfirst'], s['look'], side, entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
+         views=json.dumps(V), steps=steps, rows=rows, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'])
 print(f'Built {len(list(DIST.glob("*.html")))} pages, {len(people)} people, into {DIST}')

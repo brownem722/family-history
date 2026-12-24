@@ -1,0 +1,218 @@
+# Cecil Robson at Gallipoli, 1915.
+# Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
+title = "Russell’s Top"
+standfirst = "Cecil Robson’s battalion took over the trenches at the Nek on 26 August 1915. He lasted about ten days."
+person = "cecil-robson"
+template = "russells"
+look = "tunnel"
+
+[views]
+ocean = ["oceans", 14, -44, 166, 46]
+levant = ["oceans", 20, 27.5, 38, 42]
+north = ["anzac", 26.264, 40.2325, 26.306, 40.259]
+top = ["anzac", 26.2795, 40.2365, 26.2985, 40.2485]
+
+[[layer]]
+id = "berrima"
+plate = "oceans"
+kind = "route"
+points = [[151.3, -33.9], [150, -40], [138, -41], [114, -36], [88, -12], [62, 7], [46, 12.2], [39, 20], [32.6, 30]]
+[[layer]]
+id = "berrima"
+plate = "oceans"
+kind = "text"
+text = "Berrima, June 1915"
+at = [92, -14]
+dx = 14
+dy = 20
+[[layer]]
+id = "salta"
+plate = "oceans"
+kind = "route"
+points = [[26.2, 40.2], [25.2, 38.6], [26.4, 35.4], [28.6, 32.6], [29.9, 31.2]]
+[[layer]]
+id = "salta"
+plate = "oceans"
+kind = "names"
+names = [["Anzac", 26.27, 40.23, "dot", 9, 0], ["Alexandria", 29.9, 31.2, "dot", -9, 14], ["Heliopolis", 31.33, 30.09, "dot", 9, 6]]
+[[layer]]
+id = "saturnia"
+plate = "oceans"
+kind = "route"
+points = [[29.9, 31.2], [28.0, 33.4], [25.9, 36.0], [24.9, 38.4], [25.3, 39.85]]
+[[layer]]
+id = "saturnia"
+plate = "oceans"
+kind = "names"
+names = [["Alexandria", 29.9, 31.2, "dot", -9, 14], ["Heliopolis", 31.33, 30.09, "dot", 9, 6], ["Lemnos", 25.3, 39.9, "dot", -9, 0], ["Anzac", 26.27, 40.23, "dot", 9, 0]]
+
+[[layer]]
+id = "base"
+plate = "anzac"
+kind = "names"
+names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Walker’s Ridge", 26.2838, 40.2428, "", -6, -4], ["Russell’s Top", 26.2868, 40.2402, "", 0, 14], ["The Nek", 26.2890, 40.2434, "", 14, -8], ["Quinn’s Post", 26.2916, 40.2383, "", 10, 4], ["Bauchop’s Hill", 26.2895, 40.2535, "", 0, 0], ["Baby 700", 26.2932, 40.2447, "", 12, 0]]
+[[layer]]
+id = "landing"
+plate = "anzac"
+kind = "arrow"
+side = "own"
+points = [[26.2690, 40.2400], [26.2738, 40.2390], [26.2788, 40.2394]]
+[[layer]]
+id = "landing"
+plate = "anzac"
+kind = "route"
+side = "own"
+points = [[26.2790, 40.2396], [26.2797, 40.2440], [26.2822, 40.2490], [26.2885, 40.2528]]
+[[layer]]
+id = "relief"
+plate = "anzac"
+kind = "arrow"
+side = "own"
+points = [[26.2885, 40.2528], [26.2822, 40.2480], [26.2812, 40.2442], [26.2845, 40.2423], [26.2874, 40.2417]]
+[[layer]]
+id = "lines"
+plate = "anzac"
+kind = "line"
+side = "own"
+points = [[26.2872, 40.2428], [26.2884, 40.2424], [26.2890, 40.2417], [26.2887, 40.2408]]
+[[layer]]
+id = "lines"
+plate = "anzac"
+kind = "line"
+side = "enemy"
+points = [[26.2884, 40.2435], [26.2899, 40.2427], [26.2907, 40.2416], [26.2914, 40.2403], [26.2920, 40.2392]]
+[[layer]]
+id = "lines"
+plate = "anzac"
+kind = "text"
+text = "20th Battalion"
+class = "own"
+at = [26.2872, 40.2413]
+dx = -100
+dy = 0
+[[layer]]
+id = "lines"
+plate = "anzac"
+kind = "text"
+text = "Turkish trenches"
+class = "enemy"
+at = [26.2914, 40.2407]
+dx = 14
+dy = 0
+
+[[step]]
+date = "26 Jun 1915"
+place = "Sydney"
+view = "ocean"
+show = ["berrima"]
+title = "A horse driver from Balmain"
+text = "He told the Army he was 22. He was 21, with a wife and a son of two. He sailed on the Berrima with D Company of the 20th Battalion, one month after his medical."
+source = "Army file, page 1; embarkation roll"
+
+[[step]]
+date = "16 Aug 1915"
+place = "Alexandria"
+view = "levant"
+show = ["saturnia"]
+title = "Food indifferent"
+text = "After three weeks’ training at Heliopolis the battalion went by train to Alexandria and boarded the Saturnia. The diary’s verdict: an uneventful voyage, a very dirty ship, nothing to eat with and nothing to clean with."
+source = "20th Battalion war diary, August 1915"
+
+[[step]]
+date = "22 Aug 1915"
+place = "Anzac"
+view = "north"
+show = ["landing"]
+title = "Ashore in the dark"
+text = "They reached Anzac at two in the morning, waited two hours off the coast and went in by barge. The companies had been mixed up with other units, and it was half past five before they were sorted out on the beach. That night they marched to Bauchop’s Hill to rest. Snipers and stray bullets wounded nine men there in two days."
+source = "20th Battalion war diary, August 1915"
+
+[[step]]
+date = "26 Aug 1915"
+place = "Russell’s Top"
+view = "top"
+show = ["relief", "lines"]
+title = "The Light Horse’s trenches"
+text = "They took over from the 8th, 9th and 10th Light Horse. On 7 August that brigade had charged from here across the Nek, a strip of open ridge with the Turkish trenches at the far side. It left 234 dead in front of the trenches the 20th now held."
+image = "nek-1915.jpg"
+alt = "Scrubby ground and a low line of turned earth under a blank sky"
+credit = "The Nek from the Anzac trenches, dated 7 August 1915. Australian War Memorial G00591"
+source = "20th Battalion war diary, August 1915; Australian War Memorial"
+
+[[step]]
+date = "27 Aug 1915"
+place = "Russell’s Top"
+view = "top"
+show = ["lines"]
+title = "Satisfactory result"
+text = "Two companies held the firing line, with two in support. At a quarter to two on the first night they made a demonstration, which meant making enough fuss to get shot at. It drew plenty of fire. They did it again before dawn, and the diary called the result satisfactory."
+image = "russells-top-map.jpg"
+alt = "Sketch map of the trenches at Russell’s Top, with the Turkish lines at the Nek and the Chessboard close opposite"
+credit = "The trenches from September 1915, drawn by Lieutenant P. R. Wightman. At the Nek the two sides are less than 100 yards apart. Australian War Memorial J00210"
+source = "20th Battalion war diary, August 1915"
+
+[[step]]
+date = "To 5 Sep 1915"
+place = "Russell’s Top"
+view = "top"
+show = ["lines"]
+title = "Mostly sickness"
+text = "In the first ten days the diary sends about forty men to hospital sick. In the same days bullets and shells wounded eight and killed one, Private W. G. Baker, who was buried on Russell’s Top."
+image = "woodhill-meal.jpg"
+alt = "Soldiers eating a meal among stores and earth banks"
+credit = "Men of the 20th Battalion eating beside an ammunition depot, from Woodhill’s album. Australian War Memorial P12414.002.003"
+source = "20th Battalion war diary, August and September 1915"
+
+[[step]]
+date = "3 to 5 Sep 1915"
+place = "Russell’s Top"
+view = "top"
+show = ["lines"]
+title = "Two wounded, nine sick"
+text = "The diary counts men and seldom names them. Three wounded on the 3rd. None on the 4th. Two on the 5th, with nine sick, and a demonstration by the Turks at five in the afternoon. One of those wounded men was almost certainly Cecil, shot through the lower back or the buttock. His file says both."
+image = "woodhill-sunken-trench.jpg"
+alt = "Four soldiers resting in a deep trench, their rifles leaning against the sandbags"
+credit = "Men of the 20th Battalion, from the album of Geoffrey Woodhill of D Company. Australian War Memorial P12414.020.004"
+source = "20th Battalion war diary, September 1915; Army file, pages 5 and 7"
+
+[[step]]
+date = "5 Sep 1915"
+place = "Hospital ship Salta"
+view = "levant"
+show = ["salta"]
+title = "Back to Heliopolis"
+text = "The Salta took him off, and by the 9th he was in the 1st Australian General Hospital at Heliopolis, where he had been training until the middle of August. Alice was told on the 16th that he was wounded, and on the 18th how badly. The bullet had left his right leg partly paralysed."
+image = "salta.jpg"
+alt = "Army medical men crowded on the deck of a ship, some smoking pipes"
+credit = "Medical staff on the Salta. Australian War Memorial C00515"
+source = "Army file, pages 4, 5 and 14"
+
+[[question]]
+ask = "Did Cecil limp?"
+why = "His right leg was still weak when he was sent home. We don’t know if it ever recovered."
+[[question]]
+ask = "Do you have a photograph of him?"
+why = "The Army wrote down auburn hair, blue eyes and 5 feet 6¾ inches. That is all we have."
+[[question]]
+ask = "Did he ever talk about Gallipoli?"
+why = "He belonged to the Army and Navy Club at St Kilda in the 1940s."
+
+[[source]]
+label = "Army file, National Archives of Australia, B2455, item 8037152"
+[[source]]
+label = "20th Battalion war diary, July to August 1915, Australian War Memorial, AWM4 23/37/1"
+url = "https://www.awm.gov.au/collection/C1356708"
+[[source]]
+label = "20th Battalion war diary, September 1915, Australian War Memorial, AWM4 23/37/2"
+[[source]]
+label = "Geoffrey Woodhill’s album, Australian War Memorial, P12414"
+url = "https://www.awm.gov.au/collection/C2119900"
+[[source]]
+label = "20th Battalion, Australian War Memorial"
+url = "https://www.awm.gov.au/collection/U51460"
+[[source]]
+label = "Embarkation roll and AIF Project, UNSW"
+url = "https://aif.adfa.edu.au/showPerson?pid=259108"
+[[source]]
+label = "Roy Robson’s death and Cecil’s recruiting work, Sun, 11 August 1918"
+url = "https://trove.nla.gov.au/newspaper/article/221422642"

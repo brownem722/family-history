@@ -1,0 +1,130 @@
+# Two great-grandfathers on one hospital ship, 1915. Told in rows instead of maps: who is "cecil", "john" or "both".
+title = "The same ship"
+standfirst = "Cecil Robson and John Francis Browne belong to opposite sides of this family. In October 1915 the Army sent them both home on the hospital ship Kanowna."
+person = "cecil-robson"
+template = "same-ship"
+look = "ship"
+
+[[row]]
+who = "john"
+date = "22 June 1915"
+title = "Joins the 9th at Gallipoli"
+text = "He is 28, a miner from County Clare by way of Ravenswood."
+[[row]]
+who = "cecil"
+date = "26 June 1915"
+title = "Sails from Sydney"
+text = "He is 21, a horse driver with a wife and a small son."
+[[row]]
+who = "cecil"
+date = "22 August 1915"
+title = "The 20th lands at Anzac"
+text = "For the last days of August both battalions are there, about a mile apart. Four days later the 20th takes over Russell’s Top."
+[[row]]
+who = "john"
+date = "1 September 1915"
+title = "Dysentery"
+text = "After ten weeks he is landed at Alexandria, and next day he is in hospital at Heliopolis."
+[[row]]
+who = "cecil"
+date = "5 September 1915"
+title = "Shot"
+text = "He is taken aboard the hospital ship Salta with a bullet wound. By the 9th he is at Heliopolis too."
+
+[[row]]
+who = "both"
+date = "4 and 5 October 1915"
+title = "The Sporting Club"
+text = """
+Cecil is moved to the 3rd Australian Auxiliary Hospital on the 4th. John Francis is moved there on the 5th.
+
+It was the Heliopolis Sporting Club. The tennis courts had been covered with matting and given a roof, and wooden huts of fifty beds put up around them.
+"""
+image = "auxiliary-ward.jpg"
+alt = "A long wooden hut with a row of beds down each side and a nurse at the far door"
+credit = "A ward at the 3rd Auxiliary Hospital. Australian War Memorial C00362"
+
+[[row]]
+who = "both"
+date = "20 October 1915"
+title = "The Kanowna"
+text = """
+Both files have the same entry: embarked at Suez, for change to Australia.
+
+Patients went down from Heliopolis by special train, about five hours, with a sentry at each end of the carriage to keep them from riding on the platforms and falling off. The ship had been a coastal steamer. She was new to hospital work, with cots, airy wards and an X-ray set, and she had come out from London with wounded men already aboard.
+"""
+image = "kanowna-ship.jpg"
+alt = "The white hospital ship Kanowna"
+credit = "The Kanowna. Australian War Memorial H04222"
+
+[[row]]
+who = "both"
+date = "28 October 1915"
+title = "Three cheers"
+text = """
+In the Indian Ocean, about sunset, she passed a troopship going the other way. Private Bert Munro was on it, and wrote home to Casino about her:
+
+“They were lined from end to end of the ship, and seemed quite lively.” His ship gave them three cheers.
+
+Not everyone got home. Four men died on the voyage. One was James Kerr of the 8th Light Horse, the regiment Cecil’s battalion had relieved on Russell’s Top. He died on 19 November, three days from Melbourne.
+"""
+
+[[row]]
+who = "both"
+date = "22 November 1915"
+title = "Melbourne"
+text = "Both files give this as the day they were back in Australia."
+
+[[row]]
+who = "cecil"
+date = "25 November 1915"
+title = "Woolloomooloo"
+text = "The ship reached Sydney at ten in the morning. Women on the wharf threw cigarettes and matches up to the men at the rails, and 123 from New South Wales were driven to hospital at Randwick. Cecil was from Sydney and was discharged there, so he should have been one of them."
+[[row]]
+who = "john"
+date = "28 November 1915"
+title = "Brisbane"
+text = "Eighty-one Queenslanders came down the gangway, some on sticks and some on stretchers. “Are we down-hearted?” they shouted from the deck. The Courier printed every name. Number 1914 is Pte J. F. Browne, 9th Battalion."
+[[row]]
+who = "john"
+date = "21 February 1916"
+title = "Signs up again"
+text = "He went on to France as a tunneller, and was gassed there in 1918."
+[[row]]
+who = "cecil"
+date = "8 March 1916"
+title = "Discharged"
+text = "He left the Army with a weak right leg and a pension. By 1918 he was a recruiting sergeant."
+
+[[question]]
+ask = "Did either of them ever mention the Kanowna?"
+why = "Or a man they met on the way home, or a name from the other side of the family."
+[[question]]
+ask = "Do you have a photograph of either man?"
+why = "We have none of John Francis and none of Cecil."
+
+[[source]]
+label = "Cecil’s Army file, National Archives of Australia, B2455, item 8037152, pages 4, 5, 7 and 14"
+[[source]]
+label = "John Francis’s Army file, National Archives of Australia, B2455, item 3131318, page 3"
+[[source]]
+label = "The home-coming, with the list of names, Brisbane Courier, 29 November 1915"
+url = "https://trove.nla.gov.au/newspaper/article/20087039"
+[[source]]
+label = "More returned soldiers, Sun, Sydney, 25 November 1915"
+url = "https://trove.nla.gov.au/newspaper/article/221932366"
+[[source]]
+label = "Wounded soldiers return, Sydney Morning Herald, 26 November 1915"
+url = "https://trove.nla.gov.au/newspaper/article/15627142"
+[[source]]
+label = "Bert Munro’s letter, Richmond River Express, 14 January 1916"
+url = "https://trove.nla.gov.au/newspaper/article/128595179"
+[[source]]
+label = "Notice for James Kerr, Argus, 20 November 1916"
+url = "https://trove.nla.gov.au/newspaper/article/1629465"
+[[source]]
+label = "The hospitals and the trains to Suez: J. W. Barrett and P. E. Deane, The Australian Army Medical Corps in Egypt, 1918"
+url = "https://www.gutenberg.org/ebooks/41911"
+[[source]]
+label = "20th Battalion war diary, August 1915, Australian War Memorial, AWM4 23/37/1"
+url = "https://www.awm.gov.au/collection/C1356708"
