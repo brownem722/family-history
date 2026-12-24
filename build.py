@@ -39,6 +39,8 @@ for n, s in stories.items():
 if bad: sys.exit('Not built:\n  ' + '\n  '.join(bad))
 
 # ---------- pieces ----------
+import hashlib
+VERSION = hashlib.md5(b''.join((ROOT / 'static' / f).read_bytes() for f in ('site.css', 'site.js'))).hexdigest()[:8]   # so browsers fetch new styles and script after a change
 def mail(subject): return f'mailto:{site["email"]}?subject={quote(subject)}'
 def paras(t): return ''.join(f'<p>{e(x.strip())}</p>' for x in t.strip().split('\n\n'))
 def life(p):
@@ -47,12 +49,12 @@ def life(p):
     return f'born {p["born"]}' if p['born'] else (f'died {p["died"]}' if p['died'] else 'dates unknown')
 def questions(qs):
     return ''.join(f'<li><h3>{e(q["ask"])}</h3><p>{e(q["why"])}</p><a href="{e(mail(q["ask"]))}">Tell us what you know</a></li>' for q in qs)
-def page(name, tpl, title, desc, css, side=None, share=None, **kw):
+def page(name, tpl, title, desc, css, side=None, share=None, onward='', **kw):
     """side keeps the links on a page within that side of the family."""
     home, tree, me = (f'{side}.html', f'{side}-tree.html', site['side'][side]) if side else ('index.html', 'tree.html', site)
     body = Template((ROOT / 'templates' / tpl).read_text(encoding='utf-8')).substitute(kw).replace('"tree.html', f'"{tree}')
     out = Template((ROOT / 'templates/base.html').read_text(encoding='utf-8')).substitute(
-        title=e(title), desc=e(desc), css=css, body=body, site=e(me['title']), home=home, tree=tree, url=site['url'] + ('' if name == 'index.html' else name), share=site['url'] + 'static/img/' + (share or me['share']),
+        title=e(title), desc=e(desc), css=css, version=VERSION, onward=onward, body=body, site=e(me['title']), home=home, tree=tree, url=site['url'] + ('' if name == 'index.html' else name), share=site['url'] + 'static/img/' + (share or me['share']),
         other='<p>This is one side of the family. <a href="index.html">See both sides</a></p>' if side else '', mail=e(mail('Family history')), address=e(site['email']))
     (DIST / name).write_text(out, encoding='utf-8')
 
@@ -93,12 +95,16 @@ def front(side):
         buttons += f'''<li><details name="voyage" data-n="{n}"><summary><b>{v["year"]}</b> <span>{e(v["family"])}</span>{f' <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</summary>
 <div class="ticket"><figure>{shown}</figure><div><h2>{e(v["family"])}{f', on the <i>{e(v["ship"])}</i>' if v.get("ship") else ""}</h2><p class="leg">{e(v["from"])} to {e(v["to"])}, {v["year"]}</p><p>{e(v["text"])}</p><p>{e(v["facts"])}</p><a href="tree.html#{v["person"]}">Find them in the tree</a></div></div></details></li>'''
     tales = [s for s in site['story'] if mine(s)]
+    pairs = [me['roots'][i:i + 2] for i in range(0, len(me['roots']), 2)]; couples = list(pairs)   # couples to look for, oldest last
+    for _ in range(2 if side else 1):
+        pairs = [[people[i]['father'], people[i]['mother']] for c in pairs for i in c if people[i].get('father') and people[i].get('mother')]; couples += pairs
+    couples = ''.join(f'<li><a href="tree.html#{a}">{e(people[a]["name"])} and {e(people[b]["name"])}</a></li>' for a, b in couples)
     live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h2>{e(s["title"])}</h2><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in tales if s.get('file'))
     soon = ''.join(f'<li><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in tales if not s.get('file'))
     sides = '' if side else '<p class="sides">Just one side: ' + ' or '.join(f'<a href="{k}.html">{e(x["short"].removesuffix(" side"))}</a>' for k, x in site['side'].items()) + '</p>'
     page(f'{side or "index"}.html', 'index.html', me['title'], me['intro'], 'front', side,
          w=world['size'][0], h=world['size'][1], land=world['land'], grid=grid, routes=routes + fleet, ships=(ROOT / 'templates/ships.svg').read_text(encoding='utf-8'), buttons=buttons, site=e(me['title']), intro=e(me['intro']), sides=sides,
-         live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', treehead=e(me['treehead']), treetext=e(me['treetext']),
+         live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', couples=couples, treehead=e(me['treehead']), treetext=e(me['treetext']),
          count=len({y for i in me['roots'] for y in ancestors(i)}), questions=questions(q for q in site['question'] if mine(q)))
 for side in (None, *site['side']): front(side)
 
@@ -226,6 +232,8 @@ for n, s in stories.items():
         fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["caption"])}</figcaption></figure>' if x.get('image') else ''
         after += f'<section class="{"plain" if not fig else ""}"><div><h2>{e(x["title"])}</h2>{"<p class=tag>Family memory</p>" if x.get("kind") == "family" else ""}{paras(x["text"])}</div>{fig}</section>'
     src = ''.join(f'<li><a href="{e(x["url"])}">{e(x["label"])}</a></li>' if x.get('url') else f'<li>{e(x["label"])}</li>' for x in s['source'])
+    other = next((x for x in site['story'] if x.get('file') and x['side'] == entry[n]['side'] and x['file'] != n), None)
+    onward = f'<p class="onward">Next story: <a href="{other["file"]}.html">{e(other["title"])}</a></p>' if other else ''
     page(n + '.html', s['template'] + '.html', f'{s["title"]} · {site["side"][entry[n]["side"]]["title"]}', s['standfirst'], s['look'], entry[n]['side'], entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
-         views=json.dumps(V), steps=steps, after=after, sources=src, questions=questions(s['question']), person=s['person'])
+         views=json.dumps(V), steps=steps, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'])
 print(f'Built {len(list(DIST.glob("*.html")))} pages, {len(people)} people, into {DIST}')
