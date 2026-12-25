@@ -22,6 +22,10 @@ A family history site. Everything readers see comes from plain text files in `co
 - **A person’s evidence note:** an `[evidence]` block with a `question`, an `answer` and `sources = [["Label", "https://…"]]`.
 - **Pictures:** put them in `static/img/`. Use only pictures that are public domain or that we have permission to use.
 
+## Order of the stories
+
+The front page shows stories in the order they have in `site.toml`, most interesting first. A story ranks high if it has a strong event, a clear thread and good pictures or records. Put a new one where it belongs. A plainer account of one person uses `template = "life"` and `look = "life"`, and `short = true` in its `site.toml` entry, which puts it under “Shorter lives” at the end.
+
 ## What the stories are for
 
 A personal life is the starting point for understanding how people lived in that place and time. Tell everything we know about the person, then bring in the local and general history around them, with real details: prices, work, houses, language, what a term meant. Reasonable inferences from that history are welcome. Say plainly which parts are inference.

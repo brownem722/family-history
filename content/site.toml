@@ -188,26 +188,8 @@ caption = "The Orotava, photographed for a passenger’s album in 1894 or 1895. 
 route = [[1.15, 51.52], [1.6, 51.59], [1.94, 51.48], [1.65, 51.13], [1.21, 50.76], [0, 50.29], [-1.7, 50.07], [-3.45, 49.94], [-5.7, 49.44], [-7, 48.65], [-8.6, 46.3], [-10.1, 43], [-10.25, 39], [-9.75, 36.5], [-7.5, 35.95], [-5.6, 35.96], [-3.2, 36.1], [0, 37.3], [5, 38], [9, 38.5], [11, 37.8], [12.6, 36.2], [15, 35.1], [20, 34.4], [26, 33.3], [30, 32.3], [32.25, 31.6], [32.3, 31.22], [32.33, 30.5], [32.55, 29.87], [32.85, 29], [33.2, 28.5], [33.67, 28], [34.18, 27.43], [36.7, 23.7], [39.5, 19], [41.9, 15], [43.3, 12.7], [44.6, 12.15], [48, 12.3], [52, 12.65], [55, 13.2], [62, 11], [79, 5.5], [90, -12], [112, -33], [130, -38], [144, -39.4], [147, -39.3], [149, -39.3], [151.8, -34], [154.4, -30], [153.5, -27.45]]
 
 # Stories. "file" makes the card live; without it the card shows as still being written. "both = true" puts a story on both sides.
-[[story]]
-file = "everybody"
-both = true
-go = "Pick a year"
-image = "card-everybody.jpg"
-alt = "Two maps in pink and blue with coloured dots, the old countries and eastern Australia"
-title = "Where was everybody?"
-who = "Ninety-two people, 1560 to 1965"
-text = "Two maps and a slider. Pick a year and see where every ancestor we can place was living."
-
-[[story]]
-file = "blood-and-dysentery"
-both = true
-go = "Open the map"
-image = "manunda.jpg"
-alt = "The white hospital ship Manunda at anchor"
-title = "Blood and dysentery"
-who = "Five men in two world wars, 1915 to 1942"
-text = "Gallipoli, the Western Front and Papua: one map of where the family was shot, gassed, sick and killed."
-
+# The order here is the order on the page, most interesting first: a strong event, a clear thread and good pictures or records.
+# Put a new story where it belongs in that order. A plainer account of one person gets "short = true" and goes under Shorter lives, at the end.
 [[story]]
 file = "same-ship"
 both = true
@@ -217,86 +199,6 @@ alt = "The white hospital ship Kanowna"
 title = "The same ship"
 who = "Cecil Robson and John Francis Browne, 1915"
 text = "Cecil Robson and John Francis Browne came home from Gallipoli on the same ship. Two of their grandchildren later married."
-
-[[story]]
-file = "milne-bay"
-side = "robson"
-go = "Follow the battle"
-image = "edwin-robson-portrait.jpg"
-alt = "Army identity photograph of Edwin Robson in profile"
-title = "The night at Motieau Creek"
-who = "Edwin Robson, Milne Bay, 1942"
-text = "Edwin Robson was shot at Milne Bay. His Army record gives the day. His battalion’s diary helps narrow it down to a few hours."
-
-[[story]]
-file = "russells-top"
-side = "robson"
-go = "Go up the ridge"
-image = "woodhill-sunken-trench.jpg"
-alt = "Four soldiers resting in a deep sandbagged trench"
-title = "Russell’s Top"
-who = "Cecil Robson, Gallipoli, 1915"
-text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
-
-[[story]]
-file = "just-missed"
-side = "robson"
-go = "Follow all three"
-image = "patches.jpg"
-alt = "Three cloth colour patches: brown over green, a white and green diamond, and light blue over dark blue"
-title = "Just missed"
-who = "Edwin Arthur, Cecil and Roy Robson, 1915 to 1918"
-text = "A father and two sons went to the same war. We looked for a day when any two of them were in the same place."
-
-[[story]]
-file = "in-case"
-side = "robson"
-title = "In case he came back"
-who = "Matilda Robson, 1868 to 1967"
-text = "She kept a family of seven for three years, then left her husband. In 1919 the Army wanted to know where he was."
-go = "Call at Stansted"
-image = "girls-high-castlereagh-1922.jpg"
-alt = "The old Sydney Girls’ High School building"
-
-[[story]]
-file = "unofficially-killed"
-side = "robson"
-go = "Read his card"
-image = "card-killed.jpg"
-alt = "Typed Red Cross card headed Unoff: K/Action"
-title = "Unofficially killed"
-who = "Edwin Arthur Robson, 1915 to 1918"
-text = "Cecil and Roy’s father went to the war at 43. His nephew wrote home to say he was dead."
-
-[[story]]
-file = "sixteen-hours"
-side = "robson"
-go = "Follow Roy to Hébuterne"
-image = "roy-robson.jpg"
-alt = "Newspaper portrait of a young soldier in a peaked cap"
-title = "Sixteen hours"
-who = "Roy Robson, France, 1916 to 1918"
-text = "Cecil’s younger brother won the Military Medal with a machine gun. He was 21 when he was killed."
-
-[[story]]
-file = "tunneller"
-side = "browne"
-go = "Follow him to France"
-image = "tunneller-card.jpg"
-alt = "Hand-drawn plan of a platoon dugout, hatched in green, red and blue"
-title = "The tunneller"
-who = "John Francis Browne, 1915 to 1919"
-text = "Gallipoli, gas, and the family’s story of a man smuggled out of Ireland."
-
-[[story]]
-file = "two-cs"
-side = "browne"
-title = "Constables and criminals"
-who = "Thomas Guthrie, Queensland Police, 1887 to 1914"
-text = "Some of the people of Aramac wanted Thomas Guthrie out of town. Others signed a petition to keep him."
-go = "Walk his beat"
-image = "thomas-guthrie-police.jpg"
-alt = "Sepia portrait of a policeman with a moustache in a tall white helmet"
 
 [[story]]
 file = "ravenswood"
@@ -309,6 +211,26 @@ image = "adder.jpg"
 alt = "Old engraving of a death adder with its head raised"
 
 [[story]]
+file = "unofficially-killed"
+side = "robson"
+go = "Read his card"
+image = "card-killed.jpg"
+alt = "Typed Red Cross card headed Unoff: K/Action"
+title = "Unofficially killed"
+who = "Edwin Arthur Robson, 1915 to 1918"
+text = "Cecil and Roy’s father went to the war at 43. His nephew wrote home to say he was dead."
+
+[[story]]
+file = "everybody"
+both = true
+go = "Pick a year"
+image = "card-everybody.jpg"
+alt = "Two maps in pink and blue with coloured dots, the old countries and eastern Australia"
+title = "Where was everybody?"
+who = "Ninety-two people, 1560 to 1965"
+text = "Two maps and a slider. Pick a year and see where every ancestor we can place was living."
+
+[[story]]
 file = "lila"
 side = "robson"
 title = "At very short notice"
@@ -319,43 +241,24 @@ image = "lila.jpg"
 alt = "Newspaper portrait of a dark-haired young woman resting her chin on her hands"
 
 [[story]]
-file = "lantern-man"
+file = "two-cs"
+side = "browne"
+title = "Constables and criminals"
+who = "Thomas Guthrie, Queensland Police, 1887 to 1914"
+text = "Some of the people of Aramac wanted Thomas Guthrie out of town. Others signed a petition to keep him."
+go = "Walk his beat"
+image = "thomas-guthrie-police.jpg"
+alt = "Sepia portrait of a policeman with a moustache in a tall white helmet"
+
+[[story]]
+file = "milne-bay"
 side = "robson"
-title = "The lantern man"
-who = "Daniel O’Brien, Carnarvon Gorge, 1937"
-text = "Daniel O’Brien took a movie camera into Carnarvon Gorge. Back in Brisbane, 1,500 people came to City Hall to see his pictures."
-go = "Dim the lights"
-image = "slide-narrow.jpg"
-alt = "Hand-coloured lantern slide of a creek running between high sandstone walls"
-
-[[story]]
-file = "sweet-shops"
-side = "browne"
-title = "Two sweet shops and a wedding"
-who = "Mary Canning and her daughters, 1846 to 1891"
-text = "In 1881 Honoria was living in Dundee with her two children. Four years later she sailed for Queensland. The passenger list says she was single."
-go = "Ring the bell"
-image = "dundee-harbour.jpg"
-alt = "Hand-coloured view of ships’ masts and the Dundee skyline"
-
-[[story]]
-file = "estd-1884"
-side = "browne"
-title = "Estd A.D. 1884"
-who = "Henry Svendsen, Hjørring to Cairns, 1856 to 1937"
-text = "A shoemaker’s son from Denmark made the furniture in Cairns, and the coffins. It took him 27 years to get back for a visit."
-go = "Look round the workshop"
-image = "lawsen-svendsen.jpg"
-alt = "A timber shop with a verandah and a tall gable reading Estd A.D. 1884, Lawsen & Svendsen, Cabinetmakers"
-[[story]]
-file = "nothing-heard"
-side = "browne"
-title = "Nothing heard after take-off"
-who = "William Ross, Henry Svendsen’s grandson, 1917 to 1942"
-text = "He drove a tractor in Rockhampton and put nothing under wireless experience. The Air Force made him a wireless operator."
-go = "Follow his postings"
-image = "ross-wireless-operator.jpg"
-alt = "A wireless operator at his set in a Lancaster"
+go = "Follow the battle"
+image = "edwin-robson-portrait.jpg"
+alt = "Army identity photograph of Edwin Robson in profile"
+title = "The night at Motieau Creek"
+who = "Edwin Robson, Milne Bay, 1942"
+text = "Edwin Robson was shot at Milne Bay. His Army record gives the day. His battalion’s diary helps narrow it down to a few hours."
 
 [[story]]
 file = "two-goats"
@@ -368,6 +271,16 @@ image = "goat-two-kids.jpg"
 alt = "Etching of a goat standing with two kids"
 
 [[story]]
+file = "in-case"
+side = "robson"
+title = "In case he came back"
+who = "Matilda Robson, 1868 to 1967"
+text = "She kept a family of seven for three years, then left her husband. In 1919 the Army wanted to know where he was."
+go = "Call at Stansted"
+image = "girls-high-castlereagh-1922.jpg"
+alt = "The old Sydney Girls’ High School building"
+
+[[story]]
 file = "seven-women"
 side = "browne"
 title = "Sixty miners and seven women"
@@ -378,6 +291,86 @@ image = "copperfield-street-1876.jpg"
 alt = "A loaded bullock cart in a wide stony street of low timber shops"
 
 [[story]]
+file = "lantern-man"
+side = "robson"
+title = "The lantern man"
+who = "Daniel O’Brien, Carnarvon Gorge, 1937"
+text = "Daniel O’Brien took a movie camera into Carnarvon Gorge. Back in Brisbane, 1,500 people came to City Hall to see his pictures."
+go = "Dim the lights"
+image = "slide-narrow.jpg"
+alt = "Hand-coloured lantern slide of a creek running between high sandstone walls"
+
+[[story]]
+file = "tunneller"
+side = "browne"
+go = "Follow him to France"
+image = "tunneller-card.jpg"
+alt = "Hand-drawn plan of a platoon dugout, hatched in green, red and blue"
+title = "The tunneller"
+who = "John Francis Browne, 1915 to 1919"
+text = "Gallipoli, gas, and the family’s story of a man smuggled out of Ireland."
+
+[[story]]
+file = "just-missed"
+side = "robson"
+go = "Follow all three"
+image = "patches.jpg"
+alt = "Three cloth colour patches: brown over green, a white and green diamond, and light blue over dark blue"
+title = "Just missed"
+who = "Edwin Arthur, Cecil and Roy Robson, 1915 to 1918"
+text = "A father and two sons went to the same war. We looked for a day when any two of them were in the same place."
+
+[[story]]
+file = "sweet-shops"
+side = "browne"
+title = "Two sweet shops and a wedding"
+who = "Mary Canning and her daughters, 1846 to 1891"
+text = "In 1881 Honoria was living in Dundee with her two children. Four years later she sailed for Queensland. The passenger list says she was single."
+go = "Ring the bell"
+image = "dundee-harbour.jpg"
+alt = "Hand-coloured view of ships’ masts and the Dundee skyline"
+
+[[story]]
+file = "sixteen-hours"
+side = "robson"
+go = "Follow Roy to Hébuterne"
+image = "roy-robson.jpg"
+alt = "Newspaper portrait of a young soldier in a peaked cap"
+title = "Sixteen hours"
+who = "Roy Robson, France, 1916 to 1918"
+text = "Cecil’s younger brother won the Military Medal with a machine gun. He was 21 when he was killed."
+
+[[story]]
+file = "nothing-heard"
+side = "browne"
+title = "Nothing heard after take-off"
+who = "William Ross, Henry Svendsen’s grandson, 1917 to 1942"
+text = "He drove a tractor in Rockhampton and put nothing under wireless experience. The Air Force made him a wireless operator."
+go = "Follow his postings"
+image = "ross-wireless-operator.jpg"
+alt = "A wireless operator at his set in a Lancaster"
+
+[[story]]
+file = "blood-and-dysentery"
+both = true
+go = "Open the map"
+image = "manunda.jpg"
+alt = "The white hospital ship Manunda at anchor"
+title = "Blood and dysentery"
+who = "Five men in two world wars, 1915 to 1942"
+text = "Gallipoli, the Western Front and Papua: one map of where the family was shot, gassed, sick and killed."
+
+[[story]]
+file = "estd-1884"
+side = "browne"
+title = "Estd A.D. 1884"
+who = "Henry Svendsen, Hjørring to Cairns, 1856 to 1937"
+text = "A shoemaker’s son from Denmark made the furniture in Cairns, and the coffins. It took him 27 years to get back for a visit."
+go = "Look round the workshop"
+image = "lawsen-svendsen.jpg"
+alt = "A timber shop with a verandah and a tall gable reading Estd A.D. 1884, Lawsen & Svendsen, Cabinetmakers"
+
+[[story]]
 file = "another-wallsend"
 side = "robson"
 title = "Another Wallsend"
@@ -386,6 +379,27 @@ text = "William Robson left Wallsend on the Tyne to dig coal in New South Wales.
 go = "Go down the pit"
 image = "pitmen-at-work.jpg"
 alt = "Engraving of pitmen and a boy by lamplight on underground rails"
+
+[[story]]
+file = "russells-top"
+side = "robson"
+go = "Go up the ridge"
+image = "woodhill-sunken-trench.jpg"
+alt = "Four soldiers resting in a deep sandbagged trench"
+title = "Russell’s Top"
+who = "Cecil Robson, Gallipoli, 1915"
+text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
+
+[[story]]
+file = "hms"
+side = "browne"
+short = true
+title = "The skiff H.M.S."
+who = "Carl Svendsen, Cairns, 1893 to 1982"
+text = "He ran the family’s furniture factory, and built a racing skiff in it."
+go = "Read about Carl"
+image = "cairns-memory-1927.jpg"
+alt = "A Cairns racing skiff of the 1920s under sail"
 
 [[question]]
 side = "robson"

@@ -1,0 +1,141 @@
+title = "The skiff H.M.S."
+standfirst = "Carl Svendsen ran the furniture factory while his older brother Eddie ran the firm. In 1922 he built a racing skiff on the factory floor."
+person = "carl-svendsen"
+template = "life"
+look = "life"
+
+[[after]]
+title = "Dry clothes"
+text = """
+One windy morning in about 1909 a sailing boat called Thelma turned over in the inlet at Cairns, in six feet of water, with five aboard. One of them was Carl Svendsen, who was 15 or 16. The pilot’s dinghy picked them up. They had very little on.
+
+At Lyons’s sawmill they were lent a telephone, and Carl rang his brother to ask for some dry clothes. He didn’t know that his father was listening on the other line. The clothes arrived with his father, [[Eddie|eddie-svendsen]], and the pony and sulky, to take him home. Carl talked his father round and went back out with the others to rescue the boat.
+
+The Cairns Post told the story in 1923, when he was a married man of 29.
+"""
+
+[[after]]
+title = "Two brothers"
+text = """
+Carl was the younger son of [[Henry Svendsen|estd-1884]], who had started the furniture and undertaking business in Lake Street in 1884. Both sons became cabinetmakers. When Henry made the business a company in 1921 they both signed, but the two directors were Henry and his wife.
+
+Eddie was six years older, and he took over the running of it. He was managing director by 1928. In 1932 a court report gives the brothers’ jobs side by side: Eddie is “manager” and Carl is “factory manager”. So Eddie had the firm and the funerals, and Carl had the workshop, where the furniture was made.
+
+Henry stayed on as chairman until he died in December 1937. His sons were his executors. The next winter the firm showed four furnished rooms at the Cairns Show, with a bedroom suite in honey-coloured walnut and a cocktail cabinet. If Carl was still running the factory, that was his work and his men’s.
+"""
+image = "cairns-lake-street-1931.jpg"
+alt = "Lake Street, Cairns, with shops along it"
+caption = "Lake Street in about 1931, when Carl was managing the factory. State Library of Queensland 145663"
+know = "Did Carl ever run the whole business?"
+how = """
+We have found nothing that says so. Eddie was still at the head of it in 1963, when he was in his seventies and Carl was 69. We don’t know how the shares were divided, or when Carl stopped work.
+
+His side of the family did stay in it. Cairns has a street named after a manager of the firm’s undertaking business, and he was very probably the husband of Carl’s eldest daughter.
+"""
+
+[[after]]
+title = "H.M.S."
+text = """
+In August 1922 Carl and his friend Dave Chimes finished a 16-foot racing skiff at the factory. She had a hickory keel, ribs of American ash and three-eighths planks of local pine. They took the lines of C.M., a champion skiff from Brisbane, and made theirs fuller in the bows.
+
+She was called H.M.S. Those were his father’s initials, and the name of the firm.
+
+The club said she compared very favourably with boats built in the South, and that Carl had built her to encourage boatbuilding in the North. She was good in heavy weather. She raced at the Easter regatta of 1923, and in 1924 she was one of four Cairns skiffs entered for the regatta at Bowen, with Carl and Dave in the crew. She was still racing at Christmas 1928, second from the bottom on points.
+"""
+image = "cairns-memory-1927.jpg"
+alt = "A skiff under sail, with oval portraits of her five crew and two pictures of trophies"
+caption = "Memory, the Cairns champion of 1927–28. H.M.S. raced against her. State Library of Queensland 291947"
+know = "Was she really named after his father?"
+how = "No report says so. But Henry Marinus Svendsen’s firm was H. M. Svendsen Ltd, and she was built in its factory. It also made her sound like a warship, which may have been the joke."
+
+[[after]]
+title = "In the papers"
+text = """
+In January 1916 Carl was on the list of Cairns men who had volunteered for the Army that week. We haven’t found a service file, so he probably never went. On 15 December 1917 he married [[Jane Guthrie|jane-guthrie]], whose father had been [[a police sergeant|two-cs]]. They had four daughters.
+
+On 31 October 1928 he sat on a murder jury. Peter Nikiforoff, a Russian labourer, had shot an Italian cane farmer called Rocco Micco near Babinda, and had gone to the police himself. The jury was out for twenty minutes. Nikiforoff got life with hard labour.
+
+In 1932 Carl was in court twice on his own account. In April it was for driving without a licence, which he had since bought, and he paid 3s 6d in costs. In June he and Eddie were fined £5 each for not sending in their income tax returns.
+"""
+ledger_title = "What he was called"
+ledger = [["1921", "cabinet maker"], ["1932", "factory manager"], ["1940", "cabinet maker"], ["1963", "“skiff racer in early days”"]]
+
+[[after]]
+title = "Stratford"
+text = """
+Jane was president of the Catholic Daughters in Cairns in the early 1930s. By 1951 she and Carl had moved out to Stratford, north of the town. That year the golf club played for the Carl Svendsen Trophy.
+
+In August 1963 the Townsville paper ran a short piece about him with a picture. The headline was “Carl Svendsen, skiff racer in early days”.
+
+Jane died in 1968. Carl died on 16 June 1982, aged 88. The factory’s furniture went down through their daughter [[Nancy|nancy-svendsen]], and some of it is still in the family.
+"""
+know = "What does the 1963 article say?"
+how = "We have only seen the headline. The rest is still in copyright, and we have ordered a copy from the State Library. We’ll add to this page when it comes."
+
+[[question]]
+ask = "What do you remember of Carl?"
+why = "He lived until 1982, so his grandchildren knew him. We’d like to know what he was like, and whether he still made things."
+[[question]]
+ask = "Is there a photograph of him, or of the skiff?"
+why = "We haven’t found one of either, apart from the newspaper picture we have ordered."
+[[question]]
+ask = "When did he leave the factory?"
+why = "He was managing it in 1932. We don’t know when he stopped."
+
+[[source]]
+label = "The capsize, Cairns Post, 30 January 1923"
+url = "https://trove.nla.gov.au/newspaper/article/40173086"
+[[source]]
+label = "The company, Townsville Daily Bulletin, 13 October 1921"
+url = "https://trove.nla.gov.au/newspaper/article/64064921"
+[[source]]
+label = "The skiff, Cairns Post, 29 August 1922"
+url = "https://trove.nla.gov.au/newspaper/article/40168152"
+[[source]]
+label = "The Easter regatta, Cairns Post, 30 March 1923"
+url = "https://trove.nla.gov.au/newspaper/article/40183739"
+[[source]]
+label = "The Aquatic Club’s annual report, Cairns Post, 11 August 1923"
+url = "https://trove.nla.gov.au/newspaper/article/40198032"
+[[source]]
+label = "The Bowen regatta, Cairns Post, 16 April 1924"
+url = "https://trove.nla.gov.au/newspaper/article/40226935"
+[[source]]
+label = "The season’s points, Cairns Post, 21 December 1928"
+url = "https://trove.nla.gov.au/newspaper/article/40651762"
+[[source]]
+label = "Eddie as managing director, Cairns Post, 18 June 1928"
+url = "https://trove.nla.gov.au/newspaper/article/40626050"
+[[source]]
+label = "Volunteers, Cairns Post, 17 January 1916"
+url = "https://trove.nla.gov.au/newspaper/article/40022649"
+[[source]]
+label = "The murder trial, Cairns Post, 1 November 1928"
+url = "https://trove.nla.gov.au/newspaper/article/40644746"
+[[source]]
+label = "The Catholic Daughters, Cairns Post, 9 October 1931"
+url = "https://trove.nla.gov.au/newspaper/article/41141055"
+[[source]]
+label = "Without a licence, Cairns Post, 16 April 1932"
+url = "https://trove.nla.gov.au/newspaper/article/41148615"
+[[source]]
+label = "Income tax cases, The Telegraph, 21 June 1932"
+url = "https://trove.nla.gov.au/newspaper/article/180028343"
+[[source]]
+label = "The show display, Cairns Post, 28 July 1938"
+url = "https://trove.nla.gov.au/newspaper/article/42128942"
+[[source]]
+label = "Henry’s probate, Cairns Post, 11 November 1940"
+url = "https://trove.nla.gov.au/newspaper/article/42267895"
+[[source]]
+label = "The golf trophy, Cairns Post, 20 August 1951"
+url = "https://trove.nla.gov.au/newspaper/article/40382955"
+[[source]]
+label = "Eddie, Townsville Daily Bulletin, 20 June 1963 (not yet open)"
+url = "https://trove.nla.gov.au/newspaper/article/294570598"
+[[source]]
+label = "Carl, Townsville Daily Bulletin, 21 August 1963 (not yet open)"
+url = "https://trove.nla.gov.au/newspaper/article/294928133"
+[[source]]
+label = "Cairns street names"
+url = "https://www.cairns.qld.gov.au/experience-cairns/facts-figures-history/street-suburb-names"

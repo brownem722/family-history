@@ -4,9 +4,10 @@ died = "1982"
 place = "Cairns"
 branch = "svendsen"
 standing = "recorded"
+story = "hms"
 father = "henry-svendsen"
 mother = "honoria-canning"
-text = "Carl was born in September 1893, the year his father’s firm went into liquidation. He became a cabinetmaker in the family factory, and in 1922 he and a friend built a racing skiff there. He married Jane Guthrie, the police sergeant’s daughter, in December 1917. They had four daughters in Cairns, and by 1951 were living at Stratford, a few miles north. He died in 1982, aged 88."
+text = "Carl was born in September 1893, the year his father’s firm went into liquidation. He became a cabinetmaker in the family factory and was managing it by 1932, while his brother Eddie ran the firm. In 1922 he and a friend built a racing skiff there. He married Jane Guthrie, the police sergeant’s daughter, in December 1917. They had four daughters in Cairns, and by 1951 were living at Stratford, a few miles north. He died in 1982, aged 88."
 
 [picture]
 image = "cairns-abbott-1925.jpg"
