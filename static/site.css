@@ -181,7 +181,7 @@ body.war{--land:#2b4132;--coast:#7c9a7c;--contour:#3d5943;--own:#f3ecd2;--enemy:
 .scrolly{position:relative}.stage{position:sticky;top:0;height:100vh;height:100svh;background:#142420;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;--u:4.65;opacity:0;transition:opacity .9s}.plate.on{opacity:1}
 /* Milne Bay. Survey detail beneath the two operations inks. */
 .milne,.field-sheet{--aus:#173f86;--jap:#a72920;color:#272e2c}
-.milne{background:#c6dee1;--contour:#aa8159;--flare:#d27119;--own:var(--aus);--enemy:var(--jap);--waterlabel:#365f70}
+.milne{background:repeating-linear-gradient(135deg,#e4decc 0 1px,#f3eddc 1px 6px);--contour:#aa8159;--flare:#d27119;--own:var(--aus);--enemy:var(--jap);--waterlabel:#365f70}
 .milne #bay-shore{fill:inherit;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .milne .shoal{stroke:#a7cdd1;stroke-width:14}
 .milne .coast-edge{stroke:#e0efeb;stroke-width:7}
@@ -427,10 +427,26 @@ body.paper{background:#f4f2ec;color:#22262a;font-family:"Source Serif 4",Georgia
 .opening{grid-template-columns:minmax(0,1fr);min-height:0}.opening img{max-height:62vh}
 .stage{height:52vh;height:52svh;z-index:1;border-bottom:3px solid #15181a}.steps{margin-top:0;padding:4vh 0 20vh}.step{min-height:62vh}.form{width:100%}
 .scroller{height:62vh}#card{left:.5rem;right:.5rem;width:auto;max-height:52vh}}
-/* The wide bay needs space beside the diary even on a tall tablet. */
-@media(max-width:800px),(max-width:calc(87vh + 32rem)){
- .war .stage{--stacked:1;height:min(52svh,100vw);z-index:1;border-bottom:3px solid #15181a}
- .war .steps{margin-top:0;padding:4vh 0 20vh}.war .step{min-height:62vh}.war .form{width:100%}
+/* Keep the field diary over a continuous map, even in tall windows. */
+.war .stage{height:100vh;height:100svh;z-index:auto;border:0}
+.war .steps{margin-top:-100svh;padding:55svh 0 30svh}
+.war .step{min-height:96svh;padding-inline:clamp(1rem,3vw,4rem)}
+.war .form{width:min(27rem,36vw);box-shadow:0 5px 22px #20251c30}
+@media(max-width:1000px){
+ .war .form{width:clamp(18rem,37vw,23rem);font-size:1rem}
+ .war .form header p{padding-inline:.6rem}
+ .war .form header p+p{font-size:1rem}
+ .war .form h2{font-size:1.5rem}
+ .war .field-sheet .mapkey{gap:.6rem;font-size:.75rem}
+ .war .field-sheet .k-track{display:none}
+}
+@media(max-width:720px){
+ .war .stage{--stacked:1}
+ .war .form{width:min(22rem,94%);max-width:100%}
+ .war .steps{padding-top:62svh}
+ .war .step{min-height:105svh;padding-bottom:58svh}
+ .war .field-sheet .mapkey{bottom:47%;right:5px}
+ .war .field-sheet .mapkey{font-size:.7rem;gap:.4rem}
 }
 @media(max-width:520px){.lead{grid-template-columns:minmax(0,1fr)}.lead img{max-height:22rem;object-position:50% 20%}}
 @media(prefers-reduced-motion:reduce){.reveal{stroke-dashoffset:0!important}.snakehead{opacity:1!important}.route:not(.doubt),.arrow{stroke-dashoffset:0!important}.tip{opacity:1!important}.tip.passing{opacity:0!important}.rider{offset-distance:100%!important}*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

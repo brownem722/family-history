@@ -311,7 +311,7 @@ def milne_plate():
     mk = ''.join(f'<pattern id="{name}" width="{size}" height="{size}" patternUnits="userSpaceOnUse"><path d="M0 {size}V0H{size}" stroke="#586359" stroke-width="{weight}"/></pattern>' for name, size, weight in [('km', 100, 1.4), ('fifth', 20, .42)])
     mk += f'<path id="bay-shore" vector-effect="non-scaling-stroke" d="{milne["land"]}"/><path id="coast-track" fill="none" vector-effect="non-scaling-stroke" d="{milne["track"]}"/>'
     hills = plate('milne')
-    return (f'<defs>{mk}</defs><use href="#bay-shore" class="shoal"/><use href="#bay-shore" class="coast-edge"/><use href="#bay-shore" class="shoreline"/>'
+    return (f'<defs>{mk}</defs><rect width="6572" height="2765" fill="#c6dee1"/><use href="#bay-shore" class="shoal"/><use href="#bay-shore" class="coast-edge"/><use href="#bay-shore" class="shoreline"/>'
         f'<path class="contour" d="{hills["contour"]}"/><path class="contour five" d="{hills["contour5"]}"/>'
         '<rect width="6572" height="2765" fill="url(#km)" class="km-grid"/><rect width="6572" height="2765" fill="url(#fifth)" class="detail-grid"/>'
         + ''.join(f'<path class="river" d="{r}"/>' for r in milne['rivers'].values()) +

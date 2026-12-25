@@ -136,6 +136,13 @@ if (stage) {
   // An inland plate has no coast to cut, so its edge may sit behind the cards. The ocean plate is open sea all round.
   const fit = ([name, x, y, w, h]) => {
     const W = stage.clientWidth, H = stage.clientHeight, card = $('.form').getBoundingClientRect(), left = stacked() ? 0 : card.right + 20;
+    // On phones the diary scrolls over the map. Frame the action above its entry point.
+    if (sheet && name === 'milne') {
+      const narrow = stacked(), zoom = Math.min((W - left) * .94 / w, H * (narrow ? .42 : .88) / h);
+      const top = y + h / 2 - H * (narrow ? .33 : .5) / zoom;
+      // In portrait windows keep the full landing area visible beside the card.
+      return [Math.max(0, x + w / 2 - (W + left) / (2 * zoom)), narrow ? Math.max(0, top) : top, W / zoom, H / zoom];
+    }
     const [mw, mh] = sizes[name], sea = open.includes(name), whole = Math.min((W - left) * .94 / w, H * .88 / h), slack = inland.includes(name) ? left : 0, k = sea ? whole : Math.max(whole, H / mh, (W - slack) / mw), inside = (v, max, min = 0) => sea ? v : Math.min(Math.max(v, min), Math.max(max, min));
     return [inside(x + w / 2 - (left + (W - left) / 2) / k, mw - W / k, -slack / k), inside(y + h / 2 - H / 2 / k, mh - H / k), W / k, H / k];
   };
