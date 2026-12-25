@@ -348,6 +348,16 @@ go = "Look round the workshop"
 image = "lawsen-svendsen.jpg"
 alt = "A timber shop with a verandah and a tall gable reading Estd A.D. 1884, Lawsen & Svendsen, Cabinetmakers"
 [[story]]
+file = "nothing-heard"
+side = "browne"
+title = "Nothing heard after take-off"
+who = "William Ross, Henry Svendsen’s grandson, 1917 to 1942"
+text = "He drove a tractor in Rockhampton and put nothing under wireless experience. The Air Force made him a wireless operator."
+go = "Follow his postings"
+image = "ross-wireless-operator.jpg"
+alt = "A wireless operator at his set in a Lancaster"
+
+[[story]]
 file = "two-goats"
 side = "browne"
 title = "Two goats and a kid"

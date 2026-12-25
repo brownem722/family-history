@@ -114,6 +114,8 @@ dialog.lightbox figcaption{margin:.8rem auto 0;max-width:46rem;font:400 .92rem/1
 #card .know summary{text-decoration-color:var(--c);line-height:1.4}
 #card .know p{font:1rem/1.55 "Libre Caslon Text",Georgia,serif;margin:.5rem 0}
 #card .know li{margin:.55rem 0;line-height:1.45}
+#card .family h3{font:600 1rem/1.4 Archivo,sans-serif}#card .family li{display:flex;flex-wrap:wrap;gap:0 .7em;padding:.3rem 0;border-top:1px solid #d6d0be;font:400 .95rem/1.4 Archivo,sans-serif}#card .family span{color:#46514f}
+.person em{display:block;font:400 .8rem/1.4 Archivo,sans-serif;color:#55605f;margin-top:.15rem}.person.on em{color:#fff}
 .tree{--gap:2.2rem}body.pedigree{background:#f4f0e2}
 .treepage header{padding:1.5rem clamp(1rem,3vw,2.5rem)}.treepage h1{font-size:clamp(2rem,4vw,3.2rem)}.treepage header p{max-width:42rem;margin-top:.6rem}
 .key{display:flex;flex-wrap:wrap;gap:.6rem 1.3rem;align-items:center;font:500 .92rem Archivo,sans-serif}.key span::before{content:"";display:inline-block;width:1.7em;margin-right:.5em;vertical-align:.25em;border-top:3px solid var(--ink)}.key .strong::before{border-top-style:dashed}.key .lead{display:inline;background:none;color:inherit}.key .lead::before{border-top-style:dotted}
@@ -579,6 +581,14 @@ body.blues{--blue:#28528a;--deep:#173763;--red:#bf1f2c;--lint:#f5f7f9;background
 .lead.blues{background:#28528a;color:#fff}.lead.blues .who{color:#d5e2f2}.lead.blues h3{font:600 clamp(1.9rem,3.4vw,3.2rem)/1 "Source Serif 4",serif;letter-spacing:-.025em}.lead.blues .go{border-color:#fff}.lead.blues:hover .go{background:#fff;color:#173763}
 @media(max-width:1000px){.casualties,.ward{grid-template-columns:minmax(0,1fr)}.chartroom{position:relative}.tags{border:0}}
 @media(max-width:640px){.mapbox.front{position:relative;width:100%;outline:0;border-top:2px solid #fff}.world .tie{display:none}}
+/* Nothing heard after take-off: a dark cabin, a lit wireless dial, message-form paper */
+body.airman{--night:#17212b;--dial:#f0b45a;background:#e6e8e1;color:#1c242b;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.airman a{text-decoration-color:#a3641a}.airman :focus-visible{outline-color:#a3641a}
+.signal{background:radial-gradient(ellipse 70% 90% at 82% 0,#3b3a30,#0000 70%),var(--night);color:#e9ebe4;padding:clamp(3.5rem,9vw,8rem) clamp(1rem,5vw,5rem) clamp(2.5rem,6vw,5rem)}.signal h1{font:400 clamp(2.4rem,7vw,6rem)/1 "Courier Prime",monospace;letter-spacing:-.06em;max-width:14ch}.signal p{max-width:38rem;font-size:1.25rem;margin-top:1.3rem}.signal p+p{font-size:1.05rem}.signal .morse{color:var(--dial);font:400 clamp(1.1rem,2.6vw,1.9rem)/1.2 "Courier Prime",monospace;letter-spacing:.12em;margin:0 0 1.4rem;max-width:none}.signal a{color:inherit;text-decoration-color:var(--dial)}
+.airman .after{background:none}.airman :is(.after,.sources) h2{color:#17212b}.airman .after h2,.airman :is(.ask,.sources) h2{font:400 clamp(1.8rem,3.8vw,3rem)/1.05 "Courier Prime",monospace;letter-spacing:-.05em}.airman .after figcaption{color:#55605f}.airman .after .plain{margin-inline:0;border-left:3px solid #a3641a;padding-left:clamp(1rem,3vw,2rem)}
+.airman .ledger caption{font:400 1.3rem/1.2 "Courier Prime",monospace}.airman .ledger th{font:400 1.05rem/1.3 "Courier Prime",monospace;color:#7d4a10;text-align:left}
+.airman .ask{background:var(--night);color:#e9ebe4}.airman .ask li{border-color:var(--dial)}.airman .ask a{color:inherit;text-decoration-color:var(--dial)}.airman .sources p{color:#55605f}
+.lead.airman{background:#17212b;color:#e9ebe4}.lead.airman .who{color:#f0b45a}.lead.airman h3{font:400 clamp(1.7rem,2.9vw,2.8rem)/1.02 "Courier Prime",monospace;letter-spacing:-.05em}.lead.airman .go{border-color:#f0b45a}.lead.airman:hover .go{background:#f0b45a;color:#17212b}
+
 /* Two goats and a kid: goatskin, iron-gall ink and red lead, with lists of goods written out */
 body.goats{--red:#9a2f1b;--moss:#3d4a2c;background:#e4e0d0;color:#25231c;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.goats a{text-decoration-color:var(--red)}.goats :focus-visible{outline-color:var(--red)}
 .goats :is(h1,h2,h3){font-family:"Goudy Bookletter 1911","Old Standard TT",serif;font-weight:400}
@@ -636,7 +646,7 @@ body.atlas{--sea:#cfe4ee;--pinkland:#f2b8b2;--navy:#12303f;background:#fff;color
 @media print{
 @page{margin:1.5cm}
 .top,.skip,.stage,.stage-bar,.field-sheet,.mapsheet,.replay,.step-pager,.yr-dial,.yr-filter,.yr-jumps,.lookup,#all,.open,.close,.door,.lightbox,.foot .onward,.ask a[href^="mailto:"],.side-note{display:none!important}
-html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.gable,.treeline,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
+html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.gable,.signal,.treeline,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
 body{font-size:11pt!important;line-height:1.45!important}
 h1,h2,h3,.who,.unit,.tag,.mark,.tell .when,.lives .when,.tunnel .form .date{color:#111!important}
 a{color:#111!important;text-decoration:underline!important}

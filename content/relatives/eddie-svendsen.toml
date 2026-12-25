@@ -1,0 +1,12 @@
+name = "Edward Marinus Canning Svendsen"
+born = "1887"
+died = "1975"
+place = "Cairns"
+father = "henry-svendsen"
+mother = "honoria-canning"
+text = "Eddie was a cabinetmaker like his father and ran the funeral side of the business. He bought its motor hearse in 1927, and was still at the head of the firm in 1963, when a newspaper column remembered him as a keen runner in his youth."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His birth and death entries, and the Cairns Post. We have ordered the 1963 article from the State Library."
+sources = [["His birth entry, 1887", "https://www.familyhistory.bdm.qld.gov.au/details/064148c9d27e0fba33423d366ae2161f97b3220c7a366fe1ce9f083bc0f31eb9"], ["His death entry, 1975", "https://www.familyhistory.bdm.qld.gov.au/details/b8cf817333a53c99618511a613f736cd9b235eae3d7bc21a47baf405377b1c17"], ["The motor hearse, 1927", "https://trove.nla.gov.au/newspaper/article/40588715"]]

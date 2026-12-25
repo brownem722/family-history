@@ -2,6 +2,7 @@
 
 content/site.toml        front page, voyages, questions
 content/people/*.toml    one file per ancestor; the file name is their id
+content/relatives/*.toml brothers, sisters, cousins: shown on their parents' cards, not as branches
 content/stories/*.toml   one file per story
 content/papers/*.md      transcripts of old files, listed under [[paper]] in site.toml
 """
@@ -17,13 +18,21 @@ read = lambda p: tomllib.loads(p.read_text(encoding='utf-8'))
 e = lambda s: html.escape(str(s), quote=True)
 site = read(ROOT / 'content/site.toml')
 people = {p.stem: read(p) for p in sorted((ROOT / 'content/people').glob('*.toml'))}
+relatives = {p.stem: read(p) for p in sorted((ROOT / 'content/relatives').glob('*.toml'))}
+everyone = people | relatives
 stories = {p.stem: read(p) for p in sorted((ROOT / 'content/stories').glob('*.toml'))}
 milne = json.loads((ROOT / 'static/maps/milne-bay.json').read_text(encoding='utf-8'))
 world = json.loads((ROOT / 'static/maps/world.json').read_text(encoding='utf-8'))
 
 # ---------- checks: stop the build rather than publish a mistake ----------
-bad = []
-for i, p in people.items():
+bad = [f'{i}: used for two different things' for i in (set(people) & set(relatives)) | (set(everyone) & set(stories))]
+for i, p in relatives.items():
+    parents = [p[k] for k in ('father', 'mother') if p.get(k)]
+    if not parents or any(k not in everyone for k in parents): sys.exit(f'Not built: {i}: needs a father or mother with a file')
+    k = parents[0]
+    while k in relatives: k = relatives[k].get('father') or relatives[k]['mother']
+    p['branch'] = people[k]['branch']; p.setdefault('standing', 'recorded')
+for i, p in everyone.items():
     if note := p.get('evidence'):
         if not all(note.get(k) for k in ('question', 'answer', 'sources')) or any(
                 not title or not url.startswith('https://') for title, url in note['sources']):
@@ -38,7 +47,7 @@ for i, p in people.items():
     if p['branch'] not in site['branches']: bad.append(f'{i}: unknown branch')
     if p['standing'] not in ('recorded', 'strong', 'lead'): bad.append(f'{i}: unknown standing')
     for k in ('father', 'mother'):
-        if p.get(k) and p[k] not in people: bad.append(f'{i}: no file for {k} {p[k]}')
+        if p.get(k) and p[k] not in (people if i in people else everyone): bad.append(f'{i}: no file for {k} {p[k]}')
     if p.get('story') and p['story'] not in stories: bad.append(f'{i}: no story {p["story"]}')
 bad += [f'voyage {v["family"]}: no who, the full names' for v in site['voyage'] if not v.get('who')]
 bad += [f'voyage {v["family"]}: no person {v["person"]}' for v in site['voyage'] if v['person'] not in people]
@@ -63,7 +72,7 @@ def notes_in(x):
         for v in x.values(): yield from notes_in(v)
     elif isinstance(x, list):
         for v in x: yield from notes_in(v)
-for n, s in [*stories.items(), *people.items()]:
+for n, s in [*stories.items(), *everyone.items()]:
     for x in notes_in(s):
         if not x.get('how'): bad.append(f'{n}: “{x["know"]}” has no answer')
         if x.get('clip') and not (ROOT / 'static/img' / x['clip']).exists(): bad.append(f'{n}: missing {x["clip"]}')
@@ -75,9 +84,10 @@ if bad: sys.exit('Not built:\n  ' + '\n  '.join(bad))
 import hashlib
 VERSION = hashlib.md5(b''.join((ROOT / 'static' / f).read_bytes() for f in ('site.css', 'site.js'))).hexdigest()[:8]   # so browsers fetch new styles and script after a change
 def mail(subject): return f'mailto:{site["email"]}?subject={quote(subject)}'
-def paras(t): return ''.join(f'<p>{re.sub(r"\[\[(.+?)\|([a-z0-9-]+)\]\]", link, e(x.strip()))}</p>' for x in t.strip().split('\n\n'))   # [[words|story]] links to another story
+def paras(t): return ''.join(f'<p>{re.sub(r"\[\[(.+?)\|([a-z0-9-]+)\]\]", link, e(x.strip()))}</p>' for x in t.strip().split('\n\n'))   # [[words|id]] links to a story or a person
 def link(m):
-    if m[2] not in stories: sys.exit(f'Not built: no story called {m[2]}')
+    if m[2] in everyone: return f'<a href="tree.html#{m[2]}">{m[1]}</a>'
+    if m[2] not in stories: sys.exit(f'Not built: no story or person called {m[2]}')
     return f'<a href="{m[2]}.html">{m[1]}</a>'
 def know(x):
     """A small question the reader can open, with how we know and where to read it."""
@@ -170,19 +180,27 @@ def front(side):
 for side in (None, *site['side']): front(side)
 
 # ---------- tree ----------
+def by_age(ids): return sorted(ids, key=lambda i: int((re.findall(r'\d{4}', everyone[i]['born']) or [9999])[0]))
+def children(i): return by_age(j for j, q in everyone.items() if i in (q.get('father'), q.get('mother')))
+def siblings(i): return by_age({j for k in ('father', 'mother') if everyone[i].get(k) for j in children(everyone[i][k])} - {i})
+def anchor(i):
+    """The person on the tree whose place a relative's card opens beside."""
+    while i not in people: i = relatives[i].get('father') or relatives[i]['mother']
+    return i
 def card(i, depth):
     p = people[i]; kids = [p.get('father'), p.get('mother')]
+    n = len(siblings(i)); more = f'<em>{f"and {n} brothers and sisters" if n > 1 else "and a brother or sister"}</em>' if n else ''
     up = ''.join(f'<li>{card(k, depth + 1)}</li>' for k in kids if k)
     btn = f'<button class="open" aria-expanded="{"true" if depth < 2 else "false"}" aria-label="Show the parents of {e(p["name"])}"></button>' if up else ''
-    return f'<div class="node"><a class="person {p["branch"]} {p["standing"]}" id="{i}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span></a>{btn}</div>' + (f'<ul{"" if depth < 2 else " hidden"}>{up}</ul>' if up else '')
+    return f'<div class="node"><a class="person {p["branch"]} {p["standing"]}" id="{i}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span>{more}</a>{btn}</div>' + (f'<ul{"" if depth < 2 else " hidden"}>{up}</ul>' if up else '')
 for side in (None, *site['side']):
     me = site['side'][side] if side else site; ids = {y for i in me['roots'] for y in ancestors(i)}
     if not side and set(people) - ids: sys.exit(f'Not in the tree: {set(people) - ids}')
     data = {i: {'name': p['name'], 'life': life(p), 'place': p['place'], 'branch': p['branch'], 'standing': p['standing'], 'text': p['text'],
-                'parents': [[people[p[k]]['name'], p[k]] for k in ('father', 'mother') if p.get(k)],
-                'children': [[q['name'], j] for j, q in people.items() if i in (q.get('father'), q.get('mother'))],
+                'parents': [[everyone[p[k]]['name'], p[k]] for k in ('father', 'mother') if p.get(k)],
+                'children': [[everyone[j]['name'], j, life(everyone[j])] for j in children(i) if anchor(j) in ids], 'siblings': [[everyone[j]['name'], j, life(everyone[j])] for j in siblings(i)], 'at': anchor(i),
                 'story': [stories[p['story']]['title'], p['story'] + '.html'] if p.get('story') else None,
-                'picture': p.get('picture'), 'evidence': p.get('evidence'), 'mail': mail(f'About {p["name"]}')} for i, p in people.items() if i in ids}
+                'picture': p.get('picture'), 'evidence': p.get('evidence'), 'mail': mail(f'About {p["name"]}')} for i, p in everyone.items() if anchor(i) in ids}
     page(f'{side}-tree.html' if side else 'tree.html', 'tree.html', 'The family tree · ' + me['title'], f'{len(ids)} ancestors, {me["treehead"]}.', 'pedigree', side,
          tree=''.join(f'<li>{card(i, 0)}</li>' for i in me['roots']), data=json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
 

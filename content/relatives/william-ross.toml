@@ -1,0 +1,12 @@
+name = "William Charles Henry Ross"
+born = "1917"
+died = "1942"
+place = "Rockhampton, Calgary and Scampton"
+mother = "ivy-svendsen"
+story = "nothing-heard"
+text = "Ivy’s eldest son. He had a diploma in agriculture and was driving a tractor when he applied to the Air Force in 1940. He trained in Canada as a wireless operator and air gunner. He was killed on his 23rd operation, when his Lancaster was shot down into the Baltic on 12 October 1942."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His Air Force file is online, all 32 pages of it."
+sources = [["His service file, National Archives", "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=5538537"], ["49 Squadron Association", "https://www.49squadron.co.uk/personnel_index/detail/Ross_WCH"]]

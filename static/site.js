@@ -73,7 +73,7 @@ if (cardBox) {
   const show = () => {
     const id = decodeURIComponent(location.hash.slice(1)), p = people[id];
     $$('.person.on').forEach(x => x.classList.remove('on')); cardBox.hidden = !p; if (!p) { activeNode = null; return; }
-    const node = document.getElementById(id); activeNode = node; node.classList.add('on');
+    const node = document.getElementById(p.at); activeNode = node; node.classList.add('on');
     for (let u = node.closest('ul'); u; u = u.parentElement.closest('ul')) if (u.hidden) set($('.open', u.previousElementSibling), true);
     const mobile = innerWidth <= 800;
     node.scrollIntoView({ block: 'center', inline: 'center', behavior: mobile || still ? 'instant' : 'smooth' });
@@ -88,7 +88,12 @@ if (cardBox) {
       fig.append(full, words); cardBox.append(fig);
     }
     cardBox.append(el('p', p.text));
-    for (const [label, list] of [['Parents', p.parents], ['Child', p.children]]) if (list.length) { const r = el('p', label + ': ', 'kin'); list.forEach(([n, i], k) => { if (k) r.append(', '); r.append(link(n, '#' + i)); }); cardBox.append(r); }
+    for (const [label, list] of [['Children', p.children], ['Brothers and sisters', p.siblings]]) if (list.length > 1 || (list.length && label !== 'Children')) {
+      const box = el('div', '', 'family'), ul = el('ul'); box.append(el('h3', label), ul);
+      for (const [n, i, when] of list) { const li = el('li'); li.append(link(n, '#' + i), el('span', when)); if (people[i]?.story) li.append(link('Read the story', people[i].story[1])); ul.append(li); }
+      cardBox.append(box);
+    }
+    for (const [label, list] of [['Parents', p.parents], ['Child', p.children.length === 1 ? p.children : []]]) if (list.length) { const r = el('p', label + ': ', 'kin'); list.forEach(([n, i], k) => { if (k) r.append(', '); r.append(link(n, '#' + i)); }); cardBox.append(r); }
     if (p.story) { const a = link('Read: ' + p.story[0], p.story[1]); a.className = 'btn'; cardBox.append(a); }
     cardBox.append(el('p', words[p.standing], 'standing ' + p.standing));
     if (p.evidence) {

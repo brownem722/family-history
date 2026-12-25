@@ -1,0 +1,11 @@
+name = "Edward John Ross"
+born = ""
+died = "1952"
+place = "Rockhampton and Cairns"
+mother = "ivy-svendsen"
+text = "Ivy’s youngest son. He came to Cairns in 1945 and was apprenticed in the furniture trade, very probably in his uncles’ factory. He followed the football and was on the committee of the Aquatic Club. He died after a car accident in October 1952, six months after his mother."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His obituary. It says “the furniture trade” and doesn’t name the firm."
+sources = [["His obituary, Cairns Post, 8 October 1952", "https://trove.nla.gov.au/newspaper/article/42756076"]]

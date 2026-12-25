@@ -1,0 +1,12 @@
+name = "Thyra Margaret Svendsen"
+born = "about 1896"
+died = "1938"
+place = "Cairns"
+father = "henry-svendsen"
+mother = "honoria-canning"
+text = "The youngest. The Bishop of Cairns came to the breakfast at Waiwera when she married Charles Snodgrass in November 1918. She died after an operation in July 1938, aged 42, about six months after her father."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Cairns Post reported both her wedding and her death."
+sources = [["Her wedding, 1918", "https://trove.nla.gov.au/newspaper/article/40306094"], ["Her death, 1938", "https://trove.nla.gov.au/newspaper/article/42122596"]]

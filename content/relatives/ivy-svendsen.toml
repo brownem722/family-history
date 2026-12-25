@@ -1,0 +1,12 @@
+name = "Mary Ellen Ivy Svendsen"
+born = "1892"
+died = "1952"
+place = "Cairns and Rockhampton"
+father = "henry-svendsen"
+mother = "honoria-canning"
+text = "Ivy went to St Monica’s in Cairns and in 1913 married William Joseph Ross, a fruit inspector. They had six children and lived in Wallangarra, Brisbane, Bowen and Rockhampton. During the war she was president of the Comforts Fund in Rockhampton. Her eldest son was killed in 1942. After her husband died in 1945 she came home to Cairns."
+
+[evidence]
+question = "Where does this come from?"
+answer = "Mostly her obituary, and a family notice in Rockhampton that lists her children."
+sources = [["Her birth entry, 1892", "https://www.familyhistory.bdm.qld.gov.au/details/2493f05fab9d779731d3cec33cad2edb5da1d705e76c068162e566805e2a3441"], ["Her obituary, Cairns Post", "https://trove.nla.gov.au/newspaper/article/42735251"], ["The family notice, Morning Bulletin", "https://trove.nla.gov.au/newspaper/article/57097457"]]

@@ -1,0 +1,13 @@
+name = "Honoria Christina Svendsen"
+born = "1889"
+died = ""
+place = "Cairns"
+past = true
+father = "henry-svendsen"
+mother = "honoria-canning"
+text = "Chrissie married Ernest Atherton in April 1912, with the wedding breakfast at home in Lake Street. She was state president of the Country Women’s Association from 1957 to 1960 and was awarded the OBE."
+
+[evidence]
+question = "Where does this come from?"
+answer = "Her birth entry, the report of her wedding, and the Atherton family history. We haven’t looked for her death entry yet."
+sources = [["Her birth entry, 1889", "https://www.familyhistory.bdm.qld.gov.au/details/a8764aa878ebec662f502896a6909d2ca3e7cbf4148bf381036d9b718c968db6"], ["Her wedding, Cairns Post", "https://trove.nla.gov.au/newspaper/article/39911290"], ["Atherton family history, p. 30 (PDF)", "https://athoman.com/FamilyResearch/john%20atherton%20family%2022-4-07.pdf"]]

@@ -1,0 +1,12 @@
+name = "Lewis G. Thomson"
+born = ""
+died = ""
+place = "Glasgow and Dundee"
+past = true
+mother = "honoria-canning"
+text = "Honoria’s son from her first marriage. He was with her in Dundee in the census of April 1881. After that we lose him."
+
+[evidence]
+question = "Where does he appear?"
+answer = "In one census. He was born in Glasgow, and is listed in his grandmother’s house in Dundee in 1881."
+sources = [["The household in Dundee, 1881", "https://www.findmypast.co.uk/1881-census/mary-canning-0026989775"]]

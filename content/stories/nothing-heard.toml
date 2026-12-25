@@ -1,0 +1,172 @@
+# William Charles Henry Ross, 1917 to 1942, Henry Svendsen's grandson. Told in the "airman" layout: one [[after]] block per chapter.
+title = "Nothing heard after take-off"
+standfirst = "William Ross drove a tractor in Rockhampton. The Air Force made him a wireless operator, and his Lancaster went into the Baltic eleven days after he turned 25."
+person = "william-ross"
+template = "airman"
+look = "airman"
+
+[[after]]
+title = "The fruit inspector’s son"
+text = """
+William Charles Henry Ross was born in Rockhampton on 1 October 1917. His mother was [[Ivy Svendsen|ivy-svendsen]], whose father had [[the furniture factory and the funeral business in Cairns|estd-1884]]. His father, William Joseph Ross, was a fruit inspector. The job moved the family around Queensland: Wallangarra, Brisbane, Bowen and Rockhampton.
+
+William was the eldest son in a family of six children. From 1930 he was at St Joseph’s College, Gregory Terrace, in Brisbane, and he sat the Junior exam there in 1934. He passed English, Latin, Arithmetic, Algebra, Geometry, Chemistry and Physics. He failed History and French.
+
+Then he had three years at the agricultural college at Gatton. He got his diploma on 14 December 1937. His grandfather Henry Svendsen died in Cairns eight days later.
+"""
+image = "ross-rockhampton-train-1938.jpg"
+alt = "A wide, empty street with tram or rail tracks and verandahed shops, in a photograph album"
+caption = "A Rockhampton street from the train, 1937 or 1938. State Library of Queensland 242187"
+know = "How do we know about his exams?"
+how = "He had to list them when he applied to the Air Force, in his own handwriting. The form is at the back of his service file, which the National Archives has put online. The Telegraph printed his diploma on the day."
+
+[[after]]
+title = "Tractor driving"
+text = """
+He filled in the form on 27 January 1940, when the war was nearly five months old. For his work since leaving college he put “Tractor Driving for the Main Roads Commission”. Under wireless experience he left a blank.
+
+He had done two years of part-time soldiering with the 25th Battalion while he was at Gatton. He played rugby union and sprinted. He gave himself 5 foot 8 and 9 stone 4. The doctor who measured him in April made it 5 foot 7½ and 8 stone 5. He had blue eyes, brown hair and a scar on each leg.
+
+They put him in the reserve and he waited until October to be called. After a month of training in Sydney he came home for a week’s leave. The Rockhampton papers noted him arriving by the mail train on 11 November and leaving again on the 18th.
+"""
+know = "Was that the last time they saw him?"
+how = "Probably. He sailed from Sydney on 29 November 1940, eleven days after he left Rockhampton, and he never came back to Australia. We can’t rule out his parents travelling down to see him off."
+
+[[after]]
+title = "Christmas in Calgary"
+text = """
+Australia was sending airmen to Canada to train, out of range of the war. William landed on 23 December. On Christmas Eve he was at No. 2 Wireless School in Calgary, at the foot of the Rockies, in the middle of winter. He was from Rockhampton, where it hardly ever freezes.
+
+He was there five months. In May they sent him to Mossbank in Saskatchewan, where the gunners practised over a lake. He got his air gunner’s badge and his sergeant’s stripes on 23 June 1941.
+
+By then he had been in the air for 23 hours and 35 minutes altogether.
+"""
+image = "ross-calgary.jpg"
+alt = "A large brick college building with two towers"
+caption = "The technical institute in Calgary, used as a wireless school in the war. Photo: Thivierr, CC BY-SA 3.0"
+ledger_title = "Where the Air Force sent him"
+ledger = [["Oct 1940", "Bradfield Park, Sydney"], ["Dec 1940", "Wireless school, Calgary"], ["May 1941", "Gunnery school, Mossbank"], ["June 1941", "Halifax, Nova Scotia"], ["July 1941", "Reception centre, England"], ["Aug 1941", "Signals school, Yatesbury"], ["Oct 1941", "Bomber training, Cottesmore"], ["Mar 1942", "49 Squadron, Scampton"]]
+
+[[after]]
+title = "Scampton"
+text = """
+He joined 49 Squadron at Scampton, near Lincoln, on 30 March 1942. In that one spring and summer the squadron went from the old twin-engined Hampden to the Manchester, which had unreliable engines, and then in July to the four-engined Lancaster.
+
+A Lancaster had a crew of seven. The wireless operator sat at a small table facing his radio sets. He listened for messages from base, took bearings to help the navigator, and was trained to take over a gun.
+
+One other man in the crew was from Queensland. John Cullen, the bomb aimer, was 32 and came from a place called Eurombah, near Taroom. His service number was 404779 and William’s was 404642.
+
+A first tour was 30 operations. By the second week of October William had done 22.
+"""
+image = "ross-wireless-operator.jpg"
+alt = "An airman in a leather helmet speaking into his oxygen mask microphone beside a wall of radio equipment"
+caption = "A wireless operator at his set in a Lancaster at Scampton. This is R. W. Stewart of 57 Squadron, not William. Royal Air Force photograph CH 8790, public domain"
+know = "Which raids was he on?"
+how = "We only know the last one. The 49 Squadron Association says Wismar was his 23rd operation. The aircraft he was lost in, W4116, had made ten trips since August, to Düsseldorf, Kassel, Saarbrücken and other places, and two of them were to Wismar. We don’t know which of those he flew. The squadron’s record books at Kew list every crew and would tell us."
+
+[[after]]
+title = "Wismar"
+text = """
+On Monday 12 October 1942 the squadron was asked for ten aircraft to bomb Wismar, a port on the Baltic, and the Dornier aircraft works there. Fifty-nine Lancasters went altogether. William’s took off a little before six in the evening. It was very dark, and the weather was bad.
+
+Two didn’t come back. German records, matched up long afterwards, have W4116 hit by the guns of the anti-aircraft school at Rerik and crashing in the sea at four minutes to ten. All seven men were killed.
+
+His grandfather had left Denmark sixty years before. The sea off Rerik is about 60 kilometres from the southern tip of it.
+"""
+ledger_title = "The crew of W4116"
+ledger = [["Pilot", "Richard Elliott, 21"], ["Engineer", "Alexander Hendrie, 22"], ["Navigator", "Graeme Laidlaw, 26"], ["Bomb aimer", "John Cullen, 32"], ["Wireless", "William Ross, 25"], ["Gunner", "Gordon Hodge, 25"], ["Gunner", "John Horne, 31"]]
+know = "When exactly did they take off?"
+how = "The sources give 5.45, 5.47 and 5.53 pm. The Air Force told the families 5.47."
+
+[[after]]
+title = "A necessary formality"
+text = """
+The telegrams went out on 15 October. John Cullen’s casualty file has survived and is online, so we can see what his father was sent. We haven’t found a file like it for William, but the Rosses must have had much the same.
+
+In December headquarters in London cabled what it knew about the crew: “nothing heard of or from aircraft after takeoff”. The families were told in January. In May 1943 the Department wrote again. All hope would have to be given up, but before the men could be declared dead there was “a necessary formality”. Each father had to write in and say that he had heard nothing from his son.
+
+Mr Cullen wrote back the day he got the letter. “It is very hard to give up hope altogether,” he said.
+"""
+
+[[after]]
+title = "Three sons"
+text = """
+In July 1942 the Morning Bulletin had reported that the Rosses had three sons in the services, two in the Air Force and one off to join the Navy. The second son was an observer in Lancasters. In November 1943 he was awarded the Distinguished Flying Medal. He was 20. The paper’s report ended by saying that his eldest brother was missing in the Baltic.
+
+Ivy ran the Comforts Fund in Rockhampton, which sent parcels to servicemen. Her husband died in 1945 and she moved back to Cairns. The youngest boy, [[Edward|edward-ross]], came too and was apprenticed in the furniture trade.
+
+Ivy died in April 1952, and that October Edward was killed in a car accident. The Air Forces Memorial at Runnymede, near London, was opened a year later. It has the names of more than 20,000 airmen who have no known grave. William is on panel 111.
+"""
+image = "ross-runnymede.jpg"
+alt = "A low white stone building with three arches and a square tower"
+caption = "The Air Forces Memorial at Runnymede. Photo: Alan Hunt, CC BY-SA 2.0"
+know = "Why do some records say something different?"
+how = """
+In December 1943 the Cairns Post said he was lost over Kiel Harbour, and in 1952 it gave the year as 1941. His service file and the squadron both have Wismar, 12 October 1942.
+
+The file has a stranger mistake. Early in 1946 a clerk wrote on his record that he had been killed that January in an aircraft accident in Northumberland. It was somebody else. It has been struck out in red, with “entered in error” beside it.
+
+In April 1948 the Department was still noting a change of address for his father, who by the family’s account had been dead for three years.
+"""
+
+[[question]]
+ask = "Do you have a photograph of William?"
+why = "There isn’t one in his service file. He may be in a school or college photograph from Gregory Terrace or Gatton."
+[[question]]
+ask = "Did he write home?"
+why = "He was away for two years, in Canada and then England. Somebody may have kept the letters."
+[[question]]
+ask = "What did the family call him?"
+why = "The papers only ever call him W. C. H. Ross."
+
+[[source]]
+label = "His service file, National Archives of Australia, A9301, 404642"
+url = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=5538537"
+[[source]]
+label = "John Cullen’s casualty file, National Archives of Australia, A705, 163/99/120"
+url = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=1056422"
+[[source]]
+label = "William Ross, 49 Squadron Association"
+url = "https://www.49squadron.co.uk/personnel_index/detail/Ross_WCH"
+[[source]]
+label = "Lancaster W4116 and its trips"
+url = "https://www.avro-lancaster.info/Wseries/w4116"
+[[source]]
+label = "RAAF roll of honour, Aviation Heritage Museum of Western Australia"
+url = "https://aviationmuseumwa.org.au/afcraaf-roll/ross-william-charles-404642/"
+[[source]]
+label = "49 Squadron’s aircraft and bases, History of War"
+url = "https://www.historyofwar.org/air/units/RAF/49_wwII.html"
+[[source]]
+label = "The gunnery school at Mossbank"
+url = "https://en.wikipedia.org/wiki/RCAF_Station_Mossbank"
+[[source]]
+label = "The Air Forces Memorial, Runnymede"
+url = "https://en.wikipedia.org/wiki/Air_Forces_Memorial"
+[[source]]
+label = "Gatton diplomas, The Telegraph, 14 December 1937"
+url = "https://trove.nla.gov.au/newspaper/article/182028592"
+[[source]]
+label = "Home on leave, Morning Bulletin, 12 November 1940"
+url = "https://trove.nla.gov.au/newspaper/article/58272051"
+[[source]]
+label = "Back to Sydney, Morning Bulletin, 19 November 1940"
+url = "https://trove.nla.gov.au/newspaper/article/58268260"
+[[source]]
+label = "Three sons in the services, Morning Bulletin, 8 July 1942"
+url = "https://trove.nla.gov.au/newspaper/article/56122823"
+[[source]]
+label = "Missing, Townsville Daily Bulletin, 30 October 1942"
+url = "https://trove.nla.gov.au/newspaper/article/61776734"
+[[source]]
+label = "The Distinguished Flying Medal, Morning Bulletin, 17 November 1943"
+url = "https://trove.nla.gov.au/newspaper/article/56294673"
+[[source]]
+label = "The same news, Cairns Post, 2 December 1943"
+url = "https://trove.nla.gov.au/newspaper/article/42406336"
+[[source]]
+label = "Ivy’s obituary, Cairns Post, 7 April 1952"
+url = "https://trove.nla.gov.au/newspaper/article/42735251"
+[[source]]
+label = "Edward’s obituary, Cairns Post, 8 October 1952"
+url = "https://trove.nla.gov.au/newspaper/article/42756076"
