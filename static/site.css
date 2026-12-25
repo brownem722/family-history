@@ -431,7 +431,7 @@ body.paper{background:#f4f2ec;color:#22262a;font-family:"Source Serif 4",Georgia
 .war .stage{height:100vh;height:100svh;z-index:auto;border:0}
 .war .steps{margin-top:-100svh;padding:55svh 0 30svh}
 .war .step{min-height:96svh;padding-inline:clamp(1rem,3vw,4rem)}
-.war .form{width:min(27rem,36vw);box-shadow:0 5px 22px #20251c30}
+.war .form{width:min(27rem,36vw);border:1px solid #51554f;border-top:4px solid #222824;box-shadow:0 5px 22px #20251c30}
 @media(max-width:1000px){
  .war .form{width:clamp(18rem,37vw,23rem);font-size:1rem}
  .war .form header p{padding-inline:.6rem}
@@ -440,7 +440,17 @@ body.paper{background:#f4f2ec;color:#22262a;font-family:"Source Serif 4",Georgia
  .war .field-sheet .mapkey{gap:.6rem;font-size:.75rem}
  .war .field-sheet .k-track{display:none}
 }
-@media(max-width:720px){
+@media(min-width:561px) and (max-width:760px){
+ .war .step{padding-inline:12px}
+ .war .form{width:36vw;padding:0 .8rem 1rem;font-size:.94rem;line-height:1.35}
+ .war .form header{margin-inline:-.8rem}
+ .war .form header p{font-size:.75rem;padding:.4rem}
+ .war .form header p+p{font-size:.88rem;white-space:nowrap}
+ .war .form h2{font-size:1.35rem}
+ .war .field-sheet .mapkey{font-size:.7rem;gap:.45rem}
+ .war .milne text:not(.sea){font-size:calc(11px*var(--u))}
+}
+@media(max-width:560px){
  .war .stage{--stacked:1}
  .war .form{width:min(22rem,94%);max-width:100%}
  .war .steps{padding-top:62svh}
