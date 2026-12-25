@@ -115,6 +115,10 @@ dialog.lightbox figcaption{margin:.8rem auto 0;max-width:46rem;font:400 .92rem/1
 #card .know p{font:1rem/1.55 "Libre Caslon Text",Georgia,serif;margin:.5rem 0}
 #card .know li{margin:.55rem 0;line-height:1.45}
 #card .family h3{font:600 1rem/1.4 Archivo,sans-serif}#card .family li{display:flex;flex-wrap:wrap;gap:0 .7em;padding:.3rem 0;border-top:1px solid #d6d0be;font:400 .95rem/1.4 Archivo,sans-serif}#card .family span{color:#46514f}
+.offshoot{font:400 .85rem/1.4 Archivo,sans-serif;margin-top:.3rem}.offshoot summary{cursor:pointer;padding:.15rem 0 .15rem .2rem;color:#46514f;text-decoration:underline dotted 1px;text-underline-offset:.25em}
+.twig{margin:.35rem 0 0 .55rem;padding-left:.8rem;border-left:1.5px solid #a39a78}.twig .person{width:11.6rem;padding:.35rem .6rem;border-left-width:2px;background:#fdfcf6}.twig .twig .person{width:10.6rem}
+.person.via{outline:2px solid var(--c);outline-offset:1px}
+#card .how{font:400 .9rem/1.45 Archivo,sans-serif;color:#46514f;border-left:3px solid var(--c);padding-left:.7rem}#card .route{margin-top:.25rem}#card .route b{color:var(--ink)}
 .person em{display:block;font:400 .8rem/1.4 Archivo,sans-serif;color:#55605f;margin-top:.15rem}.person.on em{color:#fff}
 .tree{--gap:2.2rem}body.pedigree{background:#f4f0e2}
 .treepage header{padding:1.5rem clamp(1rem,3vw,2.5rem)}.treepage h1{font-size:clamp(2rem,4vw,3.2rem)}.treepage header p{max-width:42rem;margin-top:.6rem}

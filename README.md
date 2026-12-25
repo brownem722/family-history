@@ -5,7 +5,8 @@ A family history site. Everything readers see comes from plain text files in `co
 ## Changing things
 
 - **A person:** edit or add a file in `content/people/`. The file name is their id, and `father` and `mother` are other people’s ids. `standing` is `recorded`, `strong` or `lead`.
-- **A brother, sister, cousin or anyone else who isn’t a direct ancestor:** add a file to `content/relatives/`, set out like a person’s but with no `branch` or `standing`. Give a `father` or `mother` who already has a file, an ancestor or another relative. They appear on their parents’ and siblings’ cards, in the tree’s search, and at `tree.html#their-id`. Give them a `story` if they have one.
+- **A brother, sister, cousin or anyone else who isn’t a direct ancestor:** add a file to `content/relatives/`, set out like a person’s but with no `branch` or `standing`. Give a `father` or `mother` who already has a file, an ancestor or another relative. `married` is a wife’s married name. Give them a `story` if they have one.
+- **How relatives join the tree:** all of this is worked out from `father` and `mother`. A relative gets a small box under the direct ancestor they come down from, inside “other children”, with their own children nested below. Opening one fills in their box and outlines each person on the way to them. Every card says “Direct ancestor” or how the person is related, with the route as links. In a story template, `$route` prints the same links for the story’s `person`.
 - **A link to a person in a story:** `[[some words|person-id]]` in chapter text opens their card in the tree. It works for ancestors and relatives.
 - **A question, voyage or front-page story:** edit `content/site.toml`.
 - **The year map:** when a person is added or a date changes, edit their line in `content/whereabouts.toml`. The build stops if anybody in `people/` is missing from it.

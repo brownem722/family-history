@@ -58,6 +58,7 @@ if (cardBox) {
   $$('.open').forEach(b => b.addEventListener('click', () => set(b, b.getAttribute('aria-expanded') !== 'true')));
   $('#all').addEventListener('click', ev => {
     const open = ev.target.dataset.on !== '1'; ev.target.dataset.on = open ? '1' : ''; ev.target.textContent = open ? 'Close the older branches' : 'Open every branch';
+    $$('.offshoot').forEach(d => { d.open = open; });
     $$('.open').forEach(b => { let depth = 0; for (let x = b.closest('ul'); x; x = x.parentElement.closest('ul')) depth++; if (open || depth > 3) set(b, open); });
   });
   const el = (tag, text, cls) => { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; };
@@ -72,8 +73,8 @@ if (cardBox) {
   };
   const show = () => {
     const id = decodeURIComponent(location.hash.slice(1)), p = people[id];
-    $$('.person.on').forEach(x => x.classList.remove('on')); cardBox.hidden = !p; if (!p) { activeNode = null; return; }
-    const node = document.getElementById(p.at); activeNode = node; node.classList.add('on');
+    $$('.person.on, .person.via').forEach(x => x.classList.remove('on', 'via')); cardBox.hidden = !p; if (!p) { activeNode = null; return; }
+    const node = document.getElementById(id); activeNode = node; p.route.slice(0, -1).forEach(([, i]) => document.getElementById(i).classList.add('via')); if (p.route.length > 1) node.closest('details').open = true; node.classList.add('on');
     for (let u = node.closest('ul'); u; u = u.parentElement.closest('ul')) if (u.hidden) set($('.open', u.previousElementSibling), true);
     const mobile = innerWidth <= 800;
     node.scrollIntoView({ block: 'center', inline: 'center', behavior: mobile || still ? 'instant' : 'smooth' });
@@ -81,6 +82,9 @@ if (cardBox) {
     cardBox.className = p.branch; cardBox.replaceChildren();
     const close = el('button', '×', 'close'); close.setAttribute('aria-label', 'Close'); close.onclick = closeCard;
     cardBox.append(close, el('h2', p.name), el('p', `${p.life} · ${p.place}`, 'when'));
+    const how = el('div', '', 'how'); how.append(el('p', p.connection));
+    if (p.route.length > 1) { const r = el('p', '', 'route'); p.route.forEach(([n, i], k) => { if (k) r.append(' › '); r.append(i === id ? el('b', n) : link(n, '#' + i)); }); how.append(r); }
+    cardBox.append(how);
     if (p.picture) {
       const fig = el('figure', '', 'scene'), full = link('', 'static/img/' + p.picture.image), img = el('img'), words = el('figcaption', p.picture.caption + ' ');
       img.src = full.href; img.alt = p.picture.alt; full.append(img);

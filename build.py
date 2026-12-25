@@ -180,25 +180,39 @@ def front(side):
 for side in (None, *site['side']): front(side)
 
 # ---------- tree ----------
+def when(p): return life(p) + (f' · Mrs {p["married"]}' if p.get('married') else '')
 def by_age(ids): return sorted(ids, key=lambda i: int((re.findall(r'\d{4}', everyone[i]['born']) or [9999])[0]))
 def children(i): return by_age(j for j, q in everyone.items() if i in (q.get('father'), q.get('mother')))
 def siblings(i): return by_age({j for k in ('father', 'mother') if everyone[i].get(k) for j in children(everyone[i][k])} - {i})
 def anchor(i):
     """The person on the tree whose place a relative's card opens beside."""
-    while i not in people: i = relatives[i].get('father') or relatives[i]['mother']
-    return i
+    return route(i)[0]
+def route(i):
+    """From the direct ancestor down to this person: Henry, Ivy, William."""
+    return [i] if i in people else route(relatives[i].get('father') or relatives[i]['mother']) + [i]
+def connection(i):
+    """How a relative joins the direct line, in words."""
+    if i in people: return 'Direct ancestor'
+    r = route(i); n = len(r) - 1; top = [everyone[r[1]][k] for k in ('father', 'mother') if everyone[r[1]].get(k) in people]
+    return f'{"Great-" * max(n - 2, 0)}{"grand" if n > 1 else ""}child of '.capitalize() + ' and '.join(people[k]['name'] for k in top) + (', a direct ancestor' if len(top) == 1 else ', direct ancestors')
+def offshoots(i, first=True):
+    """Boxes for the relatives who come down from this person, inside the tree."""
+    kids = [j for j in children(i) if j in relatives and route(j)[-2] == i]
+    if not kids: return ''
+    boxes = ''.join(f'<div class="twig"><a class="person rel {everyone[j]["branch"]}" id="{j}" href="#{j}"><b>{e(everyone[j]["name"])}</b><span>{e(when(everyone[j]))}</span></a>{offshoots(j, False)}</div>' for j in kids)
+    return f'<details class="offshoot"><summary>{len(kids)} other {"child" if len(kids) == 1 else "children"}</summary>{boxes}</details>' if first else boxes
 def card(i, depth):
     p = people[i]; kids = [p.get('father'), p.get('mother')]
     n = len(siblings(i)); more = f'<em>{f"and {n} brothers and sisters" if n > 1 else "and a brother or sister"}</em>' if n else ''
     up = ''.join(f'<li>{card(k, depth + 1)}</li>' for k in kids if k)
     btn = f'<button class="open" aria-expanded="{"true" if depth < 2 else "false"}" aria-label="Show the parents of {e(p["name"])}"></button>' if up else ''
-    return f'<div class="node"><a class="person {p["branch"]} {p["standing"]}" id="{i}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span>{more}</a>{btn}</div>' + (f'<ul{"" if depth < 2 else " hidden"}>{up}</ul>' if up else '')
+    return f'<div class="node"><div class="stem"><a class="person {p["branch"]} {p["standing"]}" id="{i}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span>{more}</a>{offshoots(i)}</div>{btn}</div>' + (f'<ul{"" if depth < 2 else " hidden"}>{up}</ul>' if up else '')
 for side in (None, *site['side']):
     me = site['side'][side] if side else site; ids = {y for i in me['roots'] for y in ancestors(i)}
     if not side and set(people) - ids: sys.exit(f'Not in the tree: {set(people) - ids}')
-    data = {i: {'name': p['name'], 'life': life(p), 'place': p['place'], 'branch': p['branch'], 'standing': p['standing'], 'text': p['text'],
+    data = {i: {'name': p['name'], 'life': when(p), 'place': p['place'], 'branch': p['branch'], 'standing': p['standing'], 'text': p['text'],
                 'parents': [[everyone[p[k]]['name'], p[k]] for k in ('father', 'mother') if p.get(k)],
-                'children': [[everyone[j]['name'], j, life(everyone[j])] for j in children(i) if anchor(j) in ids], 'siblings': [[everyone[j]['name'], j, life(everyone[j])] for j in siblings(i)], 'at': anchor(i),
+                'children': [[everyone[j]['name'], j, when(everyone[j])] for j in children(i) if anchor(j) in ids], 'siblings': [[everyone[j]['name'], j, when(everyone[j])] for j in siblings(i)], 'route': [[everyone[j]['name'], j] for j in route(i)], 'connection': connection(i),
                 'story': [stories[p['story']]['title'], p['story'] + '.html'] if p.get('story') else None,
                 'picture': p.get('picture'), 'evidence': p.get('evidence'), 'mail': mail(f'About {p["name"]}')} for i, p in everyone.items() if anchor(i) in ids}
     page(f'{side}-tree.html' if side else 'tree.html', 'tree.html', 'The family tree · ' + me['title'], f'{len(ids)} ancestors, {me["treehead"]}.', 'pedigree', side,
@@ -325,7 +339,7 @@ for n, s in stories.items():
     other = next((x for x in cards[k + 1:] + cards[:k] if not side or x.get('side', side) == side), None)
     onward = f'<p class="onward">Next story: <a href="{other["file"]}.html">{e(other["title"])}</a></p>' if other else ''
     page(n + '.html', s['template'] + '.html', f'{s["title"]} · {(site["side"][side] if side else site)["title"]}', s['standfirst'], s['look'], side, entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
-         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], **wounds(s), **whereabouts(s), **{'note_' + x['id']: know(x) for x in s.get('note', [])})
+         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], route=' <span aria-hidden="true">›</span> '.join(f'<a href="tree.html#{j}">{e(everyone[j]["name"])}</a>' for j in route(s['person'])) if s.get('person') in everyone else '', **wounds(s), **whereabouts(s), **{'note_' + x['id']: know(x) for x in s.get('note', [])})
 
 # ---------- transcripts ----------
 def inline(t):
