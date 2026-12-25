@@ -73,7 +73,10 @@ if bad: sys.exit('Not built:\n  ' + '\n  '.join(bad))
 import hashlib
 VERSION = hashlib.md5(b''.join((ROOT / 'static' / f).read_bytes() for f in ('site.css', 'site.js'))).hexdigest()[:8]   # so browsers fetch new styles and script after a change
 def mail(subject): return f'mailto:{site["email"]}?subject={quote(subject)}'
-def paras(t): return ''.join(f'<p>{e(x.strip())}</p>' for x in t.strip().split('\n\n'))
+def paras(t): return ''.join(f'<p>{re.sub(r"\[\[(.+?)\|([a-z0-9-]+)\]\]", link, e(x.strip()))}</p>' for x in t.strip().split('\n\n'))   # [[words|story]] links to another story
+def link(m):
+    if m[2] not in stories: sys.exit(f'Not built: no story called {m[2]}')
+    return f'<a href="{m[2]}.html">{m[1]}</a>'
 def know(x):
     """A small question the reader can open, with how we know and where to read it."""
     if not x.get('know'): return ''
@@ -304,7 +307,7 @@ def plate(name):
 def draw(l, d, u=0):   # u is only given for the war maps
     lon0, lat0, kx, ky = d['proj']; xy = lambda p: ((p[0] - lon0) * kx, (lat0 - p[1]) * ky)
     k, side = l['kind'], l.get('side', 'own')
-    start, last = l.get('timing', (.5, 1.1 if k == 'arrow' else 2.6)); when = f' style="--at:{start:.1f}s;--for:{last}s;--tip:{start + last - .1:.1f}s"'
+    start, last = l.get('timing', (.5, l.get('takes', 1.1 if k == 'arrow' else 2.6))); when = f' style="--at:{start:.1f}s;--for:{last}s;--tip:{start + last - .1:.1f}s"'
     at = lambda x, y, inner, cls='': f'<g transform="translate({x:.1f} {y:.1f})"><g class="px {cls}">{inner}</g></g>'
     if u and k in ('route', 'arrow', 'line', 'front', 'track'):
         q = [xy(p) for p in (d['front'] if k == 'front' else l['points'])]; timed = f';--at:{start:.1f}s;--for:{last}s'
@@ -315,7 +318,8 @@ def draw(l, d, u=0):   # u is only given for the war maps
         return (trench if l.get('trench') else teeth)(q, u, side, xy(l['enemy']))
     if k in ('route', 'arrow'):
         q = [xy(p) for p in l['points']]; cls = f'{k} {side}' + (' doubt' if l.get('doubt') else '')
-        return f'<path class="{cls}"{when} pathLength="1" d="{d_of(smooth(q))}"/>' + rider(smooth(q), side + (' doubt' if l.get('doubt') else ''), f';--at:{start:.1f}s;--for:{last}s')
+        if not l.get('traced'): q = smooth(q)   # a traced road already has its bends
+        return f'<path class="{cls}"{when} pathLength="1" d="{d_of(q)}"/>' + rider(q, side + (' doubt' if l.get('doubt') else ''), f';--at:{start:.1f}s;--for:{last}s')
     if k == 'snake':
         q = [xy(p) for p in l['points']]; c = curve(q); draw.n = getattr(draw, 'n', 0) + 1; w, h = d['size']
         body = f'<mask id="sn{draw.n}" maskUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}"><path class="reveal"{when if "timing" in l else ""} pathLength="1" d="{c}"/></mask><g class="snake {side}" mask="url(#sn{draw.n})"><path d="{c}"/><path class="band" d="{c}"/></g>'
@@ -360,7 +364,8 @@ def in_turn(layers):
         else: chains.append([l])
     for c in chains:
         if len(c) > 1:
-            for n, l in enumerate(c): last = 1.5 if l['kind'] == 'snake' else .8; l['timing'] = (.4 + n * last, last)
+            at = .4
+            for l in c: last = l.get('takes', 1.5 if l['kind'] == 'snake' else .8); l['timing'] = (at, last); at += last
 def drawn_plate(name, layers, scale=None):
     d = plate(name); out = ''; in_turn(layers); m = SHEETS.get(name, (0, 0, 0))[2]; w, h = d['size']
     if scale and 'grid' not in d and m:   # British maps were ruled in thousand-yard squares

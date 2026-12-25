@@ -1,0 +1,204 @@
+# Daniel O'Brien, his 1937 expedition to Carnarvon Gorge and his lantern lectures. His daughter Lila has her own story, lila.toml.
+title = "The lantern man"
+standfirst = "Daniel O’Brien inspected factories for a living. In July 1937 he took a priest, a birdwatcher and a movie camera into Carnarvon Gorge, and came home with a waterfall to his credit and a box of coloured slides that could fill the City Hall."
+person = "daniel-obrien"
+template = "lantern"
+look = "lantern"
+
+[views]
+rail = ["goldfields", 144.6, -29.6, 154.6, -22.6]
+road = ["carnarvon", 147.75, -26.7, 149.1, -25.45]
+range = ["carnarvon", 147.72, -25.75, 148.75, -24.85]
+gorge = ["gorge", 148.02, -25.16, 148.30, -24.95]
+canyon = ["gorge", 148.13, -25.095, 148.27, -25.0]
+home = ["carnarvon", 147.6, -25.75, 149.2, -24.0]
+
+[[layer]]
+id = "base"
+plate = "goldfields"
+kind = "names"
+names = [["Rockhampton", 150.51, -23.38, "dot", 10, 5], ["Brisbane", 153.02, -27.47, "dot", 10, 5]]
+# Railway and driving routes are traced along OpenStreetMap lines by tools/trace_roads.py. takes = seconds to draw.
+[[layer]]
+id = "train"
+plate = "goldfields"
+kind = "route"
+traced = true
+takes = 3.5
+points = [[153.0201, -27.4657], [152.9768, -27.4953], [152.9782, -27.5492], [152.935, -27.5728], [152.9095, -27.6084], [152.8476, -27.5948], [152.7493, -27.6155], [152.6936, -27.5982], [152.5337, -27.6652], [152.4571, -27.6628], [152.4401, -27.65], [152.4224, -27.6544], [152.4192, -27.6386], [152.3365, -27.5742], [152.2689, -27.5476], [152.2191, -27.5507], [152.1982, -27.5765], [152.1437, -27.5603], [152.1194, -27.5384], [152.094, -27.5344], [152.0779, -27.4873], [152.0885, -27.4705], [152.0381, -27.4495], [152.0162, -27.4536], [152.0199, -27.4642], [151.9964, -27.457], [151.9642, -27.4705], [151.9697, -27.4947], [151.9552, -27.5142], [151.9519, -27.552], [151.9227, -27.4961], [151.8296, -27.4885], [151.6336, -27.3938], [151.3184, -27.1955], [151.2686, -27.1792], [151.1021, -27.0649], [151.0266, -26.9974], [150.648, -26.7502], [150.4478, -26.6775], [149.8808, -26.6361], [149.5997, -26.6447], [149.5325, -26.6229], [149.4194, -26.6247], [149.3461, -26.6036], [149.1873, -26.5872], [148.7899, -26.576]]
+[[layer]]
+id = "train"
+plate = "goldfields"
+kind = "names"
+names = [["Roma", 148.79, -26.57, "dot", -10, 5], ["Carnarvon Range", 148.2, -25.05, "", 0, 0]]
+[[layer]]
+id = "base"
+plate = "carnarvon"
+kind = "names"
+names = [["Roma", 148.787, -26.573, "dot", 10, 5], ["Injune", 148.565, -25.844, "dot", 10, 5], ["Westgrove", 148.482, -25.585, "dot", 10, 5], ["Merivale", 148.2671, -25.5266, "dot", 0, 24], ["Clydes Creek", 148.133, -25.137, "dot", -10, 5], ["Carnarvon Gorge", 148.235, -25.06, "dot", 10, 0], ["Lake Nuga Nuga", 148.67, -25.0, "dot", 10, 5], ["Rolleston", 148.624, -24.462, "dot", 10, 5], ["Springsure", 148.089, -24.117, "dot", 10, 5]]
+[[layer]]
+id = "car"
+plate = "carnarvon"
+kind = "route"
+traced = true
+takes = 2.6
+points = [[148.7869, -26.5729], [148.7877, -26.5667], [148.7799, -26.5305], [148.8009, -26.468], [148.7959, -26.4484], [148.7957, -26.4356], [148.7887, -26.4272], [148.7921, -26.4106], [148.7864, -26.3937], [148.7714, -26.379], [148.7677, -26.3585], [148.754, -26.3232], [148.7421, -26.302], [148.7372, -26.2819], [148.7236, -26.2597], [148.7123, -26.2333], [148.7151, -26.2118], [148.7002, -26.1935], [148.6777, -26.1818], [148.6593, -26.1606], [148.6568, -26.1547], [148.6515, -26.1065], [148.6335, -26.0866], [148.6163, -26.082], [148.6094, -26.0769], [148.5828, -26.0203], [148.557, -25.99], [148.5479, -25.9688], [148.5521, -25.9318], [148.5479, -25.9102], [148.5495, -25.8838], [148.5554, -25.8554], [148.5654, -25.8438]]
+[[layer]]
+id = "station"
+plate = "carnarvon"
+kind = "route"
+traced = true
+takes = 3.5
+points = [[148.5654, -25.8438], [148.5692, -25.8301], [148.5705, -25.7758], [148.5737, -25.7675], [148.5716, -25.7559], [148.5727, -25.7456], [148.5707, -25.7403], [148.5612, -25.733], [148.5503, -25.7187], [148.5443, -25.7144], [148.5339, -25.7124], [148.5291, -25.7053], [148.5199, -25.6985], [148.5188, -25.6908], [148.528, -25.6248], [148.5214, -25.623], [148.5061, -25.6122], [148.4988, -25.5912], [148.4894, -25.5867], [148.4453, -25.5823], [148.4284, -25.5727], [148.3819, -25.5597], [148.3669, -25.5446], [148.3482, -25.5383], [148.3392, -25.531], [148.3203, -25.5296], [148.2789, -25.5175], [148.2661, -25.5265], [148.2564, -25.5221], [148.2514, -25.5114], [148.2444, -25.5059], [148.2411, -25.4975], [148.2369, -25.4927], [148.23, -25.4901], [148.2281, -25.4856], [148.2304, -25.4822], [148.2303, -25.4735], [148.2283, -25.468], [148.2319, -25.4577], [148.2196, -25.4373], [148.2204, -25.434], [148.2158, -25.4263], [148.2167, -25.422], [148.2107, -25.419], [148.2059, -25.4108], [148.2088, -25.3943], [148.2048, -25.3923], [148.1966, -25.3774], [148.1785, -25.3698], [148.1703, -25.3489], [148.163, -25.3435], [148.1499, -25.3412], [148.1509, -25.3326], [148.1396, -25.3219], [148.1368, -25.3105], [148.1474, -25.232], [148.1378, -25.223], [148.1363, -25.1654], [148.1387, -25.1441], [148.133, -25.137]]
+[[layer]]
+id = "horses"
+plate = "carnarvon"
+kind = "arrow"
+takes = 2.6
+points = [[148.133, -25.137], [148.18, -25.155], [148.24, -25.15], [148.285, -25.12], [148.3, -25.09], [148.275, -25.066], [148.2434, -25.0566]]
+[[layer]]   # On horseback, not a traced road: up the gorge, out at its head, round Mount Percy to Clydes Creek
+id = "home"
+plate = "carnarvon"
+kind = "route"
+takes = 2.4
+points = [[148.2434, -25.0566], [148.2316, -25.0603], [148.2169, -25.0514], [148.2126, -25.0533], [148.2059, -25.0442], [148.2006, -25.0469], [148.1929, -25.0415], [148.1814, -25.0435], [148.1816, -25.0361], [148.1786, -25.0397], [148.1776, -25.0361], [148.1668, -25.0339], [148.1642, -25.0276], [148.1498, -25.0183], [148.1479, -25.0129], [148.1427, -25.0123], [148.1426, -25.0084], [148.1151, -25.0049], [148.1097, -24.9993], [148.0941, -24.9926], [148.0929, -24.9871], [148.0986, -24.9711], [148.0911, -24.9635], [148.0831, -24.9441], [148.0734, -24.9378], [148.0698, -24.9316], [148.055, -24.96], [148.052, -25.01], [148.075, -25.07], [148.133, -25.137]]
+[[layer]]   # Clydes Creek, Merivale, Westgrove
+id = "home"
+plate = "carnarvon"
+kind = "route"
+traced = true
+takes = 2
+points = [[148.133, -25.137], [148.1387, -25.1441], [148.1363, -25.1654], [148.1378, -25.223], [148.1474, -25.232], [148.1368, -25.3105], [148.1396, -25.3219], [148.1509, -25.3326], [148.1499, -25.3412], [148.163, -25.3435], [148.1703, -25.3489], [148.1785, -25.3698], [148.1966, -25.3774], [148.2048, -25.3923], [148.2088, -25.3943], [148.2059, -25.4108], [148.2107, -25.419], [148.2167, -25.422], [148.2158, -25.4263], [148.2204, -25.434], [148.2196, -25.4373], [148.2319, -25.4577], [148.2283, -25.468], [148.2305, -25.4798], [148.2281, -25.4856], [148.2305, -25.4908], [148.2369, -25.4927], [148.2411, -25.4975], [148.2444, -25.5059], [148.2514, -25.5114], [148.2564, -25.5221], [148.2661, -25.5265], [148.2789, -25.5175], [148.3203, -25.5296], [148.3392, -25.531], [148.3482, -25.5383], [148.3669, -25.5446], [148.3819, -25.5597], [148.4284, -25.5727], [148.4453, -25.5823], [148.4825, -25.5863]]
+[[layer]]   # Through Boxvale to Lake Nuga Nuga
+id = "home"
+plate = "carnarvon"
+kind = "route"
+traced = true
+takes = 2.2
+points = [[148.4825, -25.5863], [148.4699, -25.585], [148.471, -25.5774], [148.4682, -25.5735], [148.4703, -25.5715], [148.4565, -25.5562], [148.4579, -25.5498], [148.4556, -25.5437], [148.4436, -25.5318], [148.4424, -25.5268], [148.4339, -25.5217], [148.4324, -25.5152], [148.4443, -25.4969], [148.4472, -25.4764], [148.4535, -25.4658], [148.4484, -25.4552], [148.4394, -25.4519], [148.4487, -25.4476], [148.5906, -25.4489], [148.6012, -25.4528], [148.6412, -25.456], [148.6418, -25.4391], [148.6341, -25.4148], [148.65, -25.3911], [148.6421, -25.3576], [148.6599, -25.3354], [148.6629, -25.314], [148.656, -25.2994], [148.6618, -25.293], [148.6633, -25.2855], [148.6486, -25.2617], [148.6289, -25.2471], [148.617, -25.2304], [148.599, -25.2219], [148.5759, -25.2001], [148.5692, -25.1913], [148.5685, -25.185], [148.563, -25.1742], [148.5637, -25.1704], [148.5692, -25.164], [148.5919, -25.1669], [148.6003, -25.1722], [148.6053, -25.1816], [148.6167, -25.1931], [148.6355, -25.195], [148.6439, -25.1934], [148.6618, -25.2063], [148.6964, -25.2036], [148.7175, -25.1896], [148.7359, -25.1835], [148.7599, -25.2056], [148.7742, -25.208], [148.7783, -25.2111], [148.7849, -25.2052], [148.7948, -25.1726], [148.7985, -25.1438], [148.7966, -25.1353], [148.7978, -25.1278], [148.788, -25.1015], [148.767, -25.09], [148.7554, -25.0721], [148.7566, -25.0588], [148.7501, -25.0211], [148.7425, -24.9999], [148.7346, -24.9887], [148.737, -24.9706], [148.7249, -24.9804], [148.7153, -24.9847], [148.6999, -24.9862], [148.6921, -24.9942], [148.6865, -24.9916], [148.6838, -24.9954]]
+[[layer]]   # Past Warrinilla to the main road. No modern road leaves the lake this way, so the first part is a guess
+id = "home"
+plate = "carnarvon"
+kind = "route"
+traced = true
+takes = 1.6
+points = [[148.6838, -24.9954], [148.625, -24.925], [148.57, -24.88], [148.5293, -24.8718], [148.5364, -24.6679], [148.5275, -24.6479], [148.5165, -24.6331], [148.5078, -24.608], [148.5181, -24.5787], [148.5241, -24.5688], [148.5391, -24.5611], [148.5621, -24.5443], [148.5722, -24.5199], [148.5932, -24.4899], [148.6099, -24.4779], [148.6163, -24.4682], [148.6241, -24.4622]]
+[[layer]]   # Springsure
+id = "home"
+plate = "carnarvon"
+kind = "route"
+traced = true
+takes = 1.5
+points = [[148.6241, -24.4622], [148.6184, -24.4663], [148.6006, -24.4587], [148.5271, -24.4455], [148.4867, -24.4284], [148.4659, -24.4017], [148.4103, -24.3609], [148.3786, -24.3235], [148.3665, -24.313], [148.3218, -24.2816], [148.2974, -24.2711], [148.2905, -24.2643], [148.2639, -24.2498], [148.2531, -24.24], [148.2442, -24.2229], [148.222, -24.2238], [148.1917, -24.2126], [148.1825, -24.2108], [148.1707, -24.2122], [148.152, -24.2047], [148.1416, -24.1976], [148.1224, -24.1686], [148.1189, -24.1498], [148.1035, -24.1287], [148.0893, -24.1172]]
+[[layer]]
+id = "base"
+plate = "gorge"
+kind = "names"
+names = [["Mount Percy", 148.0935, -25.0132, "dot", 10, 5], ["Battleship Spur", 148.1457, -25.0334, "dot", -8, -10], ["Boolimba Bluff", 148.2346, -25.055, "dot", 10, -6], ["Carnarvon Creek", 148.252, -25.0665, "water", 0, 22]]
+[[layer]]
+id = "creek"
+plate = "gorge"
+kind = "route"
+points = [[148.2434, -25.0566], [148.2316, -25.0603], [148.2273, -25.0557], [148.2169, -25.0514], [148.2126, -25.0533], [148.2112, -25.0492], [148.2072, -25.0476], [148.2059, -25.0442], [148.2006, -25.0469], [148.1929, -25.0415], [148.1875, -25.0441], [148.1814, -25.0435], [148.1816, -25.0361], [148.1786, -25.0397], [148.1776, -25.0361], [148.1721, -25.0358], [148.1708, -25.0334], [148.1668, -25.0339], [148.1642, -25.0276], [148.1565, -25.0239], [148.1534, -25.0187], [148.1498, -25.0183], [148.1479, -25.0129], [148.1427, -25.0123], [148.1439, -25.0101], [148.1426, -25.0084], [148.1348, -25.0069], [148.1345, -25.0089], [148.1309, -25.0068], [148.1289, -25.0082], [148.1239, -25.0054], [148.1151, -25.0049], [148.1097, -24.9993], [148.1021, -24.9981], [148.099, -24.9941], [148.0941, -24.9926], [148.0929, -24.9871], [148.0993, -24.9745], [148.0986, -24.9711], [148.0962, -24.9669], [148.0911, -24.9635], [148.0881, -24.9526], [148.0831, -24.9441], [148.0734, -24.9378], [148.0698, -24.9316]]
+[[layer]]
+id = "falls"
+plate = "gorge"
+kind = "names"
+names = [["Aljon Falls", 148.2022, -25.0422, "dot", 12, 16]]
+
+[[step]]
+date = "6 July 1937"
+place = "Brisbane"
+view = "rail"
+show = ["train"]
+title = "Slide 1. The train west"
+text = "The party went out under the flag of the Royal Geographical Society of Australasia. The government gave them the train to Roma for nothing, 318 miles of it."
+
+[[step]]
+date = "8 July"
+place = "Injune"
+view = "road"
+show = ["car"]
+title = "Slide 2. Sixty-three miles by car"
+text = "First camp was on Injune Creek. Father Leo Hayes was looking for rocks. J. Edgar Young was looking for birds."
+
+[[step]]
+date = "9 to 11 July"
+place = "Clydes Creek"
+view = "range"
+show = ["car", "station"]
+title = "Slide 3. The last telephone"
+text = "After Westgrove there was no telephone and no news of the world. The stations lent them horses. At Clydes Creek they left the cars behind."
+
+[[step]]
+date = "12 July"
+place = "Over the Divide"
+view = "range"
+show = ["station", "horses"]
+title = "Slide 4. Nine men, fifteen horses"
+text = "By Snake Mountain the ground rang hollow under the hooves, and they went round in case it gave way. Then came the drop: three thousand feet by Daniel’s reckoning, down a brumby track, three hours, with the camera turning."
+image = "slide-lunch.jpg"
+alt = "Hand-coloured lantern slide of pack horses resting beneath a huge overhanging cliff"
+credit = "Lunch under the cliff, 1937. State Library of Queensland 33656"
+
+[[step]]
+date = "13 July"
+place = "Carnarvon Creek"
+view = "gorge"
+show = ["creek"]
+title = "Slide 5. The gorge"
+text = "They rode up the bed of the creek for eighteen miles. In places the walls came in to ten feet apart. Phyllis Wells, from Early Storms station, joined them and helped show the way."
+image = "slide-narrow.jpg"
+alt = "Hand-coloured lantern slide of Carnarvon Creek running between high sandstone walls"
+credit = "Carnarvon Creek, undated. State Library of Queensland 33656"
+
+[[step]]
+date = "13 July"
+place = "Aljon Falls"
+view = "canyon"
+show = ["creek", "falls"]
+title = "Slide 6. A name on the map"
+text = "Up a side gorge they found a waterfall in a place so dim that the camera failed. They called it Aljon Falls. Daniel was proud that the name went onto the state map."
+image = "slide-ferns.jpg"
+alt = "Hand-coloured lantern slide of tree ferns and palms over a rocky creek"
+credit = "Near Aljon Falls, undated. State Library of Queensland 33656"
+
+[[step]]
+date = "Late July"
+place = "Springsure"
+view = "home"
+show = ["home"]
+title = "Slide 7. The long way home"
+text = "They rode out over the top of the gorge and round Mount Percy to Clydes Creek, then drove back the way they had come, through Merivale to Westgrove. There they turned north, past Lake Nuga Nuga and Rolleston to Springsure. Some of the time they carried the gear themselves, to take the weight off the car. By the end they had covered well over a thousand miles."
+image = "slide-hike.jpg"
+alt = "Hand-coloured lantern slide of men on foot in the bush carrying cases and bundles"
+credit = "Between Rolleston and Injune, 1937. State Library of Queensland 33656"
+
+[[question]]
+ask = "Is Daniel in the camp photograph?"
+why = "Fourteen people outside the tents in 1937, and the library has no names."
+[[question]]
+ask = "Do you know the Manning River O’Briens?"
+why = "Daniel’s brothers were Joseph, James, John, Jacob and David. His sister was Mrs Styles of Cundletown."
+
+[[source]]
+label = "“Carnarvon Range Expedition 1937”, by D. A. O’Brien, Peak Downs Telegram, 2 July 1938"
+url = "https://nla.gov.au/nla.news-article290143075"
+[[source]]
+label = "“Mainly About People”, Manning River Times, 18 December 1937"
+url = "https://nla.gov.au/nla.news-article171470258"
+[[source]]
+label = "Obituary of Bridget O’Brien, Northern Champion, 27 August 1924"
+url = "https://nla.gov.au/nla.news-article158438263"
+[[source]]
+label = "Carnarvon Expedition lantern slides, State Library of Queensland"
+url = "https://www.flickr.com/photos/statelibraryqueensland/albums/72177720327611210"
+[[source]]
+label = "“An Active Life”, Longreach Leader, 5 October 1935"
+url = "https://trove.nla.gov.au/newspaper/article/39320909"
+[[source]]
+label = "Jurassic Gorge, on the rocks and rock art of the gorge, Deposits Magazine"
+url = "https://depositsmag.com/2022/07/17/jurassic-gorge/"
+[[source]]
+label = "Carnarvon Gorge, Wikipedia"
+url = "https://en.wikipedia.org/wiki/Carnarvon_Gorge"

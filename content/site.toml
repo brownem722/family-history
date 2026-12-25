@@ -291,12 +291,22 @@ alt = "Old engraving of a death adder with its head raised"
 [[story]]
 file = "lila"
 side = "robson"
-title = "Lila and the lantern man"
-who = "Eileen and Daniel O’Brien, Brisbane, 1935 to 1946"
-text = "She was on the stage. Her father had a box of coloured slides and a waterfall to his credit."
+title = "At very short notice"
+who = "Lila O’Brien, Brisbane, 1935 to 1965"
+text = "A musical comedy needed a leading lady that night. She was nineteen."
 go = "Take your seat"
 image = "lila.jpg"
 alt = "Newspaper portrait of a dark-haired young woman resting her chin on her hands"
+
+[[story]]
+file = "lantern-man"
+side = "robson"
+title = "The lantern man"
+who = "Daniel O’Brien, Carnarvon Gorge, 1937"
+text = "A factory inspector, nine men, fifteen horses, a box of coloured slides and a waterfall to his credit."
+go = "Dim the lights"
+image = "slide-narrow.jpg"
+alt = "Hand-coloured lantern slide of a creek running between high sandstone walls"
 
 [[story]]
 file = "sweet-shops"

@@ -1,167 +1,151 @@
-# Eileen O'Brien, on stage as Lila, and her father Daniel's lantern lectures.
-title = "Lila and the lantern man"
-standfirst = "She was nineteen and on the stage. Her father had a box of coloured slides and could fill the City Hall."
+# Eileen O'Brien, on stage as Lila. Chapters in [[after]] blocks; the programme is set in templates/boards.html. Her father has his own story, lantern-man.toml.
+title = "At very short notice"
+standfirst = "On a Saturday night in September 1935 a musical comedy in Fortitude Valley needed somebody for a leading part, and needed her at once. Lila O’Brien was nineteen. She went on."
 person = "eileen-obrien"
-template = "lantern"
-look = "lantern"
+template = "boards"
+look = "lantern boards"
 
-[views]
-rail = ["goldfields", 144.6, -29.6, 154.6, -22.6]
-road = ["carnarvon", 147.75, -26.7, 149.1, -25.45]
-range = ["carnarvon", 147.72, -25.75, 148.75, -24.85]
-gorge = ["gorge", 148.02, -25.16, 148.30, -24.95]
-canyon = ["gorge", 148.13, -25.095, 148.27, -25.0]
-home = ["carnarvon", 147.2, -26.7, 149.6, -24.0]
+[[after]]
+title = "The reviewer noticed"
+text = """
+The man from the Daily Standard was in the hall that night. He signed himself Nigel Bonsey. On Monday morning his list of highlights began with Lila, who had “stepped into the breach” and taken the part at very short notice.
 
-[[layer]]
-id = "base"
-plate = "goldfields"
-kind = "names"
-names = [["Rockhampton", 150.51, -23.38, "dot", 10, 5], ["Brisbane", 153.02, -27.47, "dot", 10, 5]]
-[[layer]]
-id = "train"
-plate = "goldfields"
-kind = "route"
-points = [[153.02, -27.47], [152.0, -27.5], [150.6, -26.75], [148.79, -26.57]]
-[[layer]]
-id = "train"
-plate = "goldfields"
-kind = "names"
-names = [["Roma", 148.79, -26.57, "dot", -10, 5], ["Carnarvon Range", 148.2, -25.05, "", 0, 0]]
-[[layer]]
-id = "base"
-plate = "carnarvon"
-kind = "names"
-names = [["Roma", 148.787, -26.573, "dot", 10, 5], ["Injune", 148.565, -25.844, "dot", 10, 5], ["Westgrove", 148.482, -25.585, "dot", 10, 5], ["Merivale", 148.15, -25.64, "dot", 0, 22], ["Clydes Creek", 148.115, -25.15, "dot", 10, 20], ["Carnarvon Gorge", 148.235, -25.06, "dot", 10, 0], ["Lake Nuga Nuga", 148.67, -25.0, "dot", 10, 5], ["Rolleston", 148.624, -24.462, "dot", 10, 5], ["Springsure", 148.089, -24.117, "dot", 10, 5]]
-[[layer]]
-id = "car"
-plate = "carnarvon"
-kind = "route"
-points = [[148.787, -26.573], [148.66, -26.2], [148.565, -25.844]]
-[[layer]]
-id = "station"
-plate = "carnarvon"
-kind = "route"
-points = [[148.565, -25.844], [148.482, -25.585], [148.15, -25.64], [148.02, -25.4], [148.115, -25.15]]
-[[layer]]
-id = "horses"
-plate = "carnarvon"
-kind = "arrow"
-points = [[148.115, -25.15], [148.2, -25.15], [148.27, -25.1], [148.24, -25.065]]
-[[layer]]
-id = "home"
-plate = "carnarvon"
-kind = "route"
-points = [[148.482, -25.585], [148.6, -25.3], [148.67, -25.0], [148.7, -24.75], [148.624, -24.462], [148.35, -24.3], [148.089, -24.117]]
-[[layer]]
-id = "base"
-plate = "gorge"
-kind = "names"
-names = [["Mount Percy", 148.0935, -25.0132, "dot", 10, 5], ["Battleship Spur", 148.1457, -25.0334, "dot", -8, -10], ["Boolimba Bluff", 148.2346, -25.055, "dot", 10, -6], ["Carnarvon Creek", 148.252, -25.0665, "water", 0, 22]]
-[[layer]]
-id = "creek"
-plate = "gorge"
-kind = "route"
-points = [[148.2434, -25.0566], [148.2316, -25.0603], [148.2273, -25.0557], [148.2169, -25.0514], [148.2126, -25.0533], [148.2112, -25.0492], [148.2072, -25.0476], [148.2059, -25.0442], [148.2006, -25.0469], [148.1929, -25.0415], [148.1875, -25.0441], [148.1814, -25.0435], [148.1816, -25.0361], [148.1786, -25.0397], [148.1776, -25.0361], [148.1721, -25.0358], [148.1708, -25.0334], [148.1668, -25.0339], [148.1642, -25.0276], [148.1565, -25.0239], [148.1534, -25.0187], [148.1498, -25.0183], [148.1479, -25.0129], [148.1427, -25.0123], [148.1439, -25.0101], [148.1426, -25.0084], [148.1348, -25.0069], [148.1345, -25.0089], [148.1309, -25.0068], [148.1289, -25.0082], [148.1239, -25.0054], [148.1151, -25.0049], [148.1097, -24.9993], [148.1021, -24.9981], [148.099, -24.9941], [148.0941, -24.9926], [148.0929, -24.9871], [148.0993, -24.9745], [148.0986, -24.9711], [148.0962, -24.9669], [148.0911, -24.9635], [148.0881, -24.9526], [148.0831, -24.9441], [148.0734, -24.9378], [148.0698, -24.9316]]
-[[layer]]
-id = "falls"
-plate = "gorge"
-kind = "names"
-names = [["Aljon Falls", 148.2022, -25.0422, "dot", 12, 16]]
+Then he gave her a section of her own. She was charming and talented, he wrote, with “a restless and eager attitude towards life in general”. She was by nature ideally suited to dramatic work. She had come out on top with honours, and the rest of the cast were talking about it after the show.
 
-[[step]]
-date = "6 July 1937"
-place = "Brisbane"
-view = "rail"
-show = ["train"]
-title = "Slide 1. The train west"
-text = "Daniel O’Brien was a factory inspector who gave lantern lectures and belonged to the Royal Geographical Society. In July 1937 he took a party into the Carnarvon Range with a priest, a naturalist and a movie camera. The government gave them the train to Roma for nothing."
+He thought she should go far.
+"""
+image = "tivoli-girls-1935.jpg"
+alt = "A row of young women in practice clothes exercising outdoors in Brisbane in 1935"
+caption = "The professionals: girls from the Tivoli Theatre keeping fit in Fortitude Valley, 21 March 1935. Taken for Truth, which printed Lila’s portrait a month later. State Library of Queensland"
 
-[[step]]
-date = "8 July"
-place = "Injune"
-view = "road"
-show = ["car"]
-title = "Slide 2. Sixty-three miles by car"
-text = "First camp was on Injune Creek. Father Leo Hayes was looking for rocks. J. Edgar Young was looking for birds."
+[[after]]
+title = "Eileen, called Lila"
+text = """
+She was born on 3 December 1915 and registered as Eileen. She was the second of seven children, one of whom died as a baby. Their father, Daniel O’Brien, inspected factories and shops, and the family followed his postings from one country town to the next. In the end May, their mother, settled with the children in Brisbane. By 1936 they were in Annie Street, New Farm.
 
-[[step]]
-date = "9 to 11 July"
-place = "Clydes Creek"
-view = "range"
-show = ["car", "station"]
-title = "Slide 3. The last telephone"
-text = "After Westgrove there was no telephone and no news of the world. The stations lent them horses. At Clydes Creek they left the cars behind."
+The stage came from Daniel’s side. He had won an eisteddfod prize for playing Cardinal Wolsey, the great man brought low in Shakespeare’s Henry VIII. He also wrote for the newspapers, and so did Lila. Bonsey says some of her work had already been published. We haven’t found any of it.
 
-[[step]]
-date = "12 July"
-place = "Over the Divide"
-view = "range"
-show = ["station", "horses"]
-title = "Slide 4. Nine men, fifteen horses"
-text = "By Snake Mountain the ground rang hollow under the hooves, and they went round in case it gave way. Then came the drop: three thousand feet by Daniel’s reckoning, down a brumby track, three hours, with the camera turning."
-image = "slide-lunch.jpg"
-alt = "Hand-coloured lantern slide of pack horses resting beneath a huge overhanging cliff"
-credit = "Lunch under the cliff, 1937. State Library of Queensland 33656"
+Daniel probably missed her big night. He was still stationed at Longreach, more than a thousand kilometres away, and didn’t come home until October. He would become [[the lantern man|lantern-man]].
+"""
 
-[[step]]
-date = "13 July"
-place = "Carnarvon Creek"
-view = "gorge"
-show = ["creek"]
-title = "Slide 5. The gorge"
-text = "They rode up the bed of the creek for eighteen miles. In places the walls came in to ten feet apart. Phyllis Wells, from Early Storms station, joined them and helped show the way."
-image = "slide-narrow.jpg"
-alt = "Hand-coloured lantern slide of Carnarvon Creek running between high sandstone walls"
-credit = "Carnarvon Creek, undated. State Library of Queensland 33656"
+[[after]]
+title = "Back to Shakespeare"
+text = """
+That autumn Brisbane had gone back to Shakespeare. An Englishman named Leonard Parish, who had been a stage manager for some of the famous touring companies, wanted to put on a Shakespeare play every month. He had almost no money. He recruited elocution pupils and what Truth called business girls, meaning girls with jobs in offices and shops. There was no scenery, only curtains, and the players made many of their own costumes.
 
-[[step]]
-date = "13 July"
-place = "Aljon Falls"
-view = "canyon"
-show = ["creek", "falls"]
-title = "Slide 6. A name on the map"
-text = "Up a side gorge they found a waterfall in a place so dim that the camera failed. They called it Aljon Falls. Daniel was proud that the name went onto the state map."
-image = "slide-ferns.jpg"
-alt = "Hand-coloured lantern slide of tree ferns and palms over a rocky creek"
-credit = "Near Aljon Falls, undated. State Library of Queensland 33656"
+Amateur Shakespeare had a history in Brisbane. Truth remembered an Othello in which Desdemona fell out of bed while she was being smothered, and got a black eye. In a wartime Julius Caesar the pall slipped off Caesar’s body as it was carried out. Underneath was a stout red-haired boy in a football jersey. He had a match act to do later.
 
-[[step]]
-date = "Late July"
-place = "Springsure"
-view = "home"
-show = ["car", "station", "horses", "home"]
-title = "Slide 7. The long way home"
-text = "They came back past Lake Nuga Nuga and through Rolleston to Springsure. Some of the time they carried the gear themselves, to take the weight off the car. By the end they had covered well over a thousand miles."
-image = "slide-hike.jpg"
-alt = "Hand-coloured lantern slide of men on foot in the bush carrying cases and bundles"
-credit = "Between Rolleston and Injune, 1937. State Library of Queensland 33656"
+Parish’s company opened with Julius Caesar in May. After that came The Merry Wives of Windsor, provided he could find a Falstaff. Lila was down to play Robin, Falstaff’s cheeky page boy, under the name Lila Barry. Barry was her grandmother Bridget’s name before she married.
+"""
+image = "truth-shakespeare-1935.jpg"
+alt = "Newspaper page headed Brisbane Goes Back to Shakespeare, with portraits of young actresses. Lila is the large one in the middle"
+caption = "Truth, 21 April 1935. Lila is the large portrait in the middle. National Library of Australia"
+ledger_title = "All Saints’ Hall, Ann Street"
+ledger = [["Leonard Parish", "presents"], ["Julius Caesar", "at 8 p.m., 22, 23 and 24 May"], ["Seats", "3/- and 2/-"]]
+know = "Did she ever play Robin?"
+how = "Perhaps not. In June The Merry Wives was still on a list of plays to come, and we’ve found no report of it being staged. An earlier version of this page gave its date as 22 May. That was Julius Caesar, and the short review of it doesn’t mention Lila."
+
+[[after]]
+title = "A bitterly cold night in Paddington"
+text = """
+Shakespeare didn’t pay, and by July the same players were doing musical comedy. Slightly Mixed was written by one of them, Tom Rush. It had yachtsmen, wisecracks, a ballet, and an impression of the Hollywood comedienne Zasu Pitts.
+
+It was put on at the Paddington Theatre on a bitterly cold Thursday, and hardly anyone came. Bonsey went, and enjoyed himself. He thought it ran on too long without an interval and that you couldn’t always hear the words. The star was Kathleen Maguire, who became Lila’s friend.
+
+They cut and polished it, and tried again in the Valley in September. That time they had a big crowd, and they had Lila.
+"""
+
+[[after]]
+title = "The Princess Theatre"
+kind = "family"
+text = """
+The family remembers that Lila also acted at the Princess, on Annerley Road in South Brisbane.
+
+In the 1930s it was mostly a picture house, but it had a proper stage, and the city’s amateur companies hired it. The Brisbane Repertory did Hamlet there in 1936.
+
+The Princess was built in 1888 and is still open. You can go and see a band where Lila once stood.
+"""
+image = "princess-theatre-1941.jpg"
+alt = "The Princess Theatre on Annerley Road, Brisbane, in 1941"
+caption = "The Princess Theatre in 1941. State Library of Queensland, negative 190535"
+
+[[after]]
+title = "Amateur player married"
+text = """
+In March 1936 the Telegraph printed her picture again. This time it said Engaged. He was Edwin Robson, a tall red-haired man from Sydney who lived at Teneriffe, the next suburb along.
+
+They were married on 24 April at the Church of the Holy Spirit, New Farm, on a Friday night. “Amateur player married”, said the Daily Standard, and spent more of the report on the theatre than on the wedding. By then she had moved on to a new school of acting run by D. R. Affleck. Both her attendants were actresses. One was Kathleen Maguire and the other was her sister Mona.
+
+She was twenty. It was seven months since her night in the Valley.
+
+The paper said they would soon move to Sydney for good. If they went, they didn’t stay. Their first baby was born in New Farm, and the notice in the paper gave the mother’s name as Lila O’Brien. It’s the last time we find her called that in print.
+"""
+image = "lila-engaged-1936.jpg"
+alt = "Newspaper cutting headed Engaged, with a portrait of Lila O’Brien, her dark hair swept back"
+caption = "The Telegraph, 10 March 1936. Photograph by Murray Goldwyn. National Library of Australia"
+
+[[after]]
+title = "Seven addresses"
+text = """
+Edwin was called up in January 1942. Lila had small children and nowhere settled to keep them. The Army needed to know where to send a telegram, so his file kept track of her.
+
+Between April and July she went from Brisbane to her mother-in-law in Sydney, to a flat in Toowoomba, to her sister Alice in Toowong and then to St Lucia. The Japanese had bombed Darwin in February. Midget submarines got into Sydney Harbour at the end of May, about a week before the file has her leaving there. Plenty of families were on the move that year, though we don’t know Lila’s reasons.
+
+St Lucia was the address on the file when Edwin was shot through the leg [[at Milne Bay|milne-bay]] on 27 August. He was in hospital and convalescing until the following March. By then she was at Woody Point, by the sea.
+
+When he was discharged in January 1946 the Army counted five people depending on him. Four were under sixteen.
+"""
+ledger_title = "Where to find Mrs Robson"
+ledger = [["Early 1942", "Jean Street, Grange"], ["28 April", "With Edwin’s mother, Five Dock, Sydney"], ["8 June", "Filey Flats, Rome Street, Toowoomba"], ["15 June", "With her sister Alice, Toowong"], ["By July", "Hiron Street, St Lucia"], ["March 1943", "“Araluen”, Victoria Esplanade, Woody Point"], ["By 1946", "Cavendish Road, Coorparoo"]]
+caption = "From Edwin’s Army file. The dates are when the Army heard or wrote it down."
+
+[[after]]
+title = "Toowoomba"
+text = """
+By 1950 the family was living in Toowoomba. Edwin sold insurance for the state office, and in 1953 he was second in all Queensland. Lila raised seven children.
+
+She died on 29 August 1965. She was forty-nine. Her father was still alive, and followed her ten weeks later.
+
+What we know best about Lila is one year, when she was nineteen and twenty and the newspapers were watching. We don’t know if she acted again, or kept writing, or minded giving it up. We don’t know what she sounded like. Some people do, and we’re asking them.
+"""
 
 [[question]]
-ask = "Is Daniel in the camp photograph?"
-why = "Fourteen people outside the tents in 1937, and the library has no names."
+ask = "What was she like?"
+why = "Did she sing, recite, tell stories about the theatre? Did anyone call her Lila at home?"
 [[question]]
 ask = "Do you have a theatre programme?"
-why = "Anything with Lila O’Brien or Lila Barry on it, or her sister Mona."
+why = "Anything with Lila O’Brien or Lila Barry on it, or her sister Mona, or Kathleen Maguire."
 [[question]]
-ask = "Do you know the Manning River O’Briens?"
-why = "Daniel’s brothers were Joseph, James, John, Jacob and David. His sister was Mrs Styles of Cundletown."
+ask = "Have you seen anything she wrote?"
+why = "She had short pieces published by 1935. We don’t know where, or what name she used."
 
 [[source]]
+label = "“Slightly Mixed”, with the section on Lila, Daily Standard, 9 September 1935"
+url = "https://trove.nla.gov.au/newspaper/article/186189561"
+[[source]]
+label = "“Slightly Mixed” at Paddington, Daily Standard, 5 July 1935"
+url = "https://trove.nla.gov.au/newspaper/article/186179270"
+[[source]]
 label = "“Brisbane ‘Goes Back’ to Shakespeare”, Truth, 21 April 1935"
-url = "https://nla.gov.au/nla.news-article203191222"
+url = "https://trove.nla.gov.au/newspaper/article/203191222"
+[[source]]
+label = "“Shakespearean plays for Brisbane”, Telegraph, 23 March 1935"
+url = "https://trove.nla.gov.au/newspaper/article/182023349"
+[[source]]
+label = "Advertisement for Julius Caesar, Courier-Mail, 18 May 1935"
+url = "https://trove.nla.gov.au/newspaper/article/36760720"
+[[source]]
+label = "“Engaged”, Telegraph, 10 March 1936"
+url = "https://trove.nla.gov.au/newspaper/article/183758734"
 [[source]]
 label = "“Amateur player married”, Daily Standard, 27 April 1936"
-url = "https://nla.gov.au/nla.news-article184479912"
+url = "https://trove.nla.gov.au/newspaper/article/184479912"
 [[source]]
-label = "“Carnarvon Range Expedition 1937”, by D. A. O’Brien, Peak Downs Telegram, 2 July 1938"
-url = "https://nla.gov.au/nla.news-article290143075"
+label = "Daniel’s Wolsey and his posting at Longreach, Longreach Leader, 5 October 1935"
+url = "https://trove.nla.gov.au/newspaper/article/39320909"
 [[source]]
-label = "“Mainly About People”, Manning River Times, 18 December 1937"
-url = "https://nla.gov.au/nla.news-article171470258"
+label = "Princess Theatre, Queensland Heritage Register"
+url = "https://apps.des.qld.gov.au/heritage-register/detail/?id=600353"
 [[source]]
-label = "Obituary of Bridget O’Brien, Northern Champion, 27 August 1924"
-url = "https://nla.gov.au/nla.news-article158438263"
-[[source]]
-label = "Carnarvon Expedition lantern slides, State Library of Queensland"
-url = "https://www.flickr.com/photos/statelibraryqueensland/albums/72177720327611210"
+label = "State Insurance dinner, Toowoomba Chronicle, 9 September 1953"
+url = "https://trove.nla.gov.au/newspaper/article/287413834"

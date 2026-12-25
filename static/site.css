@@ -477,3 +477,8 @@ body.goats{--red:#9a2f1b;--moss:#3d4a2c;background:#e4e0d0;color:#25231c;font-fa
 .goats .ask{background:var(--moss);color:#f0eddf}.goats .ask li{border-color:#d9a48f}.goats .ask a{color:inherit;text-decoration-color:#d9a48f}.goats .sources p{color:#575241}
 .lead.goats{background:#e4e0d0;color:#25231c}.lead.goats .who{color:#575241}.lead.goats h3{font:400 clamp(2rem,3.4vw,3.2rem)/.98 "Goudy Bookletter 1911","Old Standard TT",serif;color:#9a2f1b}.lead.goats img{filter:none;mix-blend-mode:multiply}.lead.goats .go{border-color:#9a2f1b}.lead.goats:hover .go{background:#9a2f1b;color:#f0eddf}
 @media(max-width:800px){.fell{grid-template-columns:minmax(0,1fr)}}
+
+/* Lila on the boards: her father's dark house, with chapters on paper like a programme */
+.boards .after{background:#f3e7c6;color:#2a1a14}.boards .after section{align-items:start}.boards .after h2{font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.05;font-stretch:100%;color:#7a1526;text-wrap:balance}.boards .after figcaption{color:#6a4f3a;font:400 .88rem/1.5 "Courier Prime",monospace}.boards .after img{max-height:46rem;object-fit:contain;object-position:0 0}.boards .after .plain{margin-inline:0;border-left:3px solid #7a1526;padding-left:clamp(1rem,3vw,2rem)}.boards .tag{color:#7a1526}.boards .after :focus-visible{outline-color:#7a1526}
+.boards .ledger caption{font:400 clamp(1.4rem,2.4vw,1.9rem)/1.15 Limelight,serif;color:#7a1526}.boards .ledger tr{border-color:#cdb585}.boards .ledger tbody{border-bottom-color:#7a1526}.boards .ledger th{font:700 1.1rem/1.3 "Old Standard TT",serif;color:#2a1a14;text-align:left;white-space:normal;width:38%}
+.programme .star{background:#7a1526;color:#f3e7c6;margin-inline:-.8rem;padding-inline:.8rem}
