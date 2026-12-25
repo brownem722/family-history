@@ -1,0 +1,13 @@
+name = "Mary Ann Barry"
+born = ""
+died = ""
+married = "Goodwin"
+place = "Manning River and Sydney"
+past = true
+father = "john-barry"
+text = "John’s third daughter. She married Michael Goodwin, from Gortnavehan in County Cavan, at St Joseph’s, Newtown, on 26 June 1875."
+
+[evidence]
+question = "Is this the same John Barry?"
+answer = "Very probably. The notice says he was of Redbank, Manning River, where our John was on the school board."
+sources = [["The wedding notice, Sydney Morning Herald", "https://trove.nla.gov.au/newspaper/article/13358697"]]

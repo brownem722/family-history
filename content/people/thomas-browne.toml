@@ -17,3 +17,7 @@ source = "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_1541_The_Sh
 question = "Is he the Thomas who died at Ballygeery?"
 answer = "Ballygeery borders Clonross. A farmer called Thomas Brown died there aged 88 in June 1884. The places, occupation and family witnesses make him a good candidate. The dates here belong to that man. We still lack a record naming Patrick as his son."
 sources = [["Killofin tithe list, 1834", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/tithe-applotment-books-1820s-1840s/parish-of-killofin/"], ["Patrick’s marriage, 1870", "https://www.irishgenealogy.ie/view/?record_id=cima-2724985"], ["Ballygeery death register, entry 123", "https://www.irishgenealogy.ie/view/?record_id=cide-6718991"]]
+
+[stops]
+status = "closed"
+why = "Killofin’s registers start in 1836 for marriages and 1845 for baptisms, too late for him. No gravestone was found, and Irish death entries don’t name parents."

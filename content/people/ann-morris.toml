@@ -1,0 +1,23 @@
+name = "Ann Morris"
+born = ""
+died = "1780"
+place = "Newcastle upon Tyne"
+branch = "robson"
+standing = "strong"
+text = "Ann, wife of Matthew Morris, pitman, had nine children in sixteen years. She was buried at St Andrew’s on 20 March 1780, when Eleanor was nearly six and the youngest was two."
+
+[picture]
+image = "newcastle-st-andrew.jpg"
+alt = "An old stone church behind daffodils and gravestones, with a tower block beside it"
+caption = "St Andrew’s, Newcastle upon Tyne, in 2004. Ann was buried here in 1780."
+credit = "Andrew Curtis, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:The_Parish_Church_of_St_Andrew,_Newcastle_upon_Tyne_-_geograph.org.uk_-_1160558.jpg"
+
+[evidence]
+question = "Was she Ann Smiles?"
+answer = "Perhaps. A Matthew Morris married Ann Smiles at St Andrew’s in 1752. The first baptism we can see is ten years later, but the earlier registers haven’t been indexed. No baptism names Eleanor’s mother. We think it was Ann because the children come about two years apart until her death."
+sources = [["Ann’s burial, 1780", "https://www.freereg.org.uk/search_records/581874c4e93790ec75312fc4"], ["Matthew Morris and Ann Smiles, 1752", "https://www.freereg.org.uk/search_records/684db19886557455d47e2a88"]]
+
+[stops]
+status = "waiting"
+why = "The registers of St Andrew’s, Newcastle, survive from 1597, but nobody has indexed the baptisms before 1760. They can be read at Northumberland Archives. Children baptised between 1752 and 1761 would show whether she was Ann Smiles."

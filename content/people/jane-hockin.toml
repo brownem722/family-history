@@ -1,0 +1,17 @@
+name = "Jane Hockin"
+born = "about 1705"
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Jane married Abednego Rowe at Camborne in 1726. Their daughter Anne was born seven years later."
+
+[evidence]
+question = "What names her?"
+answer = "The marriage register does. Anne’s baptism gives only her father."
+sources = [["Rowe and Hockin marriages, 1720 to 1732", "https://www.cornwall-opc-database.org/search-database/marriages/index.php?year_from=1720&year_to=1732&parish=&surname1=Row&surname2=Hock&t=marriages&bf=Search"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/6/660583.htm"]]
+
+[stops]
+status = "waiting"
+why = "Two girls called Jane Hockin were baptised at Camborne, in 1696 and 1705. The father of the younger was Francis. The will of a Francis Hockin of Camborne, proved in 1729, may name her as Jane Rowe. It is at Kresen Kernow, reference AP/H/4468."

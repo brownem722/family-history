@@ -1,0 +1,17 @@
+name = "Elizabeth Dunn"
+born = ""
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Elizabeth is named as Charles’s mother at his baptism in 1762. He called his second child Elizabeth."
+
+[evidence]
+question = "What was her name before she married?"
+answer = "We don’t know. We haven’t found where she and John married."
+sources = [["Charles’s baptism, 1762", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6808003"]]
+
+[stops]
+status = "stuck"
+why = "We haven’t found her marriage to John, so we don’t know her maiden name."

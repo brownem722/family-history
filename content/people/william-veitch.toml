@@ -1,0 +1,21 @@
+name = "William Veitch"
+born = "1786"
+died = "1853"
+place = "Blaydon, County Durham"
+branch = "robson"
+standing = "strong"
+father = "matthew-veach"
+mother = "mary-reed"
+text = "William was a keelman. Keelmen rowed and sailed coal down the Tyne in flat boats to the ships that couldn’t come up the river. He had twelve children baptised at Ryton in twenty years, including twins, and was widowed in 1832. His daughter Ann left for Sydney in 1841, and his son George followed in 1854, a few months after William died."
+
+[picture]
+image = "tyne-keelboats.jpg"
+alt = "Coloured print of small boats on a river below a crowded town and bridge"
+caption = "Keelboats on the Tyne at Newcastle in 1801. William worked one."
+credit = "Carles Muss and Joseph Constantine Stadler, public domain"
+source = "https://commons.wikimedia.org/wiki/File:A_View_of_Newcastle_Upon_Tyne.jpg"
+
+[evidence]
+question = "Where was he born?"
+answer = "At Mitford, near Morpeth. He told the census taker so in 1851, and there is a baptism there for William Veach in October 1786."
+sources = [["The Robsons of Sydney, by Virginia Rundle", "https://www.relativesmatter.com/2017/12/13/the-robson-family-of-sydney/"], ["William on WikiTree, with the register entries", "https://www.wikitree.com/wiki/Veitch-1131"]]

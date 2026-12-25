@@ -1,0 +1,13 @@
+name = "Honora “Norry” Browne"
+born = "1846"
+died = ""
+place = "Clonross, County Clare"
+past = true
+father = "thomas-browne"
+mother = "anne-moloney"
+text = "Norry was baptised on 13 July 1846, about ten years after Patrick was born. Her entry is the one that gives us her mother’s name."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Killofin register. We haven’t found her after that."
+sources = [["Norry’s baptism", "https://registers.nli.ie/pages/vtls000634742_007"]]

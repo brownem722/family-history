@@ -1,0 +1,23 @@
+name = "Anne “Nancy” Moloney"
+born = "about 1800"
+died = "1890"
+place = "Clonross and Ballygeery, County Clare"
+branch = "browne"
+standing = "strong"
+text = "When Nancy’s daughter Norry was baptised in July 1846, the priest wrote the family down at Clonerass. The potato crop failed that summer for the second year. By the 1880s she and Thomas were next door at Ballygeery. She died there in February 1890, after fifteen days’ illness, and was said to be 90. John Frawley, probably her son-in-law, was with her, as he had been with Thomas six years before."
+
+[picture]
+image = "labasheeda-quay.jpg"
+alt = "A quay across green fields, on a wide estuary"
+caption = "Labasheeda Quay on the Shannon in 2010, on the stretch of Clare shore nearest Clonross."
+credit = "Graham Horn, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Labasheeda_Quay_-_geograph.org.uk_-_1866125.jpg"
+
+[evidence]
+question = "How do we know she was Patrick’s mother?"
+answer = "No record says so in as many words. Only one Thomas Browne held land at Clonross in 1834, and Patrick was the son of a Thomas of Clonross. In 1846 Thomas’s wife was Nancy Moloney, and Nancy is an everyday form of Anne. Patrick was born about ten years earlier, so she could have been a second wife, but nothing suggests it. He named his second daughter Anne."
+sources = [["Norry’s baptism, 13 July 1846", "https://registers.nli.ie/pages/vtls000634742_007"], ["Anne’s death at Ballygeery, 1890", "https://www.irishgenealogy.ie/view/?record_id=cide-6417941"], ["Clonross in the tithe list, 1834", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/tithe-applotment-books-1820s-1840s/parish-of-killofin/"]]
+
+[stops]
+status = "closed"
+why = "Killofin’s registers start in 1836 for marriages and 1845 for baptisms, too late for her birth, and probably for her marriage. Denis and Thomas Moloney held land at Clonross in 1834 and may be her family."

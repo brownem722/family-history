@@ -1,0 +1,21 @@
+name = "Mary Bennetts"
+born = "1762"
+died = "1822"
+place = "Gwennap and Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "richard-bennetts-1733"
+mother = "anne-rowe"
+text = "Mary was a Bennetts who married a Bennetts. She was baptised at Gwennap and had ten children at Camborne between 1784 and 1805. She tried the name Richard, her father’s, on three of her sons. One daughter was Keturah, the name of Mary’s sister. She was buried in May 1822, aged 60, from Cairn Entral."
+
+[picture]
+image = "condurrow-road.jpg"
+alt = "A road of terraced cottages with a mine engine house in the distance"
+caption = "Condurrow Road in 2006, with an old engine house beyond. Mary lived nearby at Cairn Entral."
+credit = "Tony Atkin, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Condurrow_Road_-_geograph.org.uk_-_176735.jpg"
+
+[evidence]
+question = "Which of three Marys was she?"
+answer = "Three girls called Mary Bennetts were baptised at Gwennap in 1762. Keturah is the clue. Richard and Anne had a daughter with that rare name, and so did our Mary."
+sources = [["Baptism, 14 March 1762", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7322378"], ["Marriage, 1784", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1689283"], ["Burial, 1822", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4645821"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/6/5060.htm"]]

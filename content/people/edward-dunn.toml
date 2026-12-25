@@ -1,0 +1,17 @@
+name = "Edward Dunn"
+born = ""
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Edward married Anne John at Illogan in 1729. Their grandson was the tinner Charles Dunn."
+
+[evidence]
+question = "What ties him to Charles?"
+answer = "John Dunn’s baptism at Illogan names Edward as his father, and John gave the name to a son of his own."
+sources = [["Edward Dunn’s marriage, in the index", "https://www.cornwall-opc-database.org/search-database/marriages/index.php?year_from=1715&year_to=1740&parish=&forename1=Edw&surname1=Dun&t=marriages&bf=Search"]]
+
+[stops]
+status = "stuck"
+why = "The indexes give his marriage in 1729 and nothing earlier that we can tie to him."

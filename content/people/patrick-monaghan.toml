@@ -4,6 +4,8 @@ died = "1902"
 place = "County Clare to Ipswich"
 branch = "obrien"
 standing = "recorded"
+father = "john-minahan"
+mother = "mary-minahan"
 text = "Patrick was a labourer from Blackwater, on the Clare side of the Shannon above Limerick. He reached Moreton Bay on the Monsoon in August 1854 with his wife Mary and their baby Ellen. He became a drayman at East Ipswich, carting goods with a horse and dray, and died there in February 1902."
 
 [picture]

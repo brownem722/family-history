@@ -1,0 +1,21 @@
+name = "Mary Dunstan"
+born = "1800"
+died = "1869"
+place = "Stithians and Gwennap, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "thomas-dunstan"
+mother = "jenefer-marten"
+text = "Mary married Richard Knuckey at Stithians in September 1819. He signed his name and she made a mark. They began married life at Trewiege, where her father had lived. A descendant counts fourteen children, with twelve people in the house in 1841. She called her first daughter Jenefer and one of her sons Thomas, after her parents."
+
+[picture]
+image = "cornish-miners-1866.jpg"
+alt = "Engraving of two miners in hard hats with candles fixed to the front"
+caption = "Cornish miners in 1866. Mary’s husband was a copper miner, and two of her sons were underground or at the surface by fifteen and eleven."
+credit = "Unknown engraver, 1866, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Cornish_miners_-_1866.png"
+
+[evidence]
+question = "Who were her parents?"
+answer = "The baptism names Thomas and Jenefer. Two couples in Stithians could be called that. We prefer Thomas Dunstan and Jenefer Marten, because their Thomas lived at Trewiege, where Mary and Richard later lived, and the other couple had a baby baptised only four months before her."
+sources = [["Baptism, 29 June 1800", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7966957"], ["Marriage, 1819", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1857579"], ["Her daughter Jenefer’s baptism", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7961116"], ["Margaret Lewis on the family", "https://immigrationplace.com.au/story/richard-knuckey/"]]

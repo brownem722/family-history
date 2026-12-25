@@ -1,0 +1,17 @@
+name = "Jenefer Marten"
+born = ""
+died = ""
+place = "Stithians, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Jenefer is the Cornish form of Guinevere. This one married Thomas Dunstan at Stithians on 10 October 1789 and had a son that Christmas. Her granddaughter Jenefer Knuckey was named after her."
+
+[evidence]
+question = "Which Jenefer was she?"
+answer = "Six girls called Jenefer Marten, or something like it, were baptised at Stithians between 1765 and 1772, to five different couples. Nothing we’ve found picks one out."
+sources = [["Marriage, 1789", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1857204"], ["Her first son’s baptism", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7966145"], ["Her granddaughter Jenefer’s baptism", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7961116"]]
+
+[stops]
+status = "waiting"
+why = "Six girls of this name were baptised at Stithians between 1765 and 1772, and several Jenefers died young. The wills of Marten men there, such as Michael in 1810 and George in 1814, might name a daughter married to Thomas Dunstan. They are at Kresen Kernow."

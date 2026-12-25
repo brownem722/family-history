@@ -1,0 +1,12 @@
+name = "John Henry “Harry” Moore"
+born = "1870"
+died = "1953"
+place = "Queensland"
+father = "thomas-moore"
+mother = "mary-lawless"
+text = "Harry was one of two sons living when their mother died in 1915."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The obituary, and his entries in the Queensland index. His death is 1953/C/46."
+sources = [["Mary’s obituary, 1915", "https://trove.nla.gov.au/newspaper/article/216920675"], ["The Queensland index", "https://www.familyhistory.bdm.qld.gov.au/"]]

@@ -1,0 +1,21 @@
+name = "John Vivian"
+born = "about 1573"
+died = "1610"
+place = "Tolgarrick, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "john-vivian-1570"
+mother = "elizabeth-pendarves"
+text = "John held Tolgarrick until his burial in January 1610. His widow Elinor and his son Roger sold it thirteen years later."
+story = "two-goats"
+
+[picture]
+image = "speed-cornwall-1610.jpg"
+alt = "Engraved county map of Cornwall with coats of arms, sailing ships and sea monsters"
+caption = "Cornwall in 1610, the year John died, by John Speed."
+credit = "John Speed, Bibliothèque nationale de France, public domain"
+
+[evidence]
+question = "Is he certainly the son of the 1570 wedding?"
+answer = "No. The family reconstruction puts him there because the place and dates fit. No baptism or will names him as their son."
+sources = [["The family reconstruction", "https://www.thesignsofthetimes.com.au/2/872.htm"]]

@@ -5,7 +5,7 @@ place = "Unknown"
 branch = "obrien"
 standing = "recorded"
 past = true
-text = "Thomas married Mary Lawless in Queensland early in 1862. They had at least eight children between then and 1878, and lost a boy, also called Thomas, at seven. By 1911 only his wife is mentioned."
+text = "Thomas married Mary Lawless at Gayndah early in 1862. They had at least nine children between then and 1878, and lost a boy, also called Thomas, at seven. Mary’s obituary says he had died many years before 1915."
 
 [picture]
 image = "bundaberg-wharf-1883.jpg"
@@ -18,3 +18,7 @@ source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_395093_Immigrant
 question = "Why is he so hard to trace?"
 answer = "His name. Several men called Thomas Moore died in Queensland in the years that fit, and none of the entries names a wife or parents we can match. Two Thomas Moores, 18 and 20, landed from the Mangerton in August 1861, six months before the wedding. One of them could be him."
 sources = [["Mary Jane’s birth entry, 1862", "https://www.familyhistory.bdm.qld.gov.au/details/c5a1cb3d5d098b561405c368b1fd4971e67a854fc1ee10984f4d23f32ad2a0f7"], ["The first marriage entry, 1862", "https://www.familyhistory.bdm.qld.gov.au/details/e4605a015e2949514e3d55e91e9c06a94916a43d7630818cde9af53ef8b4a87e"], ["The second marriage entry, 1862", "https://www.familyhistory.bdm.qld.gov.au/details/e57ac0c8bf4343ceedd585bc6f91de8702efd1a6bfeb8b855ccf78f8b51d4a1c"]]
+
+[stops]
+status = "waiting"
+why = "The Queensland index doesn’t give parents for marriages this early. The marriage entry itself, from early in 1862, normally names both couples. It would also show which of several Thomas Moores who died in Queensland was ours. There are two entries for the wedding, and copies cost $26.40 each."

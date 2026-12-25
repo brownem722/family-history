@@ -1,11 +1,10 @@
 name = "Mary Lawless"
-born = ""
-died = ""
+born = "about 1841"
+died = "1915"
 place = "Bundaberg"
 branch = "obrien"
 standing = "recorded"
-past = true
-text = "Mary married Thomas Moore in Queensland early in 1862, and Mary Jane was born that November. In August 1911 she was Mrs Moore of Bourbong Street, Bundaberg, and gave the breakfast when her granddaughter May married a policeman. She very probably died in June 1915."
+text = "Mary came from Dublin and married Thomas Moore at Gayndah soon after she arrived, early in 1862. They had at least nine children. By 1911 she was a widow in Bourbong Street, Bundaberg, and gave the breakfast when her granddaughter May married a policeman. She died at home in West Bundaberg on 12 June 1915, aged 74. Six daughters and two sons were living, and one of the daughters kept the Young Australian Hotel across the river."
 
 [picture]
 image = "bundaberg-1907.jpg"
@@ -16,5 +15,9 @@ source = "https://commons.wikimedia.org/wiki/File:StateLibQld_2_395601_View_over
 
 [evidence]
 question = "Where did she come from?"
-answer = "We can’t find her arriving. The Queensland list of assisted immigrants has no one called Lawless before 1862, so she may have come through New South Wales. Her death entry gives her father’s surname and leaves her mother blank."
-sources = [["May’s wedding, Bundaberg Mail, 1911", "https://trove.nla.gov.au/newspaper/article/215655676"], ["A likely death entry, 1915", "https://www.familyhistory.bdm.qld.gov.au/details/7d4918630aec1df0e615c78cd1eb7c4536960c9c1d67ff4182a62ed7a660a876"], ["One of two marriage entries, 1862", "https://www.familyhistory.bdm.qld.gov.au/details/e4605a015e2949514e3d55e91e9c06a94916a43d7630818cde9af53ef8b4a87e"]]
+answer = "Dublin, according to her obituary, which could mean the city or the county. The Dublin baptisms have an Anna Maria Lawless in 1841, daughter of Edward and Anne, and a Mary in 1842, daughter of Thomas and Mary. Nothing yet connects either girl to Gayndah."
+sources = [["Her obituary, Bundaberg Mail, 1915", "https://trove.nla.gov.au/newspaper/article/216920675"], ["May’s wedding, Bundaberg Mail, 1911", "https://trove.nla.gov.au/newspaper/article/215655676"], ["Her death entry, 1915", "https://www.familyhistory.bdm.qld.gov.au/details/7d4918630aec1df0e615c78cd1eb7c4536960c9c1d67ff4182a62ed7a660a876"], ["One of two marriage entries, 1862", "https://www.familyhistory.bdm.qld.gov.au/details/e4605a015e2949514e3d55e91e9c06a94916a43d7630818cde9af53ef8b4a87e"]]
+
+[stops]
+status = "waiting"
+why = "The Queensland index doesn’t give parents for marriages this early. The marriage certificate itself, from early in 1862, normally names both couples. There are two entries for the wedding, and copies cost $26.40 each."

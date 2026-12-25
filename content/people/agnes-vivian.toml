@@ -1,0 +1,17 @@
+name = "Agnes"
+born = ""
+died = "1707"
+place = "Roskear, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Agnes was the wife of John Vivian of Roskear. She was buried on 1 May 1707, fifteen years a widow."
+story = "two-goats"
+
+[evidence]
+question = "Was she a gentleman’s daughter?"
+answer = "Some pedigrees make her a daughter of Henry Bray of Treswithian, and follow the Brays back to the 1300s. The baptism they rest on was probably her supposed sister’s, and Henry’s papers name no children. We’ve left the Brays off."
+sources = [["Burial, 1707", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4667479"], ["Henry Bray’s papers", "https://www.thesignsofthetimes.com.au/6/9071.htm"]]
+
+[stops]
+status = "closed"
+why = "We stopped here on purpose. The gentry family some pedigrees give her rests on a baptism that was probably her supposed sister’s, and no record names Agnes’s father."

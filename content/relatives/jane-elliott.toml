@@ -1,0 +1,13 @@
+name = "Jane Elliott"
+born = "1831"
+died = ""
+place = "County Tyrone and New South Wales"
+past = true
+father = "james-elliott"
+mother = "jane-irwin"
+text = "Baptised at Kilskeery in April 1831. Jane came on the Agincourt and found work as a housemaid. She could read but not write."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The passenger list and the Kilskeery register. We haven’t followed her after the ship."
+sources = [["The Kilskeery baptisms", "https://www.igp-web.com/IGPArchives/ire/fermanagh/churches/kilskeery-bap.html"], ["Agincourt list, single women", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718774"]]

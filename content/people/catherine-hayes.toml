@@ -1,0 +1,14 @@
+name = "Catherine Hayes"
+born = "about 1806"
+died = "1865"
+place = "Hunter and Manning Rivers"
+branch = "obrien"
+standing = "strong"
+father = "edward-hayes"
+mother = "bridget-hayes"
+text = "Catherine and John Barry were farming at Miller’s Forest on the Hunter by about 1841, and went north to the Manning when there were two houses at Taree. A Catherine Barry was buried in the Catholic part of Dawson River cemetery in May 1865, aged 59. She was very probably ours."
+
+[evidence]
+question = "How was her name found?"
+answer = "A register of pioneers compiled in Maitland gives John Barry of Miller’s Forest a wife called Catherine Hayes. The gravestone has the right first name, age and place, but doesn’t name her husband."
+sources = [["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"]]

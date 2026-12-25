@@ -1,0 +1,13 @@
+name = "Catharine Moran"
+born = "1834"
+died = ""
+place = "Ballymore, County Westmeath"
+past = true
+father = "nicholas-moran"
+mother = "bridget-donnellan"
+text = "Patrick’s sister, baptised at Ballymore on 4 April 1834, two years before him."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Ballymore register. We don’t know what became of her. An Eliza baptised in December 1832 may be another sister, but the mother’s surname is hard to read."
+sources = [["Her baptism, 1834", "https://registers.nli.ie/pages/vtls000635080_048"]]

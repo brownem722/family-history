@@ -1,0 +1,17 @@
+name = "Mary, probably Mary George"
+born = ""
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "lead"
+past = true
+text = "Elizabeth’s baptism calls her mother only Mary. She was probably Mary George, who married John Richards in 1768. One of the boys was called George."
+
+[evidence]
+question = "Why only probably?"
+answer = "Nothing gives her surname beside her daughter’s name. We have the one marriage that fits, and a son who might carry her surname."
+sources = [["Marriage, 1768", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1659878"], ["Elizabeth’s baptism, 1781", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6202944"]]
+
+[stops]
+status = "stuck"
+why = "If she was Mary George, she may be the daughter of Jacob and Elizabeth George baptised at Illogan in 1746. But a Mary George was buried there in 1766, two years before the wedding, and we can’t tell which."

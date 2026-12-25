@@ -1,0 +1,17 @@
+name = "Margaret"
+born = ""
+died = "1605"
+place = "Tolgarrick, Camborne, Cornwall"
+branch = "browne"
+standing = "lead"
+text = "Margaret was a widow for about 36 years. After she died, an inquiry was held into the family’s land on 5 August 1605."
+story = "two-goats"
+
+[evidence]
+question = "Can we read the inquiry?"
+answer = "Not yet. It is in Kresen Kernow, reference PD/7/4, and we would have to order a copy."
+sources = [["John of Tolgarrick in the family reconstruction", "https://www.thesignsofthetimes.com.au/2/3691.htm"]]
+
+[stops]
+status = "closed"
+why = "She was married before the Camborne marriages we have begin, and nothing we’ve seen gives her maiden name."

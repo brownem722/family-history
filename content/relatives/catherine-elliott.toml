@@ -1,0 +1,13 @@
+name = "Catherine Elliott"
+born = "1832"
+died = ""
+place = "County Tyrone and New South Wales"
+past = true
+father = "james-elliott"
+mother = "jane-irwin"
+text = "Catherine stayed behind with her mother, and came with her on the Lady Elgin in 1854, aged 20."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The passenger list and the Kilskeery register. We haven’t followed her after the ship."
+sources = [["The Kilskeery baptisms", "https://www.igp-web.com/IGPArchives/ire/fermanagh/churches/kilskeery-bap.html"], ["Lady Elgin list, 1854", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11725508"]]

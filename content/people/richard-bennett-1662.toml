@@ -1,0 +1,15 @@
+name = "Richard Bennett"
+born = "1662"
+died = "1735"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "francis-bennett-1633"
+mother = "florence-jacka"
+text = "Richard married Elizabeth Vivian on 30 October 1686. It was the second of three weddings between the two families."
+story = "two-goats"
+
+[evidence]
+question = "Who were his parents?"
+answer = "His baptism in January 1662 names Francis as his father. There was only one Francis Bennett marriage at Camborne around then, to Florence Jacka, three months earlier. When Francis died, a Richard and a Francis Bennets stood as bondsmen for Florence."
+sources = [["Baptism, January 1662", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6958570"], ["Richard in the family reconstruction", "https://www.thesignsofthetimes.com.au/4/14445.htm"]]

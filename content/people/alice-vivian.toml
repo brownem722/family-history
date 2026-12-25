@@ -1,0 +1,16 @@
+name = "Alice"
+born = ""
+died = "1768"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "In 1717 a Camborne yeoman called John Gilbart left Alice £10 in his will, and £50 to her mother-in-law Christian. We don’t know why. She had been married to John Vivian for two years. She was buried in January 1768, five years after him."
+
+[evidence]
+question = "Why has she no surname?"
+answer = "Three transcripts of the marriage, from two different sources, all leave it blank. The clerk probably never wrote it down."
+sources = [["Marriage, 1715", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1696244"], ["John Gilbart’s legacy", "https://www.thesignsofthetimes.com.au/4/19342.htm"], ["Eleanor in the family reconstruction", "https://www.thesignsofthetimes.com.au/8/19316.htm"]]
+
+[stops]
+status = "waiting"
+why = "Her surname is blank in every transcript of her marriage, and there is no marriage licence for her in the index. John Gilbart’s full will of 1717 may say how he knew her. It is at Kresen Kernow, reference AP/G/3063. The two summaries of it don’t say."

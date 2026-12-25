@@ -1,0 +1,13 @@
+name = "John Moran"
+born = "1826"
+died = ""
+place = "Ballymore, County Westmeath"
+past = true
+father = "nicholas-moran"
+mother = "bridget-donnellan"
+text = "Patrick’s elder brother, baptised at Ballymore on 9 September 1826."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Ballymore register. We don’t know what became of him."
+sources = [["His baptism, 1826", "https://registers.nli.ie/pages/vtls000635080_011"]]

@@ -1,0 +1,12 @@
+name = "Jacob O’Brien"
+born = ""
+died = "1938"
+place = "Taroom, Bundaberg and Toowoomba"
+father = "james-obrien"
+mother = "bridget-barry"
+text = "Jacob kept hotels all over southern Queensland, at Taroom, Bundaberg, Toowoomba, Harlin and Coomera. His wife was a daughter of Patrick Clune of Dumaresq Island, so they had probably known each other from childhood."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His obituary, and the notice of his mother’s death that Daniel’s town sent to the Catholic paper."
+sources = [["His obituary, Wingham Chronicle, 1938", "https://trove.nla.gov.au/newspaper/article/167885816"], ["The hotels, Catholic Advocate, 1924", "https://trove.nla.gov.au/newspaper/article/258741307"]]

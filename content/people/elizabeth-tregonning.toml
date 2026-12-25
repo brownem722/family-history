@@ -1,0 +1,24 @@
+name = "Elizabeth Tregonning"
+born = "about 1799"
+died = ""
+place = "Redruth, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Elizabeth lost her husband John in July 1828 while she was carrying Mary Ann, or just after. Two years later she married James Penrose, a copper miner about eight years younger than her, and had more children. In 1851 they lived in Back Lane, Redruth, with their son Richard, a blacksmith of eighteen. She was still alive in 1861."
+
+[picture]
+image = "cornish-miners-1866.jpg"
+alt = "Engraving of two miners in hard hats with candles fixed to the front"
+caption = "Cornish miners in 1866. Both of Elizabeth’s husbands were miners."
+credit = "Unknown engraver, 1866, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Cornish_miners_-_1866.png"
+
+[evidence]
+question = "When was Mary Ann really born?"
+answer = "A grave listing gives her birth as 15 January 1826 at St Agnes. That is the day another Mary Ann Thomas was baptised there, and that girl’s mother was called Mary. The date was very probably copied from the wrong girl. Our Mary Ann was baptised at Redruth in 1829, with Elizabeth as her mother."
+sources = [["Marriage to John Thomas, 1822", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1863850"], ["Marriage to James Penrose, 1830", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2000412"], ["In Back Lane, 1851", "https://www.freecen.org.uk/search_records/6abd87796430286acb2fd58c/elizabeth-penrose-1851-cornwall-redruth-1799-"], ["The other girl’s baptism, 1826", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6321159"]]
+
+[stops]
+status = "waiting"
+why = "The 1861 census says she was born at Illogan. The only Elizabeth Tregoning we can find baptised there was the daughter of Nicholas and Elizabeth, in 1798. But an Elizabeth Tregoning married another man at Illogan in 1820, and that could be the same girl. Her husband John’s will of 1828 may name her family."

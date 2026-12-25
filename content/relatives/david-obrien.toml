@@ -1,0 +1,12 @@
+name = "David O’Brien"
+born = ""
+died = "1960"
+place = "Pampoolah"
+father = "james-obrien"
+mother = "bridget-barry"
+text = "Dave stayed on the river and lived near his brother Jim at Pampoolah. He is buried at Dawson River."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His gravestone and a local newspaper of 1937."
+sources = [["David O’Brien’s grave, 1960", "https://austcemindex.com/inscription?id=8246039"], ["The brothers in 1937", "https://nla.gov.au/nla.news-article171470258"]]

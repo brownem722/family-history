@@ -1,11 +1,11 @@
 name = "John Barry"
-born = ""
+born = "about 1806"
 died = ""
 place = "Pampoolah"
 branch = "obrien"
 standing = "recorded"
 past = true
-text = "John and his wife moved from the Hunter River to the Manning in about 1849, when their daughter Bridget was six. They farmed at Pampoolah, on the river below Taree, for the rest of their lives. The O’Briens were their neighbours there, and Bridget married one of them."
+text = "John was very probably the farmer from County Limerick who was at Miller’s Forest on the Hunter River by about 1841 with his wife Catherine Hayes. The family moved to the Manning in about 1849, when their daughter Bridget was six. In September 1852 he was one of five settlers who signed the application for a school at Redbank, the only Catholic among them. It was a slab building beside a swamp, and some of the children waded to it. He joined the school board in 1867."
 
 [picture]
 image = "manning-river.jpg"
@@ -16,5 +16,9 @@ source = "https://commons.wikimedia.org/wiki/File:Manning_at_Wingham.JPG"
 
 [evidence]
 question = "Where did the Barrys come from?"
-answer = "That is still open. His daughter’s obituary is the only place we have found him, and it starts on the Hunter River in about 1843. He was probably an immigrant. Their arrival, and his wife’s name, are the next things to look for."
-sources = [["Bridget’s obituary, Northern Champion, 1924", "https://nla.gov.au/nla.news-article158438263"]]
+answer = "A register of pioneers compiled in Maitland lists John Barry of Miller’s Forest, a farmer born in County Limerick in about 1806, with a wife Catherine Hayes. Bridget was born at Miller’s Forest in about 1843, the daughter of a John Barry, so he is very probably ours. No record we have seen says that he is the man who moved to Redbank. When his third daughter, Mary Ann, married in Sydney in 1875, the notice called him Mr John Barry of Redbank, Manning River."
+sources = [["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["The school at Redbank, Wingham Chronicle, 1952", "https://trove.nla.gov.au/newspaper/article/168536735"], ["The school board, 1867", "https://trove.nla.gov.au/newspaper/article/168537100"], ["Mary Ann’s wedding, 1875", "https://trove.nla.gov.au/newspaper/article/13358697"], ["Bridget’s obituary, Northern Champion, 1924", "https://nla.gov.au/nla.news-article158438263"]]
+
+[stops]
+status = "waiting"
+why = "The New South Wales index of births, deaths and marriages is closed until 4 January 2027. His death, some time after 1875, should be in it. No obituary has turned up. The index of bounty immigrants for 1828 to 1842 may show him and Catherine arriving."

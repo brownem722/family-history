@@ -1,0 +1,24 @@
+name = "Robert Irwin"
+born = ""
+died = ""
+place = "Dergany, Dromore, County Tyrone"
+branch = "robson"
+standing = "strong"
+past = true
+text = "When Jane reached Sydney in 1854 she said her father was Robert, that he was dead, and that she came from “Dariginny”. That is Dergany, in the parish of Dromore. The tithe book of 1834 has one Robert Irvine in the whole parish, and he was at Dergany. His neighbours were Grahams, and Jane had a sister in New South Wales who was a Mrs Grahame."
+
+[picture]
+image = "emigrants-1868.jpg"
+alt = "Engraving of a family waving from the shore to a ship under sail"
+caption = "Emigrants leaving Ireland, drawn by Henry Doyle and published in 1868. At least two of Robert’s daughters went to New South Wales."
+credit = "Henry Edward Doyle, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Emigrants_Leave_Ireland_by_Henry_Doyle_1868.jpg"
+
+[evidence]
+question = "Is he the man in the tithe book?"
+answer = "Very probably. The name, the place and the neighbours all fit, and by the time of the next land valuation there was no Irwin in the parish."
+sources = [["Jane’s immigration entry, on her daughter’s page", "https://www.wikitree.com/wiki/Elliott-16351"], ["The Dromore tithe book, 1834", "https://cotyroneireland.com/tithe/dromore.html"], ["Griffith’s Valuation of Dromore", "https://cotyroneireland.com/griffith/dromore.html"]]
+
+[stops]
+status = "closed"
+why = "The Church of Ireland registers for Dromore were destroyed in Dublin, and what survives starts in 1874. Land records, wills, gravestones and newspapers say nothing about his parents."

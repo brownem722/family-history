@@ -1,0 +1,12 @@
+name = "James Hehir"
+born = "1846"
+died = "1884"
+place = "Carrowreagh, County Clare"
+father = "john-hehir"
+mother = "mary-clancy"
+text = "James was baptised on 25 July 1846. He is very probably the James on the family gravestone."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Kildysart register and the stone at Kilfiddane."
+sources = [["The Kildysart baptisms", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-baptism-records-for-kildysart-parish-1829-1880/"], ["The gravestone at Kilfiddane, no. 124", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/graveyard-inscriptions/kilfiddane-graveyard-labasheeda/transcription/"]]

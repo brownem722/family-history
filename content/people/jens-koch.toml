@@ -4,7 +4,7 @@ died = "1804"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "strong"
-text = "Jens married Kirsten in Hjørring in December 1755. He was a widower by the time his estate came before the town court in July 1804. The clerk listed three sons and five daughters, including Christiane. One son, Thomas, lived at Nørre Tornby."
+text = "Jens was a tanner in Strømgaden. He married Kirsten in Hjørring in December 1755. The census of 1787 has a Jens Koch, a glovemaker and labourer with three children, and says he was “extremely poor”. He is very probably the same man. Jens was a widower by the time his estate came before the town court in July 1804. The clerk listed three sons and five daughters, including Christiane. One son, Thomas, lived at Nørre Tornby."
 
 [picture]
 image = "hjorring-1768.jpg"
@@ -14,6 +14,10 @@ credit = "Jonas Haas, public domain"
 source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
 
 [evidence]
-question = "Which part of the court book names the family?"
-answer = "Erik Brejl’s abstract no. 275 points to folios 178 and 182. It identifies Christiane by her husband, Niels Svendsen. The date 14 July belongs to the probate proceedings. We don’t know the exact day Jens died."
-sources = [["Hjørring probate abstracts, no. 275", "https://www.brejl.dk/hjorring.html#:~:text=275%20Jens%20Madsen%20Koch"], ["Christianna’s baptism, 8 April 1764", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-7ZK6"]]
+question = "Which census is right about his age?"
+answer = "He is 64 in 1787 and 66 in 1801, which can’t both be right. The first would make him born about 1723 and the second about 1735. The 1787 entry also calls him widowed, though Kirsten was alive in 1801. The children match his probate papers both times, so we think both are him."
+sources = [["Danish census search: 1787 and 1801", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Hjørring probate abstracts, no. 275", "https://www.brejl.dk/hjorring.html#:~:text=275%20Jens%20Madsen%20Koch"], ["Christianna’s baptism, 8 April 1764", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-7ZK6"]]
+
+[stops]
+status = "closed"
+why = "The church register for all three Hjørring parishes from 1727 to 1752 burnt, according to the local historian Torben Hvidegaard. He was born in those years, so if he was born in the town the entry is gone. The surviving court records don’t name his parents either."

@@ -1,0 +1,17 @@
+name = "Mary Reed"
+born = ""
+died = ""
+place = "Mitford, Northumberland"
+branch = "robson"
+standing = "strong"
+past = true
+text = "Mary was married in February 1786, a mother in October and a widow by April."
+
+[evidence]
+question = "What names her?"
+answer = "The marriage at Stannington, and her son William’s baptism at Mitford."
+sources = [["Mary on WikiTree, with the register entries", "https://www.wikitree.com/wiki/Reed-41516"]]
+
+[stops]
+status = "stuck"
+why = "There are 43 baptisms of a Mary Reed in Northumberland for the right years, none in her own parish. Nothing we know about her picks one out."

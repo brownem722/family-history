@@ -18,3 +18,7 @@ source = "https://commons.wikimedia.org/wiki/File:Loch_Sewdy.jpg"
 question = "How do we recognise Biddy?"
 answer = "Biddy is a familiar form of Bridget. Both Patrick’s baptism and his Queensland death registration, 1912/C/2278, pair her with Nicholas Moran. A descendant also used the spelling Donlan. We have no address for Bridget beyond the parish of her son’s baptism."
 sources = [["Ballymore register, p. 63, entry for 12 March","https://registers.nli.ie/registers/vtls000635080?locale=en#page/63/mode/1up"],["Margaret Lewis on the family in Westmeath","https://immigrationplace.com.au/story/patrick-moran/"]]
+
+[stops]
+status = "closed"
+why = "Ballymore’s Catholic registers start on 22 September 1824 for baptisms and in April 1839 for marriages, too late for her. Other Donnellans appear as parents and godparents, but none is tied to her."

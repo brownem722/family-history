@@ -1,0 +1,22 @@
+name = "Gilbert Bennetts"
+born = "1786"
+died = "1818"
+place = "Stennack, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "james-bennetts-1762"
+mother = "anne-stephens"
+text = "On Wednesday 30 December 1818 Gilbert fell from a ladder in the shaft of Roskear Mine and was killed on the spot. The Royal Cornwall Gazette reported it three days later. His wife Mary had died in 1815, so their daughter Mary was an orphan at five."
+story = "two-goats"
+
+[picture]
+image = "agricola-ladders.jpg"
+alt = "Woodcut of a hill cut open to show miners going down by ladder, on a rope, by sliding and by steps"
+caption = "Ways into a mine, from a German book of 1556. The ladder was still the usual way down in Cornwall in 1818."
+credit = "Georgius Agricola, De re metallica, 1556, public domain"
+source = "https://commons.wikimedia.org/wiki/Category:De_re_metallica"
+
+[evidence]
+question = "How old was he?"
+answer = "The burial gives his age as 34. He was baptised on Christmas Eve 1786, so he was probably about 32."
+sources = [["Baptism, 1786", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6964928"], ["Marriage to Mary Dunn, 1812", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1833692"], ["The newspaper report", "https://www.thesignsofthetimes.com.au/7/56815.htm"]]

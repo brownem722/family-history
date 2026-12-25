@@ -1,0 +1,21 @@
+name = "Francis Bennett"
+born = "about 1633"
+died = "1695"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "edward-bennett"
+mother = "avis-goldsworthy"
+text = "Francis married Florence Jacka at Camborne in October 1661. His father Edward left him and his brother a shilling each. When Francis died in December 1695 his own goods were valued at £21 2s 6d."
+story = "two-goats"
+
+[picture]
+image = "shilling-1668.jpg"
+alt = "The back of a worn silver shilling with four crowned shields in a cross"
+caption = "A silver shilling of 1668, the kind of coin Edward’s sons would have been handed."
+credit = "Royal Institution of Cornwall, Anna Tyacke, CC BY 2.0"
+
+[evidence]
+question = "How do we know his father?"
+answer = "Edward’s will of 1674 names him."
+sources = [["Marriage, 1661", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688049"], ["Edward’s will", "https://www.thesignsofthetimes.com.au/12/10809.htm"], ["Francis in the family reconstruction", "https://www.thesignsofthetimes.com.au/4/14437.htm"]]

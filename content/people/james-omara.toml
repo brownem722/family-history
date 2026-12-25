@@ -18,3 +18,7 @@ source = "https://commons.wikimedia.org/wiki/File:Donkey_rides_at_Kilkee_(932030
 question = "When did they move to Moveen?"
 answer = "Family research places Edward’s baptism in Kilkee parish in November 1863. Annie’s birth places the family in Moveen by February 1866. Both her sister Jane’s birth and her mother’s death were recorded there too."
 sources = [["Edward’s Kilkee baptism and obituary", "https://www.wikitree.com/wiki/O%27Mara-390"], ["Annie’s birth in 1866", "https://www.irishgenealogy.ie/view/?record_id=cibi-8251107"], ["Jane’s birth in 1868", "https://www.irishgenealogy.ie/view/?record_id=cibi-8003196"], ["Their mother’s death in 1879", "https://www.irishgenealogy.ie/view/?record_id=cide-6113940"]]
+
+[stops]
+status = "waiting"
+why = "The Kilkee parish registers from before 1869 have never been filmed. They are the best hope of finding his baptism or his marriage."

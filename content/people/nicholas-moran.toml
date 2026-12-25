@@ -5,7 +5,7 @@ place = "Ballymore, County Westmeath"
 branch = "browne"
 standing = "recorded"
 past = true
-text = "Nicholas and Bridget had their son Patrick baptised in Ballymore, Westmeath, on 12 March 1836. The family remembered Nicholas as a farm labourer. When Patrick left for South Australia around 1853 he was about seventeen. A year later the name Nicholas Moran appears in the valuation of Ballymore."
+text = "Nicholas and Bridget had at least three children baptised in Ballymore, Westmeath: John in 1826, Catharine in 1834 and Patrick on 12 March 1836. The family remembered Nicholas as a farm labourer. When Patrick left for South Australia around 1853 he was about seventeen. A year later the name Nicholas Moran appears in the valuation of Ballymore."
 
 [picture]
 image = "ballymore.jpg"
@@ -18,3 +18,7 @@ source = "https://commons.wikimedia.org/wiki/File:Ballymore,_County_Westmeath_-_
 question = "Can we find his house?"
 answer = "In the 1854 valuation a Nicholas Moran held land with Edward Clarke. Another entry gives a house, outbuilding and garden on Main or High Street. There is also a Nicholas Moran on Low Street. These could be separate holdings or namesakes. The valuation gives no wife or children to identify Patrick’s father."
 sources = [["Patrick’s baptism in Ballymore","https://registers.nli.ie/registers/vtls000635080?locale=en#page/63/mode/1up"],["The family account of Patrick’s departure","https://immigrationplace.com.au/story/patrick-moran/"],["Land at Ballymore, p. 21","https://griffiths.librariesireland.ie/page/283031?record=1356231"],["Main or High Street, p. 22","https://griffiths.librariesireland.ie/page/283032?record=1356275"],["Main or Low Street, p. 31","https://griffiths.librariesireland.ie/page/283041?record=1356797"]]
+
+[stops]
+status = "closed"
+why = "Ballymore’s Catholic registers start on 22 September 1824 for baptisms and in April 1839 for marriages. Both are too late for him. We’ve been through the baptisms to 1840 and no other Moran in them is said to be related to him."

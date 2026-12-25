@@ -1,0 +1,22 @@
+name = "John Vivian"
+born = ""
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "lead"
+past = true
+father = "john-vivian-tolgarrick"
+mother = "margaret-vivian"
+text = "John married Elizabeth Pendarves at Camborne on 26 March 1570. It is the oldest dated wedding on the tree. Elizabeth the First had been queen for eleven years."
+story = "two-goats"
+
+[picture]
+image = "speed-cornwall-1610.jpg"
+alt = "Engraved county map of Cornwall with coats of arms, sailing ships and sea monsters"
+caption = "Cornwall in 1610, by John Speed, forty years after John and Elizabeth’s wedding."
+credit = "John Speed, Bibliothèque nationale de France, public domain"
+
+[evidence]
+question = "Is the wedding certain?"
+answer = "The wedding is. One transcript calls the groom Varrian, but the printed Pendarves pedigree has John Vivian, with the same day and bride. The doubtful step is whether our John, buried in 1610, was their son."
+sources = [["The 1570 wedding under Varrian", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=365048"], ["Pendarves pedigree, 1887, p. 355", "https://archive.org/details/visitationsofcornwall1887/page/355/mode/1up"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/2/3681.htm"]]

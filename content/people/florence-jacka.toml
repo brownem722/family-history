@@ -1,0 +1,16 @@
+name = "Florence Jacka"
+born = "about 1641"
+died = "1712"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Florence married Francis Bennett in October 1661 and was buried in July 1712, seventeen years after him. Jacka is a Cornish form of Jack."
+
+[evidence]
+question = "What is this based on?"
+answer = "The Camborne marriage register, and the family reconstruction for her burial."
+sources = [["Marriage, 1661", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688049"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/4/14441.htm"]]
+
+[stops]
+status = "stuck"
+why = "No Florence Jacka is in the index of Cornish baptisms for the right years."

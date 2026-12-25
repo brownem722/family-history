@@ -1,0 +1,18 @@
+name = "Elizabeth Richards"
+born = "1695"
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+father = "william-richards"
+text = "Elizabeth had ten children and buried four. She is the earlier of two Elizabeth Richardses on this branch. The other married her great-grandson William in 1807."
+
+[evidence]
+question = "Who was her mother?"
+answer = "Her baptism names only her father, William. The family reconstruction says her mother was Joan Eastlake, but we couldn’t find that marriage."
+sources = [["Marriage, 1719", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688398"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/7/14003.htm"]]
+
+[stops]
+status = "stuck"
+why = "Her baptism names only her father. One reconstruction says her mother was Joan Eastlake, but no such marriage is in the index, and a Joan Eastlake of Camborne married an Anthony Bennett."

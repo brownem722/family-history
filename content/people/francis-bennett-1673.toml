@@ -1,0 +1,22 @@
+name = "Francis Bennett"
+born = "1673"
+died = "1737"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "francis-bennett-1633"
+mother = "florence-jacka"
+text = "Francis was a tinner. In 1699 he and some partners took on a contract to sink two shafts at Carnkie for an engine that would pump water out of the mine."
+story = "two-goats"
+
+[picture]
+image = "agricola-water-pumps.jpg"
+alt = "Woodcut of two waterwheels, one above the other, each working a pump in a mine"
+caption = "Waterwheels working mine pumps, from a German book of 1556. The engine at Carnkie may have been something like it."
+credit = "Georgius Agricola, De re metallica, 1556, public domain"
+source = "https://commons.wikimedia.org/wiki/Category:De_re_metallica"
+
+[evidence]
+question = "Where is the contract?"
+answer = "In the Cornish archive, Kresen Kernow, reference TEM/152/2. The family reconstruction quotes it."
+sources = [["Baptism, February 1673", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6958897"], ["The Carnkie agreement of 1699", "https://www.thesignsofthetimes.com.au/8/14436.htm"]]

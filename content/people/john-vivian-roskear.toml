@@ -1,0 +1,21 @@
+name = "John Vivian of Roskear"
+born = "1626"
+died = "1692"
+place = "Roskear, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "roger-vivian"
+mother = "ellen-bennett"
+text = "John was a yeoman farmer. When he died, men went through his house at Roskear room by room and wrote down what was in it, ending with “lumber and things forgotten”. Two of his children, Francis and Elizabeth, are our ancestors."
+story = "two-goats"
+
+[picture]
+image = "speed-cornwall-1610.jpg"
+alt = "Engraved county map of Cornwall with coats of arms, sailing ships and sea monsters"
+caption = "Cornwall in 1610, by John Speed. Camborne is in the far west, near the north coast."
+credit = "John Speed, Bibliothèque nationale de France, public domain"
+
+[evidence]
+question = "Where is the inventory?"
+answer = "It is with his will in the Cornish archive, Kresen Kernow, reference AP/V/289. There is a transcript online."
+sources = [["Baptism, 1626", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6957910"], ["Burial, 1692", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4667206"], ["His will and inventory", "https://www.thesignsofthetimes.com.au/4/64874.htm"]]

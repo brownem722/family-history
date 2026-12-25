@@ -1,0 +1,17 @@
+name = "Ellen Bennett"
+born = "about 1602"
+died = "1669"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Ellen married Roger Vivian in October 1623, just after he and his mother had sold their farm. She was buried in March 1669."
+story = "two-goats"
+
+[evidence]
+question = "Who were her parents?"
+answer = "The family reconstruction suggests William Bennett and his wife Ann, but gives no baptism. The registers of those years have gaps."
+sources = [["Marriage, 1623", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1687872"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/2/68360.htm"]]
+
+[stops]
+status = "closed"
+why = "The compiler of the family reconstruction suggests William Bennett and Ann. The Camborne registers have gaps for those years, so her baptism can’t be checked."

@@ -1,0 +1,16 @@
+name = "Matthew Veach"
+born = ""
+died = "1787"
+place = "Mitford, Northumberland"
+branch = "robson"
+standing = "strong"
+text = "Matthew married Mary Reed at Stannington in February 1786. Their son William was baptised that October. Matthew was buried at Mitford the next April, before the boy was six months old."
+
+[evidence]
+question = "Did he come from Scotland?"
+answer = "Some trees say he was from Tranent, near Edinburgh. A boy of that name was baptised there in 1758, but nothing puts him in Northumberland."
+sources = [["Matthew on WikiTree, with the register entries", "https://www.wikitree.com/wiki/Veitch-1132"], ["The Tranent family", "https://www.wikitree.com/wiki/Veitch-1141"]]
+
+[stops]
+status = "stuck"
+why = "No baptism turned up in the Northumberland or Durham indexes. A boy of his name was baptised at Tranent in Scotland in 1758, but nothing links them."

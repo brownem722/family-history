@@ -1,0 +1,24 @@
+name = "John Minahan"
+born = ""
+died = ""
+place = "Blackwater, Parteen, County Clare"
+branch = "obrien"
+standing = "strong"
+past = true
+text = "The immigration list of 1854 names Patrick’s parents as John and Mary and says they were living in Clare. The land valuation of 1852 has a John Minchan at Blackwater, next door to William Hickey, whose daughter Patrick married."
+
+[picture]
+image = "parteen.jpg"
+alt = "A village street with a pink house and a long terrace"
+caption = "Parteen, County Clare, in 2010. Blackwater is a townland in the parish."
+credit = "David Hawgood, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Parteen_main_street_(geograph_2018605).jpg"
+
+[evidence]
+question = "When did Minahan become Monaghan?"
+answer = "On the way to Queensland. The priest at Parteen wrote Minahan in 1853. The ship’s list the next year has Monoghan."
+sources = [["Patrick’s marriage at Parteen, 1853", "https://registers.nli.ie/pages/vtls000634993_008"], ["Blackwater in the land valuation, 1852", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/griffiths-valuation-1855/st-patricks-parish/"]]
+
+[stops]
+status = "closed"
+why = "Parteen’s baptisms start on 26 September 1831, too late for him. No Minahan marriage that fits him is in the surviving registers."

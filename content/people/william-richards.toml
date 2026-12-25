@@ -1,0 +1,16 @@
+name = "William Richards"
+born = "1659"
+died = "1719"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "William is named as the father at Elizabeth’s baptism in October 1695. By the family reconstruction he died in 1719, the year she married."
+
+[evidence]
+question = "What is this based on?"
+answer = "The baptism entry for his name, and the family reconstruction for his dates."
+sources = [["Elizabeth in the family reconstruction", "https://www.thesignsofthetimes.com.au/7/14003.htm"]]
+
+[stops]
+status = "stuck"
+why = "The one William Richards in the Camborne baptisms was born in 1655, son of Gilbert, which isn’t the year the family reconstruction gives. We can’t say he is the same man."

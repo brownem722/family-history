@@ -4,6 +4,8 @@ died = "1916"
 place = "Rahugh, County Westmeath"
 branch = "browne"
 standing = "recorded"
+father = "patrick-many"
+mother = "mary-casey"
 text = "Ann grew up near Kilbeggan, the daughter of Patrick Many, a miller, and Mary Casey. She worked in domestic service in Melbourne. When she married Patrick Moran at St Francis’ on 19 December 1859, she signed herself Ann Many. Their eight children were born in eight different places. Ann died while visiting her daughter Marsella in Warwick. A year later she was reburied beside Patrick in Ravenswood."
 
 [picture]
@@ -15,5 +17,5 @@ source = "https://commons.wikimedia.org/wiki/File:Locke%27s_Distillery_-_panoram
 
 [evidence]
 question = "Where was Ann born?"
-answer = "Her headstone says Rath Hugh. A family account gives Montrath, a townland in the parish of Rahugh. The Kilbeggan baptisms we checked from February 1834 to March 1837 include a Mary Manny, mother of Mary Merryman. A Patrick Merryman later appears at Montrath, but neither a connection with Ann nor her own baptism is established."
+answer = "Her headstone says Rath Hugh. A family account gives Montrath, a townland in the parish of Rahugh. We’ve checked the Kilbeggan baptisms from November 1830 to March 1839 and she isn’t there. They include a Mary Manny, mother of Mary Merryman. A Patrick Merryman later appears at Montrath, but neither a connection with Ann nor her own baptism is established."
 sources = [["Margaret Lewis on Ann and her headstone","https://immigrationplace.com.au/story/ann-many-or-manny/"],["Mary Merryman’s baptism, 9 January 1836","https://registers.nli.ie/registers/vtls000635217?locale=en#page/65/mode/1up"],["Griffith’s Valuation of Rahugh","https://www.failteromhat.com/griffiths/westmeath/rahugh.php"]]

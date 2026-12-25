@@ -1,0 +1,23 @@
+name = "Henrich Jensen"
+born = ""
+died = "1779"
+place = "Bagterp, near Hjørring, Denmark"
+branch = "svendsen"
+standing = "strong"
+text = "Henrich was the blacksmith at Bagterp. The estate’s court dealt with his property in October 1779, so he had died by then, leaving Cathrine with two small girls. Bodil was two. The clerk called him Hendrich Jensen Smed, Henrich the smith."
+
+[picture]
+image = "hjorring-1768-fields.jpg"
+alt = "Engraved figures walking and riding beside the fields, one with a dog"
+caption = "People in the fields outside Hjørring in 1768. Bagterp was a farming hamlet near the town."
+credit = "Jonas Haas, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
+
+[evidence]
+question = "How is he tied to Bodil?"
+answer = "The estate papers name his wife as Catrine Hansdatter of Bagterp. In 1787 she was there with her second husband, and with Ane Marie and Bodil Henrichsdatter, children of her first marriage."
+sources = [["His probate, 1779", "https://www.faesterogskifter.dk/PublicView.aspx?t=Sfw81UcCPfq-vwwMEuijhcwmqtNtlpQ_rKn_GP_s0cJM"], ["Danish census search: Bagterp, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]
+
+[stops]
+status = "waiting"
+why = "An earlier blacksmith at Bagterp, called Jens, had died by 1764 and may be his father. The list of heirs is on page 418 of the Aastrup estate’s probate book, in the Danish National Archives. We haven’t been able to open it yet."

@@ -1,0 +1,17 @@
+name = "Susanna Reed"
+born = ""
+died = ""
+place = "Stithians, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Susanna married James Knuckey at Stithians on 10 June 1794, making her mark in the register. Her children there were Thomas, James, Richard, John, Susanna and a second John."
+
+[evidence]
+question = "Do we know when she died?"
+answer = "No. Two women called Susanna Knuckey were buried at Stithians, aged 77 in 1845 and 87 in 1854. Neither age fits a Susanna Reed baptised nearby, and Hugh Knuckey also had a wife called Susanna."
+sources = [["Marriage, 1794", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2215349"], ["Burial aged 77, 1845", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=866252"], ["Burial aged 87, 1854", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=866641"]]
+
+[stops]
+status = "stuck"
+why = "A Susanna Reed was baptised at Stithians in 1764, but she probably died in 1767. That leaves one baptised at Wendron in 1776 and one at Gwennap in 1765, and nothing to choose between them."

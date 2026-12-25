@@ -1,11 +1,10 @@
 name = "William Robson"
-born = ""
-died = ""
+born = "about 1765"
+died = "1851"
 place = "Newcastle upon Tyne"
 branch = "robson"
 standing = "strong"
-past = true
-text = "William was a pitman on Tyneside in the 1790s. In February 1795 he and Eleanor had their son Matthew baptised at Carlisle, sixty miles west of the Newcastle pits. Matthew went back to the Tyne, and mined coal there himself."
+text = "William worked in the pits all his life. He married Eleanor Morris in Newcastle in April 1792, and in February 1795 they had Matthew baptised at Carlisle, sixty miles west. In the spring of 1851 the census found him at the head of Gallowgate, in his eighties and still down as a pitman. He was very probably the William Robson of Gallowgate, aged 87, who was buried at St Andrew’s that November."
 
 [picture]
 image = "carlisle-cathedral.jpg"
@@ -15,6 +14,10 @@ credit = "Thomas Girtin, public domain"
 source = "https://commons.wikimedia.org/wiki/File:Thomas_Girtin_-_Carlisle_Cathedral,_Cumberland,_from_the_South-west_-_Google_Art_Project.jpg"
 
 [evidence]
-question = "Why Carlisle?"
-answer = "We don’t know. There were coal pits in Cumberland too, so he may have gone there for work. William’s own name comes from his son’s death record of 1884. His baptism, marriage and burial are still to be found."
-sources = [["The Robsons in England, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]
+question = "Were his parents William Robson and Jane Moor?"
+answer = "Online trees say so, but the registers don’t agree. The boy they have in mind was baptised in December 1768, and his father was a mariner. The William Robson who married Jane Moor was a rope maker, and a rope maker of that name was buried fourteen months before the baptism. Another researcher gives our William’s burial as October 1853, two days before an Eleanor Robson’s. The one in 1851 has the right street and nearly the right age."
+sources = [["Burial, 7 November 1851", "https://www.freereg.org.uk/search_records/68bbf82bb18f7c81fb3e5d07"], ["Marriage, 28 April 1792", "https://www.freereg.org.uk/search_records/58182935e93790eb7f4876f4"], ["The 1768 baptism", "https://www.freereg.org.uk/search_records/66fa6472b18f7c3474a5bac5"], ["The rope maker’s burial, 1767", "https://www.freereg.org.uk/search_records/66efde9bb18f7c9124a190a1"], ["The Robsons in England, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]
+
+[stops]
+status = "stuck"
+why = "Four boys called William Robson were baptised at All Saints, Newcastle, between 1764 and 1768, and none had a pitman for a father. Nothing we know about him picks one out."

@@ -1,0 +1,13 @@
+name = "Patrick Hickey"
+born = "1838"
+died = ""
+place = "Blackwater, Parteen"
+past = true
+father = "william-hickey"
+mother = "mary-grady"
+text = "Mary’s younger brother, baptised at Parteen on 28 October 1838."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Parteen register."
+sources = [["His baptism", "https://registers.nli.ie/pages/vtls000634992_045"]]

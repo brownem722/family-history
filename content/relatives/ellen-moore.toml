@@ -1,0 +1,13 @@
+name = "Ellen Moore"
+born = "1875"
+died = "1954"
+married = "Currie"
+place = "Bundaberg"
+father = "thomas-moore"
+mother = "mary-lawless"
+text = "Ellen married a Mr Currie and stayed in Bundaberg."
+
+[evidence]
+question = "Is the death entry hers?"
+answer = "Very probably. It names her father as Thomas Moore but gives her mother as Mary Lawrence, which looks like a slip for Lawless. The entry is 1954/C/1354."
+sources = [["Mary’s obituary, 1915", "https://trove.nla.gov.au/newspaper/article/216920675"], ["The Queensland index", "https://www.familyhistory.bdm.qld.gov.au/"]]

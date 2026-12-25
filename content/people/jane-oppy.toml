@@ -1,0 +1,17 @@
+name = "Jane Oppy"
+born = ""
+died = ""
+place = "Stithians, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Jane was from Stithians and married Thomas Knuckey at Helston on 11 May 1754. A Jane, wife of Thomas Knuckey, was buried at Stithians in February 1788, and she is probably this one."
+
+[evidence]
+question = "What names her?"
+answer = "Her son James’s baptism has only Jane. The marriage register gives Oppey."
+sources = [["Marriage, 1754", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1676550"], ["The burial of 1788", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=5047738"]]
+
+[stops]
+status = "stuck"
+why = "She was “of Stithians”, but no Jane Oppy who fits is in the index of Cornish baptisms."

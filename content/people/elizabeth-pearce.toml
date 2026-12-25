@@ -1,0 +1,17 @@
+name = "Elizabeth Pearce"
+born = ""
+died = ""
+place = "Gwinear and Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Elizabeth married Thomas Stephens at Gwinear in May 1745. They lived at Camborne. A daughter called Anne was buried there in February 1756, and the next daughter born was given the same name. The second Anne is our ancestor."
+
+[evidence]
+question = "What names her?"
+answer = "The clerk at Camborne wrote down only the father at Anne’s baptism in 1760. The marriage at Gwinear supplies her mother."
+sources = [["Marriage at Gwinear, 1745", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2008063"], ["The first Anne’s burial, 1756", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4696338"], ["The second Anne’s baptism, 1760", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6962530"]]
+
+[stops]
+status = "stuck"
+why = "An Elizabeth Pearce was baptised at Gwinear in 1715, daughter of William. She would have been about 45 when Anne was born, so it is probably somebody else."

@@ -4,6 +4,8 @@ died = "1858"
 place = "Camborne, Cornwall"
 branch = "browne"
 standing = "strong"
+father = "gilbert-bennetts"
+mother = "mary-dunn"
 text = "Mary’s mother died when she was a toddler. Her father Gilbert, a miner, was killed in Roskear Mine when she was five. On 22 September 1834 she and James Bennetts each made a mark beside the same surname in the Camborne marriage register. The following February they took their son William to be baptised. By 1851 there were eight children at home, from William, sixteen, down to Joseph, two. Mary died in April 1858."
 
 [picture]
@@ -15,5 +17,5 @@ source = "https://commons.wikimedia.org/wiki/File:St_Martin_and_St_Meriadocus_(9
 
 [evidence]
 question = "Was Bennetts her maiden name?"
-answer = "The register names the bride as Mary Bennetts. The family history identifies her as James’s second cousin and the daughter of Gilbert and Mary. Two girls called Mary Bennetts were baptised in Camborne in 1813. The one baptised on 29 June had a father called Gilbert."
+answer = "The register names the bride as Mary Bennetts. The family history identifies her as James’s second cousin and the daughter of Gilbert and Mary. Two girls called Mary Bennetts were baptised in Camborne in 1813. The one baptised on 29 June had parents called Gilbert and Mary."
 sources = [["Mary’s likely baptism, 1813", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6563086"], ["James and Mary’s marriage, 1834", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1862662"], ["The household in Rosewarne Lane", "https://www.thesignsofthetimes.com.au/16/15092.htm"], ["Family history and death notice in the Royal Cornwall Gazette", "https://www.thesignsofthetimes.com.au/16/15120.htm"], ["Burial of Mary, 45, of Rosewarne Mills", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=5260634"]]

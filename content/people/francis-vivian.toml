@@ -1,0 +1,22 @@
+name = "Francis Vivian"
+born = "1657"
+died = "1716"
+place = "Church Town, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "john-vivian-roskear"
+mother = "agnes-vivian"
+text = "Francis was a mason. In his will of April 1716 he left his wife Christian the house and garden in Church Town, and a shilling each to four daughters and a son. His goods were worth £37 5s."
+story = "two-goats"
+
+[picture]
+image = "camborne-church-2008.jpg"
+alt = "A long granite church with a battlemented tower"
+caption = "Camborne parish church in 2008. Francis’s house was in Church Town, the houses around it."
+credit = "Rod Allday, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Camborne_Parish_Church_-_geograph.org.uk_-_1017183.jpg"
+
+[evidence]
+question = "When did he die?"
+answer = "He made his will on 7 April 1716 and it was proved that July. The family reconstruction buries him on 10 April. The one Francis Vivian burial we can find for that year is in December, after the will was proved, so it must belong to somebody else."
+sources = [["Marriage to Christian Thomas, 1683", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688170"], ["His will, and the family reconstruction", "https://www.thesignsofthetimes.com.au/4/66622.htm"], ["The December burial", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4667676"]]

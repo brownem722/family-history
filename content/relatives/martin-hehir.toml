@@ -1,0 +1,12 @@
+name = "Martin A. Hehir"
+born = "1855"
+died = "1935"
+place = "Kildysart, Paris and Pittsburgh"
+father = "john-hehir"
+mother = "mary-clancy"
+text = "Martin became a priest of the Holy Ghost Fathers and went to Pittsburgh in 1884. In 1899 he was made president of a small Catholic college there. He ran it for thirty-one years and turned it into Duquesne University. If we have the right family, he was Mary Hehir’s younger brother. While he was running a university in Pennsylvania, she was on the farm at Clonross."
+
+[evidence]
+question = "How do we know he was her brother?"
+answer = "A gravestone at Kilfiddane remembers Mary Clancy Hehir and John Hehir. It was put up by “Very Rev. M. A. Hehir” of the Holy Ghost Fathers and another John Hehir. Martin A. Hehir belonged to that order and was born near Kildysart in November 1855. We haven’t found his baptism or anything that names his parents, so this is very probable and not proved."
+sources = [["The gravestone at Kilfiddane, no. 124", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/graveyard-inscriptions/kilfiddane-graveyard-labasheeda/transcription/"], ["Martin Hehir on Wikipedia", "https://en.wikipedia.org/wiki/Martin_Hehir"], ["His papers at Duquesne University", "https://archives.library.duq.edu/repositories/2/resources/119"]]

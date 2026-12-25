@@ -4,7 +4,9 @@ died = "1885"
 place = "County Tyrone"
 branch = "robson"
 standing = "strong"
-text = "Jane was a widow in her forties when she left County Tyrone on the Lady Elgin in 1854. Three of her daughters had gone ahead of her two years before. She lived another thirty years in New South Wales and died in 1885."
+father = "robert-irwin"
+mother = "catherine-irwin"
+text = "Jane came from Dergany in County Tyrone and had nine children a few miles away at Drumardnagross. Six of them sailed for Sydney in 1851. She was a widow of 45 when she followed on the Lady Elgin in 1854 with the other three, Catherine, Isabella and Eliza. She lived another thirty years in New South Wales and died in 1885."
 
 [picture]
 image = "emigrants-1868.jpg"
@@ -15,5 +17,5 @@ source = "https://commons.wikimedia.org/wiki/File:Emigrants_Leave_Ireland_by_Hen
 
 [evidence]
 question = "Who were her parents?"
-answer = "Robert Irwin and Catherine Cunningham, both of Tyrone and both dead by 1854. Assisted immigrants were asked for their parents’ names and whether they were living, which is how so many people on this tree can be taken back one more step."
-sources = [["Her daughter Anne on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"]]
+answer = "Robert and Catherine Irwin, both dead by 1854. The surname Cunningham, given to Catherine in some trees, has no record behind it. Assisted immigrants were asked for their parents’ names and whether they were living, which is how so many people on this tree can be taken back one more step."
+sources = [["Lady Elgin list, 1854", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11725508"], ["Her daughter Anne on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"]]

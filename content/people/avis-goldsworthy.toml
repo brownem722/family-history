@@ -1,0 +1,17 @@
+name = "Avis Goldsworthy"
+born = "about 1611"
+died = "1678"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Avis married Edward Bennett in October 1632. In 1674 he left her two goats and a kid. She was buried in January 1678."
+story = "two-goats"
+
+[evidence]
+question = "Who were her parents?"
+answer = "One suggestion is John and Alice Golsery of Gwennap. Nobody has found her baptism."
+sources = [["Marriage, 1632", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1687915"], ["Edward’s will", "https://www.thesignsofthetimes.com.au/12/10809.htm"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/12/105719.htm"]]
+
+[stops]
+status = "stuck"
+why = "No baptism for her is in the index. Only scattered years survive for Gwennap before 1632, which is probably where she came from."

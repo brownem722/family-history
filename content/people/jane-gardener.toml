@@ -1,0 +1,17 @@
+name = "Jane Gardener"
+born = "1788"
+died = "1832"
+place = "Ryton, County Durham"
+branch = "robson"
+standing = "strong"
+father = "michael-gardiner"
+text = "Jane was sixteen when she married William Veitch at Ryton in May 1805. Their first child was baptised that same year, and eleven more followed by 1825. She died at about 44. Her daughter Ann was fifteen."
+
+[evidence]
+question = "How do we know her family?"
+answer = "Her baptism names Michael Gardiner as her father. She called sons Michael, James, Samuel and Thomas, which were her brothers’ names."
+sources = [["Jane on WikiTree, with the register entries", "https://www.wikitree.com/wiki/Gardener-1017"], ["The Robsons of Sydney, by Virginia Rundle", "https://www.relativesmatter.com/2017/12/13/the-robson-family-of-sydney/"]]
+
+[stops]
+status = "stuck"
+why = "Mary Parker is named as the mother of Jane’s youngest brother in 1798, ten years after Jane was born. No marriage to Michael turned up in the Ryton register or the Durham and Northumberland indexes, so we can’t tell whether she was Jane’s mother."

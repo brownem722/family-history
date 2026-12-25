@@ -1,0 +1,17 @@
+name = "Abednego Rowe"
+born = "about 1701"
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "In the Book of Daniel, Abednego was thrown into a furnace and walked out unharmed. This one married Jane Hockin at Camborne in 1726, and their daughter Anne was baptised there in 1733."
+
+[evidence]
+question = "Could there be two?"
+answer = "With a name like his it is unlikely. We found only one."
+sources = [["Rowe and Hockin marriages, 1720 to 1732", "https://www.cornwall-opc-database.org/search-database/marriages/index.php?year_from=1720&year_to=1732&parish=&surname1=Row&surname2=Hock&t=marriages&bf=Search"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/6/660583.htm"]]
+
+[stops]
+status = "stuck"
+why = "The only Abednego in the index of Cornish baptisms at the right time was baptised at Newlyn East in 1702, son of Thomas and Jane Row. The name is so rare that it is probably him, but Newlyn East is some way off and nothing ties that family to Camborne."

@@ -1,0 +1,21 @@
+name = "Roger Vivian"
+born = "about 1598"
+died = "1656"
+place = "Tolgarrick, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "john-vivian-1573"
+mother = "elinor-vivian"
+text = "In May 1623 Roger and his widowed mother sold the farm at Tolgarrick for £80. Five months later he married Ellen Bennett. It was the first of three weddings between the Vivians and the Bennetts."
+story = "two-goats"
+
+[picture]
+image = "speed-cornwall-1610.jpg"
+alt = "Engraved county map of Cornwall with coats of arms, sailing ships and sea monsters"
+caption = "Cornwall in 1610, by John Speed. Roger was about twelve."
+credit = "John Speed, Bibliothèque nationale de France, public domain"
+
+[evidence]
+question = "Was he one of the Vyvyans of Trelowarren?"
+answer = "A printed pedigree of 1887 says so. The deed of 1623 shows he was the son of a different man, John Vivian of Camborne."
+sources = [["Marriage, October 1623", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1687872"], ["Roger and the sale of Tolgarrick", "https://www.thesignsofthetimes.com.au/2/68360.htm"]]

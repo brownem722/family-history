@@ -1,0 +1,15 @@
+name = "Charles Dunn"
+born = "1762"
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+father = "john-dunn"
+mother = "elizabeth-dunn"
+text = "Charles was baptised at Illogan in April 1762 and became a tinner. He married Mary Matthews at Camborne in December 1785, and seven children were baptised at Illogan by 1796. John, the eldest, was probably the John Dunn who stood witness when his sister Mary married."
+
+[evidence]
+question = "Was there more than one Charles Dunn?"
+answer = "Not that we can find. He is the only one with children baptised at Illogan in those years."
+sources = [["Marriage, 1785", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1689344"], ["Mary’s baptism, 1789", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6203576"]]

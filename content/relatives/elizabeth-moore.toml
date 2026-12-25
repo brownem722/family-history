@@ -1,0 +1,13 @@
+name = "Elizabeth Catherine Mary Moore"
+born = ""
+died = "1951"
+married = "Nicol"
+place = "Queensland"
+father = "thomas-moore"
+mother = "mary-lawless"
+text = "Elizabeth was Mrs Nicol when her mother died in 1915."
+
+[evidence]
+question = "Is the death entry hers?"
+answer = "Very probably, though it calls her father John Moore. The entry is 1952/C/30."
+sources = [["Mary’s obituary, 1915", "https://trove.nla.gov.au/newspaper/article/216920675"], ["The Queensland index", "https://www.familyhistory.bdm.qld.gov.au/"]]

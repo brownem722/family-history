@@ -1,0 +1,24 @@
+name = "Mary Grady"
+born = ""
+died = ""
+place = "Blackwater, Parteen, County Clare"
+branch = "obrien"
+standing = "strong"
+past = true
+text = "Mary married William Hickey in January 1825, with James Grady and Catherine Buckley as witnesses. The autumn before, she and William had stood witness together at somebody else’s wedding. Her daughter Mary left for Queensland in 1854 with a baby. The mother was still living in Clare."
+
+[picture]
+image = "parteen.jpg"
+alt = "A village street with a pink house and a long terrace"
+caption = "Parteen, County Clare, in 2010. Mary married in the parish in January 1825."
+credit = "David Hawgood, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Parteen_main_street_(geograph_2018605).jpg"
+
+[evidence]
+question = "Who was James Grady?"
+answer = "Probably her father or a brother. The entry doesn’t say."
+sources = [["The marriage, 1825", "https://registers.nli.ie/pages/vtls000634991_018"], ["William and Mary as witnesses, September 1824", "https://registers.nli.ie/pages/vtls000634991_017"], ["Patrick Hickey’s baptism, 1838", "https://registers.nli.ie/pages/vtls000634992_045"]]
+
+[stops]
+status = "closed"
+why = "Parteen’s baptisms start on 26 September 1831, too late for her, and the entry for her marriage in 1825 doesn’t name parents. James Grady, a witness, was probably a relative."

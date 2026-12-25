@@ -1,11 +1,10 @@
 name = "James O’Brien"
-born = ""
-died = ""
+born = "about 1836"
+died = "1925"
 place = "Manning River"
 branch = "obrien"
 standing = "recorded"
-past = true
-text = "James and Bridget lived at Redbank, on the Manning River, until about 1916. They then spent two years on Dumaresq Island, in the middle of the river, before moving to Cundletown. Two of their seven children went to Queensland. James outlived Bridget, who died in 1924."
+text = "James was born in County Clare and came to Sydney as a young man. He went north to the Manning River soon after, worked on Cundle Plains and married Bridget Barry. They farmed at Redbank for forty years, then moved to Dumaresq Island and on to Cundletown. He liked to tell stories about the early days. He died on Good Friday 1925, eight months after Bridget, and was buried at Dawson River the next day."
 
 [picture]
 image = "manning-harrington.jpg"
@@ -15,6 +14,10 @@ credit = "Peterdownunder, CC BY-SA 3.0"
 source = "https://commons.wikimedia.org/wiki/File:Manning_River_at_Harrington.JPG"
 
 [evidence]
-question = "What happened to him after 1924?"
-answer = "We haven’t found his death. The New South Wales index is closed until January 2027. In 1937 a local paper still knew his son Daniel as “a member of the Pampoolah family”, and said that his brothers Jim and Dave lived nearby. Dave died in 1960 and is buried at Dawson River, where Bridget was to be buried. The cemetery index has no entry there for either parent, so the graves may be unmarked."
-sources = [["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"], ["Daniel, a native of the Manning, 1937", "https://nla.gov.au/nla.news-article171470258"], ["David O’Brien’s grave, 1960", "https://austcemindex.com/inscription?id=8246039"]]
+question = "How old was he, and when did he come?"
+answer = "His obituaries don’t agree. One says he was 91 and landed in Sydney at 17, which would be in about 1851. The other says he was 87, came in 1857 and married in 1864. Only the second names County Clare. We checked three men called James O’Brien or Brien on the passenger lists of the 1850s. They came from Tipperary, Limerick and Cavan."
+sources = [["His obituary, Northern Champion, April 1925", "https://trove.nla.gov.au/newspaper/article/158440705"], ["The one that names Clare, The Age, Brisbane, May 1925", "https://trove.nla.gov.au/newspaper/article/291967800"], ["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"], ["Daniel, a native of the Manning, 1937", "https://nla.gov.au/nla.news-article171470258"], ["David O’Brien’s grave, 1960", "https://austcemindex.com/inscription?id=8246039"]]
+
+[stops]
+status = "waiting"
+why = "The New South Wales index of births, deaths and marriages is closed until 4 January 2027. His death at Cundletown in 1925 should be in it with his parents’ names. Four other men and boys of his name on the passenger lists have been ruled out."

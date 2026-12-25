@@ -1,0 +1,23 @@
+name = "John Thomas"
+born = "about 1791"
+died = "1828"
+place = "Tolgullow, Gwennap, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "John was a miner at Tolgullow. He married Elizabeth Tregonning at Redruth in April 1822 and was buried in July 1828, aged 37. His daughter Mary Ann was baptised the next February, about six months after his death."
+
+[picture]
+image = "cornwall-dolcoath.jpg"
+alt = "A wide district of engine houses, sheds and chimneys"
+caption = "Mines between Camborne and Redruth in about 1890. John mined a few miles away at Gwennap."
+credit = "J. C. Burrow, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Tin-mining-cornwall-c1890.jpg"
+
+[evidence]
+question = "How do we know this John was her father?"
+answer = "Mary Ann’s baptism names John, a miner, and Elizabeth, of Gwennap parish. The burial fits a father who died before she was baptised, and his widow married James Penrose in 1830. James was a witness at Mary Ann’s own wedding."
+sources = [["Marriage, 1822", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1863850"], ["Burial, 1828", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=5491987"], ["Mary Ann’s baptism, 1829", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=4525580"], ["His widow marries again, 1830", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2000412"]]
+
+[stops]
+status = "waiting"
+why = "Three baptisms in Gwennap and Redruth between 1790 and 1792 could be his. A miner called John Thomas of Gwennap left a will in 1828, the year he died, and it is very probably his. It is at Kresen Kernow, reference AP/T/4024, and is the best document to order on this whole branch."

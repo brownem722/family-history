@@ -1,0 +1,17 @@
+name = "Martin Stephens"
+born = ""
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Martin, or Marten, married Alice Vincent at Camborne on 2 July 1720. Their son Thomas was baptised that November."
+
+[evidence]
+question = "Could Thomas be somebody else’s?"
+answer = "He is the only Thomas Stephens baptised at Camborne between 1710 and 1732, and the entry names Martyn as his father."
+sources = [["Marriage, 1720", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688405"], ["Thomas’s baptism, 1720", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6960342"]]
+
+[stops]
+status = "stuck"
+why = "We found no baptism for him at Camborne. He may have come from another parish."

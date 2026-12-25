@@ -1,0 +1,13 @@
+name = "Margaret Hickey"
+born = "1843"
+died = ""
+place = "Blackwater, Parteen"
+past = true
+father = "william-hickey"
+mother = "mary-grady"
+text = "Mary’s younger sister, baptised at Parteen on 25 September 1843."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Parteen register."
+sources = [["Her baptism", "https://registers.nli.ie/pages/vtls000634992_072"]]

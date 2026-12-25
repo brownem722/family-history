@@ -1,0 +1,21 @@
+name = "Anne Stephens"
+born = "1760"
+died = "1835"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "thomas-stephens"
+mother = "elizabeth-pearce"
+text = "Anne was a widow for 29 years and kept a small farm. Her son Gilbert was killed in 1818, and she outlived him by sixteen years. In her will of January 1833 she left most of what she had to her daughters Elizabeth and Ann, and gave her son Matthew the chance to take on the farm lease. The burial register puts her death down to “decline”."
+
+[picture]
+image = "camborne-church.jpg"
+alt = "A granite church with a square tower"
+caption = "Camborne parish church in 2013. Anne married at Camborne in 1784."
+credit = "Tim Green, CC BY 2.0"
+source = "https://commons.wikimedia.org/wiki/File:St_Martin_and_St_Meriadocus_(9618129295).jpg"
+
+[evidence]
+question = "Did she bring up Mary?"
+answer = "Mary was her granddaughter and was orphaned at five. Anne lived close by, but no record says who took Mary in."
+sources = [["Baptism, 1760", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6962530"], ["Marriage, 1784", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1689315"], ["Burial, 1835", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=5064644"], ["Her will, 1833", "https://www.thesignsofthetimes.com.au/7/6380.htm"]]

@@ -1,0 +1,17 @@
+name = "Sarah Spargoe"
+born = ""
+died = ""
+place = "Gwennap, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Sarah married Jeremiah Gilbert at Gwennap on 21 January 1698."
+
+[evidence]
+question = "What names her?"
+answer = "The family reconstruction gives her as Joan’s mother, and the marriage is in the Gwennap register."
+sources = [["Marriage, 1698", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1997467"], ["Joan in the family reconstruction", "https://www.thesignsofthetimes.com.au/4/113850.htm"]]
+
+[stops]
+status = "stuck"
+why = "One Sarah Spargoe is in the index, baptised at Gwennap in 1662, daughter of Richard. She would have been about 36 at the wedding, which is possible but not enough."

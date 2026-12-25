@@ -1,0 +1,14 @@
+name = "Joan Gilbert"
+born = "1699"
+died = "1771"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "jeremiah-gilbert"
+mother = "sarah-spargoe"
+text = "Joan married Francis Bennetts at Gwennap on 18 June 1720. They were married for fifty-one years."
+
+[evidence]
+question = "Who were her parents?"
+answer = "Jeremiah Gilbert of Madron and Sarah Spargoe, by the family reconstruction. Their marriage in January 1698, a year before she was born, is in the Gwennap register."
+sources = [["Her parents’ marriage, 1698", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1997467"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/4/113850.htm"]]

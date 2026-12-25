@@ -4,7 +4,7 @@ died = "before 1852"
 place = "County Tyrone"
 branch = "robson"
 standing = "strong"
-text = "James had died by the time three of his daughters left County Tyrone for New South Wales in 1852. One of them, Anne, was 13. His widow Jane followed two years later."
+text = "James and Jane lived at Drumardnagross, near Trillick, and had children baptised in the Church of Ireland at Kilskeery. He was dead by the time six of them, three sons and three daughters aged 10 to 21, reached Sydney in March 1852. The youngest child was born in about 1844, so he died in the Famine years or just after."
 
 [picture]
 image = "caledon.jpg"
@@ -14,6 +14,10 @@ credit = "National Library of Ireland"
 source = "https://commons.wikimedia.org/wiki/File:Caledon_Hill_and_monument._(27038747701).jpg"
 
 [evidence]
-question = "What do we know about James himself?"
-answer = "Only his name, his county and that he was dead before 1852. They come from the immigration papers of his daughters and wife, as gathered by family researchers. We don’t yet know his townland or his trade. Anne left Ireland just after the Famine years, but nothing says how he died."
-sources = [["His daughter Anne on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"]]
+question = "How was the family’s home found?"
+answer = "The passenger list says the boys came from Kilskeery. The parish register has only one James and Jane Elliott at the time, at Drumardnagross, and the children’s names and ages match. The girls had an uncle, Robert Elliott, farming at Liverpool near Sydney. He was probably the Robert Elliott of Tyrone who came on the United Kingdom in 1844, on the same page of the list as John and Jane Graham, who had been neighbours at Drumardnagross."
+sources = [["Agincourt list, single men", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718180"], ["Agincourt list, single women", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718774"], ["Robert Elliott and the Grahams, 1844", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11728792"], ["The Kilskeery baptisms", "https://www.igp-web.com/IGPArchives/ire/fermanagh/churches/kilskeery-bap.html"], ["His daughter Anne on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"]]
+
+[stops]
+status = "waiting"
+why = "Kilskeery’s baptisms survive from 1767 and he isn’t in them. The fuller immigration list for his probable brother Robert, who came on the United Kingdom in 1844, should name their parents. It is on film at Museums of History NSW, reel 2452."

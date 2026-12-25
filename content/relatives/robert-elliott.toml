@@ -1,0 +1,13 @@
+name = "Robert Elliott"
+born = "about 1842"
+died = ""
+place = "County Tyrone and New South Wales"
+past = true
+father = "james-elliott"
+mother = "jane-irwin"
+text = "Robert was 10 on the Agincourt, travelling with the single men because his brothers were there."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The passenger list. We haven’t followed him after the ship."
+sources = [["Agincourt list, single men", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718180"]]

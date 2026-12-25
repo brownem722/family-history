@@ -4,6 +4,8 @@ died = "1853"
 place = "Tyneside to Maitland"
 branch = "robson"
 standing = "strong"
+father = "william-veitch"
+mother = "jane-gardener"
 text = "Ann was a keelman’s daughter from Blaydon. Her father worked the coal boats down the Tyne, and she married a miner. She gave birth to Matthew Emerald on 11 September 1841, eight days out from Plymouth. Four more children followed in the Hunter Valley. She died at East Maitland in September 1853, aged 36."
 
 [picture]

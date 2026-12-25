@@ -1,0 +1,13 @@
+name = "Ane Marie Henrichsdatter"
+born = "about 1776"
+died = ""
+place = "Bagterp, near Hjørring"
+past = true
+father = "henrich-jensen"
+mother = "cathrine-hansdatter"
+text = "Bodil’s elder sister, ten years old in the census of 1787. She was probably the widow of the same name, 74, who was on poor relief at Bagterp in 1850."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The censuses of 1787 and 1850."
+sources = [["Danish census search: Bagterp, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]

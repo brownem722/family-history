@@ -1,0 +1,13 @@
+name = "John Elliott"
+born = "1836"
+died = ""
+place = "County Tyrone and New South Wales"
+past = true
+father = "james-elliott"
+mother = "jane-irwin"
+text = "John was baptised at Kilskeery. He was 14 on the Agincourt’s list."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The passenger list and the Kilskeery register. We haven’t followed him after the ship."
+sources = [["The Kilskeery baptisms", "https://www.igp-web.com/IGPArchives/ire/fermanagh/churches/kilskeery-bap.html"], ["Agincourt list, single men", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718180"]]

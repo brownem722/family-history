@@ -18,3 +18,7 @@ source = "https://commons.wikimedia.org/wiki/File:Rozelle,_New_South_Wales_-_Pos
 question = "Who were her parents?"
 answer = "We don’t know yet. The New South Wales index is closed until January 2027. A George Goldsmith lived in Beattie Street, Balmain, in 1912, the year Alice married in that district, but nothing ties him to her. Edwin’s wedding report of 1936 calls him the only son of Mrs A. Robson of Rozelle, and his death entry gives her full name, Alice Ettie Goldsmith."
 sources = [["Edwin’s wedding report, 1936", "https://trove.nla.gov.au/newspaper/article/184479912"], ["Edwin’s death entry", "https://www.familyhistory.bdm.qld.gov.au/details/ab79821d01393275cf03833bafbf550aa04b46121a8b6320a94667fa01dc862c"]]
+
+[stops]
+status = "waiting"
+why = "The New South Wales index of births, deaths and marriages is closed until 4 January 2027. It should have her marriage of 1912, and perhaps her birth and death. The marriage certificate should name her parents. Newspaper searches on each address we know for her found nothing about her family. Another Alice Goldsmith, born at Gosford, and a Goldsmith family at Drummoyne were ruled out."

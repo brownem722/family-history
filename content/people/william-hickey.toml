@@ -1,0 +1,24 @@
+name = "William Hickey"
+born = ""
+died = ""
+place = "Blackwater, Parteen, County Clare"
+branch = "obrien"
+standing = "strong"
+past = true
+text = "William married Mary Grady at Parteen on 9 January 1825. In 1852 he was living at Blackwater, next door to a John Minchan, and the next year their children married. The immigration list of 1854 says William and Mary were both living in Clare."
+
+[picture]
+image = "parteen.jpg"
+alt = "A village street with a pink house and a long terrace"
+caption = "Parteen, County Clare, in 2010. William and Mary married in the parish in January 1825."
+credit = "David Hawgood, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Parteen_main_street_(geograph_2018605).jpg"
+
+[evidence]
+question = "How is the couple tied to our Mary?"
+answer = "The ship’s list names her parents as William and Mary. A Patrick Hickey baptised at Parteen in 1838 was the son of William Hickey and Mary Grady of Blackwater. Mary’s death entry in Queensland also calls her mother Mary Grady, though it calls her father John."
+sources = [["William and Mary’s marriage, 1825", "https://registers.nli.ie/pages/vtls000634991_018"], ["Patrick Hickey’s baptism, 1838", "https://registers.nli.ie/pages/vtls000634992_045"], ["Blackwater in the land valuation, 1852", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/griffiths-valuation-1855/st-patricks-parish/"]]
+
+[stops]
+status = "closed"
+why = "Parteen’s baptisms start on 26 September 1831, too late for him, and the entry for his marriage in 1825 doesn’t name parents."

@@ -1,0 +1,21 @@
+name = "Richard Knuckey"
+born = "1799"
+died = "1871"
+place = "Stithians and Gwennap, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "james-knuckey"
+mother = "susanna-reed"
+text = "Richard was a copper miner who moved from parish to parish with the work. His children were baptised from Stithians, Redruth and Gwennap. In 1851 he and Mary had six children at home at Crofthandy. Thomas, fifteen, and John, eleven, were already copper miners. A Richard Knuckey of Carharrack, aged 70, was buried at St Day in May 1871, and he is probably this one."
+
+[picture]
+image = "cornwall-dolcoath.jpg"
+alt = "A wide district of engine houses, sheds and chimneys"
+caption = "The mining country between Camborne and Redruth in about 1890. Richard worked the copper mines a few miles east of here."
+credit = "J. C. Burrow, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Tin-mining-cornwall-c1890.jpg"
+
+[evidence]
+question = "Which Richard Knuckey?"
+answer = "Seven boys called Richard Knuckey were baptised at Stithians between 1787 and 1801. The census of 1851 gives this one’s age as 51. Only the boy baptised in July 1799 fits that exactly. Census ages were often a year or two out, so this is a strong match, not a certain one."
+sources = [["Baptism, 28 July 1799", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7966897"], ["Marriage to Mary Dunstan, 1819", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1857579"], ["The family in 1851", "https://www.freecen.org.uk/search_records/5a143c91f4040b9d6e2ba7e9/richard-knuckey-1851-cornwall-gwennap-1800-"], ["The probable burial, 1871", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=5354551"]]

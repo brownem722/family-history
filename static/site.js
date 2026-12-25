@@ -113,6 +113,7 @@ if (cardBox) {
       });
       cardBox.append(note);
     }
+    if (p.stops) { const box = el('div', '', 'stops'); box.append(el('h3', p.stops[0]), ...p.stops[1].trim().split(/\n\s*\n/).map(t => el('p', t)), link('See where every line stops', 'line-ends.html')); cardBox.append(box); }
     cardBox.append(link('Add what you know', p.mail));
     cardBox.scrollTop = 0;
   };

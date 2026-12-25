@@ -1,0 +1,12 @@
+name = "Maren Nielsdatter"
+born = "about 1783"
+died = ""
+place = "Bagterp, near Hjørring"
+past = true
+mother = "cathrine-hansdatter"
+text = "Bodil’s half-sister, the daughter of the second blacksmith, Niels Jensen. She was four in 1787."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The census of 1787."
+sources = [["Danish census search: Bagterp, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]

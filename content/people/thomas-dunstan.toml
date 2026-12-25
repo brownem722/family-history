@@ -1,0 +1,16 @@
+name = "Thomas Dunstan"
+born = "about 1766"
+died = "1813"
+place = "Trewiege, Stithians, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Thomas lived at Trewiege in Stithians, spelled Treweeg when he was buried in March 1813, aged 46. He married Jenefer Marten in October 1789. Their first son was baptised eleven weeks later. His daughter Mary lived at Trewiege after him."
+
+[evidence]
+question = "Is this the right Thomas?"
+answer = "There were two Thomas Dunstans having children in Stithians at the time, each with a wife called Jenny or Jenefer. The other married in December 1799. The home at Trewiege is what points to this one."
+sources = [["Marriage to Jenefer Marten, 1789", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1857204"], ["Burial, 1813", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=1268539"], ["The other marriage, 1799", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2218055"]]
+
+[stops]
+status = "waiting"
+why = "He is probably the son of James and Elizabeth Dunstan baptised at Stithians in July 1766, but there were other Thomas Dunstans of nearly the same age. The will of a Thomas Dunstan, miner, of Stithians was proved in 1813. It is in the Cornish archive, Kresen Kernow, reference AP/D/2101, and we haven’t read it."

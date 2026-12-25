@@ -1,0 +1,17 @@
+name = "Mary Casey"
+born = ""
+died = ""
+place = "Montrath, Rahugh, County Westmeath"
+branch = "browne"
+standing = "lead"
+past = true
+text = "Mary is given as Ann’s mother in the family account. We’ve gone through the Kilbeggan marriages from 1818 to 1836 for a Many and a Casey and didn’t find them, though some pages can’t be read."
+
+[evidence]
+question = "Who was Mary Manny of Montrath?"
+answer = "Another woman. She was married to Patrick Merryman and had children baptised at Kilbeggan in 1834 and 1836. She may have been Patrick Many’s sister."
+sources = [["Margaret Lewis on Ann Many", "https://immigrationplace.com.au/story/ann-many-or-manny/"], ["Mary Merryman’s baptism, 1836", "https://registers.nli.ie/registers/vtls000635217?locale=en#page/65/mode/1up"]]
+
+[stops]
+status = "closed"
+why = "Kilbeggan’s registers start in 1818 for marriages and November 1830 for baptisms, too late to name her parents. Ann’s marriage certificate of 1859 might confirm that she was her mother, but would go no further back."

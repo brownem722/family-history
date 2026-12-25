@@ -1,0 +1,16 @@
+name = "Mary Clancy"
+born = "about 1816"
+died = "1871"
+place = "Carrowreagh East, County Clare"
+branch = "browne"
+standing = "strong"
+text = "Mary’s children were Bridget, Margaret, James, Catherine and, we think, our Mary, who comes between Bridget and Margaret. Margaret married from Carrowreagh East in 1874 and Catherine in 1879. Their mother died in 1871, the year after our Mary’s wedding. The gravestone at Kilfiddane calls her Mary Clancy Hehir."
+
+[evidence]
+question = "How was she found?"
+answer = "The marriage in 1870 names only the bride’s father. Two other brides from the same townland had the same father, John Hehir, and their entries name their mother as Mary Clancy. Another John Hehir in the district had a wife called Bridget Hastings, and a daughter Mary, but that girl was born too late to fit our Mary’s ages."
+sources = [["The gravestone at Kilfiddane, no. 124", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/graveyard-inscriptions/kilfiddane-graveyard-labasheeda/transcription/"], ["Kilfiddane marriages by bride", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-marriage-records-for-kilfiddane-parish-by-bride/"], ["The Kildysart baptisms", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-baptism-records-for-kildysart-parish-1829-1880/"]]
+
+[stops]
+status = "closed"
+why = "Kildysart’s baptisms start in July 1829 and Kilfiddane’s in 1868. Both are too late. A John Clancy who was at Carrareagh in 1824 could be her father, but no record says so."

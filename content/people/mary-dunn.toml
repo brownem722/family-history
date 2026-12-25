@@ -1,0 +1,21 @@
+name = "Mary Dunn"
+born = "1789"
+died = "1815"
+place = "Illogan and Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "charles-dunn"
+mother = "mary-matthews"
+text = "Mary married Gilbert Bennetts in September 1812 and had Mary the next June. A son, James, followed. She was buried in June 1815, less than three years after the wedding, at about 25."
+
+[picture]
+image = "camborne-church.jpg"
+alt = "A granite church with a square tower"
+caption = "Camborne parish church in 2013. Mary and Gilbert married at Camborne in 1812."
+credit = "Tim Green, CC BY 2.0"
+source = "https://commons.wikimedia.org/wiki/File:St_Martin_and_St_Meriadocus_(9618129295).jpg"
+
+[evidence]
+question = "Was this the right Gilbert?"
+answer = "Two other men called Gilbert Bennetts married at Camborne in 1812 and a third in 1810. Their wives were Jane, Elizabeth and Alice, so only this couple can be the Gilbert and Mary who had our Mary."
+sources = [["Baptism at Illogan, 1789", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6203576"], ["Marriage, 1812", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1833692"], ["Burial, 1815", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4645210"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/16/15120.htm"]]

@@ -1,0 +1,17 @@
+name = "Alice Vincent"
+born = ""
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Alice married Martin Stephens in July 1720, about four months before their son Thomas was baptised. The clerk spelled her name Vensent."
+
+[evidence]
+question = "What names her?"
+answer = "The marriage register. Thomas’s baptism gives only his father."
+sources = [["Marriage, 1720", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688405"], ["Thomas’s baptism, 1720", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6960342"]]
+
+[stops]
+status = "stuck"
+why = "We found no baptism for her at Camborne under Vincent or Vensent."

@@ -14,6 +14,10 @@ credit = "Nivaagaard Collection, CC0"
 source = "https://commons.wikimedia.org/wiki/File:Thorvald_Niss,_En_markvej_i_Vendsyssel,_1876,_0130NMK,_Nivaagaards_Malerisamling.jpg"
 
 [evidence]
-question = "Where was the farm?"
-answer = "Kirsten’s baptism describes her father as a farmer. The museum’s editors place the family outside Hjørring on their own ground, no. 104, using later records. The number belongs to that later description."
-sources = [["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"]]
+question = "Where did he come from?"
+answer = "The 1845 census says he was born in Vennebjerg parish, a few miles west of the town. Kirsten’s baptism calls him a farmer, and the museum’s editors place the farm on the family’s own ground outside Hjørring."
+sources = [["Danish census search: 1834 and 1845", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"]]
+
+[stops]
+status = "waiting"
+why = "The 1845 census says he was born in Vennebjerg parish. Its baptisms for 1775 to 1783 are online but we haven’t been able to open them yet. Nobody in the parish’s 1787 census is a clear match for him."

@@ -1,0 +1,14 @@
+name = "James Knuckey"
+born = "1769"
+died = "1820"
+place = "Stithians and Wendron, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "thomas-knuckey"
+mother = "jane-oppy"
+text = "James married Susanna Reed at Stithians in June 1794. Neither could sign the register. They had six children baptised there by 1808. A James Knuckey of Wendron was buried at Stithians in November 1820, aged 52. That was a year after Richard, then living in Wendron, was married."
+
+[evidence]
+question = "What ties him to Richard?"
+answer = "Richard’s baptism in 1799 names James and Susan. Richard was living in Wendron when he married, which is where the James buried in 1820 came from, and he called his first son James."
+sources = [["Richard’s baptism, 1799", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7966897"], ["James and Susanna’s marriage, 1794", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2215349"], ["The burial of James of Wendron, 1820", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=1268841"]]

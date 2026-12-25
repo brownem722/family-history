@@ -1,0 +1,13 @@
+name = "James O’Brien"
+born = ""
+died = ""
+place = "Western Australia and Pampoolah"
+past = true
+father = "james-obrien"
+mother = "bridget-barry"
+text = "Jim went to Western Australia as a young man. He came back to see his parents in 1922, after 25 years, and by 1937 was living at Pampoolah again."
+
+[evidence]
+question = "Where does this come from?"
+answer = "Two local newspaper notices."
+sources = [["His visit home, 1922", "https://trove.nla.gov.au/newspaper/article/158388776"], ["The brothers in 1937", "https://nla.gov.au/nla.news-article171470258"]]

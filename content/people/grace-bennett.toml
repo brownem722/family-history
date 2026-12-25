@@ -1,0 +1,16 @@
+name = "Grace"
+born = ""
+died = "1742"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Grace married Francis Bennett at Illogan in February 1696. The page of the register is damaged where her surname should be."
+
+[evidence]
+question = "When did she die?"
+answer = "The family reconstruction buries her in July 1742, as a widow, though one of its own charts says 1734."
+sources = [["Marriage, 1696", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1695060"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/8/10954.htm"]]
+
+[stops]
+status = "closed"
+why = "The page of the marriage register is damaged, and both transcripts have only “Grace his wife”. There is no marriage licence or will that would give her surname."

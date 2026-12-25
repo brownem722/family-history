@@ -1,19 +1,23 @@
 name = "Niels Svendsen"
-born = "about 1745"
+born = "about 1751"
 died = "1833"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "strong"
-text = "Niels was a labourer. In 1819 he stood godfather to his grandson Jens. Six years later the Hjørring count found him living with that same boy, the boy’s two brothers and their parents."
+text = "Niels was a day labourer in Strømgaden. His first wife, Maren, died in March 1794, leaving him with a boy of ten, Laurids. He married Christiane Koch that November. In 1801 her parents were living three doors along the street. In 1819 he stood godfather to his grandson Jens. Six years later the Hjørring count found him living with that same boy, the boy’s two brothers and their parents."
 
 [picture]
 image = "hjorring-1768-fields.jpg"
 alt = "Engraved figures walking and riding beside the fields, one with a dog"
-caption = "People in the fields outside Hjørring in 1768, when Niels was a young man."
+caption = "People in the fields outside Hjørring in 1768, when Niels was a boy."
 credit = "Jonas Haas, public domain"
 source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
 
 [evidence]
-question = "How do we know which Niels this was?"
-answer = "The clerk identified the older couple as the parents of the head of the household, Svend Nielsen, and named his father Niels Svendsen. The names agree with the baptismal entries for both Svend and Jens."
-sources = [["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["Svend’s baptism, 12 July 1795", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-7DZZ"], ["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"]]
+question = "How old was he?"
+answer = "The census of 1801 makes him 50, so he was born in about 1751. Some trees say 1745. The town’s count of 1825 names him as the father of Svend Nielsen, which ties him to Svend’s and Jens’s baptisms."
+sources = [["Danish census search: Strømgaden 77, 1801", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Maren’s probate, 1794, no. 217", "https://www.brejl.dk/hjorring.html"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["Svend’s baptism, 12 July 1795", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-7DZZ"], ["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"]]
+
+[stops]
+status = "waiting"
+why = "We don’t know where he was born. If it was Hjørring, the register for those years burnt. The entries for his marriage in 1794 and his burial in 1833 are online and may say where he came from. We haven’t been able to open them yet."

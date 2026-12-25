@@ -1,0 +1,15 @@
+name = "Elizabeth Vivian"
+born = "1662"
+died = "1743"
+place = "Roskear, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "john-vivian-roskear"
+mother = "agnes-vivian"
+text = "Elizabeth grew up at Roskear, where her father John was a yeoman farmer. She married Richard Bennett in 1686. She and her brother Francis are both our ancestors."
+story = "two-goats"
+
+[evidence]
+question = "What is this based on?"
+answer = "The family reconstruction, which cites the Camborne registers and her father’s will."
+sources = [["Elizabeth in the family reconstruction", "https://www.thesignsofthetimes.com.au/4/5214.htm"], ["Her father’s will and inventory", "https://www.thesignsofthetimes.com.au/4/64874.htm"]]

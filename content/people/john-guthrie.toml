@@ -17,3 +17,7 @@ source = "https://commons.wikimedia.org/wiki/File:Fanore-08-Felder-1989-gje.jpg"
 question = "What links Fanoremore to Queensland?"
 answer = "The Ballyvaughan death register gives John’s townland and his wife’s name. In Queensland the 1885 death entry for Thomas Guthrie names John Guthrie and Ellen O’Connor as his parents. The names and locality fit, though John’s death entry does not list his children."
 sources = [["Griffith’s Valuation, Killonaghan", "https://www.failteromhat.com/griffiths/clare/killonaghan.php"], ["Thomas’s death in Queensland", "https://www.familyhistory.bdm.qld.gov.au/details/51226328e5a7fb251fd425aa1a68279352ee71d64c9a5ce95e76348dce8076c6"]]
+
+[stops]
+status = "closed"
+why = "Ballyvaughan’s baptisms, which cover Fanore, start on 1 September 1854. That is too late for him. A Thomas “Guttery” held land at Fanore in 1829 and could be his father, but no record says so."

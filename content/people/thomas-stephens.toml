@@ -1,0 +1,14 @@
+name = "Thomas Stephens"
+born = "1720"
+died = "1780"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "martin-stephens"
+mother = "alice-vincent"
+text = "Thomas was baptised at Camborne in November 1720. He and Elizabeth had children there from 1746, and buried a small daughter called Anne four years before our Anne was baptised."
+
+[evidence]
+question = "Who was his wife?"
+answer = "Elizabeth Pearce. They married at Gwinear, the next parish west, in 1745."
+sources = [["Anne’s baptism, 1760", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6962530"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/7/6380.htm"]]

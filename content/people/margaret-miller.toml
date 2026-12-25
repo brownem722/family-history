@@ -17,3 +17,7 @@ source = "https://commons.wikimedia.org/wiki/File:Air_shaft,_Wallsend.jpg"
 question = "How do we know she was William’s mother?"
 answer = "William was baptised at Wallsend in June 1817 as the son of Matthew and Margaret, and his death record of 1888 names his parents as Matthew and Margaret Robson. The surname Miller comes from the marriage of 1816 and from a family tree handed down among William’s descendants."
 sources = [["William’s parents, on Virginia Rundle’s page", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"]]
+
+[stops]
+status = "stuck"
+why = "Several girls called Margaret Miller were baptised around Newcastle in the right years. The daughter of James Miller and Margaret Hall, of Holywell, is the likeliest. But her marriage and burial entries name no parents, and we know of no other record that would."

@@ -17,3 +17,7 @@ source = "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2057_Westpo
 question = "Did Thomas sail from Westport?"
 answer = "His daughter’s family gave Westport as the place of her marriage. That gives us a port to investigate. The only direct evidence for Thomas’s work so far is Mary’s death entry, Dundee St Mary, 1891, number 712. It names no port, ship or shipping company."
 sources = [["Mary’s burial memorial in Dundee","https://www.findagrave.com/memorial/257063882"],["Westport parish register","https://registers.nli.ie/registers/vtls000631991?locale=en"],["Scottish statutory death registers","https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths"]]
+
+[stops]
+status = "stuck"
+why = "The only clue to a home is Westport, where a daughter married. Its registers start in 1823 for marriages and 1845 for baptisms, too late for his birth. The marriages to 1828 and the town directories of 1824 and 1846 don’t mention him."

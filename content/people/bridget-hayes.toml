@@ -1,0 +1,17 @@
+name = "Bridget Hayes"
+born = ""
+died = ""
+place = "Ireland"
+branch = "obrien"
+standing = "lead"
+past = true
+text = "Catherine Barry’s gravestone names her mother as Bridget. Catherine’s daughter was a Bridget too."
+
+[evidence]
+question = "What was her own surname?"
+answer = "We don’t know. The stone gives only Bridget."
+sources = [["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"]]
+
+[stops]
+status = "stuck"
+why = "Known only from a gravestone in New South Wales, and we aren’t certain that it is the right Catherine. The county is probably Limerick but there is no parish to search."

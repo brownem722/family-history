@@ -17,3 +17,7 @@ credit = "State Library of South Australia, PRG 1373/22/90"
 question = "What happened after the voyage?"
 answer = "In April 1890 her son Thomas asked the police commissioner to let him live in Toowoomba with his widowed mother and an unwell sister. A Catherine Guthrie died in Queensland in 1915, but the index names neither parent. We can’t yet give Kate that death date."
 sources = [["Glamis passenger register, p. 566", "https://www.archivessearch.qld.gov.au/items/ITM18478"], ["Thomas’s death entry naming his parents", "https://www.familyhistory.bdm.qld.gov.au/details/b33b00e9507514730fc1594109d8b7d3bed5a41b69732a3f4bebc0b32123fa7c"], ["Possible death entry, 1915", "https://www.familyhistory.bdm.qld.gov.au/details/0dbbbda836e90523c6b2204cab98c3e49472f3a8b8568274370e2a6b6ba9f66e"]]
+
+[stops]
+status = "waiting"
+why = "If the Catherine Guthrie who died in Queensland in 1915 was her, the death certificate should name her parents. Her home parish has no baptisms before September 1854 and no marriages on film, and she isn’t in the marriages of the three neighbouring parishes we have read."

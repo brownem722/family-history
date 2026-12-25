@@ -6,7 +6,7 @@ branch = "robson"
 standing = "strong"
 father = "james-elliott"
 mother = "jane-irwin"
-text = "Anne came from County Tyrone on the Agincourt in 1852, aged 13, with two of her sisters. There was fever on board and the ship went straight into quarantine. In 1859 she married Matthew Emerald Robson at Wollongong, and they had a large family. In 1881 he spent three days in gaol for deserting her, and then went home. She died in Sydney on the last day of 1916, while a son and a grandson were away at the war."
+text = "Anne came from County Tyrone on the Agincourt in 1852, aged 13, with three brothers and two sisters. There was fever on board and the ship went straight into quarantine. In 1859 she married Matthew Emerald Robson at Wollongong, and they had a large family. In 1881 he spent three days in gaol for deserting her, and then went home. She died in Sydney on the last day of 1916, while a son and a grandson were away at the war."
 
 [picture]
 image = "emigrants-cabin-1853.jpg"
@@ -18,4 +18,4 @@ source = "https://commons.wikimedia.org/wiki/File:Madagascar_female_emigrants.jp
 [evidence]
 question = "Was she related to her father-in-law’s second wife?"
 answer = "Probably not, though both were Elliotts. William Robson’s second wife, Margaret, came from a Northumberland family who had settled at Segenhoe in the Hunter Valley. Anne came from Tyrone with her sisters, and her mother followed from there."
-sources = [["Anne Elliott on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"], ["Margaret Elliott’s family", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"], ["The desertion of 1881", "https://www.relativesmatter.com/2017/12/13/the-robson-family-of-sydney/"]]
+sources = [["Agincourt list, single women", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718774"], ["Agincourt list, single men", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718180"], ["Anne Elliott on WikiTree", "https://www.wikitree.com/wiki/Elliott-16351"], ["Margaret Elliott’s family", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"], ["The desertion of 1881", "https://www.relativesmatter.com/2017/12/13/the-robson-family-of-sydney/"]]

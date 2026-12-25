@@ -1,0 +1,17 @@
+name = "Elinor"
+born = ""
+died = "1628"
+place = "Tolgarrick, Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Elinor was left a widow in 1610. In 1623 she and her son Roger sold Tolgarrick to Alexander Thomas, also called Pendarves, for £80. She was buried in August 1628."
+story = "two-goats"
+
+[evidence]
+question = "What names her?"
+answer = "The deed of 10 May 1623 does, as Roger’s widowed mother. It doesn’t give the name she was born with."
+sources = [["Burial, 1628", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4666334"], ["The sale of Tolgarrick", "https://www.thesignsofthetimes.com.au/2/68360.htm"]]
+
+[stops]
+status = "closed"
+why = "No marriage for her is in the index anywhere in Cornwall, and there is no will for her husband. Her burial in 1628 says only that she was a widow."

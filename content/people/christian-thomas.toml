@@ -1,0 +1,17 @@
+name = "Christian Thomas"
+born = "1658"
+died = "1741"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "john-thomas-1675"
+text = "Christian was a woman’s name in Cornwall then. Her father left her £20 in 1675, when she was seventeen. She married Francis Vivian, a mason, in February 1683 and outlived him by 25 years."
+
+[evidence]
+question = "Who left her £50?"
+answer = "John Gilbart, a yeoman of Camborne, in 1717, the year after Francis died. The will doesn’t say why."
+sources = [["Marriage, 1683", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688170"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/4/69084.htm"], ["John Gilbart’s legacy", "https://www.thesignsofthetimes.com.au/4/19342.htm"]]
+
+[stops]
+status = "waiting"
+why = "Her baptism names only her father. His will of 1675 may name her mother. It is at Kresen Kernow, reference AP/T/1139."

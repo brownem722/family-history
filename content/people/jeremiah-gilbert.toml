@@ -1,0 +1,17 @@
+name = "Jeremiah Gilbert"
+born = ""
+died = ""
+place = "Madron, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Jeremiah came from Madron, above Penzance, and married Sarah Spargoe at Gwennap in January 1698. Joan was born the next year."
+
+[evidence]
+question = "What names him?"
+answer = "The family reconstruction gives him as Joan’s father, and the marriage is in the Gwennap register."
+sources = [["Marriage, 1698", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1997467"], ["Joan in the family reconstruction", "https://www.thesignsofthetimes.com.au/4/113850.htm"]]
+
+[stops]
+status = "stuck"
+why = "The marriage entry says he came from Madron, but we found no baptism. John Gilbert of Madron left a will in 1707 (Kresen Kernow AP/G/2040), though nothing shows they were related."

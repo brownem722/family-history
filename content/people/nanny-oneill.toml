@@ -1,0 +1,16 @@
+name = "Nanny O’Neill"
+born = "about 1797"
+died = "1828"
+place = "Doonbeg district, County Clare"
+branch = "svendsen"
+standing = "lead"
+text = "Nanny died on 21 February 1828, aged 31. The stone her husband put up calls her Nanny Burke, alias O’Neill, which is how Irish gravestones give a woman’s own name. Jane was born in about the same year. Nanny may have died having her."
+
+[evidence]
+question = "Who worked this out?"
+answer = "Paddy Waldron, who has studied the families of this coast for years. A granddaughter of Jane’s wrote in about 1944 that Jane and Lucy O’Neal were first cousins, and the gravestone fits."
+sources = [["The gravestone at Kilnacloghaun", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/graveyard-inscriptions/kilnacloghaun-clohanes-graveyard/2-2/"], ["Nanny on WikiTree", "https://www.wikitree.com/wiki/O%27Neill-6270"]]
+
+[stops]
+status = "closed"
+why = "Killard’s baptisms start on 13 May 1855, too late for her. The gravestone names only her husband."

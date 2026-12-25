@@ -1,0 +1,13 @@
+name = "William Elliott"
+born = "1829"
+died = ""
+place = "County Tyrone and New South Wales"
+past = true
+father = "james-elliott"
+mother = "jane-irwin"
+text = "The eldest. He was baptised at Kilskeery in December 1829 and came on the Agincourt with five of the younger ones. He was 21 on the list."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The passenger list and the Kilskeery register. We haven’t followed him after the ship."
+sources = [["The Kilskeery baptisms", "https://www.igp-web.com/IGPArchives/ire/fermanagh/churches/kilskeery-bap.html"], ["Agincourt list, single men", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718180"]]

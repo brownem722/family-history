@@ -1,0 +1,17 @@
+name = "Patrick Burke"
+born = ""
+died = ""
+place = "Doonbeg district, County Clare"
+branch = "svendsen"
+standing = "lead"
+past = true
+text = "Patrick put up a gravestone at Kilnacloghaun for his wife Nanny, who died on 21 February 1828 aged 31. If we have the right family, she left him with a baby, Jane."
+
+[evidence]
+question = "Is he certainly Jane’s father?"
+answer = "No. Jane’s mother was very probably an O’Neill, because Jane was a first cousin of a woman born O’Neal. Nanny O’Neill married a Burke and died in about the year Jane was born. No record names Jane as their child."
+sources = [["The gravestone at Kilnacloghaun", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/graveyard-inscriptions/kilnacloghaun-clohanes-graveyard/2-2/"], ["The family letter about the cousins", "https://www.wikitree.com/wiki/O%27Neal-3257"]]
+
+[stops]
+status = "closed"
+why = "Killard’s baptisms start on 13 May 1855, too late for him or for Jane. A Pat Bourk who held land at Cloungarrane in 1826, beside some O’Neals, may be the same man."

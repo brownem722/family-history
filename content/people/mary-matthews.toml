@@ -1,0 +1,17 @@
+name = "Mary Matthews"
+born = ""
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Mary married Charles Dunn at Camborne on 3 December 1785. Between 1786 and 1796 she had John, Elizabeth, Mary, Anne, two girls called Susannah and Charles."
+
+[evidence]
+question = "What names her?"
+answer = "Her daughter’s baptism has only Charles and Mary Dunn. The marriage register supplies Matthews."
+sources = [["Marriage, 1785", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1689344"], ["Mary’s baptism, 1789", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6203576"]]
+
+[stops]
+status = "stuck"
+why = "The one Mary Matthews baptised at Camborne probably died in April 1785, eight months before this wedding. We found no other baptism likely to be hers."

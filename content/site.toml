@@ -58,13 +58,13 @@ year = "1852"
 family = "Elliott"
 branch = "robson"
 person = "anne-elliott"
-who = "Anne Elliott and two sisters"
+who = "Anne Elliott, three brothers and two sisters"
 from = "County Tyrone"
 to = "New South Wales"
 ship = "Agincourt"
 kind = "barque"
 at = 33
-text = "Anne, 13, and two of her sisters. Their father was dead. Their mother followed two years later on the Lady Elgin."
+text = "Anne, 13, with William, Jane, Margaret, John and Robert, who was 10. Their father was dead. Their mother followed two years later on the Lady Elgin with the other three girls."
 facts = "The Agincourt, a former convict transport 130 feet long, sailed from Plymouth with 228 immigrants. She came in on 1 March 1852 with fever aboard and was put straight into quarantine inside Sydney Heads."
 route = [[-4.15, 50.26], [-4.35, 49.85], [-5.7, 49.5], [-7.3, 49.1], [-11, 47.9], [-16, 40], [-20, 28], [-17, -8], [1, -35], [22, -42.5], [72, -44.5], [122, -43], [144, -44.6], [150, -44.2], [152.5, -39], [151.6, -34]]
 
@@ -415,7 +415,7 @@ why = "One of John Moran’s daughters skated out with a cobra round her and won
 [[question]]
 side = "robson"
 ask = "Do you know the O’Briens of Pampoolah?"
-why = "Daniel came from the Manning River in New South Wales. He had five brothers and a sister, so there should be cousins."
+why = "Daniel came from the Manning River in New South Wales. He had at least seven brothers and a sister, Mrs Stiles, so there should be cousins."
 [[question]]
 side = "browne"
 ask = "Did John Francis Browne ever talk about going back to Ireland during the war?"

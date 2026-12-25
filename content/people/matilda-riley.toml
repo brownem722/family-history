@@ -18,3 +18,7 @@ source = "https://commons.wikimedia.org/wiki/File:SLNSW_72219_Gladesville_Wharf_
 question = "Who were her parents?"
 answer = "Even she may not have known. Her marriage entry says their names were not known. Her death entry gives Robert Riley and Mary Caldwell, which looks like a muddle of her own surname and the couple who adopted her. The account of her marriage is her own, given to an Army officer in October 1919."
 sources = [["What she told the Army, 1919", "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037149&S=34"], ["Matilda on WikiTree", "https://www.wikitree.com/wiki/Riley-10844"]]
+
+[stops]
+status = "waiting"
+why = "The New South Wales index of births, deaths and marriages is closed until 4 January 2027. It should show her birth at Parramatta, and her parents’ deaths soon after. She isn’t in the indexes of the state’s child care records or the Sydney Benevolent Asylum."

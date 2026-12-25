@@ -1,0 +1,18 @@
+name = "Elizabeth Pendarves"
+born = ""
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "lead"
+past = true
+text = "Elizabeth came from the Pendarves family, who were landowners at Camborne. Her wedding to John Vivian in March 1570 is in their printed pedigree."
+story = "two-goats"
+
+[evidence]
+question = "Where is she named?"
+answer = "In the 1887 edition of the Visitations of Cornwall, the heralds’ record of who was entitled to a coat of arms."
+sources = [["Pendarves pedigree, 1887, p. 355", "https://archive.org/details/visitationsofcornwall1887/page/355/mode/1up"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/2/3681.htm"]]
+
+[stops]
+status = "closed"
+why = "The printed pedigree gives her parents as Thomas and Johan Pendarves. We’ve stopped here because the step below, that our John was her son, isn’t proved."

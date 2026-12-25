@@ -1,0 +1,17 @@
+name = "John Vivian of Tolgarrick"
+born = ""
+died = "1569"
+place = "Tolgarrick, Camborne, Cornwall"
+branch = "browne"
+standing = "lead"
+text = "John was buried on 29 May 1569, ten months before the wedding of the younger John and Elizabeth Pendarves. He is the earliest person on the tree."
+story = "two-goats"
+
+[evidence]
+question = "What do we know about him?"
+answer = "His burial is in the register. A court of inquiry was held in 1605, after his widow Margaret died, and its report survives in the Cornish archive."
+sources = [["Burial, 1569", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4665566"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/2/3691.htm"]]
+
+[stops]
+status = "closed"
+why = "He was buried in 1569. Parish registers had only been ordered in 1538, so nothing records his birth."

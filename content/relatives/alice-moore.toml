@@ -1,0 +1,13 @@
+name = "Alice Mary Moore"
+born = "1878"
+died = "1956"
+married = "Villiers"
+place = "Rockhampton"
+father = "thomas-moore"
+mother = "mary-lawless"
+text = "Alice was the youngest child whose birth we have found. She was Mrs Villiers of Rockhampton by 1915."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The obituary, and her entries in the Queensland index. Her death is 1956/C/5655."
+sources = [["Mary’s obituary, 1915", "https://trove.nla.gov.au/newspaper/article/216920675"], ["The Queensland index", "https://www.familyhistory.bdm.qld.gov.au/"]]

@@ -1,0 +1,23 @@
+name = "Edward Bennett"
+born = "about 1607"
+died = "1674"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Edward spoke his will aloud in April 1674, too near the end to sign one. He left his wife Avis two goats and a kid, with cattle and pigs besides. Ten years earlier he had paid tax on a house with one hearth."
+story = "two-goats"
+
+[picture]
+image = "ostade-hearth-1649.jpg"
+alt = "Painting of a peasant family and a dog beside a hearth in a dim cottage room"
+caption = "A family round their one fire, in Holland in 1649. We know of no picture of a Cornish cottage so early."
+credit = "Adriaen van Ostade, public domain"
+
+[evidence]
+question = "Why does the line stop here?"
+answer = "The family reconstruction suggests that his parents were William and Ann Bennett, and says openly that this is an assumption. The Camborne registers have gaps in those years."
+sources = [["Marriage, 1632", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1687915"], ["His will, 1674", "https://www.thesignsofthetimes.com.au/12/10809.htm"], ["The assumed parents", "https://www.thesignsofthetimes.com.au/12/68529.htm"]]
+
+[stops]
+status = "closed"
+why = "The registers have gaps in the years when he was born. The parents suggested for him, William and Ann Bennett, are an assumption, and the person who suggested them says so."

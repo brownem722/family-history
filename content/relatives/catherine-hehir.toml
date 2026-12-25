@@ -1,0 +1,13 @@
+name = "Catherine Hehir"
+born = "1851"
+died = ""
+place = "Carrowreagh, County Clare"
+past = true
+father = "john-hehir"
+mother = "mary-clancy"
+text = "Catherine was baptised on 4 September 1851 and married from Carrowreagh East in 1879."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Kildysart baptisms and the Kilfiddane marriages."
+sources = [["The Kildysart baptisms", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-baptism-records-for-kildysart-parish-1829-1880/"], ["Kilfiddane marriages by bride", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-marriage-records-for-kilfiddane-parish-by-bride/"]]

@@ -1,12 +1,12 @@
 name = "Eleanor Morris"
 born = "1774"
-died = ""
+died = "1853"
 place = "Newcastle upon Tyne"
 branch = "robson"
 standing = "strong"
 father = "matthew-morris"
-past = true
-text = "Eleanor was a pitman’s daughter, baptised at St Andrew’s, Newcastle upon Tyne, on 17 April 1774. She married another pitman, William Robson. Their son Matthew was baptised at Carlisle in February 1795, when she was about twenty. When Matthew, a widower, married again some thirty years later, an Elener Robson signed as a witness. She was probably his mother."
+mother = "ann-morris"
+text = "Eleanor was a pitman’s daughter, baptised at St Andrew’s, Newcastle upon Tyne, on 17 April 1774. She married another pitman, William Robson. Their son Matthew was baptised at Carlisle in February 1795, when she was about twenty. When Matthew, a widower, married again some thirty years later, an Elener Robson signed as a witness. She was probably his mother. She was probably the Eleanor Robson buried in Newcastle in October 1853, two years after her husband."
 
 [picture]
 image = "newcastle-st-andrew.jpg"

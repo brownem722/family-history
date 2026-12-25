@@ -1,0 +1,15 @@
+name = "John Dunn"
+born = ""
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+father = "edward-dunn"
+mother = "anne-john"
+text = "John and Elizabeth had Charles baptised at Illogan in April 1762. They also had a son called Edward, after John’s father."
+
+[evidence]
+question = "Why this John?"
+answer = "He is the only John Dunn we can find baptised at Illogan at the right time."
+sources = [["Charles’s baptism, 1762", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6808003"], ["John Dunns baptised, 1715 to 1738", "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1715&year_to=1738&parish=&forename1=John&surname1=Dunn&t=baptisms&bf=Search"]]

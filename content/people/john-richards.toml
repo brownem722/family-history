@@ -1,0 +1,17 @@
+name = "John Richards"
+born = ""
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "John was a tinner. He very probably married Mary George at Illogan in May 1768, signing the register while she made a mark. Seven children were baptised there to a John and Mary Richards from 1768 to 1781, and Elizabeth was the last."
+
+[evidence]
+question = "How sure is the marriage?"
+answer = "It is the only marriage at Illogan between a John Richards and a Mary from 1765 to 1782. There may still have been two couples with those names."
+sources = [["Marriage, 1768", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1659878"], ["Elizabeth’s baptism, 1781", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6202944"]]
+
+[stops]
+status = "stuck"
+why = "Several boys called John Richards were baptised at Illogan between 1744 and 1751. We found no will of his and nothing to pick one out."

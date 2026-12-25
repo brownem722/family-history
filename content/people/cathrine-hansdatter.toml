@@ -1,0 +1,23 @@
+name = "Cathrine Hansdatter"
+born = "about 1752"
+died = "1812"
+place = "Bagterp, near Hjørring, Denmark"
+branch = "svendsen"
+standing = "strong"
+text = "Cathrine married two blacksmiths. Henrich died in 1779, and by 1783 she had a daughter with Niels Jensen, who ran the smithy after him. In 1801 she and Niels were alone at Bagterp with the forge and a small piece of land. Her own estate was settled in July 1812, a year before Bodil married."
+
+[picture]
+image = "hjorring-1768-fields.jpg"
+alt = "Engraved figures walking and riding beside the fields, one with a dog"
+caption = "People in the fields outside Hjørring in 1768. Bagterp was a farming hamlet near the town."
+credit = "Jonas Haas, public domain"
+source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
+
+[evidence]
+question = "Which records name her?"
+answer = "The probate papers of both her first husband and herself, and the censuses of 1787 and 1801."
+sources = [["Her probate, 1812", "https://www.faesterogskifter.dk/PublicView.aspx?t=SXQwlCz0FlsMYMDKwIZQu-a7-n-gRBe0p6UNd42rxojI"], ["Danish census search: Bagterp, 1787 and 1801", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]
+
+[stops]
+status = "waiting"
+why = "Two men called Hans died at Bagterp in 1776, Hans Nielsen and Hans Mouridsen. Either could be her father. Their papers are in the Aastrup estate’s probate book, in the Danish National Archives. We haven’t been able to open it yet."

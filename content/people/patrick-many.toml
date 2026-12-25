@@ -1,0 +1,24 @@
+name = "Patrick Many"
+born = ""
+died = ""
+place = "Montrath, Rahugh, County Westmeath"
+branch = "browne"
+standing = "lead"
+past = true
+text = "The family account says Ann’s father was a miller at Montrath, in the parish of Rahugh. By the 1850s nobody called Many held land in the parish."
+
+[picture]
+image = "kilbeggan-distillery.jpg"
+alt = "A long stone mill building with small barred windows"
+caption = "Locke’s Distillery in Kilbeggan, the town nearest Montrath, in 2008. We don’t know which mill Patrick worked at."
+credit = "John Piaskowski, CC BY-SA 3.0"
+source = "https://commons.wikimedia.org/wiki/File:Locke%27s_Distillery_-_panoramio.jpg"
+
+[evidence]
+question = "Is there a record of him?"
+answer = "Not that we’ve found. The account doesn’t say where his name comes from. Ann’s marriage certificate of 1859 is the likeliest place."
+sources = [["Margaret Lewis on Ann Many", "https://immigrationplace.com.au/story/ann-many-or-manny/"], ["The Kilbeggan register", "https://registers.nli.ie/registers/vtls000635217"]]
+
+[stops]
+status = "closed"
+why = "Kilbeggan’s registers start in 1818 for marriages and November 1830 for baptisms, too late to name his parents. Ann’s marriage certificate of 1859 might confirm that he was her father, but would go no further back."

@@ -5,7 +5,7 @@ place = "Newcastle upon Tyne"
 branch = "robson"
 standing = "strong"
 past = true
-text = "Matthew is the earliest person we can name on the Robson side. He was a pitman, a coal miner, in Newcastle upon Tyne. On 17 April 1774 his daughter Eleanor was baptised at St Andrew’s, the old church just inside the town wall."
+text = "Matthew was a pitman in Newcastle upon Tyne. He and Ann had nine children between 1762 and 1778: Margaret, Mary, Ann, Edward, Sarah, John, Eleanor, Matthew and another John. Mary died at about a year old. Ann was buried at St Andrew’s in March 1780, and Matthew married again and had a son George in 1782."
 
 [picture]
 image = "tyne-staith-1790.jpg"
@@ -15,6 +15,10 @@ credit = "Unknown engraver, public domain"
 source = "https://commons.wikimedia.org/wiki/File:Newcastle_staith_1790.jpg"
 
 [evidence]
-question = "Is one line in a register enough?"
-answer = "It is all we have. The baptism gives his name, his trade and his daughter. Family researchers matched it to Eleanor because her son Matthew’s death record, made in New South Wales in 1884, says his mother was called Ellenor. We haven’t checked the Newcastle register ourselves."
-sources = [["The Robsons in England, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"], ["Matthew Emerald Robson and his forebears on WikiTree", "https://www.wikitree.com/wiki/Robson-2829"]]
+question = "When was he born?"
+answer = "We can’t say. A Matthew Morris was buried at St Andrew’s in May 1824. One transcript makes him 95 and another 75. He was having children by 1762, so if this is him, 95 is nearer the mark. The baptism of Eleanor’s daughter Jane in 1812 names her as the daughter of Matthew Morris of the parish."
+sources = [["Jane Robson’s baptism, 1812", "https://www.freereg.org.uk/search_records/684dad6986557455d47cb7e7"], ["The Morris baptisms, in the index at Durham Records Online", "https://www.durhamrecordsonline.com/"], ["Ann’s burial, 1780", "https://www.freereg.org.uk/search_records/581874c4e93790ec75312fc4"], ["Margaret’s baptism, 1762", "https://www.freereg.org.uk/search_records/5818cdeae93790ec8b32a568"], ["Burial of Matthew Morris, 1824", "https://www.freereg.org.uk/search_records/5ecfcd08f493fd3710d45e8b"], ["The Robsons in England, by Virginia Rundle", "https://www.relativesmatter.com/2015/11/11/robson-family-history/"], ["Matthew Emerald Robson and his forebears on WikiTree", "https://www.wikitree.com/wiki/Robson-2829"]]
+
+[stops]
+status = "waiting"
+why = "The registers of St Andrew’s, Newcastle, survive from 1597, but nobody has indexed the baptisms before 1760. They can be read at Northumberland Archives. His own baptism, perhaps around 1730, may be in them."

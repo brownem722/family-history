@@ -24,6 +24,8 @@ stories = {p.stem: read(p) for p in sorted((ROOT / 'content/stories').glob('*.to
 milne = json.loads((ROOT / 'static/maps/milne-bay.json').read_text(encoding='utf-8'))
 world = json.loads((ROOT / 'static/maps/world.json').read_text(encoding='utf-8'))
 
+STOPS = {'open': 'Still looking', 'waiting': 'Waiting for a record', 'stuck': 'Stuck for now', 'closed': 'The trail ends here'}   # how a line that goes no further stands
+
 # ---------- checks: stop the build rather than publish a mistake ----------
 bad = [f'{i}: used for two different things' for i in (set(people) & set(relatives)) | (set(everyone) & set(stories))]
 for i, p in relatives.items():
@@ -49,6 +51,10 @@ for i, p in everyone.items():
     for k in ('father', 'mother'):
         if p.get(k) and p[k] not in (people if i in people else everyone): bad.append(f'{i}: no file for {k} {p[k]}')
     if p.get('story') and p['story'] not in stories: bad.append(f'{i}: no story {p["story"]}')
+    if i in people:   # a line that stops says why
+        s = p.get('stops'); short = not (p.get('father') and p.get('mother'))
+        if short and not (s and s.get('status') in STOPS and s.get('why')): bad.append(f'{i}: a parent is missing, so it needs a [stops] block with a status and a why')
+        if s and not short: bad.append(f'{i}: has both parents, so take out its [stops] block')
 bad += [f'voyage {v["family"]}: no who, the full names' for v in site['voyage'] if not v.get('who')]
 bad += [f'voyage {v["family"]}: no person {v["person"]}' for v in site['voyage'] if v['person'] not in people]
 for v in site['voyage']:
@@ -201,22 +207,39 @@ def offshoots(i, first=True):
     if not kids: return ''
     boxes = ''.join(f'<div class="twig"><a class="person rel {everyone[j]["branch"]}" id="{j}" href="#{j}"><b>{e(everyone[j]["name"])}</b><span>{e(when(everyone[j]))}</span></a>{offshoots(j, False)}</div>' for j in kids)
     return f'<details class="offshoot"><summary>{len(kids)} other {"child" if len(kids) == 1 else "children"}</summary>{boxes}</details>' if first else boxes
+drawn = set()
 def card(i, depth):
-    p = people[i]; kids = [p.get('father'), p.get('mother')]
+    p = people[i]
+    if i in drawn:   # cousins who married share ancestors: draw them once, and point to them from the second place
+        return f'<div class="node"><div class="stem"><a class="person again {p["branch"]} {p["standing"]}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span><em>Also an ancestor on another line. See them there.</em></a></div></div>'
+    drawn.add(i); kids = [p.get('father'), p.get('mother')]
     n = len(siblings(i)); more = f'<em>{f"and {n} brothers and sisters" if n > 1 else "and a brother or sister"}</em>' if n else ''
     up = ''.join(f'<li>{card(k, depth + 1)}</li>' for k in kids if k)
     btn = f'<button class="open" aria-expanded="{"true" if depth < 2 else "false"}" aria-label="Show the parents of {e(p["name"])}"></button>' if up else ''
-    return f'<div class="node"><div class="stem"><a class="person {p["branch"]} {p["standing"]}" id="{i}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span>{more}</a>{offshoots(i)}</div>{btn}</div>' + (f'<ul{"" if depth < 2 else " hidden"}>{up}</ul>' if up else '')
+    return f'<div class="node"><div class="stem"><a class="person {p["branch"]} {p["standing"]}" id="{i}" href="#{i}"><b>{e(p["name"])}</b><span>{e(life(p))}</span>{more}{f'<em class="stop {p["stops"]["status"]}">{STOPS[p["stops"]["status"]]}</em>' if p.get('stops') else ''}</a>{offshoots(i)}</div>{btn}</div>' + (f'<ul{"" if depth < 2 else " hidden"}>{up}</ul>' if up else '')
 for side in (None, *site['side']):
-    me = site['side'][side] if side else site; ids = {y for i in me['roots'] for y in ancestors(i)}
+    me = site['side'][side] if side else site; ids = {y for i in me['roots'] for y in ancestors(i)}; drawn.clear()
     if not side and set(people) - ids: sys.exit(f'Not in the tree: {set(people) - ids}')
     data = {i: {'name': p['name'], 'life': when(p), 'place': p['place'], 'branch': p['branch'], 'standing': p['standing'], 'text': p['text'],
                 'parents': [[everyone[p[k]]['name'], p[k]] for k in ('father', 'mother') if p.get(k)],
                 'children': [[everyone[j]['name'], j, when(everyone[j])] for j in children(i) if anchor(j) in ids], 'siblings': [[everyone[j]['name'], j, when(everyone[j])] for j in siblings(i)], 'route': [[everyone[j]['name'], j] for j in route(i)], 'connection': connection(i),
                 'story': [stories[p['story']]['title'], p['story'] + '.html'] if p.get('story') else None,
-                'picture': p.get('picture'), 'evidence': p.get('evidence'), 'mail': mail(f'About {p["name"]}')} for i, p in everyone.items() if anchor(i) in ids}
+                'picture': p.get('picture'), 'evidence': p.get('evidence'), 'stops': [STOPS[p['stops']['status']], p['stops']['why']] if p.get('stops') else None, 'mail': mail(f'About {p["name"]}')} for i, p in everyone.items() if anchor(i) in ids}
     page(f'{side}-tree.html' if side else 'tree.html', 'tree.html', 'The family tree · ' + me['title'], f'{len(ids)} ancestors, {me["treehead"]}.', 'pedigree', side,
          tree=''.join(f'<li>{card(i, 0)}</li>' for i in me['roots']), data=json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
+
+# ---------- where the lines stop ----------
+def generation(i, ids=None, n=1):
+    ids = ids or site['roots']
+    return n if i in ids else generation(i, {people[j][k] for j in ids for k in ('father', 'mother') if people[j].get(k)}, n + 1)
+ends = sorted((i for i, p in people.items() if p.get('stops')), key=lambda i: (generation(i), people[i]['name']))
+def ending(i):
+    p = people[i]; gone = [k for k in ('father', 'mother') if not p.get(k)]
+    return f'<li class="{p["branch"]}"><h3><a href="tree.html#{i}">{e(p["name"])}</a></h3><p class="when">{e(life(p))} · {e(p["place"])}</p><p class="gone">{"Parents" if len(gone) == 2 else gone[0].capitalize()} not known</p><div>{paras(p["stops"]["why"])}</div></li>'
+groups = ''
+for k, head, about in (('open', 'Still looking', 'There is more to search, and we know where.'), ('waiting', 'Waiting for a record', 'We know which record to read next. It is on order, closed until a date, costs money, or is in an archive we haven’t been able to open.'), ('stuck', 'Stuck for now', 'We’ve searched everything we can reach. Either nothing turned up, or several people fit and nothing picks one out. We don’t know of a record that would settle it.'), ('closed', 'The trail ends here', 'The record was never made, hasn’t survived, or starts too late.')):
+    if mine := [i for i in ends if people[i]['stops']['status'] == k]: groups += f'<section><h2>{head} <span>{len(mine)}</span></h2><p>{about}</p><ul>{"".join(map(ending, mine))}</ul></section>'
+page('line-ends.html', 'line-ends.html', 'Where the lines stop · ' + site['title'], f'{len(ends)} ancestors whose parents we can’t name yet, and why.', 'ends', count=len(ends), groups=groups)
 
 # ---------- stories (map stages rendered via mapkit.py) ----------
 
@@ -256,7 +279,7 @@ def whereabouts(s):
     if s['template'] != 'everybody': return {}
     w = read(ROOT / 'content/whereabouts.toml'); places = w['place']; first, final = w['range']; folk, news = [], {}
     if odd := (set(w['stops']) | set(w['missing'])) ^ set(people): sys.exit(f'whereabouts.toml and people/ disagree about {odd}')
-    listed = [(i, people[i]['name'], people[i]['branch'], f'tree.html#{i}', t) for i, t in w['stops'].items()] + [('', x['name'], 'browne', 'two-goats.html', x['stops']) for x in w['early']]
+    listed = [(i, people[i]['name'], people[i]['branch'], f'tree.html#{i}', t) for i, t in w['stops'].items()]
     for i, name, branch, href, stops in listed:
         put, until, was = [], 9999, ''; born = str(people[i]['born'])[-4:] if i else ''
         for t in stops:

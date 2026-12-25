@@ -5,6 +5,8 @@ place = "Parteen, County Clare"
 branch = "obrien"
 standing = "recorded"
 past = true
+father = "william-hickey"
+mother = "mary-grady"
 text = "Mary was from Blackwater, on the Clare side of the Shannon just above Limerick. She married Patrick Minahan at Parteen in February 1853 and Ellen was baptised there that June. The next May they sailed from Liverpool on the Monsoon, with Ellen not yet one. Mary had at least five more children in Queensland."
 
 [picture]

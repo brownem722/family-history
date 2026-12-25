@@ -1,0 +1,21 @@
+name = "John Vivian"
+born = "1687"
+died = "1763"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "francis-vivian"
+mother = "christian-thomas"
+text = "John married Alice at Camborne in November 1715. Three separate transcripts of the register leave her surname blank. Their daughter Eleanor lived to 95."
+
+[picture]
+image = "camborne-church-2008.jpg"
+alt = "A long granite church with a battlemented tower"
+caption = "Camborne parish church in 2008. John was baptised at Camborne in January 1687."
+credit = "Rod Allday, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Camborne_Parish_Church_-_geograph.org.uk_-_1017183.jpg"
+
+[evidence]
+question = "Why do some lists give 1686?"
+answer = "Until 1752 the English year began in March. The clerk wrote 9 January 1686. We would call it 1687."
+sources = [["Baptism", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6959346"], ["Marriage to Alice, 1715", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1696244"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/4/19341.htm"]]

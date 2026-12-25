@@ -17,3 +17,7 @@ source = "https://commons.wikimedia.org/wiki/File:Westport_Quay_-_geograph.org.u
 question = "Why Regan, Rogan or Ryan?"
 answer = "On page 238 of the Dundee St Mary death register, entry 712, her name follows the initials for maiden surname. We read it as Regan. One index has Rogan and another Ryan. All three readings refer to the same entry, reported by Rose M. Linden."
 sources = [["Scottish death registers and their indexes","https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths"],["The family’s Dundee memorial","https://www.findagrave.com/memorial/257063882"]]
+
+[stops]
+status = "stuck"
+why = "The only clue to a home is Westport, where a daughter married. Its registers start in 1823 for marriages and 1845 for baptisms, too late for her birth. There were Regans in business in the town, but nothing links them to her."

@@ -1,0 +1,21 @@
+name = "Richard Bennetts"
+born = "1733"
+died = "1798"
+place = "Camborne and Gwennap, Cornwall"
+branch = "browne"
+standing = "strong"
+father = "francis-bennetts-1694"
+mother = "joan-gilbert"
+text = "Richard was a tinner. He signed his name when he married Anne Rowe at Camborne in January 1756. The family lived at Gwennap through the 1760s and later went back to Camborne."
+
+[picture]
+image = "camborne-church-2008.jpg"
+alt = "A long granite church with a battlemented tower"
+caption = "Camborne parish church in 2008. Richard and Anne married at Camborne in 1756."
+credit = "Rod Allday, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Camborne_Parish_Church_-_geograph.org.uk_-_1017183.jpg"
+
+[evidence]
+question = "Where do these dates come from?"
+answer = "The marriage is in the Camborne register. His baptism in July 1733 and burial in March 1798 are from the family reconstruction, which cites the registers."
+sources = [["Marriage, 1756", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1699677"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/6/660582.htm"]]

@@ -1,0 +1,23 @@
+name = "John Hehir"
+born = "about 1813"
+died = "1872"
+place = "Carrowreagh East, County Clare"
+branch = "browne"
+standing = "recorded"
+text = "John was a farmer at Carrowreagh East. Mary’s marriage in 1870 names him. The Kildysart priest baptised four of his other children between 1838 and 1851. He died in 1872, a year after his wife, and they are very probably the John Hehir and Mary Clancy Hehir on a gravestone at Kilfiddane. A priest put it up, the Very Reverend M. A. Hehir, who was probably their son Martin."
+
+[picture]
+image = "labasheeda-quay.jpg"
+alt = "A quay across green fields, on a wide estuary"
+caption = "Labasheeda Quay on the Shannon in 2010, a few miles from Carrowreagh."
+credit = "Graham Horn, CC BY-SA 2.0"
+source = "https://commons.wikimedia.org/wiki/File:Labasheeda_Quay_-_geograph.org.uk_-_1866125.jpg"
+
+[evidence]
+question = "Is it the right gravestone?"
+answer = "Very probably. They are the only John Hehir and Mary Clancy in the Kildysart registers. James, on the same stone, has the name of a son baptised in 1846. The stone doesn’t give a townland. In 1824 a John, an Edmond and a Denis Hehir paid tithes at Carrareagh, and that John could be an older relative."
+sources = [["The gravestone at Kilfiddane, no. 124", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/graveyard-inscriptions/kilfiddane-graveyard-labasheeda/transcription/"], ["Mary’s marriage, 1870", "https://www.irishgenealogy.ie/view/?record_id=cima-2724985"], ["The Kildysart baptisms", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-baptism-records-for-kildysart-parish-1829-1880/"], ["The tithe list, 1824", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/tithe-applotment-books-1820s-1840s/parish-of-kilfidane/"]]
+
+[stops]
+status = "closed"
+why = "Kildysart’s baptisms start in July 1829 and Kilfiddane’s in 1868. Both are too late. His gravestone doesn’t name his parents."

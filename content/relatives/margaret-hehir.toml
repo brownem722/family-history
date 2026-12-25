@@ -1,0 +1,13 @@
+name = "Margaret Hehir"
+born = "1845"
+died = ""
+place = "Carrowreagh, County Clare"
+past = true
+father = "john-hehir"
+mother = "mary-clancy"
+text = "Margaret was baptised on 12 June 1845 and married from Carrowreagh East in 1874."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The Kildysart baptisms and the Kilfiddane marriages."
+sources = [["The Kildysart baptisms", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-baptism-records-for-kildysart-parish-1829-1880/"], ["Kilfiddane marriages by bride", "https://clarelibraries.ie/localstudies/genealogy-and-family-history/births-marriages-deaths/births-baptisms-marriages-deaths/rc-marriage-records-for-kilfiddane-parish-by-bride/"]]

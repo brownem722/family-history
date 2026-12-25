@@ -1,0 +1,17 @@
+name = "Anne John"
+born = ""
+died = ""
+place = "Illogan, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Anne married Edward Dunn at Illogan in 1729. John was her own surname, and she gave it, or the name of somebody in the family, to a son."
+
+[evidence]
+question = "What names her?"
+answer = "The marriage register. Her son’s baptism gives only Edward."
+sources = [["Edward Dunn’s marriage, in the index", "https://www.cornwall-opc-database.org/search-database/marriages/index.php?year_from=1715&year_to=1740&parish=&forename1=Edw&surname1=Dun&t=marriages&bf=Search"]]
+
+[stops]
+status = "stuck"
+why = "John was a common surname in west Cornwall. The marriage entry doesn’t name her parents, and we found nothing that does."

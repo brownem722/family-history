@@ -1,0 +1,12 @@
+name = "Thomas Moore"
+born = "1866"
+died = "1874"
+place = "Queensland"
+father = "thomas-moore"
+mother = "mary-lawless"
+text = "Thomas was named after his father. He died on 12 July 1874, aged seven."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His birth and death entries, 1874/C/261 for the death."
+sources = [["The Queensland index", "https://www.familyhistory.bdm.qld.gov.au/"]]

@@ -1,0 +1,16 @@
+name = "John Thomas"
+born = ""
+died = "1675"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "John died in 1675 and left his daughter Christian £20. That was several years’ wages for a servant."
+
+[evidence]
+question = "What do we know about him?"
+answer = "Only his daughter’s baptism in 1658 and his will."
+sources = [["Christian in the family reconstruction", "https://www.thesignsofthetimes.com.au/4/69084.htm"]]
+
+[stops]
+status = "stuck"
+why = "There were too many men called John Thomas in Camborne in the early 1600s to say which was which."

@@ -1,0 +1,13 @@
+name = "Sarah Ann Moore"
+born = "1864"
+died = "1947"
+married = "Naylor"
+place = "Bundaberg"
+father = "thomas-moore"
+mother = "mary-lawless"
+text = "Sarah Ann kept the Young Australian Hotel in North Bundaberg. Her elder sister Mary Jane kept the Exchange at Mount Perry."
+
+[evidence]
+question = "Where does this come from?"
+answer = "Her mother’s obituary calls her Mrs Naylor of the Young Australian Hotel. Her death entry names Thomas Moore and Mary Lawless."
+sources = [["Mary’s obituary, 1915", "https://trove.nla.gov.au/newspaper/article/216920675"], ["Her death entry, 1947", "https://www.familyhistory.bdm.qld.gov.au/details/27e59a7c921a2db31bc18f6b5d91ba3e457ed4118c6833a57a8a831bc9c2eca6"]]

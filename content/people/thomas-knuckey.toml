@@ -1,0 +1,17 @@
+name = "Thomas Knuckey"
+born = ""
+died = ""
+place = "Wendron and Stithians, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+text = "Thomas came from Wendron and married Jane Oppy of Stithians at Helston in May 1754. They both made marks. Their children were baptised at Stithians, and James was the one born in 1769."
+
+[evidence]
+question = "What names him?"
+answer = "James’s baptism in June 1769 names Thomas and Jane. Theirs is the only marriage of a Thomas and a Jane that fits. The clerk at Helston spelled the name Knockey, which is why it was hard to find."
+sources = [["Marriage at Helston, 1754", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1676550"], ["James’s baptism, 1769", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7968512"]]
+
+[stops]
+status = "stuck"
+why = "Two boys called Thomas Knuckey could be him. One was baptised at Wendron in 1734, son of Thomas and Ursula, and the other at Stithians in 1727, son of Hugh and Elizabeth. Wendron fits the marriage entry and Hugh fits the names of his children. We found nothing that decides it."

@@ -1,0 +1,13 @@
+name = "Margaret Elliott"
+born = "1834"
+died = ""
+place = "County Tyrone and New South Wales"
+past = true
+father = "james-elliott"
+mother = "jane-irwin"
+text = "Margaret was 18 when she came on the Agincourt."
+
+[evidence]
+question = "Where does this come from?"
+answer = "The passenger list and the Kilskeery register. We haven’t followed her after the ship."
+sources = [["The Kilskeery baptisms", "https://www.igp-web.com/IGPArchives/ire/fermanagh/churches/kilskeery-bap.html"], ["Agincourt list, single women", "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11718774"]]

@@ -1,0 +1,17 @@
+name = "Mary Minahan"
+born = ""
+died = ""
+place = "Blackwater, Parteen, County Clare"
+branch = "obrien"
+standing = "recorded"
+past = true
+text = "Mary is on the immigration list as Patrick’s mother, living in Clare in August 1854. Her son, his wife and their baby had just landed at Moreton Bay."
+
+[evidence]
+question = "What was her maiden name?"
+answer = "We don’t know. The list gives only Mary."
+sources = [["Patrick’s marriage at Parteen, 1853", "https://registers.nli.ie/pages/vtls000634993_008"]]
+
+[stops]
+status = "waiting"
+why = "Her son Patrick’s death certificate, from Queensland in 1902, might give her maiden name. We’ve read every Parteen baptism from 1831 to 1850 and found no other child of hers."

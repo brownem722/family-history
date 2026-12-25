@@ -1,0 +1,17 @@
+name = "Catherine Irwin"
+born = ""
+died = ""
+place = "Dergany, Dromore, County Tyrone"
+branch = "robson"
+standing = "recorded"
+past = true
+text = "Jane named her mother as Catherine when she landed in 1854, and said she was dead. Jane had called one of her own daughters Catherine."
+
+[evidence]
+question = "Catherine or Margaret?"
+answer = "The index of Jane’s death in 1885 says Margaret. That came from somebody else after she died. The immigration list came from Jane herself, so we’ve followed it."
+sources = [["Jane’s immigration entry, on her daughter’s page", "https://www.wikitree.com/wiki/Elliott-16351"], ["Jane’s death entry, 1885", "https://www.wikitree.com/wiki/Irwin-1249"]]
+
+[stops]
+status = "closed"
+why = "The Church of Ireland registers for Dromore were destroyed in Dublin, and what survives starts in 1874. Her marriage and baptism would have been in them. Some trees call her Cunningham, but no record does."
