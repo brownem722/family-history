@@ -189,6 +189,16 @@ route = [[1.15, 51.52], [1.6, 51.59], [1.94, 51.48], [1.65, 51.13], [1.21, 50.76
 
 # Stories. "file" makes the card live; without it the card shows as still being written. "both = true" puts a story on both sides.
 [[story]]
+file = "everybody"
+both = true
+go = "Pick a year"
+image = "card-everybody.jpg"
+alt = "Two maps in pink and blue with coloured dots, the old countries and eastern Australia"
+title = "Where was everybody?"
+who = "Ninety-two people, 1560 to 1965"
+text = "Two maps and a slider. Pick a year and see where every ancestor we can place was living."
+
+[[story]]
 file = "blood-and-dysentery"
 both = true
 go = "Open the map"

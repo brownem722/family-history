@@ -440,6 +440,56 @@ def wounds(s):
 <div><figure><img src="static/img/{m["image"]}" alt="{e(m["alt"])}" loading="lazy"><figcaption>{e(m["credit"])}</figcaption></figure>{paras(m["text"])}<a class="more" href="{m["story"]}.html">Read: {e(stories[m["story"]]["title"])}</a></div></details></li>''' for i, m in enumerate(s['hurt'], 1))
     return out
 
+# ---------- the year map: who was where ----------
+WINDOWS = {'old': (-14, 48.9, 14.5, 58.4), 'new': (134.5, -39.6, 159, -15.2)}   # west, south, east, north
+JUMPS = [(1570, 'A wedding at Camborne'), (1774, 'The Tyne and Hjørring'), (1841, 'The first ship'), (1854, 'Three ships in a year'), (1885, 'Gold at Ravenswood'), (1915, 'Gallipoli'), (1942, 'Milne Bay'), (1965, 'The end of the map')]
+def whereabouts(s):
+    if s['template'] != 'everybody': return {}
+    w = read(ROOT / 'content/whereabouts.toml'); places = w['place']; first, final = w['range']; folk, news = [], {}
+    if odd := (set(w['stops']) | set(w['missing'])) ^ set(people): sys.exit(f'whereabouts.toml and people/ disagree about {odd}')
+    listed = [(i, people[i]['name'], people[i]['branch'], f'tree.html#{i}', t) for i, t in w['stops'].items()] + [('', x['name'], 'browne', 'two-goats.html', x['stops']) for x in w['early']]
+    for i, name, branch, href, stops in listed:
+        put, until, was = [], 9999, ''; born = str(people[i]['born'])[-4:] if i else ''
+        for t in stops:
+            m = re.fullmatch(r'(\d{4}) ([a-z]+)(\??)(?:, (.+))?', t)
+            if not m or m[2] not in (*places, 'end', 'last', 'gap'): sys.exit(f'whereabouts.toml: {name}: {t}')
+            y, p, guess, say = int(m[1]), m[2], bool(m[3]), m[4]
+            if put and y < put[-1][0]: sys.exit(f'whereabouts.toml: {name}: {y} is out of order')
+            if p in ('end', 'last'): until = y
+            else: put.append([y, '' if p == 'gap' else p, int(guess)])
+            if i and p == 'end' and people[i]['died'][-4:] != str(y): sys.exit(f'whereabouts.toml: {name} died in {people[i]["died"]}, not {y}')
+            if say == '.': pass
+            elif say: news.setdefault(y, []).append([2, say])
+            elif p == 'end': news.setdefault(y, []).append([1, f'{name} dies.'])
+            elif p == 'last': pass
+            elif len(put) == 1: news.setdefault(y, []).append([1, f'{name} is born{", at sea" if p == "sea" else " in " + places[p][1] if places[p][0] == "old" or p in ("sydney", "cairns", "ravenswood", "ballarat") else ""}.'])
+            else: news.setdefault(y, []).append([2, f'{name} is now in {places[p][1]}.'])
+            was = p
+        folk.append({'n': name, 'b': branch, 'h': href, 's': put, 'e': until})
+    news = {y: [t for _, t in sorted(v, key=lambda x: -x[0])] for y, v in news.items() if first <= y <= final}
+    def at(f, y):
+        now = [x for x in f['s'] if x[0] <= y]; return now[-1][1] if now and y <= f['e'] else ''
+    old, away = [], []
+    for y in range(first, final + 1):
+        here = ['away' if p == 'france' else places[p][0] for f in folk if (p := at(f, y))]; old.append(here.count('old')); away.append(len(here) - here.count('old'))
+    whereabouts.census = dict(zip(range(first, final + 1), zip(old, away)))
+    if '--census' in sys.argv: print({y: v for y, v in whereabouts.census.items() if y % 10 == 0 or 1850 < y < 1890}, len(folk))
+    top = max(max(old), max(away)); step = 1000 / (final - first)
+    area = lambda v, up: 'M0 30' + ''.join(f'L{k * step:.1f} {30 - up * n / top * 29:.1f}H{(k + 1) * step:.1f}' for k, n in enumerate(v)) + 'V30Z'
+    d = plate('oceans'); lon0, lat0, kx, ky = d['proj']; out = {}
+    for k, (we, so, ea, no) in WINDOWS.items():
+        x0, y0, x1, y1 = (we - lon0) * kx, (lat0 - no) * ky, (ea - lon0) * kx, (lat0 - so) * ky; keep = ''
+        for piece in re.findall(r'M[^M]+', d['land']):
+            q = [(float(a), float(b)) for a, b in re.findall(r'(-?[\d.]+) (-?[\d.]+)', piece)]
+            if q and max(a for a, _ in q) > x0 and min(a for a, _ in q) < x1 and max(b for _, b in q) > y0 and min(b for _, b in q) < y1: keep += piece
+        out['land_' + k] = keep; out['box_' + k] = f'{x0:.1f} {y0:.1f} {x1 - x0:.1f} {y1 - y0:.1f}'
+        out['names_' + k] = ''.join(f'<span class="yr-spot to-{way}" data-place="{p}" style="left:{(lon - we) / (ea - we) * 100:.2f}%;top:{(no - lat) / (no - so) * 100:.2f}%"><b>{e(t)}</b></span>' for p, (m, t, lon, lat, way) in places.items() if m == k)
+    tray = ''.join(f'<div class="yr-spot to-right" data-place="{p}"><b>{e(v[1])}</b></div>' for p, v in places.items() if v[0] == 'away')
+    data = {'first': first, 'final': final, 'folk': folk, 'news': news, 'places': {p: v[1] for p, v in places.items()}}
+    return {**out, 'tray': tray, 'first': first, 'final': final, 'census': f'<path class="c-old" d="{area(old, 1)}"/><path class="c-new" d="{area(away, -1)}"/>',
+            'jumps': ''.join(f'<button type="button" data-year="{y}"><b>{y}</b> {e(t)}</button>' for y, t in JUMPS), 'whereabouts': json.dumps(data, ensure_ascii=False).replace('</', '<\\/'),
+            'moves': ''.join(f'<li><b>{y}</b> {e(" ".join(news[y]))}</li>' for y in sorted(news))}
+
 for n, s in stories.items():
     svg, V = stage(s) if s.get('step') else ('', {}); known = set(layers) if s.get('milne') else set(); known |= {l['id'] for l in s.get('layer', [])}
     steps = ''
@@ -480,7 +530,7 @@ for n, s in stories.items():
     other = next((x for x in cards[k + 1:] + cards[:k] if not side or x.get('side', side) == side), None)
     onward = f'<p class="onward">Next story: <a href="{other["file"]}.html">{e(other["title"])}</a></p>' if other else ''
     page(n + '.html', s['template'] + '.html', f'{s["title"]} · {(site["side"][side] if side else site)["title"]}', s['standfirst'], s['look'], side, entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
-         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], **wounds(s), **{'note_' + x['id']: know(x) for x in s.get('note', [])})
+         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], **wounds(s), **whereabouts(s), **{'note_' + x['id']: know(x) for x in s.get('note', [])})
 
 # ---------- transcripts ----------
 def inline(t):

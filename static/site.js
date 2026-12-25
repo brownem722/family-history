@@ -199,3 +199,38 @@ if (tags.length) {
   if (location.hash.startsWith('#hurt-') && $(location.hash)) $(location.hash).open = true;
   light();
 }
+
+// The year map: a dot for each person, which slides to wherever they were
+const atlas = $('.everybody');
+if (atlas) {
+  const { first, final, folk, news, places } = JSON.parse($('#whereabouts').textContent);
+  const slide = $('#slide'), play = $('#play'), pair = $('.yr-sheetpair', atlas), layer = $('.yr-dots', atlas), list = $('.yr-roll dl', atlas), says = $('.yr-news', atlas);
+  const spots = Object.fromEntries($$('.yr-spot', atlas).map(s => [s.dataset.place, s]));
+  const years = Object.keys(news).map(Number).sort((a, b) => a - b);
+  let year = 0, timer = 0;
+  folk.forEach(f => { f.dot = document.createElement('i'); f.dot.className = f.b; f.dot.textContent = f.b[0].toUpperCase(); f.dot.title = f.n; f.dot.onclick = () => { location.href = f.h; }; layer.append(f.dot); });
+  const now = (f, y) => y > f.e ? null : f.s.findLast(s => s[0] <= y) ?? null;
+  const show = y => {
+    year = Math.min(final, Math.max(first, y)); slide.value = year; $('#year').value = year; $('.yr-roll .y', atlas).textContent = year; slide.setAttribute('aria-valuetext', year);
+    const box = pair.getBoundingClientRect(), size = box.width < 700 ? 13 : 17, groups = {};
+    folk.forEach(f => { const s = now(f, year); if (s && s[1]) (groups[s[1]] ??= []).push([f, s]); else f.dot.classList.remove('on'); });
+    for (const [p, el] of Object.entries(spots)) {
+      const g = groups[p] ?? []; el.classList.toggle('on', g.length > 0);
+      const r = el.getBoundingClientRect(), tray = !!el.closest('.yr-tray'), way = el.classList.contains('to-left') ? -1 : 1, across = tray ? Math.max(3, Math.floor((r.width - 12) / size)) : 6;
+      const x0 = r.left - box.left + (tray ? size / 2 + 8 : 0), y0 = r.top - box.top + (tray ? 38 : 0);
+      g.forEach(([f, s], i) => { const x = x0 + way * (i % across) * size, y = y0 + Math.floor(i / across) * size; f.dot.classList.toggle('unsure', !!s[2]); f.dot.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; f.dot.classList.add('on'); });
+    }
+    list.replaceChildren(...Object.entries(places).filter(([p]) => groups[p]).map(([p, t]) => {
+      const d = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = t;
+      groups[p].forEach(([f, s]) => { const a = document.createElement('a'); a.href = f.h; a.className = f.b; a.textContent = f.n + (s[2] ? ' (probably)' : ''); dd.append(a); }); d.append(dt, dd); return d; }));
+    const last = years.findLast(v => v <= year), h = document.createElement('h2'); h.textContent = last ?? ''; says.classList.toggle('earlier', last !== year);
+    says.replaceChildren(h, ...(news[last] ?? []).map(t => { const p = document.createElement('p'); p.textContent = t; return p; }));
+  };
+  const stop = () => { clearTimeout(timer); timer = 0; play.textContent = 'Play'; };
+  const tick = () => { if (year >= final) return stop(); show(year + 1); timer = setTimeout(tick, news[year] ? 650 + 260 * news[year].length : 70); };
+  play.onclick = () => { if (timer) return stop(); if (year >= final) show(first); play.textContent = 'Pause'; timer = setTimeout(tick, 200); };
+  slide.oninput = () => { stop(); show(+slide.value); };
+  $$('[data-year]', atlas).forEach(b => b.onclick = () => { stop(); show(+b.dataset.year); pair.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' }); });
+  addEventListener('resize', () => show(year)); document.fonts?.ready.then(() => show(year));
+  show(+location.hash.slice(1) || 1854);
+}

@@ -1,0 +1,22 @@
+<main id="main">
+<header class="yr-when"><h1>$heading</h1><p>$standfirst</p></header>
+<section class="everybody" aria-label="Map of where everybody was, by year">
+<div class="yr-dial"><output id="year" for="slide">1854</output><button id="play" type="button">Play</button>
+<div class="yr-run"><svg viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true">$census</svg><input id="slide" type="range" min="$first" max="$final" value="1854" aria-label="Year"></div>
+<p class="yr-runkey"><span>$first</span><span class="k-old">In the old countries</span><span class="k-new">In Australia, at sea or at war</span><span>$final</span></p></div>
+<div class="yr-sheetpair">
+<div class="yr-chartlet old"><svg viewBox="$box_old" preserveAspectRatio="none" aria-hidden="true"><path d="$land_old"/></svg>$names_old</div>
+<div class="yr-tray">$tray</div>
+<div class="yr-news" aria-live="polite"></div>
+<div class="yr-chartlet new"><svg viewBox="$box_new" preserveAspectRatio="none" aria-hidden="true"><path d="$land_new"/></svg>$names_new</div>
+<div class="yr-dots" aria-hidden="true"></div>
+</div>
+<div class="yr-jumps"><h2>Go to a year</h2><p>$jumps</p></div>
+<div class="yr-roll"><h2>Who was where in <span class="y">1854</span></h2><dl></dl></div>
+<script type="application/json" id="whereabouts">$whereabouts</script>
+</section>
+<div class="after">$after</div>
+<details class="yr-allmoves"><summary>Every move, year by year</summary><ul>$moves</ul></details>
+<section class="ask"><h2>Can you help?</h2><ul>$questions</ul></section>
+<section class="sources"><h2>Where this comes from</h2><ul>$sources</ul></section>
+</main>

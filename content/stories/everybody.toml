@@ -1,0 +1,58 @@
+# The year map. The people and places are in content/whereabouts.toml; build.py turns them into dots.
+title = "Where was everybody?"
+standfirst = "Pick a year and see where our ancestors were, from a farm in Cornwall in 1560 to Queensland in 1965."
+person = "william-robson"
+template = "everybody"
+look = "atlas"
+
+[[after]]
+title = "It took ninety years"
+text = """
+In 1840 every one of them we can place was in Cornwall, Clare, Westmeath, Mayo, Tyrone, Jutland or on the Tyne. The next year the Robsons sailed on the [[Emerald Isle|another-wallsend]].
+
+By 1860 the scales had tipped, and more were in Australia than at home. That isn’t only ships. Children had been born there, and the old people left behind in Camborne and Clare were dying.
+
+The last to come was John Francis Browne in 1905. The last to stay was his mother, Mary, on the farm at Clonross. She died in September 1931, and after that the map of the old countries is empty.
+"""
+
+[[after]]
+title = "Passing in the street"
+text = """
+For most of these years the four families didn’t know the others existed. The map shows how close they came.
+
+In 1902 Thomas Guthrie was keeping the peace in Aramac. Thirty years later Daniel O’Brien was inspecting factories from Longreach, the next big town down the road. In 1915 a Browne and two Robsons were all at Gallipoli, and one of the Robsons [[came home on the same ship|same-ship]] as Browne. In August 1942 Edwin Robson was shot at Milne Bay. John Browne arrived there thirteen months later.
+
+The families didn’t join up until a daughter and a son of theirs married. That is after the map ends.
+"""
+
+[[after]]
+title = "What a dot means"
+text = """
+Each dot is somebody we descend from. Brothers, sisters and children aren’t here, or the maps would be black.
+
+A dot turns up at the first record we have of a person and goes out at the last. In between we have left people where they were until a record says they moved, so a dot can be a few years late. A hollow dot is our best guess.
+
+The four letters are the four families: Robson, O’Brien, Browne and Svendsen.
+"""
+know = "Who is missing?"
+how = "Five people in the tree have no date and place we can pin together: Edward and Mary Canning’s four parents, somewhere in Ireland, and Thomas Moore, somewhere in Queensland. Everybody before 1720 is Cornish because that is where the parish registers survive and somebody has worked through them. The others had ancestors too. We just can’t see them."
+
+[[question]]
+ask = "Where was Cecil Robson between 1923 and 1949?"
+why = "He gave his sister away in Sydney, and the next we know he is dying in Melbourne with a new family."
+[[question]]
+ask = "Where did the O’Briens live between 1911 and 1932?"
+why = "Daniel was moved around Queensland as a policeman and then an inspector. We think Gympie, Bundaberg and perhaps Warwick."
+[[question]]
+ask = "When did Annie O’Mara leave Clare?"
+why = "She was born there in 1866 and married in Queensland in 1892. We haven’t found her ship."
+
+[[source]]
+label = "The family tree, where each person’s records are set out"
+url = "tree.html"
+[[source]]
+label = "Two goats and a kid, for everybody before 1720"
+url = "two-goats.html"
+[[source]]
+label = "Coastlines from Natural Earth, public domain"
+url = "https://www.naturalearthdata.com/"

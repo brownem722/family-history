@@ -1,0 +1,180 @@
+# Who was where, for the year map (everybody.html). One line per person, by the id of their file in people/.
+# Each stop is "year place, what happened". Leave the text off and the page writes a plain line; "." says nothing (someone else's line covers it).
+# "place?" is an inference and draws a hollow dot. "gap" hides them until the next stop. Last stop: "year end" for a death, "year last" for the last record.
+# Someone with no last stop was still alive in 1965. Undated people are left out.
+range = [1560, 1965]
+missing = ["patrick-canning", "bridget-burns", "thomas-canning", "mary-regan", "thomas-moore"]
+
+[place]   # map, name, longitude, latitude, which way the dots run
+cornwall = ["old", "Cornwall", -5.2, 50.25, "right"]
+clare = ["old", "Clare", -9.4, 52.75, "right"]
+westmeath = ["old", "Westmeath", -7.5, 53.4, "left"]
+mayo = ["old", "Mayo", -9.6, 53.95, "right"]
+tyrone = ["old", "Tyrone", -7.2, 54.65, "left"]
+tyne = ["old", "Tyneside", -1.6, 55.0, "left"]
+dundee = ["old", "Fife and Dundee", -2.95, 56.4, "left"]
+hjorring = ["old", "Hjørring", 9.98, 57.46, "left"]
+france = ["old", "Western Front", 2.8, 50.0, "right"]
+burra = ["new", "South Australia", 138.9, -33.7, "left"]
+ballarat = ["new", "Ballarat", 143.9, -37.5, "left"]
+melbourne = ["new", "Melbourne", 144.95, -38.55, "right"]
+cobar = ["new", "Cobar", 145.8, -31.5, "right"]
+hillend = ["new", "Lithgow and Hill End", 149.6, -33.1, "left"]
+manning = ["new", "Manning River", 152.5, -31.9, "left"]
+hunter = ["new", "Hunter River", 151.75, -32.7, "left"]
+sydney = ["new", "Sydney", 151.2, -33.87, "left"]
+illawarra = ["new", "Illawarra", 150.87, -34.6, "left"]
+downs = ["new", "Darling Downs", 151.7, -28.3, "left"]
+brisbane = ["new", "Brisbane", 153.05, -27.45, "left"]
+gympie = ["new", "Gympie", 152.7, -26.35, "left"]
+maryborough = ["new", "Maryborough", 152.75, -25.95, "left"]
+mtperry = ["new", "Mount Perry", 151.6, -25.25, "left"]
+bundaberg = ["new", "Bundaberg", 152.4, -24.55, "left"]
+copperfield = ["new", "Copperfield", 147.6, -22.8, "left"]
+aramac = ["new", "Aramac and Longreach", 144.8, -23.2, "left"]
+ravenswood = ["new", "Ravenswood", 146.9, -20.1, "left"]
+cairns = ["new", "Cairns and Mossman", 145.8, -16.9, "left"]
+sea = ["away", "At sea", 0, 0, "right"]
+gallipoli = ["away", "Gallipoli", 0, 0, "right"]
+islands = ["away", "New Guinea and the islands", 0, 0, "right"]
+
+# People from “Two goats and a kid” who come before the tree starts. name, branch, story, stops
+[[early]]
+name = "John Vivian of Tolgarrick"
+stops = ["1560 cornwall?, .", "1569 end"]
+[[early]]
+name = "Margaret Vivian"
+stops = ["1560 cornwall?, .", "1605 end"]
+[[early]]
+name = "John Vivian, their son"
+stops = ["1570 cornwall, John Vivian marries Elizabeth Pendarves at Camborne. It is the oldest dated wedding on the tree.", "1573 last, ."]
+[[early]]
+name = "Elizabeth Pendarves"
+stops = ["1570 cornwall, .", "1573 last, ."]
+[[early]]
+name = "John Vivian the younger"
+stops = ["1573 cornwall", "1610 end"]
+[[early]]
+name = "Elinor Vivian"
+stops = ["1598 cornwall, .", "1623 last, Elinor and her son Roger sell the farm at Tolgarrick for £80."]
+[[early]]
+name = "Roger Vivian"
+stops = ["1598 cornwall", "1656 end"]
+[[early]]
+name = "Ellen Bennett"
+stops = ["1623 cornwall, Ellen Bennett marries Roger Vivian.", "1626 last, ."]
+[[early]]
+name = "John Vivian of Roskear"
+stops = ["1626 cornwall", "1692 end"]
+[[early]]
+name = "Agnes Vivian"
+stops = ["1657 cornwall, .", "1707 end"]
+[[early]]
+name = "Edward Bennett"
+stops = ["1632 cornwall, Edward Bennett marries Avis Goldsworthy.", "1674 end, Edward Bennett dies. He leaves Avis two goats and a kid."]
+[[early]]
+name = "Avis Goldsworthy"
+stops = ["1632 cornwall, .", "1678 end"]
+[[early]]
+name = "Francis Vivian"
+stops = ["1657 cornwall", "1716 end"]
+[[early]]
+name = "Richard Bennett"
+stops = ["1662 cornwall", "1735 end"]
+[[early]]
+name = "Elizabeth Vivian"
+stops = ["1662 cornwall", "1743 end"]
+[[early]]
+name = "John Vivian, Eleanor’s father"
+stops = ["1686 cornwall", "1763 end"]
+[[early]]
+name = "Gilbert Bennetts"
+stops = ["1786 cornwall", "1818 end, Gilbert Bennetts falls from a ladder in Roskear Mine and is killed."]
+[[early]]
+name = "Mary Dunn"
+stops = ["1789 cornwall", "1815 end"]
+
+[stops]
+# Cornwall, and the mines
+eleanor-vivian = ["1721 cornwall", "1816 end"]
+william-bennetts-1720 = ["1720 cornwall", "1756 last, ."]
+william-bennetts-1756 = ["1756 cornwall", "1833 end"]
+william-bennetts-1784 = ["1784 cornwall", "1823 end"]
+james-bennetts = ["1810 cornwall", "1859 end"]
+mary-bennetts = ["1813 cornwall", "1858 end"]
+richard-knuckey = ["1822 cornwall", "1854 sea, The Knuckeys sail from Plymouth on the Lord Raglan with three girls.", "1855 burra", "1860 end, Richard Knuckey falls from his horse and drowns in a puddle at the Burra."]
+mary-ann-thomas = ["1829 cornwall", "1854 sea, .", "1855 burra, .", "1868 copperfield, Mary Ann goes north with the South Australian miners, and walks in from the coast.", "1880 cobar, .", "1883 sydney, .", "1919 end"]
+elizabeth-knuckey = ["1845 cornwall", "1854 sea, .", "1855 burra, .", "1861 ballarat, Elizabeth Knuckey marries William Bennett at Ballarat.", "1871 copperfield, .", "1880 cobar, .", "1883 sydney, .", "1900 end"]
+william-bennett = ["1835 cornwall", "1857 sea, William Bennett sails for Victoria, probably on the Turon.", "1858 ballarat, .", "1871 copperfield, By this year the Bennetts have come from Ballarat to the copper at Copperfield.", "1880 cobar, The Bennetts move again, to Cobar.", "1883 sydney, The whole tribe moves to Sydney.", "1885 ravenswood, William Bennett and John Moran go north to the gold at Ravenswood and build a hut.", "1922 end"]
+eliza-bennett = ["1862 ballarat", "1871 copperfield, .", "1880 cobar, .", "1883 sydney, .", "1885 ravenswood, .", "1942 cairns, .", "1942 end"]
+# Westmeath
+nicholas-moran = ["1836 westmeath, .", "1854 last, ."]
+bridget-donnellan = ["1836 westmeath, .", "1836 last, ."]
+patrick-moran = ["1836 westmeath", "1853 sea, Patrick Moran, about seventeen, leaves Westmeath for South Australia.", "1854 burra?, .", "1859 melbourne, Patrick Moran marries Ann Manny in Melbourne.", "1867 hillend, The Morans follow the railway and the mines into New South Wales.", "1880 cobar, .", "1885 ravenswood, .", "1911 end"]
+ann-manny = ["1835 westmeath", "1859 melbourne, .", "1867 hillend, .", "1880 cobar, .", "1885 ravenswood, .", "1916 end"]
+john-moran = ["1860 melbourne", "1867 hillend, .", "1880 cobar, .", "1885 ravenswood, .", "1931 end"]
+hazel-moran = ["1898 ravenswood", "1924 downs, .", "1925 cairns, Hazel takes over the Post Office Hotel at Mossman."]
+# Clare: the Brownes
+thomas-browne = ["1796 clare", "1884 end"]
+patrick-browne = ["1835 clare", "1909 end"]
+mary-hehir = ["1844 clare", "1931 end"]
+john-francis-browne = ["1886 clare", "1905 sea, John Francis Browne sails on the Orotava. He is the last of them to come.", "1906 ravenswood, .", "1915 gallipoli, John Francis Browne lands at Gallipoli in June.", "1916 brisbane, .", "1917 france, John Francis Browne goes to France as a tunneller.", "1919 ravenswood, John Francis Browne comes home. The family says he and Hazel eloped.", "1924 downs, .", "1925 cairns, .", "1948 brisbane, .", "1948 end"]
+john-browne = ["1924 downs", "1925 cairns, .", "1943 islands, John Browne goes to Milne Bay with the Air Force, thirteen months after Edwin Robson was shot there.", "1945 brisbane, .", "1946 cairns, .", "1950 last, John Browne marries Nancy Svendsen in Cairns."]
+# Clare: the Guthries and O’Maras
+ellen-oconnor = ["1805 clare", "1878 end"]
+john-guthrie = ["1819 clare", "1868 end"]
+jane-burke = ["1828 clare", "1879 end"]
+james-omara = ["1866 clare, .", "1868 last, ."]
+thomas-guthrie-elder = ["1841 clare", "1881 sea, The Guthries, we think, sail from Plymouth on the Glamis.", "1882 downs?, .", "1885 end"]
+catherine-maher = ["1841 clare", "1881 sea, .", "1882 downs?, .", "1890 last, ."]
+thomas-guthrie = ["1863 clare", "1881 sea, .", "1882 downs?, .", "1887 downs, Thomas Guthrie is sworn in as a policeman at Toowoomba.", "1902 aramac, Constable Guthrie is at Aramac. Some of the town wants him moved.", "1905 brisbane, The Guthries go to Cleveland, on Moreton Bay.", "1911 cairns, The Guthries go north to Cairns on the Wyreema.", "1943 end"]
+annie-omara = ["1866 clare", "1892 downs, Annie O’Mara marries Thomas Guthrie. We don’t know when she came out.", "1902 aramac, .", "1905 brisbane, .", "1911 cairns, .", "1940 end"]
+jane-guthrie = ["1896 downs", "1902 aramac, .", "1905 brisbane, .", "1911 cairns, ."]
+# Clare: the Monaghans
+patrick-monaghan = ["1829 clare", "1854 sea, Patrick and Mary Monaghan sail from Liverpool on the Monsoon with a baby.", "1855 brisbane, .", "1902 end"]
+mary-hickey = ["1830 clare", "1854 sea, .", "1855 brisbane, .", "1894 last, Mary Monaghan probably dies this year."]
+john-patrick-monaghan = ["1857 brisbane", "1883 mtperry, John Patrick Monaghan, station master at Mount Perry, marries Mary Jane Moore.", "1915 end"]
+mary-jane-moore = ["1883 mtperry, .", "1946 end"]
+mary-lawless = ["1911 bundaberg, .", "1915 last, Mary Moore of Bundaberg, born Lawless, very probably dies in June."]
+may-monaghan = ["1883 mtperry", "1911 gympie, May Monaghan marries Constable O’Brien of Gympie, with the breakfast at her grandmother’s in Bundaberg.", "1922 bundaberg?, .", "1932 brisbane, .", "1961 end"]
+# The Manning River
+john-barry = ["1843 hunter, .", "1849 manning, The Barrys move from the Hunter to the Manning, where there are hardly any houses.", "1850 last, ."]
+bridget-barry = ["1843 hunter", "1849 manning, .", "1924 end"]
+james-obrien = ["1916 manning, .", "1924 last, ."]
+daniel-obrien = ["1911 gympie, .", "1922 bundaberg?, Daniel O’Brien is fishing champion of the Burnett River.", "1932 aramac, Daniel O’Brien is posted to Longreach. The family stays in Brisbane.", "1935 brisbane, .", "1937 brisbane, Daniel O’Brien leads his party to Carnarvon Gorge.", "1965 end"]
+eileen-obrien = ["1915 gympie?", "1922 bundaberg?, .", "1932 brisbane, .", "1936 brisbane, Lila O’Brien marries Edwin Robson at New Farm.", "1950 downs, .", "1965 end"]
+# Tyneside and Tyrone
+matthew-morris = ["1774 tyne, .", "1774 last, ."]
+eleanor-morris = ["1774 tyne", "1795 last, ."]
+william-robson-pitman = ["1795 tyne, .", "1795 last, ."]
+matthew-robson = ["1794 tyne", "1860 illawarra, Matthew Robson, 65, has followed his son out, and marries for the third time.", "1884 end"]
+margaret-miller = ["1793 tyne", "1825 end"]
+ann-veitch = ["1816 tyne", "1841 sea, .", "1842 hunter, .", "1853 end"]
+william-robson = ["1817 tyne", "1841 sea, The Robsons sail for Sydney on the Emerald Isle. They are the first to come.", "1842 hunter, The Robsons go up to the Newcastle pits.", "1857 illawarra, William Robson opens a coal mine on Mount Keira.", "1888 end"]
+matthew-emerald-robson = ["1841 sea, Matthew Emerald Robson is born on the ship, eight days out.", "1842 hunter, .", "1857 illawarra, .", "1893 sydney?, .", "1899 illawarra, .", "1899 end"]
+james-elliott = ["1839 tyrone, .", "1839 last, ."]
+jane-irwin = ["1810 tyrone", "1854 sea, Jane Elliott follows her daughters on the Lady Elgin.", "1855 sydney?, .", "1885 end"]
+anne-elliott = ["1839 tyrone", "1852 sea, Anne Elliott, 13, arrives on the Agincourt with two sisters and goes into quarantine.", "1853 sydney?, .", "1859 illawarra, Anne Elliott marries Matthew Emerald Robson at Wollongong.", "1893 sydney?, .", "1916 end"]
+edwin-arthur-robson = ["1871 illawarra", "1893 sydney, Edwin Arthur Robson marries Matilda Riley at the cathedral.", "1915 gallipoli, Edwin Arthur Robson and his son Cecil are both sent to Gallipoli. Cecil is shot.", "1916 france, .", "1919 sydney, .", "1937 end"]
+matilda-riley = ["1868 sydney"]
+cecil-robson = ["1894 sydney", "1915 gallipoli, .", "1916 sydney, .", "1923 sydney, Cecil gives his sister away at Ryde. Then we lose him for twenty-six years.", "1924 gap, .", "1949 melbourne, .", "1949 end"]
+alice-goldsmith = ["1912 sydney, Alice Goldsmith marries Cecil Robson.", "1943 last, ."]
+edwin-robson = ["1912 sydney", "1936 brisbane, .", "1942 islands, Edwin Robson is shot at Milne Bay.", "1943 brisbane, .", "1945 islands, Edwin Robson is on Bougainville when the Japanese surrender there.", "1946 brisbane, .", "1950 downs, Edwin and Lila have moved to Toowoomba."]
+# Denmark
+jens-koch = ["1733 hjorring", "1804 end"]
+kirsten-larsdatter = ["1736 hjorring", "1803 end"]
+niels-svendsen = ["1745 hjorring", "1833 end"]
+christiane-koch = ["1764 hjorring", "1828 end"]
+bodil-henriksdatter = ["1777 hjorring", "1849 end"]
+christen-moltsen = ["1779 hjorring", "1857 end"]
+ingeborg-jensdatter = ["1791 hjorring", "1879 end"]
+svend-nielsen = ["1795 hjorring", "1833 end"]
+kirstine-molsen = ["1816 hjorring", "1859 last, ."]
+jens-svendsen = ["1819 hjorring", "1891 end"]
+henry-svendsen = ["1856 hjorring", "1882 sea, Henry Svendsen leaves Denmark, alone.", "1883 maryborough, Henry Svendsen lands at Maryborough.", "1884 cairns, Henry Svendsen is in Cairns.", "1937 end"]
+# Mayo, Fife, Dundee
+edward-canning = ["1820 mayo?, .", "1846 mayo, Edward and Mary Canning marry at Westport, in the second year of the famine.", "1854 dundee, The Cannings are in Scotland, hawking goods from town to town.", "1875 end"]
+mary-canning = ["1826 mayo?, .", "1846 mayo, .", "1854 dundee, .", "1887 sea, Mary Canning, about sixty, takes her granddaughter Maria out to Queensland.", "1888 cairns?, .", "1890 dundee, Mary Canning is home in Dundee.", "1891 end"]
+honoria-canning = ["1854 dundee", "1885 sea, Honoria Canning and her sister sail on the Cloncurry.", "1886 cairns, Honoria Canning marries Henry Svendsen.", "1923 end"]
+carl-svendsen = ["1893 cairns"]
+nancy-svendsen = ["1925 cairns", "1950 last, ."]
