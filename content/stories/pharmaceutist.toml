@@ -1,0 +1,213 @@
+title = "Popular pharmaceutist"
+standfirst = "Nancy Svendsen left school with seven As, trained as a pharmacist in Brisbane during the war, and then married a bank manager who was moved from town to town. Her family remembers her running pharmacies in the places they went."
+person = "nancy-svendsen"
+template = "life"
+look = "life"
+
+[[after]]
+title = "Seven As"
+text = """
+Ann Therese Svendsen was born in Cairns on 23 October 1925, and was Nancy or Nance to everyone. Her grandfather [[Henry|estd-1884]] had come from Denmark and built up the town’s furniture and undertaking firm. Her father [[Carl|hms]] ran its factory. She was the third of four girls: Rona, Thyra, Nancy and Moira.
+
+She first appears in the Cairns Post at five, at a birthday party with Thyra. The next year she was at St Monica’s children’s festival in white crêpe de Chine.
+
+The family could afford to send the girls away to school. Nancy went to All Hallows’ Convent in Brisbane, about 1,700 kilometres by rail from home. In January 1941 the Telegraph printed the results of the Junior public examination, which was taken at about fifteen. Nancy had eight subjects. She got a B in English and an A in everything else: French, German, arithmetic, algebra, geometry, bookkeeping, and shorthand and typing.
+
+In the same list, from the same school, is Thea M. Astley. She became one of Australia’s best-known novelists and won the Miles Franklin Award four times. The two girls were born two months apart.
+"""
+ledger_title = "Junior, All Hallows’, 1940"
+ledger = [["A", "French"], ["A", "German"], ["A", "arithmetic"], ["A", "algebra"], ["A", "geometry"], ["A", "bookkeeping"], ["A", "stenotyping"], ["B", "English"]]
+know = "How do we know these are her results?"
+how = "The papers list her as “Svendsen, Ann T.” under All Hallows’. Subjects are printed as numbers, with a key. We have found no Senior result, so she may have gone from Junior straight into pharmacy, which was allowed."
+
+[[after]]
+title = "The first women"
+text = """
+Nancy was not the first woman in Queensland to study pharmacy. That happened about fifty years earlier, and it was hard going.
+
+To become a chemist you passed a preliminary examination, then found a chemist who would take you as an apprentice. In December 1894 a letter in the Brisbane Courier described what happened to the first girls who tried. The first to pass couldn’t find anybody to take her, and gave up. The second waited six months, and only got a place through a relative who was a doctor. The Children’s Hospital committee said she could study there, but so many obstructions were put in her way that the permission was withdrawn. The third was apprenticed to her own father.
+
+In October 1900 two women passed the final examination, Caroline Noble and Mary Fitzgibbon. They were the first to qualify in Queensland. One was a chemist’s sister and the other a chemist’s daughter. In 1909 a Miss W. A. Wilson opened a shop at Mount Chalmers, near Rockhampton, and was reported to be the first woman in the State with a chemist’s business of her own.
+"""
+
+[[after]]
+title = "Wanted for the war"
+text = """
+Forty years later there were still not many. When the final results came out in November 1940, eleven people had passed and three were women.
+
+The war changed that. Men had joined up, and in September 1942 women who were chemists or pharmacy students were put on a list of those who normally couldn’t join the services, along with doctors, nurses and teachers. They were needed where they were. In June 1944 seven people sat the final examination. Five passed, and four of those were women.
+
+Nancy trained in those years. The Cairns Post noted her trips home. In January 1945 she was going back to Brisbane, “where she is studying pharmacy”. That Christmas she arrived by plane and had almost completed the course. In December 1946 she flew home again for a holiday.
+
+In October 1945 forty women pharmacists in Queensland formed an association. At its first annual meeting the president, Mrs Grant, said a chemist worked from half past eight in the morning, often until eight at night. “It is a lonely life,” she said. The patron, a man, said that not long ago women in the profession had been treated with suspicion, and that without them it would have been in a sad plight during the war.
+
+In 1949 a newspaper put the number of chemists in Queensland at about 300, and the association had about 34 full members. So perhaps one in ten was a woman. Nancy belonged to the group that made a woman behind the dispensary counter an ordinary sight.
+"""
+image = "technical-college-chemistry-1915.jpg"
+alt = "Students at benches in a chemistry laboratory"
+caption = "The chemistry laboratory at the Central Technical College, Brisbane, in 1915. Pharmacy was taught at the college from 1935. The Queenslander, State Library of Queensland"
+know = "Was she at the University of Queensland, and the only woman in her class?"
+how = """
+The family remembers both. The university did not take over the teaching of pharmacy until 1960. In Nancy’s day students were apprenticed to a chemist, went to classes at the Central Technical College in George Street, and were examined by the Pharmacy Board. The college was next door to the university’s first site, and newspapers sometimes called it a university course, so it’s easy to see how the memory came about.
+
+We haven’t found a list of her class. Other women were passing in those years, so she probably wasn’t the only one. But the classes were tiny, and in some years a woman could easily have been on her own. We have found nothing about special permission.
+"""
+
+[[after]]
+title = "Next door to Parliament"
+text = """
+The college stood at the bottom of George Street, beside the old Government House where the university had started in 1911. Pharmacy was a practical trade. An apprentice worked in a shop, learned to read a doctor’s handwriting, and made up mixtures, ointments, pills and powders by hand. Classes were fitted around that.
+
+We don’t know which chemist Nancy was apprenticed to, or where she lived. We haven’t found her name in the final results either. She had qualified by December 1950, when a Cairns paper called her a “popular pharmaceutist”.
+"""
+image = "technical-college-1931.jpg"
+alt = "A large brick college building of several storeys"
+caption = "The Central Technical College in about 1931. State Library of Queensland"
+
+[[after]]
+title = "The bride of the month"
+text = """
+She was back in Cairns by August 1948, when she and Miss Houston won the four-ball at the golf club. In June 1950 she was bridesmaid at Moira’s wedding, and the best man was a bank officer called [[John Browne|john-browne]].
+
+From September the Sunday Australian’s gossip column followed her about. There was a shopping trip for the trousseau, a handkerchief shower at the Hotel Pacific, a china shower at the Strand and a kitchen shower in cream and green. She was the “tall pretty bride” at St Monica’s Cathedral on 16 December 1950. They honeymooned in Brisbane and went on to Longreach, where the bank had just sent John.
+"""
+
+[[after]]
+title = "Wherever the bank sent them"
+text = """
+The National Bank moved its men every few years, and their families went with them. The newspapers give us part of the route, and the family remembers the rest.
+
+At Longreach John became secretary of the golf club. Mrs J. Browne won the final of the monthly medal in October 1951, and was in the Longreach team that played Barcaldine the next May. By November 1952 they were in Brisbane. Then came about eight years in the tobacco country behind Cairns, where John learned enough about the crop to give talks on it.
+
+In 1964 he became manager at Nanango. They came with four sons. Within five months Nancy was treasurer of the Country Women’s Association branch. She presented a “very comprehensive” financial report in a brown wool suit and a dusty pink hat, and they elected her again the next year. She had got an A for bookkeeping. She also bowled, judged the talent quest at the Rose Festival, and made the cake for a youth club’s birthday.
+"""
+ledger_title = "The postings"
+ledger = [["to 1951", "Monto (John)"], ["1951", "Longreach"], ["1952", "Brisbane"], ["about 1956", "Mareeba, Ayr, Dimbulah"], ["1964", "Nanango"], ["after 1966", "Gordonvale, Tully, Brisbane"]]
+know = "Which of these are certain?"
+how = "The papers put John at Monto and then Longreach in January 1951, at Dimbulah in August 1960, and at Nanango from about the end of April 1964 until at least September 1966. The couple were in Brisbane in November 1952 and July 1954. In 1964 John said he had spent eight years in or around the tobacco districts. Mareeba, Ayr, Gordonvale, Tully and the last move to Brisbane, and the order, come from the family. We take the Longreach golfer to be Nancy: John was the club secretary, and she had played at Cairns."
+
+[[after]]
+title = "Her own shops"
+text = """
+The family remembers that Nancy ran her own pharmacies in towns where John was the bank manager. We haven’t yet found one in print. The local papers call her Mrs J. Browne and write about her hats.
+
+It was an unusual thing to do. In those years most women were expected to stop work when they married, and the Commonwealth public service made them resign until 1966. Nancy had four boys and a husband who could be moved at short notice. Each time she worked in a new town she would have been starting again.
+
+So she was not the first woman pharmacist in Queensland. She was one of the wartime group who made it normal, and she kept her profession through marriage, children and all those moves. That part of the story is still to be filled in by the people who knew her.
+"""
+
+[[question]]
+ask = "Which pharmacies did Nancy run?"
+why = "We’d like the towns, the years and the names of the shops, and whether she owned them or managed them for somebody else."
+[[question]]
+ask = "Where did she train?"
+why = "We don’t know which Brisbane chemist she was apprenticed to, where she boarded, or the year she qualified. A certificate would settle it."
+[[question]]
+ask = "What did she say about it?"
+why = "Was she ever the only woman in the room? Did she need anybody’s permission? Who looked after the boys when she was in the shop?"
+[[question]]
+ask = "Is there a photograph of her at work, or at school?"
+why = "We have no picture of her on this site yet."
+
+[[source]]
+label = "Birthday party, Cairns Post, August 1931"
+url = "https://trove.nla.gov.au/newspaper/article/48717358"
+[[source]]
+label = "Children’s festival, Cairns Post, August 1932"
+url = "https://trove.nla.gov.au/newspaper/article/41169159"
+[[source]]
+label = "Junior results with the key to subjects, The Telegraph, 20 January 1941"
+url = "https://trove.nla.gov.au/newspaper/article/172722441"
+[[source]]
+label = "Junior results, The Courier-Mail, 21 January 1941"
+url = "https://trove.nla.gov.au/newspaper/article/44897674"
+[[source]]
+label = "Lady students in pharmacy, Brisbane Courier, 19 December 1894"
+url = "https://trove.nla.gov.au/newspaper/article/3593307"
+[[source]]
+label = "The first two women to qualify, The Telegraph, 19 October 1900"
+url = "https://trove.nla.gov.au/newspaper/article/175285668"
+[[source]]
+label = "The first woman with her own shop, Morning Bulletin, 30 August 1909"
+url = "https://trove.nla.gov.au/newspaper/article/53186915"
+[[source]]
+label = "Final results, November 1940"
+url = "https://trove.nla.gov.au/newspaper/article/184535354"
+[[source]]
+label = "Barred from the services, September 1942"
+url = "https://trove.nla.gov.au/newspaper/article/50143139"
+[[source]]
+label = "Final results, June 1944"
+url = "https://trove.nla.gov.au/newspaper/article/191531437"
+[[source]]
+label = "Studying pharmacy, Cairns Post, 9 January 1945"
+url = "https://trove.nla.gov.au/newspaper/article/42442967"
+[[source]]
+label = "Women chemists form an association, October 1945"
+url = "https://trove.nla.gov.au/newspaper/article/50279053"
+[[source]]
+label = "Course almost completed, Cairns Post, 24 December 1945"
+url = "https://trove.nla.gov.au/newspaper/article/42467764"
+[[source]]
+label = "“A lonely life”, The Courier-Mail, 18 October 1946"
+url = "https://trove.nla.gov.au/newspaper/article/49361836"
+[[source]]
+label = "Home for a holiday, Cairns Post, 4 December 1946"
+url = "https://trove.nla.gov.au/newspaper/article/42528079"
+[[source]]
+label = "Chemists’ hours and numbers, May 1949"
+url = "https://trove.nla.gov.au/newspaper/article/49675974"
+[[source]]
+label = "Golf at Cairns, Cairns Post, 30 August 1948"
+url = "https://trove.nla.gov.au/newspaper/article/42596011"
+[[source]]
+label = "Moira’s wedding, June 1950"
+url = "https://trove.nla.gov.au/newspaper/article/290819487"
+[[source]]
+label = "The trousseau, Sunday Australian, 17 September 1950"
+url = "https://trove.nla.gov.au/newspaper/article/290967517"
+[[source]]
+label = "“Popular pharmaceutist”, Sunday Australian, 3 December 1950"
+url = "https://trove.nla.gov.au/newspaper/article/290969084"
+[[source]]
+label = "The wedding, Sunday Australian, 24 December 1950"
+url = "https://trove.nla.gov.au/newspaper/article/290967040"
+[[source]]
+label = "John arrives at Longreach, Morning Bulletin, 19 January 1951"
+url = "https://trove.nla.gov.au/newspaper/article/57066117"
+[[source]]
+label = "The monthly medal, Central Queensland Herald, 25 October 1951"
+url = "https://trove.nla.gov.au/newspaper/article/75332280"
+[[source]]
+label = "Longreach Golf Club, Longreach Leader, 14 March 1952"
+url = "https://trove.nla.gov.au/newspaper/article/132161375"
+[[source]]
+label = "Longreach against Barcaldine, Longreach Leader, 16 May 1952"
+url = "https://trove.nla.gov.au/newspaper/article/132156921"
+[[source]]
+label = "In Brisbane, Cairns Post, 1 November 1952"
+url = "https://trove.nla.gov.au/newspaper/article/42759086"
+[[source]]
+label = "John at Dimbulah, Townsville Daily Bulletin, 11 August 1960"
+url = "https://trove.nla.gov.au/newspaper/article/294606754"
+[[source]]
+label = "The new manager, Nanango Advocate, 7 May 1964"
+url = "https://trove.nla.gov.au/newspaper/article/289664538"
+[[source]]
+label = "John on tobacco, Nanango Advocate, 20 August 1964"
+url = "https://trove.nla.gov.au/newspaper/article/289666903"
+[[source]]
+label = "The treasurer’s report, Nanango Advocate, 17 September 1964"
+url = "https://trove.nla.gov.au/newspaper/article/289668322"
+[[source]]
+label = "Elected again, Nanango Advocate, 30 September 1965"
+url = "https://trove.nla.gov.au/newspaper/article/289666498"
+[[source]]
+label = "The talent quest, Kingaroy Herald, 21 October 1965"
+url = "https://trove.nla.gov.au/newspaper/article/290713640"
+[[source]]
+label = "The birthday cake, Kingaroy Herald, 1 September 1966"
+url = "https://trove.nla.gov.au/newspaper/article/290715423"
+[[source]]
+label = "How pharmacy was taught in Queensland, Pharmaceutical Society of Australia"
+url = "https://www.psa.org.au/wp-content/uploads/2025/12/QLD-Overview-_Final.pdf"

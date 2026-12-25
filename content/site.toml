@@ -320,6 +320,16 @@ image = "girls-high-castlereagh-1922.jpg"
 alt = "The old Sydney Girls’ High School building"
 
 [[story]]
+file = "pharmaceutist"
+side = "browne"
+title = "Popular pharmaceutist"
+who = "Nancy Svendsen, born Cairns, 1925"
+text = "She trained as a pharmacist in wartime Brisbane, then kept her profession through marriage, four sons and a string of country towns."
+go = "Read about Nancy"
+image = "technical-college-chemistry-1915.jpg"
+alt = "Students at benches in a chemistry laboratory in Brisbane"
+
+[[story]]
 file = "seven-women"
 side = "browne"
 title = "Sixty miners and seven women"
