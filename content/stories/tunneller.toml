@@ -128,7 +128,7 @@ dy = 4
 id = "base"
 plate = "channel"
 kind = "names"
-names = [["London", -0.12, 51.5, "dot", 8, -4], ["Dublin", -6.26, 53.35, "dot", 9, 4], ["Rouen", 1.09, 49.44, "dot", 8, 14], ["Ireland", -7.9, 53.45, "land", 0, 0], ["France", 2.0, 49.0, "land", 0, 0]]
+names = [["London", -0.12, 51.5, "dot", 8, -4], ["Dublin", -6.26, 53.35, "dot", 9, 4], ["Rouen", 1.09, 49.44, "dot", -8, -4], ["Ireland", -7.9, 53.45, "land", 0, 0], ["France", 2.0, 49.0, "land", 0, 0]]
 [[layer]]
 id = "toFrance"
 plate = "channel"
@@ -191,7 +191,7 @@ names = [["Trescault", 3.09, 50.09, "dot", -4, -10], ["Portsmouth", -1.09, 50.8,
 id = "base"
 plate = "trescault"
 kind = "names"
-names = [["Trescault", 3.0921, 50.0902, "", 0, -8], ["Havrincourt", 3.0843, 50.1116, "", 0, -8], ["Flesquières", 3.1173, 50.1237, "", 0, -8], ["Ribécourt", 3.1295, 50.1111, "", 0, -8], ["Hermies", 3.0374, 50.1116, "", 0, -8], ["Metz", 3.0623, 50.0681, "", 0, -8], ["Ytres", 2.9939, 50.0641, "", 0, 18], ["Gouzeaucourt", 3.1241, 50.0557, "", 0, -8], ["Villers-Plouich", 3.1344, 50.0787, "", 0, -8], ["Havrincourt Wood", 3.062, 50.0915, "wood", 0, 0]]
+names = [["Trescault", 3.0921, 50.0902, "", 8, -8], ["Havrincourt", 3.0843, 50.1116, "", 0, -8], ["Flesquières", 3.1173, 50.1237, "", 0, -8], ["Ribécourt", 3.1295, 50.1111, "", 0, -8], ["Hermies", 3.0374, 50.1116, "", 0, -8], ["Metz", 3.0623, 50.0681, "", 0, -8], ["Ytres", 2.9939, 50.0641, "", 0, 18], ["Gouzeaucourt", 3.1241, 50.0557, "", 0, -8], ["Villers-Plouich", 3.1344, 50.0787, "", 0, -8], ["Havrincourt Wood", 3.058, 50.096, "wood", 0, 0]]
 [[layer]]
 id = "front1918"
 plate = "trescault"
@@ -219,7 +219,7 @@ points = [[3.0921, 50.0902], [3.098, 50.0935], [3.086, 50.0925], [3.0965, 50.086
 id = "base"
 plate = "somme"
 kind = "names"
-names = [["Ytres", 2.9939, 50.0641, "dot", 8, -8], ["Le Transloy", 2.8880, 50.0570, "dot", 0, -10], ["Longueval", 2.8060, 50.0260, "dot", 0, 20], ["Pozières", 2.7290, 50.0390, "dot", 0, -10], ["Querrieu", 2.4830, 49.9390, "dot", 0, 22], ["Trescault", 3.0921, 50.0902, "dot", 0, -10], ["Le Sars", 2.7850, 50.0710, "dot", 0, -10]]
+names = [["Ytres", 2.9939, 50.0641, "dot", 8, -8], ["Le Transloy", 2.8880, 50.0570, "dot", 8, 16], ["Longueval", 2.8060, 50.0260, "dot", 0, 20], ["Pozières", 2.7290, 50.0390, "dot", 0, -10], ["Querrieu", 2.4830, 49.9390, "dot", 0, 22], ["Trescault", 3.0921, 50.0902, "dot", 0, -10], ["Le Sars", 2.7850, 50.0710, "dot", 0, -10]]
 [[layer]]
 id = "retreat"
 plate = "somme"
@@ -319,7 +319,7 @@ points = [[3.146, 50.046], [3.1241, 50.0557], [3.098, 50.0665], [3.0757, 50.0756
 id = "nov30"
 plate = "trescault"
 kind = "names"
-names = [["German attack, 30 November", 3.11, 50.0615, "enemy", 0, 34]]
+names = [["German attack, 30 November", 3.105, 50.064, "enemy", 0, -14]]
 
 [[layer]]
 id = "moved"

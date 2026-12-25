@@ -51,7 +51,7 @@ names = [["Alexandria", 29.9, 31.2, "dot", -9, 14], ["Heliopolis", 31.33, 30.09,
 id = "base"
 plate = "anzac"
 kind = "names"
-names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Walker’s Ridge", 26.2838, 40.2428, "", -6, -4], ["Russell’s Top", 26.2868, 40.2402, "", 0, 14], ["The Nek", 26.2890, 40.2434, "", 14, -8], ["Quinn’s Post", 26.2916, 40.2383, "", 10, 4], ["Bauchop’s Hill", 26.2895, 40.2535, "", 0, 0], ["Baby 700", 26.2932, 40.2447, "", 12, 0]]
+names = [["Anzac Cove", 26.2767, 40.2361, "sea", -14, 4], ["Walker’s Ridge", 26.2838, 40.2428, "", -8, 2], ["Russell’s Top", 26.2868, 40.2402, "", 0, 14], ["The Nek", 26.2890, 40.2434, "", 0, -16], ["Quinn’s Post", 26.2916, 40.2383, "", 10, 4], ["Bauchop’s Hill", 26.2895, 40.2535, "", 0, 0], ["Baby 700", 26.2932, 40.2447, "", 12, 10]]
 [[layer]]
 id = "landing"
 plate = "anzac"

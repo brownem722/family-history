@@ -35,7 +35,7 @@ names = [["Roma", 148.79, -26.57, "dot", -10, 5], ["Carnarvon Range", 148.2, -25
 id = "base"
 plate = "carnarvon"
 kind = "names"
-names = [["Roma", 148.787, -26.573, "dot", 10, 5], ["Injune", 148.565, -25.844, "dot", 10, 5], ["Westgrove", 148.482, -25.585, "dot", 10, 5], ["Merivale", 148.2671, -25.5266, "dot", 0, 24], ["Clydes Creek", 148.133, -25.137, "dot", -10, 5], ["Carnarvon Gorge", 148.235, -25.06, "dot", 10, 0], ["Lake Nuga Nuga", 148.67, -25.0, "dot", 10, 5], ["Rolleston", 148.624, -24.462, "dot", 10, 5], ["Springsure", 148.089, -24.117, "dot", 10, 5]]
+names = [["Roma", 148.787, -26.573, "dot", 10, 5], ["Injune", 148.565, -25.844, "dot", 10, 5], ["Westgrove", 148.482, -25.585, "dot", 10, 5], ["Merivale", 148.2671, -25.5266, "dot", 0, 24], ["Clydes Creek", 148.133, -25.137, "dot", -10, 5], ["Carnarvon Gorge", 148.235, -25.06, "dot", -10, -6], ["Lake Nuga Nuga", 148.67, -25.0, "dot", 10, 5], ["Rolleston", 148.624, -24.462, "dot", 10, 5], ["Springsure", 148.089, -24.117, "dot", 10, 5]]
 [[layer]]
 id = "car"
 plate = "carnarvon"
@@ -103,7 +103,7 @@ points = [[148.6241, -24.4622], [148.6184, -24.4663], [148.6006, -24.4587], [148
 id = "base"
 plate = "gorge"
 kind = "names"
-names = [["Clydes Creek", 148.133, -25.137, "dot", -10, 5], ["Mount Percy", 148.0935, -25.0132, "dot", 10, 5], ["Battleship Spur", 148.1457, -25.0334, "dot", -8, -10], ["Boolimba Bluff", 148.2346, -25.055, "dot", 10, -6], ["Carnarvon Creek", 148.252, -25.0665, "water", 0, 22]]
+names = [["Clydes Creek", 148.133, -25.137, "dot", -10, 5], ["Mount Percy", 148.0935, -25.0132, "dot", -10, 5], ["Battleship Spur", 148.1457, -25.0334, "dot", 10, -6], ["Boolimba Bluff", 148.2346, -25.055, "dot", 10, -6], ["Carnarvon Creek", 148.252, -25.0665, "water", 0, 22]]
 [[layer]]
 id = "creek"
 plate = "gorge"

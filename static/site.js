@@ -26,7 +26,20 @@ if (chart) {
     d.addEventListener('mouseenter', () => hover(d.dataset.n));
     d.addEventListener('mouseleave', () => hover(null));
   });
-  [...lines, ...ships].forEach(l => { l.addEventListener('click', () => { const d = items[l.dataset.n]; d.open = !d.open; }); l.addEventListener('mouseenter', () => hover(l.dataset.n)); l.addEventListener('mouseleave', () => hover(null)); });
+  [...lines, ...ships].forEach(l => {
+    const toggle = () => { const d = items[l.dataset.n]; d.open = !d.open; };
+    l.addEventListener('click', toggle);
+    l.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); toggle(); } });
+    l.addEventListener('mouseenter', () => hover(l.dataset.n));
+    l.addEventListener('mouseleave', () => hover(null));
+    l.addEventListener('focus', () => hover(l.dataset.n));
+    l.addEventListener('blur', () => hover(null));
+  });
+  addEventListener('keydown', ev => {
+    if (ev.key !== 'Escape') return;
+    const open = $('.voyages details[open]');
+    if (open) { open.open = false; $('summary', open).focus({ preventScroll: true }); }
+  });
 }
 
 // Tree
@@ -42,16 +55,24 @@ if (cardBox) {
   });
   const el = (tag, text, cls) => { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; };
   const link = (text, href) => { const a = el('a', text); a.href = href; if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener'; } return a; };
+  let activeNode = null;
+  const closeCard = () => {
+    if (cardBox.hidden) return;
+    const target = activeNode;
+    history.replaceState(null, '', location.pathname);
+    show();
+    target?.focus();
+  };
   const show = () => {
     const id = decodeURIComponent(location.hash.slice(1)), p = people[id];
-    $$('.person.on').forEach(x => x.classList.remove('on')); cardBox.hidden = !p; if (!p) return;
-    const node = document.getElementById(id); node.classList.add('on');
+    $$('.person.on').forEach(x => x.classList.remove('on')); cardBox.hidden = !p; if (!p) { activeNode = null; return; }
+    const node = document.getElementById(id); activeNode = node; node.classList.add('on');
     for (let u = node.closest('ul'); u; u = u.parentElement.closest('ul')) if (u.hidden) set($('.open', u.previousElementSibling), true);
     const mobile = innerWidth <= 800;
     node.scrollIntoView({ block: 'center', inline: 'center', behavior: mobile || still ? 'instant' : 'smooth' });
     if (mobile) node.closest('.scroller').scrollIntoView({ block: 'start', behavior: 'instant' });
     cardBox.className = p.branch; cardBox.replaceChildren();
-    const close = el('button', '×', 'close'); close.setAttribute('aria-label', 'Close'); close.onclick = () => { history.replaceState(null, '', location.pathname); show(); node.focus(); };
+    const close = el('button', '×', 'close'); close.setAttribute('aria-label', 'Close'); close.onclick = closeCard;
     cardBox.append(close, el('h2', p.name), el('p', `${p.life} · ${p.place}`, 'when'));
     if (p.picture) {
       const fig = el('figure', '', 'scene'), full = link('', 'static/img/' + p.picture.image), img = el('img'), words = el('figcaption', p.picture.caption + ' ');
@@ -114,33 +135,80 @@ if (cardBox) {
   input.addEventListener('input', search);
   lookup.addEventListener('keydown', ev => {
     if (ev.key === 'Escape') {
-      input.value = '';
-      search();
-      input.focus();
+      if (input.value) { input.value = ''; search(); input.focus(); }
+      else closeCard();
     } else if (ev.target === input && results.firstChild) {
       if (ev.key === 'ArrowDown') { ev.preventDefault(); $('a', results).focus(); }
       if (ev.key === 'Enter' && results.childElementCount === 1) $('a', results).click();
+    } else if (results.contains(ev.target)) {
+      const links = $$('a', results), i = links.indexOf(ev.target);
+      if (ev.key === 'ArrowDown') { ev.preventDefault(); links[(i + 1) % links.length]?.focus(); }
+      else if (ev.key === 'ArrowUp') { ev.preventDefault(); (i > 0 ? links[i - 1] : input).focus(); }
     }
+  });
+  addEventListener('keydown', ev => {
+    if (ev.key === 'Escape' && !cardBox.hidden && !lookup.contains(ev.target)) closeCard();
   });
   search();
 }
 
-// Maps that move as you read. A stage holds several plates; each step names a view on one of them.
+// Unified scrollytelling map stage: camera pan/zoom, settled animation playback, replay, and step navigation.
 const stage = $('.stage');
 if (stage) {
-  const { views, sizes, open, inland, sheets } = JSON.parse($('#views').textContent), steps = $$('.step'), now = {}; let raf, current, live;
+  const { views, sizes, open, inland, sheets } = JSON.parse($('#views').textContent), steps = $$('.step'), now = {};
+  let raf, actionFrame, current, live, ready = false;
   const sheet = $('.field-sheet', stage), scale = $('.distance', stage);
   const yards = $('.yards', stage), title = $('.maptitle', stage), legend = $$('.legend li', stage);
   const stacked = () => sheet ? getComputedStyle(stage).getPropertyValue('--stacked').trim() === '1' : innerWidth <= 800;
+
+  // Build shared step-pager & replay controls for every scrollytelling map story.
+  let bar = null, replay = $('.replay', stage), prevBtn, nextBtn, posEl;
+  if (sheet) {
+    prevBtn = $('.step-prev', sheet);
+    nextBtn = $('.step-next', sheet);
+    posEl = $('.step-pos', sheet);
+  } else {
+    bar = document.createElement('div');
+    bar.className = 'stage-bar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Map controls');
+    bar.innerHTML = '<button type="button" class="step-prev" aria-label="Previous step">‹</button>'
+      + '<span class="step-pos"></span>'
+      + '<button type="button" class="step-next" aria-label="Next step">›</button>'
+      + '<button type="button" class="replay" hidden aria-label="Replay map animation">↻ Replay</button>';
+    const dock = $('.map-dock', stage);
+    if (dock) dock.prepend(bar);
+    else stage.append(bar);
+    prevBtn = $('.step-prev', bar);
+    nextBtn = $('.step-next', bar);
+    posEl = $('.step-pos', bar);
+    replay = $('.replay', bar);
+  }
+
+  const jumpStep = delta => {
+    const idx = Math.max(0, Math.min(steps.length - 1, steps.indexOf(current) + delta));
+    const el = steps[idx];
+    if (!el) return;
+    const offset = innerHeight * (stacked() ? .62 : .3);
+    scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + scrollY - offset), behavior: still ? 'auto' : 'smooth' });
+  };
+  prevBtn?.addEventListener('click', () => jumpStep(-1));
+  nextBtn?.addEventListener('click', () => jumpStep(1));
+  addEventListener('keydown', ev => {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (/INPUT|TEXTAREA|SELECT|BUTTON|A|SUMMARY/.test(ev.target.tagName)) return;
+    const rect = stage.parentElement.getBoundingClientRect();
+    if (rect.bottom < 0 || rect.top > innerHeight) return;
+    if (ev.key === 'j') { ev.preventDefault(); jumpStep(1); }
+    else if (ev.key === 'k') { ev.preventDefault(); jumpStep(-1); }
+  });
+
   // Fit an area into the part of the stage the cards don't cover, without running off the edge of the plate.
-  // An inland plate has no coast to cut, so its edge may sit behind the cards. The ocean plate is open sea all round.
   const fit = ([name, x, y, w, h]) => {
     const W = stage.clientWidth, H = stage.clientHeight, card = $('.form').getBoundingClientRect(), left = stacked() ? 0 : card.right + 20;
-    // On phones the diary scrolls over the map. Frame the action above its entry point.
     if (sheet && name === 'milne') {
       const narrow = stacked(), zoom = Math.min((W - left) * .94 / w, H * (narrow ? .42 : .88) / h);
       const top = y + h / 2 - H * (narrow ? .33 : .5) / zoom;
-      // In portrait windows keep the full landing area visible beside the card.
       return [Math.max(0, x + w / 2 - (W + left) / (2 * zoom)), narrow ? Math.max(0, top) : top, W / zoom, H / zoom];
     }
     const [mw, mh] = sizes[name], sea = open.includes(name), whole = Math.min((W - left) * .94 / w, H * .88 / h), slack = inland.includes(name) ? left : 0, k = sea ? whole : Math.max(whole, H / mh, (W - slack) / mw), inside = (v, max, min = 0) => sea ? v : Math.min(Math.max(v, min), Math.max(max, min));
@@ -150,7 +218,7 @@ if (stage) {
     const units = box[2] / stage.clientWidth;
     svg.setAttribute('viewBox', box.join(' '));
     svg.style.setProperty('--u', units);
-    if (yards && !yards.hidden) {   // a scale in yards, as on the Army's maps
+    if (yards && !yards.hidden) {
       const perPixel = units * sheets[live][2] / .9144, n = [20000, 10000, 5000, 2000, 1000, 500, 200, 100, 50].find(y => y <= 130 * perPixel) || 50;
       yards.style.width = n / perPixel + 'px'; const say = n.toLocaleString('en-AU') + ' yards'; if (yards.textContent !== say) yards.textContent = say;
     }
@@ -163,31 +231,39 @@ if (stage) {
     svg.classList.toggle('fine-grid', units < .85);
     svg.classList.toggle('compact-map', units > 3.6);
   };
-  // Animate the Milne Bay overlays only once the camera has settled.
-  const replay = $('.replay', stage);
-  let actionFrame, ready = false;
+
+  const hasAnim = plate => {
+    if (still || !plate) return false;
+    return !!$('.layer.on:not(.past) [data-start], .layer.on:not(.past) .route:not(.doubt), .layer.on:not(.past) .arrow, .layer.on:not(.past) .reveal', plate);
+  };
+
+  // Run JS choreography for any plate using [data-start] movements, combat, or deployments.
   function playAction() {
     if (!ready) return;
     cancelAnimationFrame(actionFrame);
-    const plate = $('.milne', stage), u = plate.viewBox.baseVal.width / stage.clientWidth;
+    const plate = $('.plate.on', stage);
+    if (!plate) return;
     const events = $$('.layer.on [data-start]', plate).map(el => {
       const ink = $('.ink', el);
       return { el, ink, paths: $$('path:not(.point)', el), points: $$('.point', el),
         len: ink?.getTotalLength(), start: +el.dataset.start, duration: +el.dataset.duration || 920 };
     });
-    const caption = $('.action-caption', sheet);
+    if (!events.length) return;
+    const u = plate.viewBox.baseVal.width / stage.clientWidth;
+    const caption = $('.action-caption', stage);
     const cues = events.filter(e => e.el.dataset.caption).sort((a, b) => a.start - b.start);
     const begin = performance.now();
     function draw(time) {
-      const cue = still ? null : cues.findLast(e => time - begin >= e.start);
-      const words = cue?.el.dataset.caption || '';
-      if (caption.textContent !== words) {
-        caption.textContent = words;
-        caption.classList.toggle('opposing', !!cue?.el.classList.contains('enemy'));
+      if (caption) {
+        const cue = still ? null : cues.findLast(e => time - begin >= e.start);
+        const words = cue?.el.dataset.caption || '';
+        if (caption.textContent !== words) {
+          caption.textContent = words;
+          caption.classList.toggle('opposing', !!cue?.el.classList.contains('enemy'));
+        }
       }
       let more = false;
-      for (const {el, ink, paths, points, len, start, duration} of events) {
-        // A previous movement remains as context, including on replay and direct entry.
+      for (const { el, ink, paths, points, len, start, duration } of events) {
         const t = still || el.classList.contains('earlier') ? 1 : Math.max(0, Math.min(1, (time - begin - start) / duration));
         more ||= t < 1;
         el.classList.toggle('playing', t > 0);
@@ -204,49 +280,102 @@ if (stage) {
     }
     draw(begin);
   }
-  replay?.addEventListener('click', playAction);
-  const go = view => {
-    cancelAnimationFrame(raf); const name = view[0], svg = $(`[data-plate="${name}"]`), to = fit(view), fresh = live !== name;
-    const wide = [to[0] - to[2] * .06, to[1] - to[3] * .06, to[2] * 1.12, to[3] * 1.12], from = fresh ? wide : now[name] || to, t0 = performance.now(), ms = still || (name === 'milne' && from.every((v,i) => v === to[i])) ? 0 : fresh ? 1600 : 1300;
+
+  function triggerReplay() {
+    if (!ready) return;
+    cancelAnimationFrame(actionFrame);
+    stage.classList.remove('anim-ready');
+    $$('[data-start]', stage).forEach(el => el.classList.remove('playing'));
+    void stage.offsetWidth;
+    stage.classList.add('anim-ready');
+    playAction();
+  }
+  replay?.addEventListener('click', triggerReplay);
+
+  const settle = svg => {
+    ready = true;
+    stage.classList.add('anim-ready');
     if (replay) {
-      ready = false;
-      cancelAnimationFrame(actionFrame);
-      $$('.milne [data-start]', stage).forEach(el => el.classList.remove('playing'));
-      replay.hidden = still || !$('.milne .layer.on [data-start]', stage);
-      $('.action-caption', sheet).textContent = '';
-      replay.disabled = true;
+      replay.hidden = !hasAnim(svg);
+      replay.disabled = false;
     }
-    live = name; if (title) { const about = sheets[name]; [title, yards, $('.compass', stage)].forEach(x => { x.hidden = !about; }); if (about) { $('b', title).textContent = about[0]; $('span', title).textContent = about[1]; } }
+    playAction();
+  };
+
+  const go = view => {
+    cancelAnimationFrame(raf);
+    cancelAnimationFrame(actionFrame);
+    const name = view[0], svg = $(`[data-plate="${name}"]`), to = fit(view), fresh = live !== name;
+    const wide = [to[0] - to[2] * .06, to[1] - to[3] * .06, to[2] * 1.12, to[3] * 1.12];
+    const from = fresh ? wide : now[name] || to;
+    const sameBox = !fresh && from.every((v, i) => Math.abs(v - to[i]) < .05);
+    const ms = still || sameBox ? 0 : fresh ? 1400 : 1150;
+
+    ready = false;
+    stage.classList.remove('anim-ready');
+    $$('[data-start]', stage).forEach(el => el.classList.remove('playing'));
+    const caption = $('.action-caption', stage);
+    if (caption) caption.textContent = '';
+    if (replay) {
+      replay.hidden = !hasAnim(svg);
+      replay.disabled = ms > 0;
+    }
+
+    live = name;
+    if (title) {
+      const about = sheets[name];
+      [title, yards, $('.compass', stage)].forEach(x => { x.hidden = !about; });
+      if (about) { $('b', title).textContent = about[0]; $('span', title).textContent = about[1]; }
+    }
     $$('.plate').forEach(p => p.classList.toggle('on', p === svg));
+
+    if (!ms) {
+      show(svg, now[name] = to);
+      void stage.offsetWidth;
+      settle(svg);
+      return;
+    }
+    const t0 = performance.now();
     const tick = t => {
-      const k = ms ? Math.min((t - t0) / ms, 1) : 1, q = fresh ? 1 - (1 - k) ** 3 : k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
+      const k = Math.min((t - t0) / ms, 1), q = fresh ? 1 - (1 - k) ** 3 : k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
       const size = [2, 3].map(i => from[i] * (to[i] / from[i]) ** q), mid = [0, 1].map(i => { const a = from[i] + from[i + 2] / 2; return a + (to[i] + to[i + 2] / 2 - a) * q; });
-      show(svg, now[name] = [mid[0] - size[0] / 2, mid[1] - size[1] / 2, ...size]); if (k < 1) raf = requestAnimationFrame(tick);
-      else if (replay && name === 'milne') {
-        ready = true;
-        replay.disabled = false;
-        playAction();
-      }
+      show(svg, now[name] = [mid[0] - size[0] / 2, mid[1] - size[1] / 2, ...size]);
+      if (k < 1) raf = requestAnimationFrame(tick);
+      else settle(svg);
     };
     raf = requestAnimationFrame(tick);
   };
+
   const set = s => {
-    if (s === current) return; current = s; steps.forEach(x => x.classList.toggle('on', x === s)); const on = s.dataset.show.split(' ');
-    stage.dataset.view = s.dataset.view; stage.classList.toggle('night', 'night' in s.dataset);
+    if (s === current) return;
+    current = s;
+    const idx = steps.indexOf(s);
+    if (posEl) posEl.textContent = `${idx + 1} / ${steps.length}`;
+    if (prevBtn) prevBtn.disabled = idx <= 0;
+    if (nextBtn) nextBtn.disabled = idx >= steps.length - 1;
+    steps.forEach(x => x.classList.toggle('on', x === s));
+    const on = s.dataset.show.split(' ');
+    stage.dataset.view = s.dataset.view;
+    stage.classList.toggle('night', 'night' in s.dataset);
     if (sheet) {
       sheet.hidden = !s.dataset.stamp;
       $('.sheet-heading span', sheet).textContent = s.dataset.stamp || '';
     }
-    $$('.layer').forEach(l => l.classList.toggle('on', l.classList.contains('always') || on.includes(l.dataset.layer))); $$('.plate').forEach(p => { const moving = on.filter(i => $(`[data-layer="${i}"] .rider`, p)); $$('.layer', p).forEach(l => l.classList.toggle('past', moving.slice(0, -1).includes(l.dataset.layer))); }); go(views[s.dataset.view]);
+    $$('.layer').forEach(l => l.classList.toggle('on', l.classList.contains('always') || on.includes(l.dataset.layer)));
+    $$('.plate').forEach(p => {
+      const moving = on.filter(i => $(`[data-layer="${i}"] .rider`, p));
+      $$('.layer', p).forEach(l => l.classList.toggle('past', moving.slice(0, -1).includes(l.dataset.layer)));
+    });
+    go(views[s.dataset.view]);
     legend.forEach(li => { li.hidden = !$(`[data-plate="${live}"] .layer.on ${li.dataset.for}`, stage); });
   };
+
   const find = () => { const mid = innerHeight * (stacked() ? .72 : .55); set(steps.findLast(s => s.getBoundingClientRect().top < mid) || steps[0]); };
   addEventListener('scroll', find, { passive: true });
   let stageSize;
   const resize = () => {
-    // A phone’s address bar can move without changing the map’s dimensions.
     const size = [stage.clientWidth, stage.clientHeight, stacked()].join('/');
-    if (!replay || stageSize !== size) current = null;
+    if (!sheet || stageSize !== size) current = null;
     stageSize = size;
     find();
   };
@@ -279,13 +408,44 @@ if (atlas) {
   const slide = $('#slide'), play = $('#play'), pair = $('.yr-sheetpair', atlas), layer = $('.yr-dots', atlas), list = $('.yr-roll dl', atlas), says = $('.yr-news', atlas);
   const spots = Object.fromEntries($$('.yr-spot', atlas).map(s => [s.dataset.place, s]));
   const years = Object.keys(news).map(Number).sort((a, b) => a - b);
+  const tip = document.createElement('div');
+  tip.className = 'yr-tip';
+  tip.hidden = true;
+  pair.append(tip);
   let year = 0, timer = 0;
-  folk.forEach(f => { f.dot = document.createElement('i'); f.dot.className = f.b; f.dot.textContent = f.b[0].toUpperCase(); f.dot.title = f.n; f.dot.onclick = () => { location.href = f.h; }; layer.append(f.dot); });
+
+  const focusFolk = (f, on) => {
+    f.dot.classList.toggle('hi', on);
+    f.link?.classList.toggle('hi', on);
+    if (!on) { tip.hidden = true; return; }
+    const s = now(f, year);
+    const place = s && s[1] ? places[s[1]] : '';
+    tip.textContent = f.n + (place ? ' · ' + place : '') + (s?.[2] ? ' (probably)' : '');
+    tip.hidden = false;
+    const box = pair.getBoundingClientRect(), r = f.dot.getBoundingClientRect();
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    const left = Math.max(8, Math.min(box.width - tw - 8, r.left - box.left + r.width / 2 - tw / 2));
+    const top = r.top - box.top - th - 10 > 4 ? r.top - box.top - th - 10 : r.bottom - box.top + 8;
+    tip.style.transform = `translate(${left.toFixed(0)}px,${top.toFixed(0)}px)`;
+  };
+
+  folk.forEach(f => {
+    f.dot = document.createElement('i');
+    f.dot.className = f.b;
+    f.dot.textContent = f.b[0].toUpperCase();
+    f.dot.title = f.n;
+    f.dot.onclick = () => { location.href = f.h; };
+    f.dot.addEventListener('mouseenter', () => focusFolk(f, true));
+    f.dot.addEventListener('mouseleave', () => focusFolk(f, false));
+    layer.append(f.dot);
+  });
+
   const now = (f, y) => y > f.e ? null : f.s.findLast(s => s[0] <= y) ?? null;
   const show = y => {
+    tip.hidden = true;
     year = Math.min(final, Math.max(first, y)); slide.value = year; $('#year').value = year; $('.yr-roll .y', atlas).textContent = year; slide.setAttribute('aria-valuetext', year);
     const box = pair.getBoundingClientRect(), size = box.width < 700 ? 13 : 17, groups = {};
-    folk.forEach(f => { const s = now(f, year); if (s && s[1]) (groups[s[1]] ??= []).push([f, s]); else f.dot.classList.remove('on'); });
+    folk.forEach(f => { f.link = null; const s = now(f, year); if (s && s[1]) (groups[s[1]] ??= []).push([f, s]); else f.dot.classList.remove('on', 'hi'); });
     for (const [p, el] of Object.entries(spots)) {
       const g = groups[p] ?? []; el.classList.toggle('on', g.length > 0);
       const r = el.getBoundingClientRect(), tray = !!el.closest('.yr-tray'), way = el.classList.contains('to-left') ? -1 : 1, across = tray ? Math.max(3, Math.floor((r.width - 12) / size)) : 6;
@@ -294,7 +454,17 @@ if (atlas) {
     }
     list.replaceChildren(...Object.entries(places).filter(([p]) => groups[p]).map(([p, t]) => {
       const d = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = t;
-      groups[p].forEach(([f, s]) => { const a = document.createElement('a'); a.href = f.h; a.className = f.b; a.textContent = f.n + (s[2] ? ' (probably)' : ''); dd.append(a); }); d.append(dt, dd); return d; }));
+      groups[p].forEach(([f, s]) => {
+        const a = document.createElement('a'); a.href = f.h; a.className = f.b; a.textContent = f.n + (s[2] ? ' (probably)' : '');
+        f.link = a;
+        a.addEventListener('mouseenter', () => focusFolk(f, true));
+        a.addEventListener('mouseleave', () => focusFolk(f, false));
+        a.addEventListener('focus', () => focusFolk(f, true));
+        a.addEventListener('blur', () => focusFolk(f, false));
+        dd.append(a);
+      });
+      d.append(dt, dd); return d;
+    }));
     const last = years.findLast(v => v <= year), h = document.createElement('h2'); h.textContent = last ?? ''; says.classList.toggle('earlier', last !== year);
     says.replaceChildren(h, ...(news[last] ?? []).map(t => { const p = document.createElement('p'); p.textContent = t; return p; }));
   };
