@@ -1,0 +1,16 @@
+name = "Christen Nielsen"
+born = ""
+died = "1729"
+place = "Gjurup, near Hjørring, Denmark"
+branch = "svendsen"
+standing = "recorded"
+text = "Christen lived at Gjurup, the next hamlet to Bagterp. He died in the spring of 1729 and left Anne with seven children. The eldest was 12 and the baby, Ingeborg, was seven weeks old."
+
+[evidence]
+question = "Which record names him?"
+answer = "His estate papers, 2 April 1729, in the book of the Fuglsig estate. They give the age of every child."
+sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]
+
+[stops]
+status = "waiting"
+why = "The oldest Hjørring register, for 1693 to 1726, survives and also covers the villages of Sankt Hans parish. It should have the baptisms of his older children, and perhaps his wedding, about 1716. We haven’t been able to open it yet."

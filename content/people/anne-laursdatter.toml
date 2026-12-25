@@ -1,0 +1,17 @@
+name = "Anne Laursdatter"
+born = ""
+died = "1755"
+place = "Bagterp, near Hjørring, Denmark"
+branch = "svendsen"
+standing = "recorded"
+father = "laurs-jensen-hjorring"
+text = "Anne came from Hjørring, where her father and her brother Jens lived. Jens was a tanner. She was widowed twice. After Christen died in 1729, she married Laurits Simonsen of Bagterp, who died in 1751. She spent her last years with her daughter Maren and died there early in 1755."
+
+[evidence]
+question = "How do we know it is the same Anne?"
+answer = "In 1729 and again in 1751 her guardian was her brother Jens Laursen of Hjørring, and the children named in 1729 are her heirs in 1755."
+sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Laurits Simonsen’s probate, 1751", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]
+
+[stops]
+status = "waiting"
+why = "Her father was Laurs Jensen of Hjørring, but nothing we’ve read names her mother. The oldest Hjørring register, for 1693 to 1726, survives. It may have Anne’s baptism. We haven’t been able to open it yet."

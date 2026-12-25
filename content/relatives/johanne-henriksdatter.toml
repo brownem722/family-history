@@ -1,0 +1,13 @@
+name = "Johanne Henriksdatter"
+born = "1779"
+died = ""
+place = "Bagterp, near Hjørring"
+past = true
+father = "henrich-jensen"
+mother = "cathrine-hansdatter"
+text = "Bodil’s baby sister, seven weeks old when their father’s estate was settled. She isn’t with the family in 1787 or among her mother’s heirs in 1812, so she probably died young."
+
+[evidence]
+question = "Where does this come from?"
+answer = "Her father’s estate papers, 18 October 1779."
+sources = [["Henrich’s probate, 1779", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]

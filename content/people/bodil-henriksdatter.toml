@@ -6,7 +6,7 @@ branch = "svendsen"
 standing = "recorded"
 father = "henrich-jensen"
 mother = "cathrine-hansdatter"
-text = "Bodil was a blacksmith’s daughter from Bagterp, just outside Hjørring. Her father died when she was two, and her mother married another blacksmith. In the 1787 census Bodil and her sister Ane Marie are listed as children “of the first marriage”. At 24 she was probably the servant in a tanner’s house in Østergade. She married Christen Moltsen in 1813, and they farmed outside the town with their children Marie Cathrine, Kirsten and Jens Henrik."
+text = "Bodil was a blacksmith’s daughter from Bagterp, just outside Hjørring. Her father died when she was two, and her mother married another blacksmith. In the 1787 census Bodil and her sister Ane Marie are listed as children “of the first marriage”. At 24 she was probably the servant in a tanner’s house in Østergade. His late wife had been her mother’s cousin. In 1812, when her mother died, she was in service with a merchant called Aagaard in Hjørring. She married Christen Moltsen in 1813, and they farmed outside the town with their children Marie Cathrine, Kirsten and Jens Henrik."
 
 [picture]
 image = "jutland-farmhouse.jpg"
@@ -18,4 +18,4 @@ source = "https://commons.wikimedia.org/wiki/File:Hans_Smidth,_Interi%C3%B8r_fra
 [evidence]
 question = "How were her parents found?"
 answer = "The 1845 census says she was born in Sankt Hans parish. In 1787 there is one Bodil Henrichsdatter in that parish, living with her mother Cathrine Hansdatter and her stepfather. She named one daughter Marie Cathrine and her son Jens Henrik. Her age is uneven from one census to the next, so this is a strong match and not a certain one."
-sources = [["Danish census search: 1787, 1834 and 1845", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Her father’s probate, 1779", "https://www.faesterogskifter.dk/PublicView.aspx?t=Sfw81UcCPfq-vwwMEuijhcwmqtNtlpQ_rKn_GP_s0cJM"], ["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"]]
+sources = [["Danish census search: 1787, 1834 and 1845", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Her mother’s probate, 1812", "https://web.archive.org/web/20060428111453/http://rigmornoergaard.tripod.com/Aastrup_1790.htm"], ["Her father’s probate, 1779", "https://www.faesterogskifter.dk/PublicView.aspx?t=Sfw81UcCPfq-vwwMEuijhcwmqtNtlpQ_rKn_GP_s0cJM"], ["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"]]

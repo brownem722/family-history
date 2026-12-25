@@ -1,0 +1,17 @@
+name = "Laurs Jensen"
+born = ""
+died = ""
+place = "Hjørring, Denmark"
+branch = "svendsen"
+standing = "recorded"
+past = true
+text = "Laurs lived in Hjørring and was still alive in April 1729, when he was made guardian to his seven fatherless grandchildren. His son Jens was a tanner in the town."
+
+[evidence]
+question = "Where is he named?"
+answer = "In Christen Nielsen’s estate papers of 1729, as the children’s “mother’s father, Laurs Jensen in Hjørring”."
+sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"]]
+
+[stops]
+status = "waiting"
+why = "He was alive in 1729, and the Hjørring register for 1727 to 1752 burnt, so there is no burial to find. The register before it, for 1693 to 1726, survives and may have his children’s baptisms and his wife’s name. We haven’t been able to open it yet."

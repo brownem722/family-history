@@ -1,0 +1,13 @@
+name = "Laurits Christensen"
+born = "about 1717"
+died = "1779"
+place = "Hjørring"
+past = true
+father = "christen-nielsen-gjurup"
+mother = "anne-laursdatter"
+text = "Maren’s eldest brother, a tanner in Hjørring like his uncle Jens. His daughter Anne Marie married another tanner, Niels Pedersen Haugaard. In 1801 the servant in Haugaard’s house was probably Bodil, whose mother was Anne Marie’s cousin."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His parents’ estate papers of 1729 and 1755, and Hjørring probates of 1779 and 1783."
+sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Hjørring probates, nos 136 and 153", "https://www.brejl.dk/hjorring.html"]]

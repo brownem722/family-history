@@ -1,0 +1,13 @@
+name = "Niels Christensen"
+born = "about 1720"
+died = ""
+place = "Randers"
+past = true
+father = "christen-nielsen-gjurup"
+mother = "anne-laursdatter"
+text = "Maren’s brother, who left for Randers and was a tin-founder there in 1755."
+
+[evidence]
+question = "Where does this come from?"
+answer = "His parents’ estate papers."
+sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]

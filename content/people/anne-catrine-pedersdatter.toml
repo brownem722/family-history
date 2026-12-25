@@ -1,0 +1,17 @@
+name = "Anne Catrine Pedersdatter"
+born = ""
+died = ""
+place = "Bagterp, near Hjørring, Denmark"
+branch = "svendsen"
+standing = "strong"
+past = true
+text = "Anne Catrine was left a widow in August 1741 with six children, the youngest four. Cathrine, her granddaughter, very probably had her name from her."
+
+[evidence]
+question = "Where is she named?"
+answer = "In the papers for her husband’s estate in 1741."
+sources = [["Laurs Laursen’s probate, 1741", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]
+
+[stops]
+status = "waiting"
+why = "The oldest Hjørring register, for 1693 to 1726, survives and also covers the villages of Sankt Hans parish. It may have her wedding, shortly before 1720. We haven’t been able to open it yet."

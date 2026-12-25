@@ -1,0 +1,15 @@
+name = "Hans Laursen"
+born = "about 1720"
+died = ""
+place = "Bagterp, near Hjørring, Denmark"
+branch = "svendsen"
+standing = "recorded"
+past = true
+father = "laurs-laursen"
+mother = "anne-catrine-pedersdatter"
+text = "Hans was a farmer at Bagterp. He was 21 and the eldest of six when his father died in 1741. He married Maren, whose stepfather had stood up for his widowed mother at the settlement. Maren’s mother lived with them and died in their house. His neighbours asked him to value estates and to be guardian to a baby born after its father’s death."
+
+[evidence]
+question = "How is he tied to Cathrine?"
+answer = "When his wife died in 1781, the clerk listed their children: Christen, married and living in the village, Catrine, “married to Niels Smed in the village”, and Anne, 24. Niels the smith was Cathrine’s second husband."
+sources = [["Maren’s probate, 1781", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Laurs Laursen’s probate, 1741", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]

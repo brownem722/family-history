@@ -20,4 +20,4 @@ sources = [["Danish census search: 1834 and 1845", "https://ddd.dda.dk/soeg_pers
 
 [stops]
 status = "waiting"
-why = "The 1845 census says he was born in Vennebjerg parish. Its baptisms for 1775 to 1783 are online but we haven’t been able to open them yet. Nobody in the parish’s 1787 census is a clear match for him."
+why = "The 1845 census says he was born in Vennebjerg parish. Its baptisms for 1775 to 1783 are online but we haven’t been able to open them yet. Nobody in the parish’s 1787 census is a clear match for him. Several Moltsens farmed at Harritslev in that parish. One of them, Laurs of Haugaard, died in 1785, but no children are listed in his estate papers."
