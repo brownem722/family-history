@@ -144,6 +144,50 @@ for lat in range(-45, 61, 15):
     if lat % 30 == 0 and lat < 60:
         grid += f'<text x="{chart_w - 39}" y="{y - 6:.1f}">{abs(lat)}°{" N" if lat > 0 else " S" if lat else ""}</text>'
 def ancestors(i): return [i] + [y for k in ('father', 'mother') if people[i].get(k) for y in ancestors(people[i][k])]
+KIN = [('Cornwall', 'cornwall'), ('Ireland', 'ireland'), ('North-east England', 'tyne'), ('Denmark', 'denmark'), ('Australia', 'australia'), ('Elsewhere', 'other')]
+where = read(ROOT / 'content/whereabouts.toml')
+def origin(i):
+    """The part of the world where the records first find someone."""
+    at = where['stops'][i][0].split(',')[0].split()[1].rstrip('?') if i in where['stops'] else ''
+    if at in ('clare', 'dublin', 'limerick', 'westmeath', 'mayo', 'tyrone') or people[i]['place'] == 'Ireland': return 'ireland'
+    if at in ('cornwall', 'tyne'): return at
+    if at == 'hjorring': return 'denmark'
+    return 'australia' if where['place'].get(at, [''])[0] == 'new' else 'other'
+def kinband(me):
+    """The whole tree lying on its side: one dot for each ancestor, set by year of birth, oldest at the left."""
+    ids = {y for i in me['roots'] for y in ancestors(i)}; year = {}; y = {}; slot = 0
+    def date(i, guess):
+        known = re.findall(r'\d{4}', people[i]['born']); n = int(known[0]) if known else guess
+        year[i] = min(n, year.get(i, n))
+        for k in ('father', 'mother'):
+            if people[i].get(k): date(people[i][k], year[i] - 30)
+    def place(i):
+        nonlocal slot
+        up = [people[i][k] for k in ('father', 'mother') if people[i].get(k)]; new = [k for k in up if k not in y]
+        for k in new:
+            if k not in y: place(k)
+        if new: y[i] = sum(y[k] for k in new) / len(new)
+        else: y[i] = slot; slot += 1
+    for i in me['roots']: date(i, 1900); place(i); slot += 9   # a gap between the four families
+    first = min(year.values()) // 50 * 50; last = max(year.values()) + 4
+    X = lambda n: (n - first) / (last - first) * 1000; Y = lambda n: 12 + n / max(slot - 10, 1) * 276
+    twigs = dots = ''
+    for c, k in KIN:
+        mine = [i for i in ids if origin(i) == k]
+        for i in sorted(mine):
+            x, h = X(year[i]), Y(y[i])
+            for j in sorted(ids):
+                if i in (people[j].get('father'), people[j].get('mother')):
+                    a, b = X(year[j]), Y(y[j]); m = (x + a) / 2
+                    twigs += f'<path class="k-{k}" d="M{x:.1f} {h:.1f}C{m:.1f} {h:.1f} {m:.1f} {b:.1f} {a:.1f} {b:.1f}"/>'
+        if mine: dots += f'<path class="k-{k}" d="' + ''.join(f'M{X(year[i]):.1f} {Y(y[i]):.1f}h0' for i in sorted(mine)) + '"/>'
+    ticks = ''.join(f'<i style="left:{X(n) / 10:.2f}%">{n}</i>' for n in range(first, last - 20, 50))
+    names = ''.join(f'<b style="top:{Y(y[i]) / 3:.1f}%">{e(site["branches"][people[i]["branch"]])}</b>' for i in me['roots'])
+    count = {k: sum(origin(i) == k for i in ids) for _, k in KIN}
+    key = ''.join(f'<li class="k-{k}"><b>{count[k]}</b> {c}</li>' for c, k in KIN if count[k])
+    return f'''<section class="kinband" id="family-tree"><div class="kin-head"><h2>{len(ids)} ancestors, {e(me["treehead"])}</h2><p>{e(me["station"])}</p><a class="btn" href="tree.html">Open the family tree</a></div>
+<div class="kin-draw"><a class="kin-plot" href="tree.html" aria-label="The family tree in miniature, with a dot for each of {len(ids)} ancestors. Open the family tree"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><g class="twigs">{twigs}</g><g class="dots">{dots}</g></svg><span class="kin-years" aria-hidden="true">{ticks}</span><span class="kin-names" aria-hidden="true">{names}</span></a>
+<ul class="kin-key">{key}</ul><p class="kin-note">Each dot is an ancestor, placed by year of birth, or our estimate where we don’t know it. The colour shows where we first find them.</p></div></section>'''
 def front(side):
     me = site['side'][side] if side else site; mine = lambda x: not side or x.get('side', side) == side
     routes = fleet = buttons = album = ''
@@ -179,7 +223,7 @@ def front(side):
     stories_note = f'<p class="side-note">Showing the {e(me["menu"])} side ({len(live_list)} of {total_live} stories). <a href="index.html#stories">Show both sides</a></p>' if side else ''
     page(f'{side or "index"}.html', 'index.html', me['title'], me['intro'], 'front', side,
          album=f'<section class="voyage-album"><h2>Places in the family story</h2>{album_note}<div>{album}</div></section>' if album else '',
-         stories_note=stories_note,
+         stories_note=stories_note, kin=kinband(me),
          w=chart_w, h=chart_h, land=world['land'], grid=grid, routes=routes, fleet=fleet, ships=(ROOT / 'templates/ships.svg').read_text(encoding='utf-8'), buttons=buttons, site=e(me['title']), intro=e(me['intro']),
          live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', couples=couples, treehead=e(me['treehead']), treetext=e(me['treetext']),
          count=len({y for i in me['roots'] for y in ancestors(i)}), questions=questions(q for q in site['question'] if mine(q)))

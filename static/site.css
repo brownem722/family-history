@@ -60,7 +60,18 @@ h1,h2{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;line-heig
 .ticket .close{position:absolute;right:0;top:0;width:2.2rem;height:2.2rem;border:0;background:var(--sea);color:inherit;font-size:1.5rem;line-height:1;cursor:pointer}.ticket .close:hover{background:var(--ink);color:#fff}
 @media(min-width:1001px){.ticket{position:absolute;z-index:3;right:clamp(1rem,3vw,2.5rem);top:1.6rem;width:min(52rem,62vw);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1.3rem;padding:1.2rem 1.4rem;background:var(--sea);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:4px;scroll-margin:2rem}.ticket figure{margin:0}.ticket h2{padding-right:1.6rem}.ticket .close{right:.3rem;top:.3rem}.reading .cartouche{visibility:hidden}}
 @media(max-width:800px){.vessel>g{transform:translateY(-13.5px) scale(1.48)}.voyages summary span{flex:0 1 auto}.voyages summary i{padding:0}.vessel text{font-size:21px}}
-.voyage-album{margin-top:2.5rem;padding:2rem clamp(1rem,3vw,2.5rem);background:#faf3df;border-block:1px solid #aa9871}
+.kinband{margin-top:2.5rem;padding:1.8rem clamp(1rem,3vw,2.5rem);background:#17262f;color:#f3ecd9;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:1.5rem clamp(1.5rem,3vw,3rem);align-items:center}
+.kinband h2{font-size:clamp(1.8rem,2.8vw,2.6rem)}.kinband .kin-head p{font-size:1rem;line-height:1.55;margin:.8rem 0 1.2rem}.kinband :focus-visible{outline-color:#f3ecd9}
+.k-cornwall{--k:#edb74f}.k-ireland{--k:#74c795}.k-tyne{--k:#86b6ee}.k-denmark{--k:#f2897b}.k-australia{--k:#fffaf0}.k-other{--k:#a9b3b6}
+.kin-plot{display:block;position:relative;height:clamp(210px,19vw,280px);margin-right:6rem;padding-bottom:1.5rem;text-decoration:none}.kin-plot svg{width:100%;height:100%;overflow:visible}
+.kin-plot path{fill:none;stroke:var(--k);vector-effect:non-scaling-stroke}.twigs path{stroke-width:1.2;opacity:.6}.dots path{stroke-width:6.5;stroke-linecap:round}.kin-plot:hover .twigs path{opacity:1}
+.kin-years,.kin-names{position:absolute;inset:0 0 1.5rem;font:500 .85rem/1.2 Archivo,sans-serif;font-stretch:88%}.kin-years i{position:absolute;bottom:-1.5rem;translate:-50%;font-style:normal;color:#b9c4c4}.kin-years i:first-child{translate:0}.kin-years i::before{content:"";position:absolute;left:50%;bottom:1.35rem;height:.35rem;border-left:1px solid #b9c4c4}.kin-years i:first-child::before{left:0}
+.kin-names b{position:absolute;left:calc(100% + .3rem);translate:0 -50%;white-space:nowrap;font-weight:600}.kin-names{font-size:1.1rem}
+.kin-key{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem;margin-top:.9rem;font:500 .95rem/1.4 Archivo,sans-serif;font-stretch:88%}.kin-key li::before{content:"";display:inline-block;width:.65rem;height:.65rem;border-radius:50%;background:var(--k);margin-right:.45rem}
+.kin-note{margin-top:.5rem;font:400 .85rem/1.45 Archivo,sans-serif;color:#b9c4c4}
+@media(max-width:1100px){.kinband{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.kin-plot{margin-right:4.7rem}.kin-years i:nth-child(even){display:none}.dots path{stroke-width:5}.kin-names{font-size:.95rem}}
+.voyage-album{padding:2rem clamp(1rem,3vw,2.5rem);background:#faf3df;border-block:1px solid #aa9871}
 .voyage-album h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1.5rem}
 .voyage-album>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2rem 1.5rem}
 .voyage-album figure:only-child{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem 2rem;align-items:center;max-width:62rem}
@@ -655,8 +666,8 @@ body.atlas{--sea:#cfe4ee;--pinkland:#f2b8b2;--navy:#12303f;background:#fff;color
 /* Print: clean ink-on-paper keepsake layout for stories, transcripts, and tree */
 @media print{
 @page{margin:1.5cm}
-.top,.skip,.stage,.stage-bar,.field-sheet,.mapsheet,.replay,.step-pager,.yr-dial,.yr-filter,.yr-jumps,.lookup,#all,.open,.close,.door,.lightbox,.foot .onward,.ask a[href^="mailto:"],.side-note{display:none!important}
-html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.gable,.signal,.lifehead,.treeline,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
+.top,.skip,.stage,.stage-bar,.field-sheet,.mapsheet,.replay,.step-pager,.yr-dial,.yr-filter,.yr-jumps,.lookup,#all,.open,.close,.door,.lightbox,.foot .onward,.kin-draw,.ask a[href^="mailto:"],.side-note{display:none!important}
+html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.gable,.signal,.lifehead,.treeline,.kinband,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
 body{font-size:11pt!important;line-height:1.45!important}
 h1,h2,h3,.who,.unit,.tag,.mark,.tell .when,.lives .when,.tunnel .form .date{color:#111!important}
 a{color:#111!important;text-decoration:underline!important}

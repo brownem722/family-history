@@ -5,6 +5,8 @@ intro = "Nine families who came to Australia from England, Ireland and Denmark b
 treehead = "back to a wedding in 1570"
 treetext = "Edwin Robson married Lila O’Brien in Brisbane in 1936. John Browne married Nancy Svendsen in Cairns in 1950. The two families came together when one of Edwin and Lila’s children married one of John and Nancy’s."
 roots = ["edwin-robson", "eileen-obrien", "john-browne", "nancy-svendsen"]
+# The family tree band on the front page: who they were and how they lived. The picture and its numbers are drawn from the people files.
+station = "They were working people. In Cornwall they were tinners, copper miners and small yeoman farmers. In Ireland they farmed or laboured on other people’s farms. On the Tyne they were pitmen, and around Hjørring in Denmark they were blacksmiths, tanners and day labourers. The nearest to gentry was Elizabeth Pendarves, whose family owned land at Camborne in the 1500s."
 share = "lila.jpg"
 email = "matthewbrowne.secure+family@gmail.com"
 
@@ -24,6 +26,7 @@ treehead = "back to a wedding in 1570"
 treetext = "John Browne and Nancy Svendsen married in Cairns in 1950. John’s parents were John Francis Browne and Hazel Moran. Nancy’s were Carl Svendsen and Jane Guthrie."
 branches = ["browne", "svendsen"]
 roots = ["john-browne", "nancy-svendsen"]
+station = "They were working people. In Cornwall they were tinners, copper miners and small yeoman farmers. In Clare, Westmeath and Mayo they farmed or laboured, and around Hjørring in Denmark they were blacksmiths, tanners and day labourers. The nearest to gentry was Elizabeth Pendarves, whose family owned land at Camborne in the 1500s."
 share = "ravenswood-street.jpg"
 
 [side.robson]
@@ -34,6 +37,7 @@ treehead = "back to a baptism in 1774"
 treetext = "Edwin Robson married Lila O’Brien in Brisbane in 1936. Edwin’s father Cecil drove horses in Sydney. Lila’s father Daniel O’Brien inspected factories and gave lantern slide shows."
 branches = ["robson", "obrien"]
 roots = ["edwin-robson", "eileen-obrien"]
+station = "They were working people. The Robsons were pitmen on the Tyne for three generations, then dug coal in New South Wales. The O’Briens and the Barrys farmed on the Manning River, and Patrick Monaghan came from Clare as a labourer. His son became a station master and a justice of the peace."
 share = "lila.jpg"
 
 # Voyages on the front-page chart, oldest first.
