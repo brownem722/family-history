@@ -252,7 +252,12 @@ dy = -14
 id = "queensland"
 plate = "oceans"
 kind = "names"
-names = [["Mossman", 145.37, -16.46, "dot", 9, 0], ["Townsville", 146.82, -19.26, "dot", 9, 4], ["Brisbane", 153.03, -27.47, "dot", -9, 4]]
+names = [["Mossman", 145.37, -16.46, "dot", 9, 0], ["Townsville", 146.82, -19.26, "dot", 9, 4], ["Brisbane", 153.03, -27.47, "dot", -18, 4]]
+[[layer]]
+id = "queensland"
+plate = "oceans"
+kind = "ring"
+at = [153.03, -27.47]
 
 [[layer]]
 id = "sick"
@@ -587,7 +592,9 @@ title = "Grave 31"
 text = "He married Hazel Moran three months after his discharge. By 1925 she held the licence of the Post Office Hotel at Mossman. He died at the Repatriation Hospital, Greenslopes, and is buried in the war cemetery at Lutwyche. The plaque has his number, 1914, and the tunnelling company. It takes a year off his age."
 source = "Courier-Mail, 2 November 1948; Cairns Post, 9 March 1929; tunnellers.net"
 know = "Did the war kill him?"
-how = """The Army thought so, thirty years on. Across the front of his file someone has written in red that he died on 31 October 1948 of “War Service”. That is why he is in a war cemetery. The file doesn’t say what he died of."""
+how = """The Army thought so, thirty years on, and so did the family. Across the front of his file someone has written in red that he died on 31 October 1948 of “War Service”. That is why he is in a war cemetery. The file doesn’t say what he died of.
+
+Relatives remember a man left badly damaged by the war, both physically and mentally."""
 see = [["The front of the file", "john-francis-file", 25]]
 
 [[note]]
