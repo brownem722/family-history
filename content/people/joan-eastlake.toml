@@ -1,0 +1,15 @@
+name = "Joan Eastlake"
+born = "1667"
+died = ""
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+past = true
+father = "john-eastlake"
+mother = "katherine-beard"
+text = "Joan was baptised at Camborne in June 1667 and married William Richards there in February 1690. She buried her first Elizabeth in August 1695 and had another in October. A Joan Richards, widow, was buried at Camborne in January 1747. If that was her, she lived to 79."
+
+[evidence]
+question = "Is this the right Joan?"
+answer = "Another Joan Eastlake married Anthony Bennett at Camborne in 1671, when ours was four. Ours is the one baptised in 1667. That entry names only her father, John, and he is the only Eastlake who married at Camborne in those years. Joan gave one of her daughters the name Grace, which was her sister’s."
+sources = [["Joan’s baptism, 1667", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6958738"], ["William’s marriage to Joan, 1690", "https://www.freereg.org.uk/search_records/682ee9c586557467b06f2a89"], ["John and Katherine’s marriage, 1653", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=365404"], ["The widow’s burial, 1747", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4694650"]]

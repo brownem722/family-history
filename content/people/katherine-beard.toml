@@ -1,0 +1,16 @@
+name = "Katherine Beard"
+born = ""
+died = "1708"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "Katherine married John Eastlake at Camborne in February 1653. Nine children were baptised there by 1671, and Joan was the eighth. Katherine outlived John by eight years and was buried in April 1708."
+
+[evidence]
+question = "What names her?"
+answer = "The marriage register. The baptisms give only John, but no other Eastlake married at Camborne in those years."
+sources = [["John and Katherine’s marriage, 1653", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=365404"], ["Joan’s baptism, 1667", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6958738"], ["Her burial, 1708", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4667513"]]
+
+[stops]
+status = "stuck"
+why = "A Katherine, daughter of John Beard, was baptised at Camborne in September 1629. She could be ours, and she is the only one in the index, but she would have been 41 when the last child was baptised and nothing else connects them."

@@ -1,0 +1,16 @@
+name = "Mary Parker"
+born = "about 1754"
+died = "1803"
+place = "Blaydon, County Durham"
+branch = "robson"
+standing = "strong"
+text = "Mary and Michael had ten children between 1776 and 1798. The clerk at Ryton left her out until the last of them, Thomas, when he wrote her name as Mary Parker. She was very probably the Mary Gardener of Blaydon who was buried in 1803, aged about 49, a year before Michael."
+
+[evidence]
+question = "Was she the mother of all ten?"
+answer = "Very probably. No gap between the children is longer than four years, and Mary’s age fits both the first and the last. We found no burial of another wife. The marriage hasn’t turned up."
+sources = [["Mary Parker on WikiTree", "https://www.wikitree.com/wiki/Parker-64146"], ["The Gardiner baptisms and burials, in the index at Durham Records Online", "https://www.durhamrecordsonline.com/"]]
+
+[stops]
+status = "stuck"
+why = "Five girls called Mary Parker were baptised at Winlaton between 1753 and 1759, and one at Blaydon. The one of 1754 fits her age best, but nothing yet says which she was, and no marriage has been found."

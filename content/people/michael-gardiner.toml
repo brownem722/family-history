@@ -4,11 +4,11 @@ died = "1804"
 place = "Ryton, County Durham"
 branch = "robson"
 standing = "strong"
-text = "Michael lived at Blaydon and had eight children baptised at Ryton between 1776 and 1798. Jane was one of the middle ones. An earlier Jane, baptised in 1780, must have died. He sometimes used the surname Barron, and was probably the Michael “Gardener alias Barron” buried in 1804, aged about 50."
+text = "Michael lived at Blaydon and had ten children baptised at Ryton between 1776 and 1798. Jane was one of the middle ones. An earlier Jane, baptised in 1780, must have died. He sometimes used the surname Barron, and was probably the Michael “Gardener alias Barron” buried in 1804, aged about 50."
 
 [evidence]
 question = "Why two surnames?"
-answer = "Perhaps he had a stepfather. In 1764 George Barron of Ryton married an Ann Gardener, and she may have been Michael’s mother. That is our guess. As for his wife, the clerk named only the father until 1798, when the last child’s mother was Mary Parker. She was probably Jane’s mother too, but a second wife is possible, so she isn’t on the tree."
+answer = "Perhaps he had a stepfather. In 1764 George Barron of Ryton married an Ann Gardener, and she may have been Michael’s mother, sister or cousin. That is our guess. As for his wife, the clerk named only the father until 1798, when the last child’s mother was Mary Parker. She was very probably the mother of all ten."
 sources = [["The Barron entries, in the index at Durham Records Online", "https://www.durhamrecordsonline.com/"], ["Michael on WikiTree, with the register entries", "https://www.wikitree.com/wiki/Gardener-1018"], ["Mary Parker on WikiTree", "https://www.wikitree.com/wiki/Parker-64146"]]
 
 [stops]

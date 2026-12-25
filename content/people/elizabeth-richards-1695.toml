@@ -6,13 +6,10 @@ branch = "browne"
 standing = "strong"
 past = true
 father = "william-richards"
-text = "Elizabeth had ten children and buried four. She is the earlier of two Elizabeth Richardses on this branch. The other married her great-grandson William in 1807."
+mother = "joan-eastlake"
+text = "Elizabeth was born on 13 October 1695, eight weeks after her parents buried an older girl of the same name. She had ten children and buried four. She is the earlier of two Elizabeth Richardses on this branch. The other married her great-grandson William in 1807."
 
 [evidence]
 question = "Who was her mother?"
-answer = "Her baptism names only her father, William. The family reconstruction says her mother was Joan Eastlake, but we couldn’t find that marriage."
-sources = [["Marriage, 1719", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688398"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/7/14003.htm"]]
-
-[stops]
-status = "stuck"
-why = "Her baptism names only her father. One reconstruction says her mother was Joan Eastlake, but no such marriage is in the index, and a Joan Eastlake of Camborne married an Anthony Bennett."
+answer = "Her baptism names only her father, William. He married Joan Eastlake at Camborne in February 1690, with her name spelled Easlake, and he is the only William Richards who married there in those years. Three daughters followed, and Elizabeth was the youngest. So Joan was very probably her mother."
+sources = [["William’s marriage to Joan, 1690", "https://www.freereg.org.uk/search_records/682ee9c586557467b06f2a89"], ["Her baptism, 1695", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6959602"], ["Marriage, 1719", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1688398"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/7/14003.htm"]]

@@ -13,5 +13,5 @@ answer = "Six girls called Jenefer Marten, or something like it, were baptised a
 sources = [["Marriage, 1789", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1857204"], ["Her first son’s baptism", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7966145"], ["Her granddaughter Jenefer’s baptism", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=7961116"]]
 
 [stops]
-status = "waiting"
-why = "Six girls of this name were baptised at Stithians between 1765 and 1772, and several Jenefers died young. The wills of Marten men there, such as Michael in 1810 and George in 1814, might name a daughter married to Thomas Dunstan. They are at Kresen Kernow."
+status = "stuck"
+why = "Six girls of this name were baptised at Stithians between 1765 and 1772. Up to four of them died as children. The wills of Michael and George Marten name no Jenefer. The best candidate left is the daughter of William and Elizabeth, baptised in June 1765, but at least eight other women of the name married there, and any of them could be that girl."

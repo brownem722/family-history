@@ -1,0 +1,16 @@
+name = "John Eastlake"
+born = ""
+died = "1700"
+place = "Camborne, Cornwall"
+branch = "browne"
+standing = "strong"
+text = "John was a yeoman in the middle of Camborne. In January 1673 Francis Basset of Tehidy let him a house, two gardens and a little house in the churchtown for 99 years, or for as long as John or either of his sons John and Joseph lived. He was buried inside the church in February 1700."
+
+[evidence]
+question = "How do we know about the house?"
+answer = "The lease survives in the Cornish archive, and the catalogue describes it. The two sons it names are in the Camborne baptisms with Joan."
+sources = [["The lease of 1673, Kresen Kernow", "https://kresenkernow.org/SOAP/detail/d51b4028-e75c-41e7-8231-d4f8e1cea62f/"], ["John and Katherine’s marriage, 1653", "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=365404"], ["Joan’s baptism, 1667", "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6958738"], ["His burial, 1700", "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4667393"]]
+
+[stops]
+status = "stuck"
+why = "No Eastlake baptism turned up anywhere in Cornwall between 1615 and 1640. His marriage in 1653 doesn’t name his parents."

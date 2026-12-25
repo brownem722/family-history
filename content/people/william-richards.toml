@@ -4,13 +4,13 @@ died = "1719"
 place = "Camborne, Cornwall"
 branch = "browne"
 standing = "strong"
-text = "William is named as the father at Elizabeth’s baptism in October 1695. By the family reconstruction he died in 1719, the year she married."
+text = "William married Joan Eastlake at Camborne on the last day of February 1690. They baptised Elizabeth that November, Grace in 1692 and a second Elizabeth in 1695, after the first had died. By the family reconstruction he died in 1719, the year the second Elizabeth married, but we found no burial."
 
 [evidence]
 question = "What is this based on?"
-answer = "The baptism entry for his name, and the family reconstruction for his dates."
-sources = [["Elizabeth in the family reconstruction", "https://www.thesignsofthetimes.com.au/7/14003.htm"]]
+answer = "The baptism entries give his name and the marriage register gives his wife’s. His dates come from the family reconstruction."
+sources = [["William’s marriage to Joan, 1690", "https://www.freereg.org.uk/search_records/682ee9c586557467b06f2a89"], ["Elizabeth in the family reconstruction", "https://www.thesignsofthetimes.com.au/7/14003.htm"]]
 
 [stops]
-status = "stuck"
-why = "The one William Richards in the Camborne baptisms was born in 1655, son of Gilbert, which isn’t the year the family reconstruction gives. We can’t say he is the same man."
+status = "waiting"
+why = "The one William Richards in the Camborne baptisms was born in 1655, son of Gilbert, which isn’t the year the family reconstruction gives. Gilbert’s will was proved in 1693 and might name William’s family. It is at Kresen Kernow, reference AP/R/1404, and we haven’t read it."
