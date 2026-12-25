@@ -319,7 +319,7 @@ def draw(l, d, u=0):   # u is only given for the war maps
     if k in ('route', 'arrow'):
         q = [xy(p) for p in l['points']]; cls = f'{k} {side}' + (' doubt' if l.get('doubt') else '')
         if not l.get('traced'): q = smooth(q)   # a traced road already has its bends
-        return f'<path class="{cls}"{when} pathLength="1" d="{d_of(q)}"/>' + rider(q, side + (' doubt' if l.get('doubt') else ''), f';--at:{start:.1f}s;--for:{last}s')
+        return f'<path class="{cls}"{when} pathLength="1" d="{d_of(q)}"/>' + rider(q, side + (' doubt' if l.get('doubt') else '') + (' passing' if l.get('passes') else ''), f';--at:{start:.1f}s;--for:{last}s')
     if k == 'snake':
         q = [xy(p) for p in l['points']]; c = curve(q); draw.n = getattr(draw, 'n', 0) + 1; w, h = d['size']
         body = f'<mask id="sn{draw.n}" maskUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}"><path class="reveal"{when if "timing" in l else ""} pathLength="1" d="{c}"/></mask><g class="snake {side}" mask="url(#sn{draw.n})"><path d="{c}"/><path class="band" d="{c}"/></g>'
@@ -365,7 +365,7 @@ def in_turn(layers):
     for c in chains:
         if len(c) > 1:
             at = .4
-            for l in c: last = l.get('takes', 1.5 if l['kind'] == 'snake' else .8); l['timing'] = (at, last); at += last
+            for l in c: last = l.get('takes', 1.5 if l['kind'] == 'snake' else .8); l['timing'] = (at, last); l['passes'] = 'takes' in l and l is not c[-1]; at += last
 def drawn_plate(name, layers, scale=None):
     d = plate(name); out = ''; in_turn(layers); m = SHEETS.get(name, (0, 0, 0))[2]; w, h = d['size']
     if scale and 'grid' not in d and m:   # British maps were ruled in thousand-yard squares

@@ -1,6 +1,7 @@
 """Trace the roads and railway for Daniel O'Brien's 1937 journey. Prints the [[layer]] points for content/stories/lantern-man.toml.
 
-Usage: python tools/trace_roads.py <folder with roads.json and rail.json from OpenStreetMap (Overpass, "out geom tags")>
+Usage: python tools/trace_roads.py <folder with roads.json and rail.json from OpenStreetMap (Overpass, "out geom tags")> <folder with dem-gorge.npz and dem-carnarvon.npz>
+The rides on horseback and the way out from the lake have no road, so they take the easiest ground between the places Daniel names.
 Merivale homestead isn't in the place names register. It is put at the Merivale Road turn-off, which fits Daniel's mileages (16 from Westgrove, 30 to Clydes Creek).
 """
 import collections, heapq, json, math, sys
@@ -43,5 +44,32 @@ roma, injune, westgrove, merivale, clydes = (148.787, -26.573), (148.565, -25.84
 lake, highway, rolleston, springsure = (148.67, -25.0), (148.5293, -24.8718), (148.624, -24.462), (148.089, -24.117)
 LEGS = {'train': (rail, .008, (153.02, -27.466), (148.79, -26.573)), 'car': (road, .0015, roma, injune), 'station': (road, .0015, injune, westgrove, merivale, clydes),
         'back-stations': (road, .0015, clydes, merivale, westgrove), 'back-lake': (road, .0015, westgrove, lake), 'back-rolleston': (road, .0015, highway, rolleston), 'back-springsure': (road, .0015, rolleston, springsure)}
+def ride(plate, shrink, tol, *stops):
+    """The easiest way over the ground: distance, made dearer by slope."""
+    import numpy as np
+    from scipy.ndimage import gaussian_filter
+    z = np.load(Path(sys.argv[2]) / f'dem-{plate}.npz'); n = 2 ** int(z['z']) * 256; x0, y0 = int(z['x0']) * 256, int(z['y0']) * 256
+    H = gaussian_filter(z['e'].astype(float), shrink / 2)[::shrink, ::shrink]
+    lonlat = lambda c: ((c[1] * shrink + x0 + .5) / n * 360 - 180, math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * (c[0] * shrink + y0 + .5) / n)))))
+    cell = lambda p: (round(((1 - math.asinh(math.tan(math.radians(p[1]))) / math.pi) / 2 * n - y0) / shrink), round(((p[0] + 180) / 360 * n - x0) / shrink))
+    size = 156543.03 / 2 ** int(z['z']) * math.cos(math.radians(25)) * shrink; line = []
+    for s, t in zip(stops, stops[1:]):
+        a, b = cell(s), cell(t); D, back, heap = {a: 0}, {}, [(0, a)]
+        while heap:
+            d, u = heapq.heappop(heap)
+            if u == b: break
+            if d > D[u]: continue
+            for i, j in ((0, 1), (1, 0), (0, -1), (-1, 0), (1, 1), (1, -1), (-1, 1), (-1, -1)):
+                v = (u[0] + i, u[1] + j)
+                if not (0 <= v[0] < H.shape[0] and 0 <= v[1] < H.shape[1]): continue
+                w = math.hypot(i, j) * size; c = w * (1 + (abs(H[v] - H[u]) / w / .06) ** 2)
+                if d + c < D.get(v, 9e18): D[v] = d + c; back[v] = u; heapq.heappush(heap, (d + c, v))
+        leg = [b]
+        while leg[-1] != a: leg.append(back[leg[-1]])
+        line += [s, *map(lonlat, leg[::-1][1:-1])]
+    line.append(stops[-1]); return [[round(x, 4), round(y, 4)] for x, y in LineString(line).simplify(tol).coords], round(sum(km(a, b) for a, b in zip(line, line[1:])) / 1.609)
+
+mouth, head = (148.2434, -25.0566), (148.0698, -24.9316)
+RIDES = {'horses': ('gorge', 4, .0009, clydes, (148.222, -25.151), (148.258, -25.132), (148.297, -25.086), mouth), 'back-percy': ('gorge', 4, .0009, head, (148.07, -25.012), clydes), 'back-warrinilla': ('carnarvon', 2, .003, (148.6838, -24.9954), highway)}
 if __name__ == '__main__':
-    print(json.dumps({k: trace(*v) for k, v in LEGS.items()}))
+    print(json.dumps({k: trace(*v) for k, v in LEGS.items()} | {k: ride(*v) for k, v in RIDES.items()}))

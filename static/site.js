@@ -175,7 +175,7 @@ if (stage) {
       sheet.hidden = !s.dataset.stamp;
       $('.sheet-heading span', sheet).textContent = s.dataset.stamp || '';
     }
-    $$('.layer').forEach(l => l.classList.toggle('on', l.classList.contains('always') || on.includes(l.dataset.layer))); go(views[s.dataset.view]);
+    $$('.layer').forEach(l => l.classList.toggle('on', l.classList.contains('always') || on.includes(l.dataset.layer))); $$('.plate').forEach(p => { const moving = on.filter(i => $(`[data-layer="${i}"] .rider`, p)); $$('.layer', p).forEach(l => l.classList.toggle('past', moving.slice(0, -1).includes(l.dataset.layer))); }); go(views[s.dataset.view]);
     legend.forEach(li => { li.hidden = !$(`[data-plate="${live}"] .layer.on ${li.dataset.for}`, stage); });
   };
   const find = () => { const mid = innerHeight * (stacked() ? .72 : .55); set(steps.findLast(s => s.getBoundingClientRect().top < mid) || steps[0]); };
