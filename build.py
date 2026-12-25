@@ -297,6 +297,7 @@ def combat(marks, delay, caption='', side='enemy'):
 motieau_front = [(2358,959),(2397,915)]
 # Schematic crossing on the landward side of the river mouth, facing KB Mission.
 gama_front = [(2330,902),(2362,882)]
+strip_front = [(1975,900),(2126,955)]
 gama_position = (teeth(gama_front,.48,'own',(2440,974))
                  + '<path class="leader" d="M2330 902L2303 927V948"/>'
                  + label('gama','61st Battalion',-17,57,'own','middle'))
@@ -343,6 +344,15 @@ layers = {
             + label('rabi','2/10th patrol',18,-44,'own','middle'),
  'relief': movement('own','M2267 839Q2320 838 2346 892L2382 933'+mission_road,0,3000,caption='2/10th towards KB Mission')
            + label('rabi','2/10th Battalion',18,-44,'own','middle'),
+ 'outcome': teeth(strip_front,1.35,'own',(2070,800))
+           + label('strip3','No. 3 Strip',-12,126,'own','middle')
+           + label('mission','KB Mission',-18,106,'place','middle')
+           + movement('enemy','M2552 925C2320 709 2115 681 2058 894',0,1650,caption='31 Aug · Attack on No. 3 Strip')
+           + combat({'kind':'fire','shots':6,'from':strip_front,'to':[(2000,816),(2138,860)]},1300,'The defenders hold','own')
+           + movement('own','M2123 900C2230 786 2317 808 2412 921S2540 897 2702 949',2400,2300,caption='Australian counterattack')
+           + movement('enemy','M2774 1130Q2890 1240 3070 1250',4800,1600,caption='6–7 Sep · Evacuation by sea')
+           + '<g class="deployment enemy" data-start="4800"><g transform="translate(2774 1130)"><path class="px vessel" d="M-14 0H14L9 5H-10Z M-6 0V-4H5V0 M-2 -4V-8H1V-4"/></g>'
+           + label('waga','Evacuation',41,39,'enemy','middle') + '</g>',
  'night-ground': '<ellipse class="night-area" cx="2380" cy="939" rx="32" ry="28"/>'
                 + label('motieau','Night fighting',8,42,'own','middle'),
  'arrive': movement('own','M2850 1600Q2220 1480 1777 1100',0,2550,caption='The 61st arrives at Gili Gili') + label('giligili','From Townsville',655,610,'own','middle'),
@@ -350,7 +360,7 @@ layers = {
               + label('mission','D Company on foot',309,-268,'own','middle')
               + label('gama','Gama River',0,105,'stream','middle'),
 }
-views = {'bay':[1610,640,2320,1150], 'coast':[1935,665,1440,605], 'mission':[2478,865,228,175], 'creek':[2296,853,306,215], 'gama':[2225,770,385,295], 'ahioma':[2140,540,1470,740]}
+views = {'bay':[1610,640,2320,1150], 'coast':[1935,665,1440,605], 'mission':[2478,865,228,175], 'creek':[2296,853,306,215], 'gama':[2225,770,385,295], 'ahioma':[2140,540,1470,740], 'outcome':[1860,540,1320,900]}
 def milne_plate():
     names = ''.join([label('giligili', 'Gili Gili', 0, -110, 'town harbour', 'middle'),
         label('ahioma', 'Ahioma', 0, -64, 'town harbour ahioma-name', 'middle'),
@@ -567,7 +577,7 @@ for n, s in stories.items():
         stamp = ''
         if s.get('milne') and x['view'] != 'coral':
             day = x.get('date', x.get('time'))
-            hour = ' · ' + x['time'] if 'date' in x else ''
+            hour = ' · ' + x['time'] if 'date' in x and 'time' in x else ''
             stamp = f' data-stamp="{e(day + " 1942" + hour)}"'
         steps += f'''<li class="step"{stamp} data-view="{x["view"]}" data-show="{" ".join(x["show"])}"{" data-night" if x.get("night") else ""}><article class="form"><header>{top}</header>
 {f'<p class="mark">{e(x["mark"])}</p>' if x.get("mark") else ""}<h2>{e(x["title"])}</h2><p>{e(x["text"])}</p>{"<p><a href=%s.html>%s</a></p>" % (x["story"], e(x["link"])) if x.get("story") else ""}{img}{f'<p class="from">{e(x["source"])}</p>' if x.get("source") else ""}{know(x)}</article></li>'''

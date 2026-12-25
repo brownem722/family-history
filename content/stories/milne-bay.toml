@@ -152,6 +152,16 @@ image = "war-diary-robson.jpg"
 alt = "Typed war diary page for 27 August 1942 listing Lieutenants King, Robson and Tomlinson as wounded"
 credit = "Australian War Memorial, AWM52 8/3/96/3"
 
+[[step]]
+date = "31 AUG–7 SEP"
+unit = "Milne Bay"
+view = "outcome"
+show = ["base", "outcome"]
+title = "The airstrips held"
+text = "Four days after Edwin was wounded, his battalion was fighting at No. 3 Strip. Before dawn on 31 August the Japanese attacked three times across the open ground. The 61st and 25th Battalions and American engineers held the strip. The Australians then pushed east past KB Mission, with Kittyhawks flying low over the track. The Japanese never took the airfields. Their ships took off the last men they could reach on the night of 6–7 September."
+know = "Was Edwin still at Milne Bay?"
+how = "Yes. The Japanese evacuation continued into the morning of 7 September. That was the day Edwin left on the hospital ship Manunda. We don’t know what time he went aboard."
+
 [[question]]
 ask = "Did Edwin ever talk about that night?"
 why = "We don’t know his company, who was with him or who carried him out. Anything he let slip would help."
@@ -169,8 +179,11 @@ url = "https://www.awm.gov.au/collection/C1363751"
 label = "61st Battalion war diary, September to October 1942, with the battle signals"
 url = "https://www.awm.gov.au/collection/C1367024"
 [[source]]
-label = "D. McCarthy, South-West Pacific Area – First Year, chapter 5, pp. 162–166 for Ahioma, Motieau Creek and the Gama"
+label = "D. McCarthy, South-West Pacific Area – First Year, chapter 5, pp. 162–166 for Ahioma, Motieau Creek and the Gama, p. 186 for the evacuation"
 url = "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070134/document/5519460.PDF"
+[[source]]
+label = "Department of Veterans’ Affairs, Battle of Milne Bay 1942, defence of No. 3 Strip and the counterattack"
+url = "https://anzacportal.dva.gov.au/wars-and-missions/ww2/where/swpa/png/milne-bay-1942"
 [[source]]
 label = "G. Long, The Final Campaigns, chapter 23"
 [[source]]

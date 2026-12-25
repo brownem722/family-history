@@ -223,7 +223,9 @@ body.war{--land:#2b4132;--coast:#7c9a7c;--contour:#3d5943;--own:#f3ecd2;--enemy:
 .milne .tooth{transform:scale(min(var(--u),.7),min(calc(1.24*var(--u)),1))}
 [data-view=coast] .milne .tooth{transform:scale(min(var(--u),1.1))}
 .milne .sea{opacity:.75}
-[data-view=gama] .milne :is(.town,.sea){opacity:0}
+[data-view=gama] .milne :is(.town,.sea),[data-view=outcome] .milne :is(.town,.sea){opacity:0}
+[data-view=outcome] .milne [data-layer=outcome] .place{opacity:1}
+[data-view=outcome] .milne .tooth{transform:scale(min(var(--u),2))}
 [data-view=gama] .milne :is(.stream,.place:not(.village-name)){opacity:1}
 [data-view=ahioma] .milne .stream:not(.gama-name,.creek-name){opacity:1}
 [data-view=ahioma] .milne .ahioma-name{transform:translateY(170px)}
