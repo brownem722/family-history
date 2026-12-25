@@ -309,6 +309,16 @@ image = "dundee-harbour.jpg"
 alt = "Hand-coloured view of ships’ masts and the Dundee skyline"
 
 [[story]]
+file = "two-goats"
+side = "browne"
+title = "Two goats and a kid"
+who = "The Vivians and Bennetts of Cornwall, 1569 to 1818"
+text = "A dying man shares out his animals, his grandson digs for a water engine, and a miner falls."
+go = "Hear the will"
+image = "goat-two-kids.jpg"
+alt = "Etching of a goat standing with two kids"
+
+[[story]]
 file = "seven-women"
 side = "browne"
 title = "Sixty miners and seven women"

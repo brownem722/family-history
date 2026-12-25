@@ -18,6 +18,10 @@ A family history site. Everything readers see comes from plain text files in `co
 - **A person’s evidence note:** an `[evidence]` block with a `question`, an `answer` and `sources = [["Label", "https://…"]]`.
 - **Pictures:** put them in `static/img/`. Use only pictures that are public domain or that we have permission to use.
 
+## What the stories are for
+
+A personal life is the starting point for understanding how people lived in that place and time. Tell everything we know about the person, then bring in the local and general history around them, with real details: prices, work, houses, language, what a term meant. Reasonable inferences from that history are welcome. Say plainly which parts are inference.
+
 ## Warts and all
 
 The site is for the family and doesn’t leave out the hard or embarrassing parts: drinking, desertions, separations, illness. Say what the record says and who said it.
@@ -38,4 +42,4 @@ Do not name anyone who may be living, in any text. The build stops if a person�
 
 `tools/make_maps.py` and `tools/make_plates.py` made the files in `static/maps/` from OpenStreetMap, Natural Earth and survey height data. They don’t need running again unless the geography changes. The plates are `oceans`, `channel` (Britain, Ireland and France), `coral-sea`, `anzac`, `trescault`, `somme` and `milne`.
 
-Story layouts: `story` (Milne Bay), `tunneller`, `snake` (Ravenswood, with the safe) `lantern` (Lila), `shop` (the Cannings), `pit` (the Robsons) and `copper` (Mary Ann Thomas, with her route listed in the template). The last three are plain chapters: one `[[after]]` block each, with or without a picture. A new story can reuse any of them by setting `template` and `look` in its file.
+Story layouts: `story` (Milne Bay), `tunneller`, `snake` (Ravenswood, with the safe) `lantern` (Lila), `shop` (the Cannings), `pit` (the Robsons) and `copper` (Mary Ann Thomas, with her route listed in the template). `goats` is the story of the Vivians and Bennetts. The last four are plain chapters: one `[[after]]` block each, with or without a picture. A chapter can also have a short table beside it: `ledger = [["8", "sheep"], …]` with a `ledger_title`. A new story can reuse any of them by setting `template` and `look` in its file.

@@ -454,7 +454,9 @@ for n, s in stories.items():
 {f'<p class="mark">{e(x["mark"])}</p>' if x.get("mark") else ""}<h2>{e(x["title"])}</h2><p>{e(x["text"])}</p>{"<p><a href=%s.html>%s</a></p>" % (x["story"], e(x["link"])) if x.get("story") else ""}{img}{f'<p class="from">{e(x["source"])}</p>' if x.get("source") else ""}{know(x)}</article></li>'''
     after = ''
     for x in s.get('after', []):
-        fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["caption"])}</figcaption></figure>' if x.get('image') else ''
+        rows_ = ''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a, b in x.get('ledger', []))   # a short list of amounts and things, beside the text
+        img = f'<img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy">' if x.get('image') else ''; cap = f'<figcaption>{e(x["caption"])}</figcaption>' if x.get('caption') else ''
+        fig = f'<figure>{img}{cap if img else ""}{f"<table class=ledger><caption>{e(x["ledger_title"])}</caption><tbody>{rows_}</tbody></table>" if rows_ else ""}{"" if img else cap}</figure>' if img or rows_ else ''
         after += f'<section class="{"plain" if not fig else ""}"><div><h2>{e(x["title"])}</h2>{"<p class=tag>Family memory</p>" if x.get("kind") == "family" else ""}{paras(x["text"])}{know(x)}</div>{fig}</section>'
     src = ''.join(f'<li><a href="{e(x["url"])}">{e(x["label"])}</a></li>' if x.get('url') else f'<li>{e(x["label"])}</li>' for x in s['source'])
     rows = ''   # a story told as two lives side by side: who is one of the two, or both

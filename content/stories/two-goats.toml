@@ -1,0 +1,200 @@
+# The Vivians and Bennetts of Camborne, Cornwall, 1569 to 1818. Chapters in [[after]] blocks; `ledger` rows become a table beside the text.
+title = "Two goats and a kid"
+standfirst = "In April 1674 a sick man in Cornwall said out loud who was to have his animals, and somebody wrote it down. He is one of our oldest ancestors, and his family can be followed from a farm in the 1560s to the bottom of a mine shaft in 1818."
+person = "eleanor-vivian"
+template = "goats"
+look = "goats"
+
+[[after]]
+title = "I can speak no Saxonage"
+text = """
+On 29 May 1569 the parish of Camborne buried John Vivian of Tolgarrick. He is the first of the family we can find. Elizabeth had been queen for ten years.
+
+There was no town. There was a granite church, and around it hamlets and farms running down towards the sea and up to the moor. Tolgarrick was one of the farms.
+
+John very likely spoke Cornish, a language close to Welsh and Breton. The parish had its own saint, Meriasek, and a play about him in Cornish survives from 1504. Plays like it were put on in a round earth bank in a field, with devils to please the crowd.
+
+In 1549, when John was a grown man, the government ordered every church to hold its services in English. Thousands of Cornishmen took up arms. Some of them understood no English, they said, and they utterly refused this new one. The king’s army killed them in great numbers. We don’t know what John thought, or whether anybody from Tolgarrick went.
+
+By 1602 Cornish was retreating to the far west. A stranger who asked the way there might still be told “Meea navidna cowzasawzneck”: I can speak no Saxonage.
+"""
+image = "speed-cornwall-1610.jpg"
+alt = "Engraved county map of Cornwall with coats of arms, sailing ships and sea monsters"
+caption = "Cornwall in 1610, by John Speed. Camborne is in the far west, near the north coast. Bibliothèque nationale de France, public domain"
+know = "How sure are we about this John?"
+how = """
+His burial is in the parish register. In 1605 there was an official inquiry about Tolgarrick after his widow Margaret died, so she outlived him by about 36 years.
+
+The next step is a wedding. A John Vivian married Elizabeth Pendarves at Camborne on 26 March 1570, and he was probably this John’s son. After that comes another John, who died in 1610 and was probably theirs. From him down to us the line is well recorded.
+
+That John spoke Cornish is our inference, from where and when he lived.
+"""
+
+[[after]]
+title = "Eighty pounds"
+text = """
+On 10 May 1623 Roger Vivian and his widowed mother Elinor signed over their lands at Tolgarrick for £80. The buyer was a neighbour with two names, Alexander Thomas alias Pendarves. His family had taken to calling themselves after their house, as Cornish gentlemen did.
+
+A Cornish writer of the time says a hired tinner earned four to six pounds a year. So £80 was what such a man would earn in thirteen years or more. We don’t know why they sold.
+
+Five months later Roger got married. His bride was Ellen Bennett. It is the first time our two families meet. They married each other again in 1686 and in 1748.
+
+Early in 1642, with king and Parliament on the edge of war, every man over eighteen was called to swear an oath to defend the Protestant religion. The Camborne list has Roger Vivian, William Bennett and Edward Bennett. The fighting started that summer.
+"""
+know = "Wasn’t there a grander Roger?"
+how = "A pedigree printed in 1887 makes our Roger a son of Hannibal Vyvyan of Trelowarren, a great landowner. He is supposed to have been jailed for refusing to hand the King’s tin money to Parliament, and to have died at Aleppo in Syria. It’s a wonderful story, but he was somebody else. The deed of 1623 calls our Roger a yeoman of Camborne, and son of Elinor and the late John."
+
+[[after]]
+title = "One hearth"
+text = """
+Edward Bennett married Avis Goldsworthy in October 1632. They had six sons who grew up.
+
+In 1664 the taxman counted fireplaces. Every hearth in the kingdom cost its owner two shillings a year. Edward had one.
+
+One fire did for everything: cooking, light and drying out. Wood was scarce, because the mines ate it for props, so people burned turf cut from the moor. Celia Fiennes, who rode through in 1698, complained that it made you smell as if you’d been smoked like bacon.
+
+The generations before Edward had lived harder than that. The same Cornish writer, Richard Carew, said that within living memory country people had walls of earth, low thatched roofs, no glass, and a hole in the wall to let out the smoke. They slept on straw under a blanket. They went barefoot, drank water or whey, and lived on what came from the cow and the ewe.
+"""
+image = "ostade-hearth-1649.jpg"
+alt = "Painting of a peasant family and a dog beside a hearth in a dim cottage room"
+caption = "A family round their one fire, in Holland in 1649. We know of no picture of a Cornish cottage so early. Adriaen van Ostade, public domain"
+
+[[after]]
+title = "A will said aloud"
+text = """
+On 28 April 1674 Edward was “sicke & weake of body” but in “perfect mind & memory”. He didn’t write a will. He spoke it, and it was written down afterwards. That was called a nuncupative will, and it was perfectly legal. Three years later Parliament tightened the rules, because people had been making them up.
+
+He thought first of Avis, “an aged & weake woman”. She was to have his share of a mill, one fifth of it, and the animals in the list, and his bed.
+
+It was a living. The cow and the goats gave milk, and goats will thrive on furze and rough ground where a cow won’t. The sheep gave wool to spin. The heifer would soon be a cow herself.
+
+His son Anthony got the household goods, a cow and two pigs. That looks like the son who was staying at home with his mother.
+
+Edward was buried on 5 June. Avis was not as weak as all that. She lived until January 1678.
+"""
+ledger_title = "What Edward left Avis"
+ledger = [["1", "cow"], ["1", "heifer, two years old"], ["8", "sheep"], ["3", "lambs"], ["1", "pig"], ["2", "goats"], ["1", "kid"], ["1", "bed"], ["⅕", "of a mill"]]
+caption = "From his will of 28 April 1674. The paper is damaged, and at least one animal can’t be read"
+know = "What kind of mill?"
+how = "The words around it are lost. It could have been a corn mill. It could also have been a stamping mill, where a waterwheel lifted heavy timbers shod with iron and dropped them on tin ore until it was powder. Tin works were usually split into shares among partners, which is why a fifth sounds like tin to us. That is a guess."
+
+[[after]]
+title = "Twelve pence"
+text = """
+“His will was that his other sons should each of them have 12d apiece.”
+
+The d is for denarius, a Roman coin. It stood for a penny in British money until 1971. Twelve pence made a shilling and twenty shillings made a pound.
+
+A farm labourer in the 1670s earned about ten pence a day. So each son got a bit more than a day’s pay. Their mother’s cow was worth perhaps sixty times that.
+
+It sounds like an insult. Usually it wasn’t. Grown sons had mostly had their share already, when they married or set up on their own. A shilling showed that their father had remembered them, and that nobody could come back later and say he’d forgotten. Our ancestor Francis was one of the twelvepenny sons. He was past forty by then, with a houseful of his own children.
+"""
+image = "shilling-1668.jpg"
+alt = "The back of a worn silver shilling with four crowned shields in a cross"
+caption = "A silver shilling of 1668, the kind of coin Edward’s sons would have been handed. Royal Institution of Cornwall, Anna Tyacke, CC BY 2.0"
+ledger_title = "What money meant"
+ledger = [["8d", "a day’s pay for a hired tinner, about 1600"], ["10d", "a day’s pay for a farm labourer, 1670s"], ["12d", "each of Edward’s other sons, 1674"], ["2s", "a year’s tax on one hearth"], ["4s", "three brass candlesticks at Roskear, 1692"], ["£2", "a bed and its bedding at Roskear, 1692"], ["£3", "a cow at Camborne, 1646"]]
+know = "Where do these prices come from?"
+how = "The cow comes from the inventory of Henry Bray, a gentleman of Camborne, which has two for £6. The bed and the candlesticks are from John Vivian’s house, below. The tinner’s wage is in Richard Carew’s book of 1602, and the farm labourer’s is an average for England worked out by the historian Gregory Clark. Pay in Cornwall may have been lower."
+
+[[after]]
+title = "Lumber and things forgotten"
+text = """
+Roger Vivian’s son John lived at Roskear, on the other side of the parish, and did better. In December 1691 he made a written will. He gave a shilling each to six of his children. The youngest, Stephen, got the bed he slept in, a table, some pewter and a pan that held nine gallons.
+
+He also tried to keep the peace. If Stephen and his mother Agnes could “live constantly together” for the rest of her life, Stephen was to have whatever she left.
+
+After he died two neighbours walked through the house and put a price on everything. There was a silver cup, a winnowing sheet, two cows, two mares, two sows, two geese and a brandy barrel. They counted the wooden dishes and the frying pan. At the end they wrote down three shillings for “lumber & things forgotten”.
+
+It came to £36 2s 3d. Agnes lived for another fifteen years.
+"""
+ledger_title = "In the house at Roskear, June 1692"
+ledger = [["£8 10s", "two cows and two mares"], ["£4", "two beds and their furniture"], ["£1 10s", "a small silver cup and saucer"], ["£1", "his purse, girdle and clothes"], ["10s 6d", "two sows and two geese"], ["4s", "a pestle and mortar"], ["1s 3d", "a brandy barrel, a ladle and eight wooden plates"], ["3s", "lumber and things forgotten"]]
+caption = "Eight lines out of about thirty-five. The whole came to £36 2s 3d"
+
+[[after]]
+title = "Two shafts at Carnkie"
+text = """
+Our people were tinners as well as farmers, and probably always had been. In July 1699 Edward’s grandson, another Francis Bennett, went into partnership with seven other tinners to sink two shafts at Carnkie, under the hill of Carn Brea.
+
+The landowners, Sir John St Aubyn and Francis Basset, would pay £130, at ten pounds a month. That made thirteen months of digging, and about £16 a man if they split it evenly. The shafts had to be wide enough to hold a “water engine”.
+
+Water was the great enemy. Dig below the water level and the mine fills up. The year before, Celia Fiennes had stood among twenty tin mines near St Austell. More than a thousand people worked there, almost night and day and on Sundays too, because if they stopped the water came in. She saw something new. “Now they have the mills or water engines that are turned by the water.” They did five times more good, she said, than the old ones turned by horses.
+
+So Francis’s engine was a waterwheel, set in the shaft and working pumps. A stream fell on the wheel, and the wheel lifted the water out of the mine.
+
+There was another kind of engine coming. In April 1699, ten weeks before Francis made his bargain, Parliament had passed an act to protect Thomas Savery’s pump, which raised water “by fire”. That was steam. It wasn’t yet much use in a deep mine, but better ones followed within twenty years, and Cornwall was one of the places that needed them most. The steam engine grew up pumping out mines. The trouble it was built to cure was the one Francis was paid to dig for.
+"""
+image = "agricola-water-pumps.jpg"
+alt = "Woodcut of two waterwheels, one above the other, each working a pump in a mine"
+caption = "Two waterwheels working mine pumps, from a German book of 1556. John Tomson’s engine at Carnkie may have been something like it. Georgius Agricola, De re metallica, public domain"
+know = "What does the agreement say?"
+how = """
+It is dated 4 July 1699. The two shafts were to be “of such dimensions, length and breadth as will contain and hold a water engine”, which John Tomson had agreed to make. They were to go down as deep as the adit, a drain tunnel being driven in from lower down the hill. The men had to prop the walls and clear away the “deads”, the waste rock. The owners found the timber.
+
+It was signed for by John Richards of Redruth, Nowell Carter of St Agnes, and Francis Bennetts, Richard Teague, Alexander Teague, John Bennetts, Reginald Treweeke and Thomas Trevarthen of Camborne. The researcher who found it takes Francis to be ours, and the dates fit. John may have been his brother. We don’t know whether the engine worked.
+"""
+
+[[after]]
+title = "Down the ladders"
+text = """
+Four generations later the mines were deeper, the prize was copper, and steam engines worked the pumps. The men still went up and down on ladders.
+
+Gilbert Bennetts was the great-great-grandson of Francis who dug at Carnkie. He was a miner and lived at Stennack. His wife Mary Dunn, from the next parish, died in 1815 at 27 and left him with a little girl, also Mary.
+
+On Wednesday 30 December 1818 he “fell from one of the ladders in the shaft of Roskear Mine, and was killed on the spot”. The Royal Cornwall Gazette gave it a single sentence. The clerk at Camborne added a line to the burial register, on New Year’s Day, to say how he had died.
+
+Mary was five. She grew up in Camborne and married her second cousin James, another miner and another Bennetts. Their son William went to Australia. He told his grandchildren that both his grandfathers had been killed in the mines. He died in 1922 at the Railway Hotel in Ravenswood, where his daughter’s husband kept snakes.
+"""
+image = "agricola-ladders.jpg"
+alt = "Woodcut of a hill cut open to show miners going down by ladder, on a rope, by sliding and by steps"
+caption = "Four ways into a mine: by ladder, sitting on a stick on a rope, sliding, and down steps cut in the rock. The ladder was still the usual way in Cornwall in 1818. Georgius Agricola, De re metallica, 1556, public domain"
+know = "And the other grandfather?"
+how = "He was William Bennetts of Cairn Entral, a miner, buried at Camborne on 3 November 1823 aged 39. The register doesn’t give a cause, and we haven’t found a report. The family story was right about Gilbert, so it may well be right about William."
+
+[[question]]
+ask = "Who raised Mary?"
+why = "Both her parents were dead before she was six. Her father’s mother, Anne, lived at Camborne until 1835, but nothing we’ve seen says who took her in."
+[[question]]
+ask = "Was William killed in a mine in 1823?"
+why = "A line in the West Briton or the Royal Cornwall Gazette for the first days of November would settle it."
+[[question]]
+ask = "Did anyone bring something from Cornwall?"
+why = "A Bible, a miner’s candlestick, a saying, a recipe. William left Camborne in 1857, and Elizabeth Knuckey’s family three years before him."
+
+[[source]]
+label = "Edward Bennett’s will, 1674, transcribed. The original is at Kresen Kernow, AP/B/1721"
+url = "https://www.thesignsofthetimes.com.au/12/10809.htm"
+[[source]]
+label = "John Vivian of Roskear’s will and inventory, 1691 to 1692, transcribed. Kresen Kernow, AP/V/289"
+url = "https://www.thesignsofthetimes.com.au/4/64874.htm"
+[[source]]
+label = "Roger Vivian and the sale of Tolgarrick, 1623. Kresen Kernow, PD/7/5"
+url = "https://www.thesignsofthetimes.com.au/2/68360.htm"
+[[source]]
+label = "The Carnkie agreement of 1699. Kresen Kernow, TEM/152/2"
+url = "https://www.thesignsofthetimes.com.au/8/14436.htm"
+[[source]]
+label = "Gilbert Bennetts and the Royal Cornwall Gazette, 2 January 1819, page 2"
+url = "https://www.thesignsofthetimes.com.au/7/56815.htm"
+[[source]]
+label = "Henry Bray’s inventory, 1646. Kresen Kernow, AP/B/1262"
+url = "https://www.thesignsofthetimes.com.au/6/9071.htm"
+[[source]]
+label = "Camborne registers, the oath of 1642 and the hearth tax of 1664, Cornwall OPC Database"
+url = "https://www.cornwall-opc-database.org/"
+[[source]]
+label = "Richard Carew, The Survey of Cornwall, 1602"
+url = "https://www.gutenberg.org/ebooks/9878"
+[[source]]
+label = "Celia Fiennes, Through England on a Side Saddle"
+url = "https://www.gutenberg.org/ebooks/72156"
+[[source]]
+label = "The rebellion of 1549"
+url = "https://en.wikipedia.org/wiki/Prayer_Book_Rebellion"
+[[source]]
+label = "Thomas Savery and the act of 1699"
+url = "https://en.wikipedia.org/wiki/Thomas_Savery"
+[[source]]
+label = "Gregory Clark, farm labourers’ wages in England, 1208 to 1850"
+url = "https://faculty.econ.ucdavis.edu/faculty/gclark/papers/long_march_of_history.pdf"
