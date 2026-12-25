@@ -145,7 +145,7 @@ date = "27 AUG"
 view = "gama"
 show = ["base", "night-ground"]
 title = "“King, Robson and Tomlinson”"
-text = "At six that evening the 61st listed three wounded officers in its diary. Edwin was the second. His Army file tells us where he went for treatment. The 11th Field Ambulance, an Army medical unit, took him in that day with a gunshot wound and a broken right shin bone. The map shows the area of the night fighting. We can’t place Edwin any more precisely."
+text = "At six that evening the 61st listed three wounded officers in its diary. Edwin was the second. His Army file tells us where he went for treatment. The 11th Field Ambulance, an Army medical unit, took him in that day with a gunshot wound that had shattered his right shin bone. The map shows the area of the night fighting. We can’t place Edwin any more precisely."
 know = "What became of the rest of the 61st?"
 how = "The brigade commander’s message that afternoon began “Well done Camerons.” The diary says Bicks reported the companies leaving the Gama at 4.33 pm. The official history puts the order to return to the rest area near Gili Gili at six and says B Company followed the other two at about nine. The accounts differ on the timing."
 image = "war-diary-robson.jpg"
@@ -218,11 +218,11 @@ title = "Out on the Manunda"
 image = "manunda.jpg"
 alt = "The white hospital ship Manunda at anchor"
 caption = "The hospital ship Manunda, photographed in 1944. Australian War Memorial 075272."
-text = """The bullet had broken his shin bone. A field ambulance took him in on the 27th, then a casualty clearing station, and on 7 September he left on the hospital ship Manunda.
+text = """The bullet had shattered his shin bone. A field ambulance took him in on the 27th, then a casualty clearing station, and on 7 September he left on the hospital ship Manunda.
 
 The night before, Japanese ships had come into the bay, sunk the Anshun at the wharf and turned their searchlights on the Manunda. They did not fire on her. His file doesn’t say if he was already on board.
 
-He was in Brisbane by the 14th. The leg never fully recovered, and in 1945 the Army still rated him unfit for marching."""
+He was in Brisbane by the 14th. He was never really able to walk properly again, and in 1945 the Army still rated him unfit for marching."""
 know = "Which leg was it?"
 how = """The right. The field ambulance wrote right on the day he was shot. The clerk who sent him to hospital in Brisbane wrote left. When he left the Army a doctor found the scars on his right shin and calf. The same form says he was six feet tall with red hair."""
 
