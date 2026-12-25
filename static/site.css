@@ -593,11 +593,11 @@ body.airman{--night:#17212b;--dial:#f0b45a;background:#e6e8e1;color:#1c242b;font
 .airman .ask{background:var(--night);color:#e9ebe4}.airman .ask li{border-color:var(--dial)}.airman .ask a{color:inherit;text-decoration-color:var(--dial)}.airman .sources p{color:#55605f}
 .lead.airman{background:#17212b;color:#e9ebe4}.lead.airman .who{color:#f0b45a}.lead.airman h3{font:400 clamp(1.7rem,2.9vw,2.8rem)/1.02 "Courier Prime",monospace;letter-spacing:-.05em}.lead.airman .go{border-color:#f0b45a}.lead.airman:hover .go{background:#f0b45a;color:#17212b}
 
-/* Shorter lives: one plain layout for any person, and small cards at the end of the front page */
+/* One plain layout for any person */
 body.life{--sea:#1d4a52;background:#eef1ea;color:#1c2729;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.life :is(h1,h2){font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.02em}
 .lifehead{background:var(--sea);color:#f3f4ec;padding:clamp(3rem,7vw,6rem) clamp(1rem,5vw,5rem)}.lifehead h1{font-size:clamp(2.4rem,6vw,5rem);line-height:1}.lifehead p{max-width:38rem;font-size:1.25rem;margin-top:1.2rem}.lifehead p+p{font-size:1.05rem}.lifehead a{color:inherit}
 .life .after{background:none}.life :is(.after,.sources) h2{color:var(--sea);font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.08}.life .after figcaption{color:#53605f}.life .after .plain{margin-inline:0;border-left:3px solid var(--sea);padding-left:clamp(1rem,3vw,2rem)}.life .ask{background:var(--sea);color:#f3f4ec}.life .ask li{border-color:#d9a441}.life .ask a{color:inherit}
-.shorter{grid-column:1/-1;margin-top:clamp(2.5rem,6vw,5rem)}.shorter>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:2rem;margin-top:1.2rem}.shorter a{color:inherit;text-decoration:none;max-width:24rem}.shorter img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 62%;margin-bottom:.8rem}.shorter h3{font-size:1.5rem;margin:.2rem 0}.shorter a:hover h3{text-decoration:underline}
+.lead.life{background:#1d4a52;color:#f3f4ec}.lead.life .who{color:#e9c069}.lead.life h3{font:600 clamp(1.8rem,3.1vw,2.9rem)/1.02 "Source Serif 4",serif;letter-spacing:-.02em}.lead.life img{object-position:50% 60%}.lead.life .go{border-color:#d9a441}.lead.life:hover .go{background:#d9a441;color:#1d4a52}
 
 /* Two goats and a kid: goatskin, iron-gall ink and red lead, with lists of goods written out */
 body.goats{--red:#9a2f1b;--moss:#3d4a2c;background:#e4e0d0;color:#25231c;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.goats a{text-decoration-color:var(--red)}.goats :focus-visible{outline-color:var(--red)}

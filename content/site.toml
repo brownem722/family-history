@@ -189,7 +189,7 @@ route = [[1.15, 51.52], [1.6, 51.59], [1.94, 51.48], [1.65, 51.13], [1.21, 50.76
 
 # Stories. "file" makes the card live; without it the card shows as still being written. "both = true" puts a story on both sides.
 # The order here is the order on the page, most interesting first: a strong event, a clear thread and good pictures or records.
-# Put a new story where it belongs in that order. A plainer account of one person gets "short = true" and goes under Shorter lives, at the end.
+# Put a new story where it belongs in that order. Plainer accounts of one person go at the bottom.
 [[story]]
 file = "same-ship"
 both = true
@@ -201,6 +201,16 @@ who = "Cecil Robson and John Francis Browne, 1915"
 text = "Cecil Robson and John Francis Browne came home from Gallipoli on the same ship. Two of their grandchildren later married."
 
 [[story]]
+file = "milne-bay"
+side = "robson"
+go = "Follow the battle"
+image = "edwin-robson-portrait.jpg"
+alt = "Army identity photograph of Edwin Robson in profile"
+title = "The night at Motieau Creek"
+who = "Edwin Robson, Milne Bay, 1942"
+text = "Edwin Robson was shot at Milne Bay. His Army record gives the day. His battalion’s diary helps narrow it down to a few hours."
+
+[[story]]
 file = "ravenswood"
 side = "browne"
 title = "£300 and a deaf adder"
@@ -209,6 +219,26 @@ text = "John Moran locked £300 in the safe at the Railway Hotel and put a notic
 go = "Open the safe"
 image = "adder.jpg"
 alt = "Old engraving of a death adder with its head raised"
+
+[[story]]
+file = "russells-top"
+side = "robson"
+go = "Go up the ridge"
+image = "woodhill-sunken-trench.jpg"
+alt = "Four soldiers resting in a deep sandbagged trench"
+title = "Russell’s Top"
+who = "Cecil Robson, Gallipoli, 1915"
+text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
+
+[[story]]
+file = "tunneller"
+side = "browne"
+go = "Follow him to France"
+image = "tunneller-card.jpg"
+alt = "Hand-drawn plan of a platoon dugout, hatched in green, red and blue"
+title = "The tunneller"
+who = "John Francis Browne, 1915 to 1919"
+text = "Gallipoli, gas, and the family’s story of a man smuggled out of Ireland."
 
 [[story]]
 file = "unofficially-killed"
@@ -251,16 +281,6 @@ image = "thomas-guthrie-police.jpg"
 alt = "Sepia portrait of a policeman with a moustache in a tall white helmet"
 
 [[story]]
-file = "milne-bay"
-side = "robson"
-go = "Follow the battle"
-image = "edwin-robson-portrait.jpg"
-alt = "Army identity photograph of Edwin Robson in profile"
-title = "The night at Motieau Creek"
-who = "Edwin Robson, Milne Bay, 1942"
-text = "Edwin Robson was shot at Milne Bay. His Army record gives the day. His battalion’s diary helps narrow it down to a few hours."
-
-[[story]]
 file = "two-goats"
 side = "browne"
 title = "Two goats and a kid"
@@ -299,16 +319,6 @@ text = "Daniel O’Brien took a movie camera into Carnarvon Gorge. Back in Brisb
 go = "Dim the lights"
 image = "slide-narrow.jpg"
 alt = "Hand-coloured lantern slide of a creek running between high sandstone walls"
-
-[[story]]
-file = "tunneller"
-side = "browne"
-go = "Follow him to France"
-image = "tunneller-card.jpg"
-alt = "Hand-drawn plan of a platoon dugout, hatched in green, red and blue"
-title = "The tunneller"
-who = "John Francis Browne, 1915 to 1919"
-text = "Gallipoli, gas, and the family’s story of a man smuggled out of Ireland."
 
 [[story]]
 file = "just-missed"
@@ -381,19 +391,8 @@ image = "pitmen-at-work.jpg"
 alt = "Engraving of pitmen and a boy by lamplight on underground rails"
 
 [[story]]
-file = "russells-top"
-side = "robson"
-go = "Go up the ridge"
-image = "woodhill-sunken-trench.jpg"
-alt = "Four soldiers resting in a deep sandbagged trench"
-title = "Russell’s Top"
-who = "Cecil Robson, Gallipoli, 1915"
-text = "Ten days in the trenches at the Nek, with a battalion that counted its wounded and seldom named them."
-
-[[story]]
 file = "hms"
 side = "browne"
-short = true
 title = "The skiff H.M.S."
 who = "Carl Svendsen, Cairns, 1893 to 1982"
 text = "He ran the family’s furniture factory, and built a racing skiff in it."

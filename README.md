@@ -24,7 +24,7 @@ A family history site. Everything readers see comes from plain text files in `co
 
 ## Order of the stories
 
-The front page shows stories in the order they have in `site.toml`, most interesting first. A story ranks high if it has a strong event, a clear thread and good pictures or records. Put a new one where it belongs. A plainer account of one person uses `template = "life"` and `look = "life"`, and `short = true` in its `site.toml` entry, which puts it under “Shorter lives” at the end.
+The front page shows stories in the order they have in `site.toml`, most interesting first. A story ranks high if it has a strong event, a clear thread and good pictures or records. Put a new one where it belongs. A plainer account of one person uses `template = "life"` and `look = "life"` and goes at the bottom of the list.
 
 ## What the stories are for
 

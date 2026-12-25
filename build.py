@@ -167,8 +167,7 @@ def front(side):
         pairs = [[people[i]['father'], people[i]['mother']] for c in pairs for i in c if people[i].get('father') and people[i].get('mother')]; couples += pairs
     couples = ''.join(f'<li><a href="tree.html#{a}">{e(people[a]["name"])}</a> and <a href="tree.html#{b}">{e(people[b]["name"])}</a></li>' for a, b in couples)
     live_list = [s for s in tales if s.get('file')]
-    live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in live_list if not s.get('short'))
-    short = ''.join(f'<a href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}" loading="lazy"><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></a>' for s in live_list if s.get('short'))
+    live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in live_list)
     soon = ''.join(f'<li><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in tales if not s.get('file'))
     album_note = f'<p class="side-note">Showing {album_n} of {total_places} family places ({e(me["menu"])} side). <a href="index.html">Show both sides</a></p>' if side and album_n < total_places else ''
     stories_note = f'<p class="side-note">Showing the {e(me["menu"])} side ({len(live_list)} of {total_live} stories). <a href="index.html#stories">Show both sides</a></p>' if side else ''
@@ -176,7 +175,7 @@ def front(side):
          album=f'<section class="voyage-album"><h2>Places in the family story</h2>{album_note}<div>{album}</div></section>' if album else '',
          stories_note=stories_note,
          w=chart_w, h=chart_h, land=world['land'], grid=grid, routes=routes, fleet=fleet, ships=(ROOT / 'templates/ships.svg').read_text(encoding='utf-8'), buttons=buttons, site=e(me['title']), intro=e(me['intro']),
-         live=live, short=f'<div class="shorter"><h2>Shorter lives</h2><div>{short}</div></div>' if short else '', soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', couples=couples, treehead=e(me['treehead']), treetext=e(me['treetext']),
+         live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', couples=couples, treehead=e(me['treehead']), treetext=e(me['treetext']),
          count=len({y for i in me['roots'] for y in ancestors(i)}), questions=questions(q for q in site['question'] if mine(q)))
 for side in (None, *site['side']): front(side)
 
