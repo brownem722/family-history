@@ -1,0 +1,16 @@
+name = "Maren Simonsdatter"
+born = "about 1750"
+died = "1821"
+place = "Nørre Harritslev, Vennebjerg, Denmark"
+branch = "svendsen"
+standing = "strong"
+text = "Maren and Jens had Simon in June 1778, two boys called Christen, and a daughter Maren in 1787. She died at Sortheden, in Vennebjerg parish, on 1 August 1821, aged 71."
+
+[evidence]
+question = "Where is she named?"
+answer = "In the baptisms of her children, and in the probate book of 1821 as the wife of the farmer Jens Christensen Moltsen."
+sources = [["Simon’s baptism, 1778", "https://www.familysearch.org/ark:/61903/1:1:XYF6-1HM"], ["Her burial, August 1821", "https://www.familysearch.org/ark:/61903/3:1:3QS7-8944-KKNM"], ["Her probate, 21 August 1821", "https://www.familysearch.org/ark:/61903/1:1:Q2WL-6VRT"]]
+
+[stops]
+status = "stuck"
+why = "Her name says her father was a Simon. No Maren, daughter of a Simon, is indexed at Vennebjerg or three parishes near it between 1748 and 1758. Her wedding isn’t in the Vennebjerg register up to July 1777, and we can’t find it in the county index."

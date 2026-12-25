@@ -1,0 +1,17 @@
+name = "Catherine Galvin"
+born = ""
+died = ""
+place = "County Limerick, Ireland"
+branch = "obrien"
+standing = "strong"
+past = true
+text = "Catherine was the wife of Michael Barry, a labourer. Her son and daughter-in-law had a girl of two when they sailed for Sydney, and she was a Catherine as well."
+
+[evidence]
+question = "Where is she named?"
+answer = "On the card kept for her son when the Berkshire came in."
+sources = [["The immigration card, 13 March 1841", "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTZ6-9"]]
+
+[stops]
+status = "stuck"
+why = "Known only from their son’s immigration card. It gives his native place as “Ahern? Arern?” in County Limerick, and we can’t tell which parish that was. No baptism of John with these parents is in the index."

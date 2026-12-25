@@ -1,10 +1,12 @@
 name = "Christen Jensen Moltsen"
-born = "about 1779"
+born = "about 1780"
 died = "1857"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "recorded"
-text = "The first household in Hjørring’s March 1825 count was Christen’s. He farmed outside the town. At home with him and Bodil were Marie Cathrine, Kirsten and Jens Henrik. Kirsten’s son Henry would take up cabinetmaking in Cairns."
+father = "jens-christensen-moltsen"
+mother = "maren-simonsdatter"
+text = "Christen came from Nørre Harritslev, a farming village west of Hjørring, where his father and grandfather had farmed before him. The first household in Hjørring’s March 1825 count was his. He farmed outside the town. At home with him and Bodil were Marie Cathrine, Kirsten and Jens Henrik. He ended poor. When he died in November 1857 the register called him an almsman, a widower and a former farmer. Kirsten’s son Henry, a year old that autumn, would take up cabinetmaking in Cairns."
 
 [picture]
 image = "vendsyssel-lane.jpg"
@@ -14,10 +16,6 @@ credit = "Nivaagaard Collection, CC0"
 source = "https://commons.wikimedia.org/wiki/File:Thorvald_Niss,_En_markvej_i_Vendsyssel,_1876,_0130NMK,_Nivaagaards_Malerisamling.jpg"
 
 [evidence]
-question = "Where did he come from?"
-answer = "The 1845 census says he was born in Vennebjerg parish, a few miles west of the town. Kirsten’s baptism calls him a farmer, and the museum’s editors place the farm on the family’s own ground outside Hjørring."
-sources = [["Danish census search: 1834 and 1845", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"]]
-
-[stops]
-status = "waiting"
-why = "The 1845 census says he was born in Vennebjerg parish. Its baptisms for 1775 to 1783 are online but we haven’t been able to open them yet. Nobody in the parish’s 1787 census is a clear match for him. Several Moltsens farmed at Harritslev in that parish. One of them, Laurs of Haugaard, died in 1785, but no children are listed in his estate papers."
+question = "How were his parents found?"
+answer = "His burial entry says he was born at Nørre Harritslev and was 77. The Vennebjerg register has two boys called Christen born there at the right time, on 16 January 1780 and 22 April 1781. Both were sons of Jens Christensen Moltsen and Maren Simonsdatter. The first presumably died and the second was given his name, so the parents are the same whichever he was. In 1787 one Christen, five, was at home with them."
+sources = [["Danish census search: 1834 and 1845", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Hjørring, household 1 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=10"], ["The museum’s notes on the Moltsens (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=39"], ["Kirsten’s baptism, 1816", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-D34G"], ["His burial, November 1857", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-H4L9"], ["The baptism of January 1780", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L944-V98G-4"], ["The baptism of April 1781", "https://www.familysearch.org/ark:/61903/3:1:3QS7-8944-V98D-N"]]

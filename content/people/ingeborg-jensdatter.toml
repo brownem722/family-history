@@ -1,23 +1,21 @@
 name = "Ingeborg Jensdatter"
 born = "1791"
 died = "1879"
-place = "Hjørring, Denmark"
+place = "Hjørring and Lønstrup, Denmark"
 branch = "svendsen"
 standing = "recorded"
-text = "Ingeborg married Svend Nielsen in November 1818, and Jens was born the following May. Svend died in 1833. The next February the census found her, a widow of 43 with seven children at home, in charge of the Hjørring town gaol. She had a maid and one prisoner, a man of 64. The younger children were twins of eight, a boy of three and a baby of one. By the 1850s she owned her house and was known as the widow of Svend the watchman. At 79 she was living with her son Johan Frederik, a master baker, by the sea at Lønstrup."
+father = "jens-andersen-rakkeby"
+mother = "johanne-pedersdatter"
+text = "Ingeborg lost her mother before she was 16, and in 1807 she was at Guldager with her brother Anders. She married Svend Nielsen in November 1818, and Jens was born the following May. Svend was the town’s watchman and gaoler, and he died in March 1833. The next February the census found her, a widow of 43 with seven children at home, in charge of the gaol. She had a maid and one prisoner, a man of 64. The younger children were twins of eight, a boy of three and a baby of one. By the 1850s she owned her house and was known as the widow of Svend the watchman. At 79 she was living with her son Johan Frederik, a master baker, by the sea at Lønstrup. She died there on 31 May 1879."
 
 [picture]
 image = "hjorring-1899-map.jpg"
 alt = "Printed street map of Hjørring"
-caption = "Hjørring in 1899, twenty years after Ingeborg died there."
+caption = "Hjørring in 1899. Ingeborg brought up her seven children in the town."
 credit = "V. F. A. Berggreen, public domain"
 source = "https://commons.wikimedia.org/wiki/File:Hj%C3%B8rring_1899.jpg"
 
 [evidence]
-question = "Was she born at Rakkeby?"
-answer = "Yes. Five censuses from 1845 to 1870 say so. A girl of her name was baptised there on 17 July 1791, daughter of Jens Andersen and Johanne Jensdatter, and she is probably ours. But the ages Ingeborg gave are one to three years too old for that girl, and we haven’t yet ruled out another of the same name."
-sources = [["Danish census search: Hjørring, 1834 to 1870", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["The museum’s notes on Strømgaden (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=51"]]
-
-[stops]
-status = "waiting"
-why = "She was born at Rakkeby, and Jens Andersen and Johanne Jensdatter are probably her parents. But neither of the two men called Jens Andersen in the Rakkeby census had a wife Johanne. In 1807 there was also an Ingeborg, 16, at Guldager, whose father was a Jens Andersen from Rakkeby and whose mother was a Pedersdatter. She could be ours instead. The Rakkeby baptisms for 1786 to 1793 should settle it. They are online, but we haven’t been able to open them yet."
+question = "How were her parents found?"
+answer = "Her death entry gives her birth as 17 July 1791 at Rakkeby. An Ingeborg was baptised there that very day, daughter of Jens Andersen and Johanne. The register calls the mother Jensdatter, but that looks like a slip. The couple’s other children were born to Johanne Pedersdatter, and in 1807 the estate of Johanne’s sister named Ingeborg, 16, daughter of Jens Andersen from Rakkeby."
+sources = [["Danish census search: Hjørring, 1834 to 1870", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["The museum’s notes on Strømgaden (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=51"], ["Her death, 31 May 1879", "https://www.familysearch.org/ark:/61903/3:1:3QS7-894D-ZDLR"], ["Her baptism, 17 July 1791", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-C93N"], ["Her aunt’s estate, 13 July 1807", "https://web.archive.org/web/20140119193836/http://rigmornoergaard.tripod.com/Roennovsholm_1774-1810.htm"]]

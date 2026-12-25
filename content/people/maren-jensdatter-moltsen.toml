@@ -1,0 +1,16 @@
+name = "Maren Jensdatter"
+born = ""
+died = "before 1787"
+place = "Nørre Harritslev, Vennebjerg, Denmark"
+branch = "svendsen"
+standing = "strong"
+text = "Maren was of Nørre Harritslev when she married Christen in November 1736. Her first child, Johanne, was baptised the next January and her last, Søren, in 1755. One of the two men who stood surety for the wedding was a Christopher Jensen of the same village, who may have been her brother."
+
+[evidence]
+question = "How do we know when she died?"
+answer = "We only know she was dead by 1787, when the census calls Christen a widower."
+sources = [["Her marriage, 1736", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L944-V98L-D"], ["Danish census search: Vennebjerg and Harritslev, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]
+
+[stops]
+status = "closed"
+why = "The Vennebjerg register begins in 1719, too late for a woman who married in 1736. Her name says her father was a Jens."

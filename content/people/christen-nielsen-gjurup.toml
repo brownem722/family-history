@@ -9,8 +9,8 @@ text = "Christen lived at Gjurup, the next hamlet to Bagterp. He died in the spr
 [evidence]
 question = "Which record names him?"
 answer = "His estate papers, 2 April 1729, in the book of the Fuglsig estate. They give the age of every child."
-sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]
+sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Laurs’s baptism, 1716", "https://www.familysearch.org/ark:/61903/1:1:XYGM-52N"]]
 
 [stops]
-status = "waiting"
-why = "The oldest Hjørring register, for 1693 to 1726, survives and also covers the villages of Sankt Hans parish. It should have the baptisms of his older children, and perhaps his wedding, about 1716. We haven’t been able to open it yet."
+status = "stuck"
+why = "The index of the oldest Hjørring register has five of his children, from Laurs in 1716 to Helle in 1721, but not his wedding. That register begins in 1693, and he may well have been born before then. No record we’ve read names his parents beyond his own name, which says his father was a Niels."

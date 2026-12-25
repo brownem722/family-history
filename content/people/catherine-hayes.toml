@@ -6,9 +6,9 @@ branch = "obrien"
 standing = "strong"
 father = "edward-hayes"
 mother = "bridget-hayes"
-text = "Catherine and John Barry were farming at Miller’s Forest on the Hunter by about 1841, and went north to the Manning when there were two houses at Taree. A Catherine Barry was buried in the Catholic part of Dawson River cemetery in May 1865, aged 59. She was very probably ours."
+text = "Catherine was a farm servant, a farmer’s daughter from County Limerick. She was about 30 when she and John sailed for Sydney with their little girl, another Catherine. Her mother was already dead. They were farming at Miller’s Forest on the Hunter by about 1841, and went north to the Manning when there were two houses at Taree. A Catherine Barry was buried in the Catholic part of Dawson River cemetery in May 1865, aged 59. She was very probably ours."
 
 [evidence]
 question = "How was her name found?"
-answer = "A register of pioneers compiled in Maitland gives John Barry of Miller’s Forest a wife called Catherine Hayes. The gravestone has the right first name, age and place, but doesn’t name her husband. Bridget’s obituary says that both her parents farmed on the Manning until they died."
-sources = [["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"], ["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"]]
+answer = "A register of pioneers compiled in Maitland gives John Barry of Miller’s Forest a wife called Catherine Hayes. The immigration card of 1841 gives John’s wife the same surname and names her parents, Edmand Hayes and Bridget Burns. The gravestone on the Manning says Edward and Bridget. It has the right first name, age and place, but doesn’t name her husband."
+sources = [["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"], ["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"], ["The immigration card, 13 March 1841", "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTZ6-9"]]

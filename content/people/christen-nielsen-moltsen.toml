@@ -1,0 +1,16 @@
+name = "Christen Nielsen Moltsen"
+born = "about 1715"
+died = "between 1787 and 1791"
+place = "Harritslev, near Hjørring, Denmark"
+branch = "svendsen"
+standing = "strong"
+text = "Christen married Maren Jensdatter on 5 November 1736. Both were of Nørre Harritslev. They had at least seven children there, Johanne in January 1737 and Søren, the last, in 1755. By 1771 he was farming at Sønder Harritslev, a few miles off. In 1787 he was a widower living there with his son Niels, and the census taker put him down as 70."
+
+[evidence]
+question = "How do we know when he died?"
+answer = "He was alive for the census of 1787. On 29 June 1791 his children signed off their claims after his death. They were Søren and Jens at Nørre Harritslev, Niels at Sønder Harritslev, and Johanne, the wife of Svend Laursen."
+sources = [["His marriage, 1736", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L944-V98L-D"], ["Johanne’s baptism, 1737", "https://www.familysearch.org/ark:/61903/1:1:XYF6-YLZ"], ["The family’s settlement, 29 June 1791", "https://web.archive.org/web/20060428111453/http://rigmornoergaard.tripod.com/Aastrup_1790.htm"], ["Danish census search: Vennebjerg and Harritslev, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]
+
+[stops]
+status = "closed"
+why = "The Vennebjerg register begins in 1719, too late for his baptism. His name says his father was a Niels."

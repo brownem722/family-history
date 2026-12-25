@@ -1,0 +1,15 @@
+name = "Jens Christensen Moltsen"
+born = "1749"
+died = ""
+place = "Nørre Harritslev, Vennebjerg, Denmark"
+branch = "svendsen"
+standing = "strong"
+father = "christen-nielsen-moltsen"
+mother = "maren-jensdatter-moltsen"
+past = true
+text = "Jens farmed at Nørre Harritslev, the village where he was born. In 1787 he and Maren had Simon, Christen and Maren at home, and a farmhand, Svend Laursen, who married Jens’s sister Johanne. In 1791 he and his brother Søren, with two others of the family, signed off their claims on their late father’s estate. He was still farming there in 1801."
+
+[evidence]
+question = "Is he the Jens baptised in 1749?"
+answer = "Very probably. Jens, son of Christen Nielsen Moltsen, was baptised at Harritslev on 5 January 1749. In 1791 the children of Christen Moltsen included a Jens at Nørre Harritslev. The census ages wander: 36 in 1787 and 55 in 1801. A Jens Moltsen of 23 in 1787 was a soldier, a different man."
+sources = [["His baptism, 1749", "https://www.familysearch.org/ark:/61903/1:1:XYH8-D5P"], ["The family’s settlement, 29 June 1791", "https://web.archive.org/web/20060428111453/http://rigmornoergaard.tripod.com/Aastrup_1790.htm"], ["Danish census search: Vennebjerg and Harritslev, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]

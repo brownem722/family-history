@@ -6,7 +6,7 @@ branch = "svendsen"
 standing = "recorded"
 father = "niels-svendsen"
 mother = "christiane-koch"
-text = "Svend earned his living in Hjørring as a day labourer. A later fire insurance register gives him a trade, butcher. He and Ingeborg raised three boys in a household that also included Svend’s parents."
+text = "Svend earned his living in Hjørring as a day labourer. A later fire insurance register gives him a trade, butcher. By the end he was the town’s watchman and gaoler. He and Ingeborg raised three boys in a household that also included Svend’s parents, and had more children after that. He died on 29 March 1833, aged 37, six weeks after his father. They are on the same page of the burial register."
 
 [picture]
 image = "jutland-farmyard.jpg"
@@ -18,4 +18,4 @@ source = "https://commons.wikimedia.org/wiki/File:Hans_Smidth,_En_fremmed_sp%C3%
 [evidence]
 question = "Where does the word “butcher” come from?"
 answer = "The museum’s editors print Slagter in bold beside Svend’s name. Their key assigns that typeface to the 1828–37 insurance book. The earlier insurance book places the household on Strømgaden, plot 77. The count itself gives no occupation."
-sources = [["The museum’s notes on Strømgaden (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=51"], ["How to read the different typefaces (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=37"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"]]
+sources = [["The museum’s notes on Strømgaden (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=51"], ["How to read the different typefaces (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=37"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["His burial, March 1833", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-8ZFC"]]

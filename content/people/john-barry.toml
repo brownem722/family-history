@@ -4,7 +4,9 @@ died = "1885"
 place = "Redbank, Manning River"
 branch = "obrien"
 standing = "recorded"
-text = "John was very probably the farmer from County Limerick who was at Miller’s Forest on the Hunter River by about 1841 with his wife Catherine Hayes. The family moved to the Manning in about 1849, when their daughter Bridget was six. In September 1852 he was one of five settlers who signed the application for a school at Redbank, the only Catholic among them. It was a slab building beside a swamp, and some of the children waded to it. He joined the school board in 1867. He died at Redbank on about 4 October 1885, and in his will he named Bridget and her husband James O’Brien to carry it out."
+father = "michael-barry"
+mother = "catherine-galvin"
+text = "John was a labourer from County Limerick who could read and write. He and Catherine, with a girl of two, came to Sydney on the Berkshire in March 1841. They farmed at Miller’s Forest on the Hunter River, then moved to the Manning in about 1849, when their daughter Bridget was six. In September 1852 he was one of five settlers who signed the application for a school at Redbank, the only Catholic among them. It was a slab building beside a swamp, and some of the children waded to it. He joined the school board in 1867. He died at Redbank on about 4 October 1885, and in his will he named Bridget and her husband James O’Brien to carry it out."
 
 [picture]
 image = "manning-river.jpg"
@@ -14,10 +16,6 @@ credit = "Grahamec, CC BY-SA 4.0"
 source = "https://commons.wikimedia.org/wiki/File:Manning_at_Wingham.JPG"
 
 [evidence]
-question = "Where did the Barrys come from?"
-answer = "A register of pioneers compiled in Maitland lists John Barry of Miller’s Forest, a farmer born in County Limerick in about 1806, with a wife Catherine Hayes. Bridget was born at Miller’s Forest in about 1843, the daughter of a John Barry, so he is very probably ours. No record we have seen says that he is the man who moved to Redbank. When his third daughter, Mary Ann, married in Sydney in 1875, the notice called him Mr John Barry of Redbank, Manning River."
-sources = [["The notice of his will, Government Gazette, November 1885", "https://trove.nla.gov.au/newspaper/article/223764130"], ["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["The school at Redbank, Wingham Chronicle, 1952", "https://trove.nla.gov.au/newspaper/article/168536735"], ["The school board, 1867", "https://trove.nla.gov.au/newspaper/article/168537100"], ["Mary Ann’s wedding, 1875", "https://trove.nla.gov.au/newspaper/article/13358697"], ["Bridget’s obituary, Northern Champion, 1924", "https://nla.gov.au/nla.news-article158438263"]]
-
-[stops]
-status = "waiting"
-why = "The New South Wales index of births, deaths and marriages is closed until 4 January 2027. His death in October 1885 should be in it, perhaps under Barrey or Barrie. No obituary has turned up. The state archives should have his will, but it isn’t in their online catalogue. The index of bounty immigrants for 1828 to 1842 may show him and Catherine arriving."
+question = "How do we know he came on the Berkshire?"
+answer = "The immigration card gives John Barry, 31, and his wife Catharine, 30, the daughter of Edmand Hayes and Bridget Burns. A register of pioneers compiled in Maitland gives John Barry of Miller’s Forest, born in County Limerick, a wife called Catherine Hayes. The gravestone of a Catherine Barry on the Manning names her parents as Edward and Bridget. So three records fit together. John’s own parents, Michael Barry and Catherine Galvin, are on the card. No single record says outright that the man at Miller’s Forest is the man who moved to Redbank."
+sources = [["The notice of his will, Government Gazette, November 1885", "https://trove.nla.gov.au/newspaper/article/223764130"], ["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["The school at Redbank, Wingham Chronicle, 1952", "https://trove.nla.gov.au/newspaper/article/168536735"], ["The school board, 1867", "https://trove.nla.gov.au/newspaper/article/168537100"], ["Mary Ann’s wedding, 1875", "https://trove.nla.gov.au/newspaper/article/13358697"], ["Bridget’s obituary, Northern Champion, 1924", "https://nla.gov.au/nla.news-article158438263"], ["The immigration card, 13 March 1841", "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTZ6-9"]]

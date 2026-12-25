@@ -1,17 +1,17 @@
-name = "Edward Hayes"
+name = "Edmund Hayes"
 born = ""
 died = ""
-place = "Ireland"
+place = "County Limerick, Ireland"
 branch = "obrien"
 standing = "strong"
 past = true
-text = "Catherine Barry’s gravestone at Dawson River says she was the daughter of Edward and Bridget. She was very probably our Catherine, whose name before marriage was Hayes."
+text = "Edmund was a farmer in County Limerick. When his daughter Catherine left for Sydney in 1840 her mother was dead, but nothing was said of him, so he was probably still alive. Her immigration card calls him Edmand. Her gravestone in New South Wales, 24 years later, says Edward."
 
 [evidence]
-question = "What would confirm it?"
-answer = "Catherine’s death entry of 1865, which should name her parents."
-sources = [["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"]]
+question = "Can we find him in Ireland?"
+answer = "Perhaps. An Edmund Hays and a Brigid Byrns had children baptised at Lurriga, a few miles from Limerick city, in 1803, 1811 and 1812. The names and dates fit, and Catherine would fall in the gap. But we haven’t found her there, and both names were common."
+sources = [["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"], ["The immigration card, 13 March 1841", "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTZ6-9"], ["A baptism at Lurriga, 1803", "https://www.familysearch.org/ark:/61903/1:1:6T9Y-5VCZ"]]
 
 [stops]
 status = "stuck"
-why = "Known only from a gravestone in New South Wales, which is very probably the right Catherine’s. The county is probably Limerick but there is no parish to search."
+why = "The card gives the family’s native place as “Ahern? Arern?” in County Limerick, and we can’t tell which parish that was. Catherine’s baptism isn’t in the index."

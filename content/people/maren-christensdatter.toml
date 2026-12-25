@@ -1,5 +1,5 @@
 name = "Maren Christensdatter"
-born = "about 1718"
+born = "1717"
 died = "1781"
 place = "Bagterp, near Hjørring, Denmark"
 branch = "svendsen"
@@ -11,4 +11,4 @@ text = "Maren was 11 when her father died at Gjurup in 1729, leaving seven child
 [evidence]
 question = "How were her parents found?"
 answer = "Two lists of children match. In 1729 Christen Nielsen of Gjurup and Anne Laursdatter had Laurs, Niels, Maren, Helle and Karen, among others. In 1755 the same five are Anne’s heirs, and Maren is “married to Hans Lauritsen in Bagterp”."
-sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Maren’s probate, 1781", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]
+sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Maren’s probate, 1781", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Her baptism, 10 March 1717", "https://www.familysearch.org/ark:/61903/1:1:XYGM-529"]]

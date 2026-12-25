@@ -1,10 +1,12 @@
 name = "Niels Svendsen"
-born = "about 1751"
+born = "1751"
 died = "1833"
 place = "Hjørring, Denmark"
 branch = "svendsen"
 standing = "strong"
-text = "Niels was a day labourer in Strømgaden. His first wife, Maren, died in March 1794, leaving him with a boy of ten, Laurids. He married Christiane Koch that November. In 1801 her parents were living three doors along the street. In 1819 he stood godfather to his grandson Jens. Six years later the Hjørring count found him living with that same boy, the boy’s two brothers and their parents."
+father = "svend-christensen-skraeder"
+mother = "anne-simonsdatter"
+text = "Niels was a tailor’s son from Nørre Harritslev, the same village as Christen Moltsen. A generation later his grandson married Christen’s daughter. He became a day labourer in Strømgaden, in Hjørring. His first wife, Maren, died in March 1794, leaving him with a boy of ten, Laurids. He married Christiane Koch that November. In 1801 her parents were living three doors along the street. In 1819 he stood godfather to his grandson Jens. Six years later the Hjørring count found him living with that same boy, the boy’s two brothers and their parents. He died in February 1833, an almsman. His son Svend died six weeks later."
 
 [picture]
 image = "hjorring-1768-fields.jpg"
@@ -14,10 +16,6 @@ credit = "Jonas Haas, public domain"
 source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3%B8rring_-_1768.png"
 
 [evidence]
-question = "How old was he?"
-answer = "The census of 1801 makes him 50, so he was born in about 1751. Some trees say 1745. The town’s count of 1825 names him as the father of Svend Nielsen, which ties him to Svend’s and Jens’s baptisms."
-sources = [["Danish census search: Strømgaden 77, 1801", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Maren’s probate, 1794, no. 217", "https://www.brejl.dk/hjorring.html"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["Svend’s baptism, 12 July 1795", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-7DZZ"], ["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"]]
-
-[stops]
-status = "waiting"
-why = "We don’t know where he was born. If it was Hjørring, the register for those years burnt. The entries for his marriage in 1794 and his burial in 1833 are online and may say where he came from. We haven’t been able to open them yet."
+question = "How were his parents found?"
+answer = "One of the two men who stood surety when he married in 1794 was Lars Svendsen of Harritslev. The Vennebjerg register has a Laurids, born there in 1739, and a Niels, born in November 1751, both sons of the tailor Svend Christensen and Anne Simonsdatter. Lars was still there in 1787, a tailor himself. Niels was 50 in 1801, which fits, and he called one of his own sons Simon. His burial entry says he was 88, but the clerk doesn’t say where he was born."
+sources = [["Danish census search: Strømgaden 77, 1801", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["Maren’s probate, 1794, no. 217", "https://www.brejl.dk/hjorring.html"], ["Hjørring, household 120 (PDF)", "https://slaegtsbibliotek.dk/911752.pdf#page=24"], ["Svend’s baptism, 12 July 1795", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-7DZZ"], ["Jens’s baptism, entry 67", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-88SJ"], ["His marriage, November 1794", "https://www.familysearch.org/ark:/61903/3:1:3QS7-994W-7DSB"], ["His baptism, 28 November 1751", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L944-V98B-T"], ["Laurids’s baptism, 1739", "https://www.familysearch.org/ark:/61903/1:1:XYF6-NBL"], ["His burial, February 1833", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94W-8ZFC"]]

@@ -13,5 +13,5 @@ answer = "In 1729 and again in 1751 her guardian was her brother Jens Laursen of
 sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"], ["Laurits Simonsen’s probate, 1751", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Anne’s probate, 1755", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]
 
 [stops]
-status = "waiting"
-why = "Her father was Laurs Jensen of Hjørring, but nothing we’ve read names her mother. The oldest Hjørring register, for 1693 to 1726, survives. It may have Anne’s baptism. We haven’t been able to open it yet."
+status = "stuck"
+why = "Her father was Laurs Jensen of Hjørring, but her mother isn’t named anywhere we’ve looked. The town’s register has two girls called Anne with a father Laurs, one baptised in 1697 and one in 1700. Neither entry in the index names a mother."

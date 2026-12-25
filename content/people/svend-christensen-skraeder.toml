@@ -1,0 +1,17 @@
+name = "Svend Christensen Skræder"
+born = ""
+died = ""
+place = "Nørre Harritslev, Vennebjerg, Denmark"
+branch = "svendsen"
+standing = "strong"
+past = true
+text = "Svend was the tailor at Nørre Harritslev, and Skræder means tailor. He and Anne had seven children baptised between 1739 and 1755, two of them called Niels. The eldest, Laurids, was a tailor and cottager there in 1787."
+
+[evidence]
+question = "Where is he named?"
+answer = "In his children’s baptisms. The entry for Niels in 1751 calls the boy the son of Svend Christensen Skræder and Anne Simonsdatter of Nørre Harritslev."
+sources = [["Niels’s baptism, 1751", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L944-V98B-T"], ["Laurids’s baptism, 1739", "https://www.familysearch.org/ark:/61903/1:1:XYF6-NBL"], ["Laurids in the census, 1787", "https://www.familysearch.org/ark:/61903/1:1:X49P-XG9K"]]
+
+[stops]
+status = "closed"
+why = "He was having children by 1739 and the Vennebjerg register begins in 1719, very probably too late for his baptism. His name says his father was a Christen. The register doesn’t have his wedding."

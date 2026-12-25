@@ -1,17 +1,16 @@
-name = "Bridget Hayes"
+name = "Bridget Burns"
 born = ""
-died = ""
-place = "Ireland"
+died = "before 1841"
+place = "County Limerick, Ireland"
 branch = "obrien"
 standing = "strong"
-past = true
-text = "Catherine Barry’s gravestone names her mother as Bridget. Catherine’s daughter was a Bridget too."
+text = "Bridget was dead by the time her daughter Catherine sailed for Sydney in November 1840. Catherine called one of her own daughters Bridget."
 
 [evidence]
 question = "What was her own surname?"
-answer = "We don’t know. The stone gives only Bridget."
-sources = [["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"]]
+answer = "Burns, according to Catherine’s immigration card. The gravestone gives only Bridget. A Brigid Byrns, wife of Edmund Hays, had children baptised at Lurriga between 1803 and 1812, and could be her."
+sources = [["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"], ["The immigration card, 13 March 1841", "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTZ6-9"], ["A baptism at Lurriga, 1803", "https://www.familysearch.org/ark:/61903/1:1:6T9Y-5VCZ"]]
 
 [stops]
 status = "stuck"
-why = "Known only from a gravestone in New South Wales, which is very probably the right Catherine’s. The county is probably Limerick but there is no parish to search."
+why = "The card gives the family’s native place as “Ahern? Arern?” in County Limerick, and we can’t tell which parish that was. Catherine’s baptism isn’t in the index."

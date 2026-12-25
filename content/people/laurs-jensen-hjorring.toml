@@ -13,5 +13,5 @@ answer = "In Christen Nielsen’s estate papers of 1729, as the children’s “
 sources = [["Christen Nielsen’s probate, 1729", "https://web.archive.org/web/20080121170348/http://rigmornoergaard.tripod.com/Fuglsig_1721-1811.htm"]]
 
 [stops]
-status = "waiting"
-why = "He was alive in 1729, and the Hjørring register for 1727 to 1752 burnt, so there is no burial to find. The register before it, for 1693 to 1726, survives and may have his children’s baptisms and his wife’s name. We haven’t been able to open it yet."
+status = "closed"
+why = "He was a grandfather by 1716, so he was born long before 1693, when the oldest Hjørring register begins. His name says his father was a Jens. The register of burials for the years after 1729 was burnt."

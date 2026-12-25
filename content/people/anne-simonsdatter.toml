@@ -1,0 +1,17 @@
+name = "Anne Simonsdatter"
+born = ""
+died = ""
+place = "Nørre Harritslev, Vennebjerg, Denmark"
+branch = "svendsen"
+standing = "strong"
+past = true
+text = "Anne was the tailor’s wife at Nørre Harritslev. She had Laurids, Maren, Christen, Niels, Anne, a second Niels and Simon between 1739 and 1755. The first Niels presumably died young. She probably named Simon after her father."
+
+[evidence]
+question = "Where is she named?"
+answer = "In her children’s baptisms."
+sources = [["Niels’s baptism, 1751", "https://www.familysearch.org/ark:/61903/3:1:3QS7-L944-V98B-T"]]
+
+[stops]
+status = "stuck"
+why = "Her name says her father was a Simon. Her wedding isn’t in the Vennebjerg register or the county index, so she may have come from another parish, and we don’t know which."

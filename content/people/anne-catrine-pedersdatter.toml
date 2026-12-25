@@ -13,5 +13,5 @@ answer = "In the papers for her husband’s estate in 1741."
 sources = [["Laurs Laursen’s probate, 1741", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"]]
 
 [stops]
-status = "waiting"
-why = "The oldest Hjørring register, for 1693 to 1726, survives and also covers the villages of Sankt Hans parish. It may have her wedding, shortly before 1720. We haven’t been able to open it yet."
+status = "stuck"
+why = "Her wedding, shortly before 1720, isn’t in the index of the Hjørring register, which survives for those years. She may have married in another parish. Her name says her father was a Peder."

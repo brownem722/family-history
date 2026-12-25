@@ -1,5 +1,5 @@
 name = "Henrich Jensen"
-born = "about 1744"
+born = "1743"
 died = "1779"
 place = "Bagterp, near Hjørring, Denmark"
 branch = "svendsen"
@@ -18,4 +18,4 @@ source = "https://commons.wikimedia.org/wiki/File:Jonas_Haas_-_Prospekt_af_Hj%C3
 [evidence]
 question = "How is he tied to Bodil?"
 answer = "The estate papers name his wife as Catrine Hansdatter of Bagterp. In 1787 she was there with her second husband, and with Ane Marie and Bodil Henrichsdatter, children of her first marriage. His own parents are named in his father’s estate papers of 1775, which list him as Hendrich Jensen, 31, at Bagterp."
-sources = [["Henrich’s probate, 1779", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Jens Jensen’s probate, 1775", "https://web.archive.org/web/20140119193836/http://rigmornoergaard.tripod.com/Roennovsholm_1774-1810.htm"], ["His probate, 1779", "https://www.faesterogskifter.dk/PublicView.aspx?t=Sfw81UcCPfq-vwwMEuijhcwmqtNtlpQ_rKn_GP_s0cJM"], ["Danish census search: Bagterp, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"]]
+sources = [["Henrich’s probate, 1779", "https://web.archive.org/web/20140119190934/http://rigmornoergaard.tripod.com/Aastrup_1740.htm"], ["Jens Jensen’s probate, 1775", "https://web.archive.org/web/20140119193836/http://rigmornoergaard.tripod.com/Roennovsholm_1774-1810.htm"], ["His probate, 1779", "https://www.faesterogskifter.dk/PublicView.aspx?t=Sfw81UcCPfq-vwwMEuijhcwmqtNtlpQ_rKn_GP_s0cJM"], ["Danish census search: Bagterp, 1787", "https://ddd.dda.dk/soeg_person_enkel_uk.asp"], ["His baptism at Vrå, 13 October 1743", "https://www.familysearch.org/ark:/61903/1:1:XYFZ-TF8"]]

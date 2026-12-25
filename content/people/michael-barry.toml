@@ -1,0 +1,17 @@
+name = "Michael Barry"
+born = ""
+died = ""
+place = "County Limerick, Ireland"
+branch = "obrien"
+standing = "strong"
+past = true
+text = "Michael was a labourer in County Limerick. His son John took a wife and child to New South Wales in 1840."
+
+[evidence]
+question = "Where is he named?"
+answer = "On the card kept for his son when the Berkshire came in. It gives John’s father as Michael Barry, labourer."
+sources = [["The immigration card, 13 March 1841", "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTZ6-9"]]
+
+[stops]
+status = "stuck"
+why = "Known only from their son’s immigration card. It gives his native place as “Ahern? Arern?” in County Limerick, and we can’t tell which parish that was. No baptism of John with these parents is in the index."

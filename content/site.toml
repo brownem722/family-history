@@ -1,7 +1,7 @@
 # Site-wide settings. Edit, then run: python build.py
 title = "The Brownes and the Robsons"
 url = "https://brownem722.github.io/family-history/"
-intro = "Nine families who came to Australia from England, Ireland and Denmark between 1841 and 1905."
+intro = "Ten families who came to Australia from England, Ireland and Denmark between 1841 and 1905."
 treehead = "back to a wedding in 1570"
 treetext = "Edwin Robson married Lila O’Brien in Brisbane in 1936. John Browne married Nancy Svendsen in Cairns in 1950. The two families came together when one of Edwin and Lila’s children married one of John and Nancy’s."
 roots = ["edwin-robson", "eileen-obrien", "john-browne", "nancy-svendsen"]
@@ -32,7 +32,7 @@ share = "ravenswood-street.jpg"
 [side.robson]
 title = "The Robsons and the O’Briens"
 menu = "Robsons"
-intro = "Pitmen from the Tyne, three sisters from Tyrone, and a young couple from Clare. Their families met in Brisbane in the 1930s."
+intro = "Pitmen from the Tyne, a farm labourer and his wife from Limerick, three sisters from Tyrone, and a young couple from Clare. Their families met in Brisbane in the 1930s."
 treehead = "back to a baptism in 1774"
 treetext = "Edwin Robson married Lila O’Brien in Brisbane in 1936. Edwin’s father Cecil drove horses in Sydney. Lila’s father Daniel O’Brien inspected factories and gave lantern slide shows."
 branches = ["robson", "obrien"]
@@ -42,6 +42,21 @@ share = "lila.jpg"
 
 # Voyages on the front-page chart, oldest first.
 # route points are longitude, latitude. They are drawn for the eye, not from ships' logs.
+[[voyage]]
+year = "1841"
+family = "Barry"
+branch = "obrien"
+person = "john-barry"
+who = "John and Catherine Barry"
+from = "County Limerick"
+to = "Sydney"
+ship = "Berkshire"
+kind = "barque"
+at = 68
+text = "John was a labourer and Catherine a farm servant. They brought a girl of two, another Catherine. They were soon farming on the Hunter River, and later on the Manning."
+facts = "587 tons. She left Plymouth on 20 November 1840 with 223 immigrants and reached Sydney on 13 March 1841, 113 days out. In February, far down in the Indian Ocean, she met the Penang, limping towards China under makeshift masts after a hurricane."
+route = [[-4.15, 50.26], [-4.35, 49.85], [-5.7, 49.5], [-7.3, 49.1], [-10.5, 46.5], [-17, 38], [-22, 22], [-22, -12], [-2, -33], [20, -37], [68, -39], [118, -39.5], [143, -39.4], [147, -39.3], [149, -39.2], [151.6, -34]]
+
 [[voyage]]
 year = "1841"
 family = "Robson"
