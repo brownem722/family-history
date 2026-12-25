@@ -13,5 +13,5 @@ answer = "The marriage register does. Anne’s baptism gives only her father."
 sources = [["Rowe and Hockin marriages, 1720 to 1732", "https://www.cornwall-opc-database.org/search-database/marriages/index.php?year_from=1720&year_to=1732&parish=&surname1=Row&surname2=Hock&t=marriages&bf=Search"], ["The family reconstruction", "https://www.thesignsofthetimes.com.au/6/660583.htm"]]
 
 [stops]
-status = "stuck"
-why = "Two girls called Jane Hockin were baptised at Camborne, in 1696 and 1705. The younger fits better, because Abednego’s last child was baptised in 1745. Her father was Francis, but his will of 1724 names daughters Margaret and Elizabeth and no Jane. The will of the older girl’s father, Edward, was destroyed in 1942."
+status = "waiting"
+why = "Two girls called Jane Hockin were baptised at Camborne, in 1696 and 1705. The younger fits better, because Abednego’s last child was baptised in 1745. Her father was Francis, but his will of 1724 names daughters Margaret and Elizabeth and no Jane. Amey Hocking, a widow of Camborne and probably his, left a will in 1736, after Jane married. It might name Jane Rowe. It is at Kresen Kernow, reference AP/H/4671, and we haven’t read it."
