@@ -5,7 +5,7 @@ place = "Montrath, Rahugh, County Westmeath"
 branch = "browne"
 standing = "lead"
 past = true
-text = "Mary is given as Ann’s mother in the family account. We’ve gone through the Kilbeggan marriages from 1818 to 1836 for a Many and a Casey and didn’t find them, though some pages can’t be read."
+text = "Mary is given as Ann’s mother in the family account. We’ve gone through the Kilbeggan marriages from 1818 to 1836 for a Many and a Casey and didn’t find them, though some pages can’t be read. They aren’t in the marriages we could read at Castletown-Geoghegan, Tullamore, Rahan, Rochfortbridge or Philipstown either."
 
 [evidence]
 question = "Who was Mary Manny of Montrath?"
