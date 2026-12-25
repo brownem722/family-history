@@ -224,7 +224,14 @@ body.war{--land:#2b4132;--coast:#7c9a7c;--contour:#3d5943;--own:#f3ecd2;--enemy:
 [data-view=coast] .milne .tooth{transform:scale(min(var(--u),1.1))}
 .milne .sea{opacity:.75}
 [data-view=gama] .milne :is(.town,.sea){opacity:0}
-[data-view=gama] .milne .stream{opacity:1}
+[data-view=gama] .milne :is(.stream,.place:not(.village-name)){opacity:1}
+[data-view=ahioma] .milne .stream:not(.gama-name,.creek-name){opacity:1}
+[data-view=ahioma] .milne .ahioma-name{transform:translateY(170px)}
+[data-view=ahioma] .milne :is(.sea,.town:not(.harbour)){opacity:0}
+.milne .old-front{opacity:.36}
+.milne .deployment{visibility:hidden}
+.milne .deployment.playing{visibility:visible}
+.milne .night-area{fill:#173f8615;stroke:var(--aus);stroke-width:2;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}
 [data-view=mission] .milne .stream{opacity:0}
 [data-view=bay] .milne .sea:has(~ [data-layer=arrive].on){opacity:0}
 [data-view=coast] .milne .sea,[data-view=coast] .milne:has([data-layer=foothills].on) .village-name{opacity:0}
@@ -462,6 +469,9 @@ body.paper{background:#f4f2ec;color:#22262a;font-family:"Source Serif 4",Georgia
  .war .step{min-height:105svh;padding-bottom:58svh}
  .war .field-sheet .mapkey{bottom:47%;right:5px}
  .war .field-sheet .mapkey{font-size:.7rem;gap:.4rem}
+ .war .sheet-heading{gap:.45rem}
+ .war .sheet-heading span{font-size:.79rem;padding-left:.45rem}
+ .war .sheet-heading b{font-size:.86rem;white-space:nowrap}
 }
 @media(max-width:520px){.lead{grid-template-columns:minmax(0,1fr)}.lead img{max-height:22rem;object-position:50% 20%}}
 @media(prefers-reduced-motion:reduce){.reveal{stroke-dashoffset:0!important}.snakehead{opacity:1!important}.route:not(.doubt),.arrow{stroke-dashoffset:0!important}.tip{opacity:1!important}.tip.passing{opacity:0!important}.rider{offset-distance:100%!important}*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

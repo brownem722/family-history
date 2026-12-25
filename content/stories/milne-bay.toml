@@ -107,15 +107,47 @@ date = "27 AUG"
 view = "gama"
 show = ["base", "withdraw"]
 title = "Back to the Gama"
-text = "Many of Bicks’s men had gone two days without sleep. Expecting tanks at dawn, he decided to withdraw to the Gama River. A patrol went forward to cover the move and reported that the Japanese seemed to have fallen back beyond KB Mission. In the afternoon fresh troops of the 2/10th Battalion passed through towards the mission."
+text = "Bicks expected tanks at daylight. He sent a patrol forward to cover the withdrawal. The patrol reported that the Japanese seemed to have fallen back beyond KB Mission. A, B and C Companies withdrew from Motieau Creek and took up positions along the Gama River. Bicks hoped the river would hold up the tanks. We think Edwin had already been wounded. We don’t know whether he reached the Gama."
+know = "Who took Edwin out?"
+how = "Bicks sent some wounded and sick men back from the river, but the account doesn’t name them. The 11th Field Ambulance recorded Edwin’s wound on 27 August. We haven’t found who took him there, or when."
+
+[[step]]
+time = "MORNING"
+date = "27 AUG"
+view = "gama"
+show = ["base", "river-line", "morning"]
+title = "Back along the track"
+text = "Once the 61st was in position at the Gama, Australian patrols went up the river and back along the track as far as KB Mission. They met no Japanese. At about half past ten a sergeant from the 2/10th Battalion arrived with a patrol from the other direction. The rest of his battalion was on its way."
+
+[[step]]
+time = "LATE AM"
+date = "27 AUG"
+unit = "D Company, 61st"
+view = "ahioma"
+show = ["base", "landing", "foothills"]
+title = "The men from Ahioma"
+text = "The 61st’s fourth company, D Company, had been at Ahioma, east of the Japanese landings. Some had left by boat. Now the company commander came down from the hills with about forty men. They’d walked back to the Gama, keeping north of the track to avoid the Japanese."
+know = "Which way did they come?"
+how = "The official history says they kept north of the track and avoided the Japanese. The arrow shows how Ahioma and the Gama lie in relation to the landing beaches. We don’t know the route they took through the hills."
+
+[[step]]
+time = "1400"
+date = "27 AUG"
+unit = "2/10th Battalion"
+view = "gama"
+show = ["base", "river-line", "relief"]
+title = "Through the 61st’s lines"
+text = "At about two in the afternoon the men of the 2/10th began to arrive. They passed through the 61st’s positions at the Gama and followed the track towards KB Mission, the way Bicks’s men had come that morning."
 
 [[step]]
 time = "1800"
 date = "27 AUG"
-view = "coast"
-show = ["base", "foothills"]
+view = "gama"
+show = ["base", "night-ground"]
 title = "“King, Robson and Tomlinson”"
-text = "The battalion’s diary counted its dead and wounded that evening, with many men still finding their way back through the foothills. Three wounded officers are named. Edwin is the second. The brigade commander’s message that day began: “Well done Camerons.”"
+text = "At six that evening the 61st listed three wounded officers in its diary. Edwin was the second. His Army file tells us where he went for treatment. The 11th Field Ambulance, an Army medical unit, took him in that day with a gunshot wound and a broken right shin bone. The map shows the area of the night fighting. We can’t place Edwin any more precisely."
+know = "What became of the rest of the 61st?"
+how = "The brigade commander’s message that afternoon began “Well done Camerons.” The diary says Bicks reported the companies leaving the Gama at 4.33 pm. The official history puts the order to return to the rest area near Gili Gili at six and says B Company followed the other two at about nine. The accounts differ on the timing."
 image = "war-diary-robson.jpg"
 alt = "Typed war diary page for 27 August 1942 listing Lieutenants King, Robson and Tomlinson as wounded"
 credit = "Australian War Memorial, AWM52 8/3/96/3"
@@ -137,7 +169,7 @@ url = "https://www.awm.gov.au/collection/C1363751"
 label = "61st Battalion war diary, September to October 1942, with the battle signals"
 url = "https://www.awm.gov.au/collection/C1367024"
 [[source]]
-label = "D. McCarthy, South-West Pacific Area – First Year, chapter 5, pp. 164–165 for the night at Motieau Creek"
+label = "D. McCarthy, South-West Pacific Area – First Year, chapter 5, pp. 162–166 for Ahioma, Motieau Creek and the Gama"
 url = "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070134/document/5519460.PDF"
 [[source]]
 label = "G. Long, The Final Campaigns, chapter 23"

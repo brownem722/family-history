@@ -294,6 +294,13 @@ def combat(marks, delay, caption='', side='enemy'):
 # Schematic routes. The modern track bends inland between KB Mission and the creek.
 # Keep the advance inland of the beach and the two flanking movements distinct.
 motieau_front = [(2358,959),(2397,915)]
+# Schematic crossing on the landward side of the river mouth, facing KB Mission.
+gama_front = [(2330,902),(2362,882)]
+gama_position = (teeth(gama_front,.48,'own',(2440,974))
+                 + '<path class="leader" d="M2330 902L2303 927V948"/>'
+                 + label('gama','61st Battalion',-17,57,'own','middle'))
+# The patrols and the afternoon column use the same coastal track.
+mission_road = 'C2420 965 2472 1025 2507 990Q2520 969 2547 964'
 mission_attack = 'M2583 946Q2560 944 2541 958'
 layers = {
  'ships': ''.join(f'<g transform="translate({x} {y})"><path class="px vessel" d="M-14 0H14L9 5H-10Z M-6 0V-4H5V0 M-2 -4V-8H1V-4"/></g>'
@@ -323,18 +330,32 @@ layers = {
  'flank': movement('enemy','M2420 981C2419 1008 2406 1006 2386 995S2353 962 2345 951',0,2400,'minor','Around both flanks')
           + movement('enemy','M2444 923Q2406 869 2348 921',350,2300,'minor')
           + label('motieau','Wading along the shore',43,70,'enemy','middle') + label('motieau','Through the swamp',55,-78,'enemy','middle'),
- 'withdraw': movement('own','M2380 938Q2367 923 2344 920',0,1900,caption='Back to the Gama River')
-             + label('motieau','61st Battalion',-9,18,'own','middle'),
+ 'withdraw': '<g class="old-front">' + teeth(motieau_front,.54,'own',(2454,974)) + '</g>'
+             + movement('own',from_front(motieau_front,.75,'Q2420 947 2450 968'),0,1300,'minor','Covering patrol')
+             + movement('own',from_front(motieau_front,.5,'Q2359 923 2346 892'),1500,1700,caption='Back to the Gama')
+             + '<g class="deployment" data-start="3050" data-caption="The 61st holds the Gama">' + gama_position + '</g>'
+             + label('motieau','Covering patrol',138,-14,'own','middle'),
+ 'river-line': gama_position,
+ 'morning': movement('own',from_front(gama_front,.5,'L2382 933'+mission_road),0,2150,'minor','Patrol to KB Mission')
+            + movement('own',from_front(gama_front,.75,'Q2398 885 2401 844'),0,1400,'minor')
+            + movement('own','M2267 839Q2320 838 2338 883',2500,1500,'minor','2/10th patrol arrives')
+            + label('rabi','2/10th patrol',18,-44,'own','middle'),
+ 'relief': movement('own','M2267 839Q2320 838 2346 892L2382 933'+mission_road,0,3000,caption='2/10th towards KB Mission')
+           + label('rabi','2/10th Battalion',18,-44,'own','middle'),
+ 'night-ground': '<ellipse class="night-area" cx="2380" cy="939" rx="32" ry="28"/>'
+                + label('motieau','Night fighting',8,42,'own','middle'),
  'arrive': movement('own','M2850 1600Q2220 1480 1777 1100',0,2550,caption='The 61st arrives at Gili Gili') + label('giligili','From Townsville',655,610,'own','middle'),
- 'foothills': movement('own','M2640 925C2500 735 2210 748 2062 850',0,2700,'minor') + label('mission','Returning through the hills',-113,-237,'own','middle'),
+ 'foothills': movement('own','M3427 1104C3350 744 2552 700 2344 880',0,2900,'minor','D Company returns on foot')
+              + label('mission','D Company on foot',309,-268,'own','middle')
+              + label('gama','Gama River',0,105,'stream','middle'),
 }
-views = {'bay':[1610,640,2320,1150], 'coast':[1935,665,1440,605], 'mission':[2478,865,228,175], 'creek':[2296,853,306,215], 'gama':[2260,830,208,192]}
+views = {'bay':[1610,640,2320,1150], 'coast':[1935,665,1440,605], 'mission':[2478,865,228,175], 'creek':[2296,853,306,215], 'gama':[2225,770,385,295], 'ahioma':[2140,540,1470,740]}
 def milne_plate():
     names = ''.join([label('giligili', 'Gili Gili', 0, -110, 'town harbour', 'middle'),
-        label('ahioma', 'Ahioma', 0, -64, 'town harbour', 'middle'),
+        label('ahioma', 'Ahioma', 0, -64, 'town harbour ahioma-name', 'middle'),
         label('strip3', 'No. 3 Strip', 0, -90, 'town', 'middle'),
         label('rabi', 'Rabi', 0, -60, 'place village-name', 'middle'),
-        label('gama', 'Gama River', -12, -37, 'stream gama-name', 'middle'),
+        label('gama', 'Gama River', 102, -68, 'stream gama-name'),
         label('motieau', 'Motieau Creek', 56, -44, 'stream creek-name'),
         label('mission', 'KB Mission', 0, 55, 'place', 'middle')])
     dots = ''.join(f'<circle class="dot" cx="{P[k][0]}" cy="{P[k][1]}" style="--r:{r}"/>' for k, r in (('giligili', 5), ('ahioma', 5), ('mission', 3.5), ('rabi', 3.5)))
