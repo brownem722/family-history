@@ -187,7 +187,8 @@ if (stage) {
       }
       let more = false;
       for (const {el, ink, paths, points, len, start, duration} of events) {
-        const t = still ? 1 : Math.max(0, Math.min(1, (time - begin - start) / duration));
+        // A previous movement remains as context, including on replay and direct entry.
+        const t = still || el.classList.contains('earlier') ? 1 : Math.max(0, Math.min(1, (time - begin - start) / duration));
         more ||= t < 1;
         el.classList.toggle('playing', t > 0);
         if (!t || !ink) continue;

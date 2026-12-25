@@ -294,6 +294,7 @@ def combat(marks, delay, caption='', side='enemy'):
 # Schematic routes. The modern track bends inland between KB Mission and the creek.
 # Keep the advance inland of the beach and the two flanking movements distinct.
 motieau_front = [(2358,959),(2397,915)]
+mission_attack = 'M2583 946Q2560 944 2541 958'
 layers = {
  'ships': ''.join(f'<g transform="translate({x} {y})"><path class="px vessel" d="M-14 0H14L9 5H-10Z M-6 0V-4H5V0 M-2 -4V-8H1V-4"/></g>'
                   for x,y in [(3480,1530),(3680,1550),(3570,1640),(3760,1660)])
@@ -313,7 +314,9 @@ layers = {
          + '<path class="leader" d="M2354 952L2323 969V989H2354"/>'
          + label('motieau','61st Battalion',-10,41,'own','middle'),
  'forward': movement('own',from_front(motieau_front, .75, 'C2426 961 2471 1019 2507 983Q2519 970 2531 962'),600,2200,caption='Two platoons move forward')
-            + movement('enemy','M2583 946Q2560 944 2541 958',0,1200,caption='Japanese attack'),
+            + movement('enemy',mission_attack,0,1200,caption='Japanese attack'),
+ 'earlier-attack': movement('enemy',mission_attack,style='earlier')
+                   + label('mission','Earlier Japanese attack',34,-83,'enemy','end'),
  'flame': combat({'kind':'fire','shots':4,'from':[(2550,937),(2552,966)],'to':[(2520,938),(2525,966)]}, 1350)
           + combat({'kind':'shells','points':[(2536,961)]}, 2750, 'Grenades at the mission fence', 'own'),
  'mortar': combat({'kind':'shells','points':[(2350,932),(2371,912),(2363,920),(2389,941)]}, 0, 'Mortar fire near the creek'),

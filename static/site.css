@@ -204,6 +204,7 @@ body.war{--land:#2b4132;--coast:#7c9a7c;--contour:#3d5943;--own:#f3ecd2;--enemy:
 .milne .dot{fill:#342e22;stroke:#fff8e3;stroke-width:calc(1.4px*var(--u))}
 .milne .move{color:var(--aus);visibility:hidden}
 .milne .move.enemy{color:var(--jap)}
+.milne .move.earlier{opacity:.6}
 .milne .move :is(.rim,.ink){stroke:#fff9e8;stroke-width:calc(10px*var(--u));stroke-linejoin:round}
 .milne .move .ink{stroke:currentColor;stroke-width:calc(7px*var(--u))}
 .milne .minor .rim{stroke-width:calc(7px*var(--u))}
