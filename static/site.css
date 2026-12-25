@@ -211,12 +211,15 @@ body.war{--land:#2b4132;--coast:#7c9a7c;--contour:#3d5943;--own:#f3ecd2;--enemy:
 .milne .move .point,.milne .vessel{fill:currentColor;stroke:#fff9e8;stroke-width:1.5;stroke-linejoin:round}
 .milne .vessel{color:var(--jap)}
 .milne .zone{fill:none;stroke-width:11;stroke-dasharray:3 2;opacity:.7}
-.milne .impact{visibility:hidden}
-.milne .impact circle{fill:none;stroke:#a54009;stroke-width:2}
-.milne .impact path{fill:#f4ac32;stroke:#7b3614;stroke-width:1.5}
-.milne .shell .px{transform:scale(calc(.58*var(--u)))}
-.milne .firefight path{fill:#f6761a;transform:scale(1.3)}
-.milne .front{stroke-width:calc(3px*var(--u))}
+.milne .combat{visibility:hidden;--halo:#fff4c8;--label:#6a3114;--burst:#cc4619}
+.milne .playing{visibility:visible}
+.milne .combat:not(.playing) :is(.boom,.flash,.shot){animation:none}
+.milne .combat .px{transform:scale(calc(.78*var(--u)))}
+.milne .combat .boom{animation-fill-mode:both;animation-iteration-count:2}
+.milne .combat :is(.shot,.flash){animation-iteration-count:2;animation-fill-mode:both}
+.milne .front{fill:none;stroke-width:calc(5px*var(--u));stroke-linecap:butt}
+.milne .tooth{transform:scale(min(var(--u),.7),min(calc(1.24*var(--u)),1))}
+[data-view=coast] .milne .tooth{transform:scale(min(var(--u),1.1))}
 .milne .sea{opacity:.75}
 [data-view=gama] .milne :is(.town,.sea){opacity:0}
 [data-view=gama] .milne .stream{opacity:1}

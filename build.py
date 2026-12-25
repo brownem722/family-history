@@ -261,10 +261,23 @@ def movement(side, path, start=0, duration=2100, style='', caption=''):
             f'<path class="rim" d="{path}"/><path class="ink" d="{path}"/>'
             '<path class="point" d="M0 0L-20 -10L-16 0L-20 10Z"/></g>')
 
-def impact(x, y, delay, kind='shell'):
-    caption = 'Mortar fire near the creek' if kind == 'shell' else 'At the mission fence'
-    return (f'<g class="impact {kind} enemy" transform="translate({x} {y})" data-start="{delay}" data-caption="{caption}">'
-            '<g class="px"><circle r="16"/><path d="M-2 -6L2 -15L4 -5L13 -8L7 0L15 5L5 5L4 14L-2 7L-11 12L-7 3L-16 -2L-6 -3L-9 -11Z"/></g></g>')
+def battle_marks(l, xy=lambda p: p):
+    """Shared Gallipoli and Milne Bay fire symbols in plate coordinates."""
+    k = l['kind']
+    at = lambda x, y, inner, cls='': f'<g transform="translate({x:.1f} {y:.1f})"><g class="px {cls}">{inner}</g></g>'
+    if k == 'shells':   # shell bursts, one at each point, going off in turn
+        return ''.join(at(*xy(p), f'<g class="boom" style="--d:{n * .37 % 2.2:.2f}s"><path d="M0 -15L3 -6L11 -11L7 -3L16 0L7 4L10 12L2 7L-2 15L-4 6L-13 10L-7 2L-16 -2L-7 -4L-9 -12L-3 -6Z"/><circle r="4"/></g>') for n, p in enumerate(l['points']))
+    if k == 'fire':   # rifle and machine-gun fire: flashes along one trench, each with a grey line to the other that fades
+        a, b = (smooth([xy(p) for p in l[z]]) for z in ('from', 'to')); n = l.get('shots', 11); out = ''
+        A, B = (along(z, length(z) / (n + 1), length(z) / (n + 1))[:n] for z in (a, b))
+        for i, (x, y, *_) in enumerate(A):
+            tx, ty, *_ = B[min(max(i + (i * 5 % 4) - 1, 0), n - 1)]; wait = f'--d:-{i * .61 % 1.7:.2f}s'
+            out += f'<path class="shot" style="{wait}" d="M{x:.1f} {y:.1f}L{tx:.1f} {ty:.1f}"/>' + at(x, y, f'<path class="flash" style="{wait}" d="M0 -8L2 -2.500L7 -4L3 0L7 4L2 2.500L0 8L-2 2.500L-7 4L-3 0L-7 -4L-2 -2.500Z"/>')
+        return out
+
+def combat(marks, delay, caption='', side='enemy'):
+    return (f'<g class="combat {side}" data-start="{delay}" data-caption="{caption}">'
+            + battle_marks(marks) + '</g>')
 
 # Schematic routes. The modern track bends inland between KB Mission and the creek.
 # Keep the advance inland of the beach and the two flanking movements distinct.
@@ -275,23 +288,25 @@ layers = {
           + movement('enemy','M3410 1540Q3030 1450 2910 1100',550,2200,'minor'),
  'landing': '<path class="zone" d="M2860 1073Q3010 1140 3245 1133"/>' + label('waga','Landing area',142,-125,'enemy','middle'),
  'advance1': movement('enemy','M2881 1050C2770 1065 2820 966 2740 963S2670 908 2600 945',caption='Japanese advance')
-             + movement('own','M2577 941Q2522 916 2470 968',1600,1300,'minor','Sentries fall back'),
- 'bcoy': teeth([(2590,936),(2590,979)],1.6,'own',(2680,981)) + label('creek_east','B Company',-55,-96,'own','middle'),
+             + movement('own','M2577 941Q2522 916 2470 968',1600,1300,'minor','Sentries fall back')
+             + combat({'kind':'fire','shots':3,'from':[(2620,925),(2614,968)],'to':[(2584,937),(2576,965)]}, 1300),
+ 'bcoy': teeth([(2590,936),(2590,979)],.8,'own',(2680,981)) + label('creek_east','B Company',-55,-96,'own','middle'),
  'attack': movement('own','M2553 963Q2597 940 2627 949',0,1750,caption='B Company attacks')
            + movement('own','M2624 963C2590 955 2552 973 2527 983',2200,1850,'minor','Withdrawal past the mission')
+           + combat({'kind':'fire','shots':5,'from':[(2637,925),(2637,972)],'to':[(2605,932),(2606,963)]}, 1100)
            + label('mission','Advance · 800 yards',34,-58,'own','middle'),
  'japline': teeth([(2637,925),(2637,972)],.62,'enemy',(2540,972)),
- 'line': teeth([(2358,959),(2375,932),(2397,915)],.5,'own',(2454,974))
+ 'line': teeth([(2358,959),(2397,915)],.54,'own',(2454,974))
          + '<path class="leader" d="M2354 952L2323 969V989H2354"/>'
          + label('motieau','61st Battalion',-10,41,'own','middle'),
- 'japattack': movement('enemy','M2546 969C2510 967 2528 1012 2480 995S2420 945 2391 937',caption='Japanese attack'),
  'forward': movement('own','M2397 926C2430 943 2478 1019 2510 981S2525 968 2531 962',600,2200,caption='Two platoons move forward')
             + movement('enemy','M2573 949Q2556 947 2541 958',0,1200,'minor','Japanese attack'),
- 'flame': impact(2536,961,2750,'firefight'),
- 'mortar': ''.join(impact(x,y,delay) for x,y,delay in [(2355,931,700),(2376,918,1200),(2368,947,1750),(2380,932,2350)]),
- 'flank': movement('enemy','M2486 1033Q2394 1016 2342 963',1250,2050,'minor','Around the Australian line')
-          + movement('enemy','M2460 927Q2406 869 2348 921',1600,2050,'minor')
-          + label('motieau','By sea',65,93,'enemy','middle') + label('motieau','Through the swamp',55,-78,'enemy','middle'),
+ 'flame': combat({'kind':'fire','shots':4,'from':[(2550,937),(2552,966)],'to':[(2520,938),(2525,966)]}, 1350)
+          + combat({'kind':'shells','points':[(2536,961)]}, 2750, 'Grenades at the mission fence', 'own'),
+ 'mortar': combat({'kind':'shells','points':[(2350,932),(2371,912),(2363,920),(2389,941)]}, 0, 'Mortar fire near the creek'),
+ 'flank': movement('enemy','M2420 981C2419 1008 2406 1006 2386 995S2353 962 2345 951',0,2400,'minor','Around both flanks')
+          + movement('enemy','M2444 923Q2406 869 2348 921',350,2300,'minor')
+          + label('motieau','Wading along the shore',43,70,'enemy','middle') + label('motieau','Through the swamp',55,-78,'enemy','middle'),
  'withdraw': movement('own','M2380 938Q2367 923 2344 920',0,1900,caption='Back to the Gama River')
              + label('motieau','61st Battalion',-9,18,'own','middle'),
  'arrive': movement('own','M2850 1600Q2220 1480 1777 1100',0,2550,caption='The 61st arrives at Gili Gili') + label('giligili','From Townsville',655,610,'own','middle'),
@@ -353,15 +368,7 @@ def draw(l, d, u=0):   # u is only given for the war maps
     if k == 'march': return ''.join(at(x, y, '<path d="M-6 6.5V-6H6V6.5"/>', 'dug s3') for x, y in d['march3'])
     if k == 'camp': return at(*d['camp'], '<path class="flag" d="M0 0V-20L13 -15L0 -10"/><text x="8" y="-22" text-anchor="middle">The camp</text>')
     if k == 'gas': return '<defs><radialGradient id="haze"><stop offset="0" stop-color="#d6c94e" stop-opacity=".4"/><stop offset=".45" stop-color="#c2b545" stop-opacity=".19"/><stop offset="1" stop-color="#b5a93f" stop-opacity="0"/></radialGradient></defs>' + ''.join('<circle class="gas" cx="%.0f" cy="%.0f" r="%d" style="--d:%ds"/>' % (*xy(p), 58 + n * 23 % 50, -n) for n, p in enumerate(l['points']))
-    if k == 'shells':   # shell bursts, one at each point, going off in turn
-        return ''.join(at(*xy(p), f'<g class="boom" style="--d:{n * .37 % 2.2:.2f}s"><path d="M0 -15L3 -6L11 -11L7 -3L16 0L7 4L10 12L2 7L-2 15L-4 6L-13 10L-7 2L-16 -2L-7 -4L-9 -12L-3 -6Z"/><circle r="4"/></g>') for n, p in enumerate(l['points']))
-    if k == 'fire':   # rifle and machine-gun fire: flashes along one trench, each with a grey line to the other that fades
-        a, b = (smooth([xy(p) for p in l[z]]) for z in ('from', 'to')); n = l.get('shots', 11); out = ''
-        A, B = (along(z, length(z) / (n + 1), length(z) / (n + 1))[:n] for z in (a, b))
-        for i, (x, y, *_) in enumerate(A):
-            tx, ty, *_ = B[min(max(i + (i * 5 % 4) - 1, 0), n - 1)]; wait = f'--d:-{i * .61 % 1.7:.2f}s'
-            out += f'<path class="shot" style="{wait}" d="M{x:.1f} {y:.1f}L{tx:.1f} {ty:.1f}"/>' + at(x, y, f'<path class="flash" style="{wait}" d="M0 -8L2 -2.500L7 -4L3 0L7 4L2 2.500L0 8L-2 2.500L-7 4L-3 0L-7 -4L-2 -2.500Z"/>')
-        return out
+    if k in ('shells', 'fire'): return battle_marks(l, xy)
     if k == 'crater': return ''.join(at(*xy(p), '<path class="crater" d="M-10 0A10 7 0 1 0 10 0A10 7 0 1 0 -10 0M-5 0A5 3 0 1 0 5 0A5 3 0 1 0 -5 0"/>') for p in l['points'])
     if k == 'ring': return at(*xy(l['at']), '<g class="ring"><circle r="13"/><circle class="wave" r="13"/></g>')   # the place this card is about
     if k == 'flag': return at(*xy(l['at']), f'<path class="flag" d="M0 0V-20L13 -15L0 -10"/><text x="{l.get("dx", 8)}" y="{l.get("dy", -22)}" text-anchor="middle">{e(l["text"])}</text>')

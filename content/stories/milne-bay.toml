@@ -85,9 +85,9 @@ text = "The Japanese attacked in dim moonlight. Two platoons went forward to mee
 time = "0105"
 date = "27 AUG"
 view = "creek"
-show = ["base", "line", "japattack", "mortar"]
+show = ["base", "line", "mortar"]
 title = "Enemy mortar fire landing vicinity Motieau"
-text = "That is the pencilled signal the battalion sent at five past one: its own mortars were moving up to answer. Lieutenant Klingner was killed firing them."
+text = "After the fight at the mission fence the Australians carried their wounded back across Motieau Creek. At five past one the 61st signalled that Japanese mortar bombs were falling nearby and its own mortars were moving into position to reply. Lieutenant Klingner was killed that night while firing them."
 image = "signal-0105.jpg"
 alt = "Army message form in pencil, 0105 hours, reporting enemy mortar fire near the Motieau"
 credit = "Australian War Memorial, AWM52 8/3/96/4"
@@ -96,10 +96,10 @@ credit = "Australian War Memorial, AWM52 8/3/96/4"
 time = "0400"
 date = "27 AUG"
 view = "creek"
-show = ["base", "line", "japattack", "flank"]
+show = ["base", "line", "flank"]
 mark = "The likeliest hours"
 title = "Voices in English"
-text = "Japanese soldiers worked round through the sea, up to their necks, and through the swamp. Some called out in English to withdraw, and about fifty men believed them. Edwin’s record gives the date, 27 August. There was little fighting after dawn, so we think he was shot at Motieau Creek between midnight and half past four. We don’t know which company he was in."
+text = "There were occasional attacks through the night. By about four the Japanese were trying to get round both ends of the Australian line. On the beach side they waded out into the sea, up to their necks. On the other side they pushed through the swamp. Some called out in English to withdraw. About fifty Australians started back along the beach. Edwin’s record gives the date, 27 August. There was little fighting after dawn, so we think he was shot at Motieau Creek between midnight and half past four. We don’t know which company he was in."
 
 [[step]]
 time = "0430"
@@ -107,7 +107,7 @@ date = "27 AUG"
 view = "gama"
 show = ["base", "withdraw"]
 title = "Back to the Gama"
-text = "Bicks’s men had gone two days without sleep, and tanks would come with the light. He took them back to the Gama River. In the afternoon fresh troops of the 2/10th Battalion passed through towards the mission."
+text = "Many of Bicks’s men had gone two days without sleep. Expecting tanks at dawn, he decided to withdraw to the Gama River. A patrol went forward to cover the move and reported that the Japanese seemed to have fallen back beyond KB Mission. In the afternoon fresh troops of the 2/10th Battalion passed through towards the mission."
 
 [[step]]
 time = "1800"
@@ -137,7 +137,7 @@ url = "https://www.awm.gov.au/collection/C1363751"
 label = "61st Battalion war diary, September to October 1942, with the battle signals"
 url = "https://www.awm.gov.au/collection/C1367024"
 [[source]]
-label = "D. McCarthy, South-West Pacific Area – First Year, chapter 5"
+label = "D. McCarthy, South-West Pacific Area – First Year, chapter 5, pp. 164–165 for the night at Motieau Creek"
 url = "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070134/document/5519460.PDF"
 [[source]]
 label = "G. Long, The Final Campaigns, chapter 23"

@@ -189,15 +189,8 @@ if (stage) {
       for (const {el, ink, paths, point, len, start, duration} of events) {
         const t = still ? 1 : Math.max(0, Math.min(1, (time - begin - start) / duration));
         more ||= t < 1;
-        el.style.visibility = t ? 'visible' : 'hidden';
-        if (!t) continue;
-        if (!ink) {
-          const halo = $('circle', el);
-          halo.setAttribute('r', 4 + 24 * t);
-          halo.style.opacity = 1 - t;
-          $('path', el).style.opacity = 1 - .45 * t;
-          continue;
-        }
+        el.classList.toggle('playing', t > 0);
+        if (!t || !ink) continue;
         const distance = len * t * (2 - t);
         const size = Math.min(u, len / 4, distance / 15) * (el.classList.contains('minor') ? .8 : 1);
         const end = ink.getPointAtLength(distance);
@@ -217,7 +210,7 @@ if (stage) {
     if (replay) {
       ready = false;
       cancelAnimationFrame(actionFrame);
-      $$('.milne [data-start]', stage).forEach(el => el.style.visibility = 'hidden');
+      $$('.milne [data-start]', stage).forEach(el => el.classList.remove('playing'));
       replay.hidden = still || !$('.milne .layer.on [data-start]', stage);
       $('.action-caption', sheet).textContent = '';
       replay.disabled = true;
