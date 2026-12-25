@@ -1,7 +1,7 @@
 # Edwin Arthur Robson, 3rd Battalion, 1915 to 1918.
 # Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
 title = "Unofficially killed"
-standfirst = "In the autumn of 1917 Harry Witton wrote home that his uncle, Edwin Arthur Robson, was dead, and that he had seen the body. Edwin Arthur died in 1937."
+standfirst = "Harry Witton wrote home to say his uncle, Edwin Arthur Robson, was dead and he’d seen the body. Edwin Arthur died in 1937."
 person = "edwin-arthur-robson"
 template = "enquiry"
 look = "tunnel enquiry"
@@ -393,7 +393,7 @@ alt = "A small steam engine under a tarpaulin pulls open trucks full of soldiers
 credit = "Australian pioneers riding home by light railway near Ypres. Australian War Memorial E01216"
 source = "3rd Battalion war diary, October 1917; Red Cross file"
 know = "How do we know what Harry wrote?"
-how = """His letter is lost. The Red Cross typed a summary of it on a card: he had seen his uncle after he had been killed, and knew him well. The card says it was written shortly after 24 October. It doesn’t give the year."""
+how = """His letter is lost. The Red Cross typed a summary of it on a card: he had seen his uncle after he had been killed, and knew him well. The card says Harry wrote shortly after 24 October. We think the year was 1917, but the card doesn’t say."""
 see = [["The Red Cross file", "red-cross-file", 7]]
 
 [[step]]

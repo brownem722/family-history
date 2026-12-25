@@ -1,6 +1,6 @@
 # The Vivians and Bennetts of Camborne, Cornwall, 1569 to 1818. Chapters in [[after]] blocks; `ledger` rows become a table beside the text.
 title = "Two goats and a kid"
-standfirst = "In April 1674 a sick man in Cornwall said out loud who was to have his animals, and somebody wrote it down. He is one of our oldest ancestors, and his family can be followed from a farm in the 1560s to the bottom of a mine shaft in 1818."
+standfirst = "In April 1674 a sick man in Cornwall said out loud who was to have his animals, and somebody wrote it down. We can follow his family from a farm in the 1560s to the bottom of a mine shaft in 1818."
 person = "eleanor-vivian"
 template = "goats"
 look = "goats"
@@ -25,7 +25,7 @@ know = "How sure are we about this John?"
 how = """
 His burial is in the parish register. In 1605 there was an official inquiry about Tolgarrick after his widow Margaret died, so she outlived him by about 36 years.
 
-The next step is a wedding. A John Vivian married Elizabeth Pendarves at Camborne on 26 March 1570, and he was probably this John’s son. After that comes another John, who died in 1610 and was probably theirs. From him down to us the line is well recorded.
+Elizabeth Pendarves married at Camborne on 26 March 1570. The parish register transcript calls the groom John Varrian. The printed Pendarves family history calls him John Vivian. Both give the same bride, parish and date. We think the groom was the son of the John buried in 1569, and that the John Vivian who died in 1610 was the couple’s son.
 
 That John spoke Cornish is our inference, from where and when he lived.
 """
@@ -123,7 +123,7 @@ Water was the great enemy. Dig below the water level and the mine fills up. The 
 
 So Francis’s engine was a waterwheel, set in the shaft and working pumps. A stream fell on the wheel, and the wheel lifted the water out of the mine.
 
-There was another kind of engine coming. In April 1699, ten weeks before Francis made his bargain, Parliament had passed an act to protect Thomas Savery’s pump, which raised water “by fire”. That was steam. It wasn’t yet much use in a deep mine, but better ones followed within twenty years, and Cornwall was one of the places that needed them most. The steam engine grew up pumping out mines. The trouble it was built to cure was the one Francis was paid to dig for.
+In April 1699, ten weeks before Francis made his bargain, Parliament had passed an act to protect Thomas Savery’s pump, which raised water “by fire”. Savery’s steam pump wasn’t much use in a deep mine, but better ones followed within twenty years, and Cornwall was one of the places that needed them most. The pumps dealt with the same problem Francis had been hired to solve.
 """
 image = "agricola-water-pumps.jpg"
 alt = "Woodcut of two waterwheels, one above the other, each working a pump in a mine"

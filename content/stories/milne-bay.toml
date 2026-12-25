@@ -99,7 +99,7 @@ view = "creek"
 show = ["base", "line", "japattack", "flank"]
 mark = "The likeliest hours"
 title = "Voices in English"
-text = "Japanese soldiers worked round through the sea, up to their necks, and through the swamp. Some called out in English to withdraw, and about fifty men believed them. Edwin’s records date his wound to the 27th, and there was little fighting after dawn. So he was probably shot here, between midnight and half past four."
+text = "Japanese soldiers worked round through the sea, up to their necks, and through the swamp. Some called out in English to withdraw, and about fifty men believed them. Edwin’s record gives the date, 27 August. There was little fighting after dawn, so we think he was shot at Motieau Creek between midnight and half past four. We don’t know which company he was in."
 
 [[step]]
 time = "0430"
@@ -196,7 +196,7 @@ kind = "family"
 image = "sword-order.jpg"
 alt = "Typed diary entry of 23 October 1945 about the distribution of Japanese swords"
 caption = "The order of 23 October 1945: swords left over could be shared out as souvenirs. Australian War Memorial, AWM52 1/5/4/104."
-text = """Edwin’s daughter remembers a Japanese officer’s sword in the attic. He had accepted a surrender, she was told. Years later he found the officer’s family and sent it back.
+text = """Edwin’s daughter remembers a Japanese officer’s sword in the attic. She was told that Edwin had accepted an officer’s surrender and that years later he found the officer’s family and sent the sword back.
 
 The records show how it could have happened. Swords were held in store until 23 October 1945, when an order let them be shared out. Edwin flew home twelve days later. An officer may have handed him the sword, or it may have been one of those.
 

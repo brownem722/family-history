@@ -1,7 +1,7 @@
 # Roy Robson, 13th Battalion, 1915 to 1918.
 # Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
 title = "Sixteen hours"
-standfirst = "Roy Robson of Gladesville, Cecil’s younger brother, manned a machine gun for sixteen hours in the spring of 1918. He was killed that July, aged 21."
+standfirst = "According to the Sydney Sun, Cecil’s younger brother Roy Robson kept a machine gun going for sixteen hours after the man in charge was killed. The paper didn’t say where. Roy was killed in July 1918, aged 21."
 person = "edwin-arthur-robson"
 template = "sixteen"
 look = "tunnel cutting"
@@ -381,7 +381,7 @@ place = "Hébuterne"
 view = "cemetery"
 show = ["held"]
 title = "Sixteen hours"
-text = "The Sun told the story in August. Roy was with a machine-gun section. The N.C.O. was killed, Roy took over an important post, and “for 16 hours continuously manned the gun and kept the enemy off until his company was relieved”. The paper gave no date or place. It was probably here. B Company held this line for thirteen days, and the medal was announced a month later."
+text = "The Sun told the story in August. Roy was with a machine-gun section. When the non-commissioned officer was killed, Roy took over an important post and “for 16 hours continuously manned the gun and kept the enemy off until his company was relieved”. The paper gave no date or place. We think it was at Hébuterne. B Company held this line for thirteen days, and the medal was announced a month later."
 source = "Sun, Sydney, 11 August 1918; 13th Battalion war diaries, April to June 1918"
 
 [[step]]

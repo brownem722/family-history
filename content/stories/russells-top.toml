@@ -1,7 +1,7 @@
 # Cecil Robson at Gallipoli, 1915.
 # Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
 title = "Russell’s Top"
-standfirst = "Cecil Robson’s battalion took over the trenches at the Nek on 26 August 1915. He lasted about ten days."
+standfirst = "Cecil Robson’s battalion took over the trenches at the Nek on 26 August 1915. About ten days later Cecil was shot."
 person = "cecil-robson"
 template = "russells"
 look = "tunnel"
@@ -214,7 +214,7 @@ place = "Russell’s Top"
 view = "nek"
 show = ["lines", "theirfire", "shelling"]
 title = "Two wounded, nine sick"
-text = "The diary counts men and seldom names them. Three wounded on the 3rd. None on the 4th. Two on the 5th, with nine sick, and a demonstration by the Turks at five in the afternoon. One of those wounded men was almost certainly Cecil, shot through the lower back or the buttock. His file says both."
+text = "The diary counts men and seldom names them. Three wounded on the 3rd. None on the 4th. Two on the 5th, with nine sick, and a demonstration by the Turks at five in the afternoon. Cecil was almost certainly one of the two wounded on 5 September. One entry in his file puts the wound in his lower back, another in his buttock."
 image = "woodhill-sunken-trench.jpg"
 alt = "Four soldiers resting in a deep trench, their rifles leaning against the sandbags"
 credit = "Men of the 20th Battalion, from the album of Geoffrey Woodhill of D Company. Australian War Memorial P12414.020.004"

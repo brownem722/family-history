@@ -125,7 +125,7 @@ see = [["Roy’s form", "roy-file", 1]]
 date = "11 August 1918"
 mark = ["ea", "cecil", "roy"]
 title = "Page 15"
-text = "The Sun prints Roy’s picture. It says his brother is a recruiting sergeant and his father, Private E. A. Robson, “recently returned wounded”. It is the only place we have found all three of them together."
+text = "The Sun prints Roy’s picture. It says his brother is a recruiting sergeant and his father, Private E. A. Robson, “recently returned wounded”. It is the only newspaper report we’ve found that mentions all three together."
 image = "sun-1918.jpg"
 alt = "Newspaper cutting with an oval portrait of Roy Robson"
 credit = "Sun, Sydney, 11 August 1918"
@@ -135,10 +135,10 @@ ask = "Did Roy and his father ever meet at the war?"
 why = "Egypt in early 1916 and Ypres in October 1917 are the best chances. A letter, a postcard or a photograph of the two in uniform would settle it."
 [[question]]
 ask = "Did they write to each other?"
-why = "Roy’s last letter to his mother was quoted in the Sun. We haven’t heard of any others."
+why = "The Sun quoted Roy’s last letter to his mother. We’re looking for letters between Roy, Cecil and their father."
 [[question]]
 ask = "Is there a picture of Cecil in uniform?"
-why = "Roy’s is the only photograph we have of the three."
+why = "We have a photo of Roy, but none of Cecil or their father."
 
 [[source]]
 label = "All three Army files, typed out"

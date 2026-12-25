@@ -18,5 +18,5 @@ source = "https://www.awm.gov.au/collection/G01289"
 
 [evidence]
 question = "Why did his family think he was dead?"
-answer = "His nephew, a sapper called Harry Witton, wrote home that Edwin Arthur had been killed on 24 October 1917 and that he had seen the body. The Red Cross looked into it. They found he had been in hospital at Étaples in December and had gone back to duty."
+answer = "His nephew, a sapper called Harry Witton, wrote home that Edwin Arthur had been killed and that he had seen the body. The Red Cross summary mentions 24 October. We think Harry meant 1917. The Red Cross looked into it. They found he had been in hospital at Étaples in December and had gone back to duty."
 sources = [["His Red Cross file", "https://www.awm.gov.au/collection/RCDIG1051618"], ["His service, on the AIF Project", "https://aif.adfa.edu.au/showPerson?pid=259120"]]

@@ -1,7 +1,7 @@
 # John Francis Browne, 1915 to 1919.
 # Maps: each view is [plate, west, south, east, north]. Each layer is drawn on one plate, in longitude and latitude.
 title = "The tunneller"
-standfirst = "John Francis Browne left Queensland for one war and came home from two: ten weeks at Gallipoli, then a year of digging under France."
+standfirst = "John Francis Browne was sent home sick after ten weeks at Gallipoli. He enlisted again in Queensland and went to France as a tunneller."
 person = "john-francis-browne"
 template = "tunneller"
 look = "tunnel"
@@ -600,7 +600,7 @@ see = [["The letter", "john-francis-file", 14], ["The form", "john-francis-file"
 
 [[question]]
 ask = "Who told you the Ireland story?"
-why = "We have Kilrush, and that it came after the gas. Did anyone say who got him out, or how?"
+why = "What do you remember them saying about Kilrush, or when John Francis was there?"
 [[question]]
 ask = "Is there a photograph of him anywhere?"
 why = "Not one has turned up, in uniform or out of it."

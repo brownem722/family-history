@@ -7,7 +7,7 @@ standing = "strong"
 father = "thomas-guthrie-elder"
 mother = "catherine-maher"
 story = "two-cs"
-text = "Born on the Burren coast. He came to Queensland on the Glamis at 18 and joined the police in 1887. In 1902 some of the townspeople of Aramac petitioned to have him moved for being overzealous, and others to keep him. At Cleveland, where he was sent in 1905, he was thrown by the police horse Zoe and broke his ankle. A year later he jumped off a Brisbane tram and stopped a runaway pony. The ankle ended his career in 1914, on three-quarters of his pension."
+text = "Born on the Burren coast. We think he was the younger of the two Thomas Guthries on the Glamis in 1881. He joined the police in 1887. In 1902 some of the townspeople of Aramac petitioned to have him moved for being overzealous, and others to keep him. At Cleveland, where he was sent in 1905, he was thrown by the police horse Zoe and broke his ankle. A year later he jumped off a Brisbane tram and stopped a runaway pony. The ankle ended his career in 1914, on three-quarters of his pension."
 
 [picture]
 image = "thomas-guthrie-police.jpg"
@@ -17,5 +17,5 @@ credit = "Queensland Police Museum, CC BY 2.5 AU"
 
 [evidence]
 question = "Which dates are right?"
-answer = "His obituary says he came in 1879 and joined the police in 1885. The Glamis landed the family in December 1881, and both the police museum and his service file start his career on 15 March 1887. We follow the records made at the time."
+answer = "His obituary says he came in 1879 and joined the police in 1885. The family on the Glamis arrived in December 1881, and both the police museum and his service file start his career on 15 March 1887. We follow the records made at the time."
 sources = [["Obituary, Cairns Post, 1943", "https://trove.nla.gov.au/newspaper/article/42381607"], ["His police file", "https://www.archivessearch.qld.gov.au/items/ITM565378"], ["The Queensland Police Museum on Thomas Guthrie", "https://web.archive.org/web/20230302043327/https://mypolice.qld.gov.au/museum/2023/02/14/from-the-vault-plucky-courage-part-2-thomas-guthrie/"]]

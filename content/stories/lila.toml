@@ -1,6 +1,6 @@
 # Eileen O'Brien, on stage as Lila. Chapters in [[after]] blocks; the programme is set in templates/boards.html. Her father has his own story, lantern-man.toml.
 title = "At very short notice"
-standfirst = "On a Saturday night in September 1935 a musical comedy in Fortitude Valley needed somebody for a leading part, and needed her at once. Lila O’Brien was nineteen. She went on."
+standfirst = "On a Saturday night in September 1935 a musical comedy in Fortitude Valley needed somebody for a leading part, and needed her at once. Eileen O’Brien, known as Lila, was nineteen. She went on."
 person = "eileen-obrien"
 template = "boards"
 look = "lantern boards"
@@ -23,7 +23,7 @@ title = "Eileen, called Lila"
 text = """
 She was born on 3 December 1915 and registered as Eileen. She was the second of seven children, one of whom died as a baby. Their father, Daniel O’Brien, inspected factories and shops, and the family followed his postings from one country town to the next. In the end May, their mother, settled with the children in Brisbane. By 1936 they were in Annie Street, New Farm.
 
-The stage came from Daniel’s side. He had won an eisteddfod prize for playing Cardinal Wolsey, the great man brought low in Shakespeare’s Henry VIII. He also wrote for the newspapers, and so did Lila. Bonsey says some of her work had already been published. We haven’t found any of it.
+Her father Daniel had won an eisteddfod prize for playing Cardinal Wolsey, the great man brought low in Shakespeare’s Henry VIII. He also wrote for the newspapers, and so did Lila. Bonsey says some of her work had already been published. We haven’t found any of it.
 
 Daniel probably missed her big night. He was still stationed at Longreach, more than a thousand kilometres away, and didn’t come home until October. He would become [[the lantern man|lantern-man]].
 """
