@@ -240,7 +240,8 @@ def push(P, u, side, when, slim=False):
 def trail(P, u, side, when, doubt=False):
     """Our man, or his unit, on the move: a line of dots."""
     P = smooth(P); dots = f'<path class="trail {side}{" doubt" if doubt else ""}" d="{d_of(P)}"/>'
-    return dots if doubt else revealed(P, 24 * u, when, dots)
+    # Stop at the rider. A round mask cap exposes dots half a mask-width ahead.
+    return dots if doubt else revealed(P, 24 * u, when + ';stroke-linecap:butt', dots)
 def teeth(P, u, side, enemy):
     """A front: a line with triangles on the side that faces the enemy."""
     P = smooth(P); f = facing(P, enemy); L = length(P); gap = max(27 * u, L / 40); n = max(1, round(L / gap)); gap = L / n
