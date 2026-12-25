@@ -156,15 +156,76 @@ if (stage) {
     svg.classList.toggle('fine-grid', units < .85);
     svg.classList.toggle('compact-map', units > 3.6);
   };
+  // Animate the Milne Bay overlays only once the camera has settled.
+  const replay = $('.replay', stage);
+  let actionFrame, ready = false;
+  function playAction() {
+    if (!ready) return;
+    cancelAnimationFrame(actionFrame);
+    const plate = $('.milne', stage), u = plate.viewBox.baseVal.width / stage.clientWidth;
+    const events = $$('.layer.on [data-start]', plate).map(el => {
+      const ink = $('.ink', el);
+      return { el, ink, paths: $$('path:not(.point)', el), point: $('.point', el),
+        len: ink?.getTotalLength(), start: +el.dataset.start, duration: +el.dataset.duration || 920 };
+    });
+    const caption = $('.action-caption', sheet);
+    const cues = events.filter(e => e.el.dataset.caption).sort((a, b) => a.start - b.start);
+    const begin = performance.now();
+    function draw(time) {
+      const cue = still ? null : cues.findLast(e => time - begin >= e.start);
+      const words = cue?.el.dataset.caption || '';
+      if (caption.textContent !== words) {
+        caption.textContent = words;
+        caption.classList.toggle('opposing', !!cue?.el.classList.contains('enemy'));
+      }
+      let more = false;
+      for (const {el, ink, paths, point, len, start, duration} of events) {
+        const t = still ? 1 : Math.max(0, Math.min(1, (time - begin - start) / duration));
+        more ||= t < 1;
+        el.style.visibility = t ? 'visible' : 'hidden';
+        if (!t) continue;
+        if (!ink) {
+          const halo = $('circle', el);
+          halo.setAttribute('r', 4 + 24 * t);
+          halo.style.opacity = 1 - t;
+          $('path', el).style.opacity = 1 - .45 * t;
+          continue;
+        }
+        const distance = len * t * (2 - t);
+        const size = Math.min(u, len / 4, distance / 15) * (el.classList.contains('minor') ? .8 : 1);
+        const end = ink.getPointAtLength(distance);
+        const prev = ink.getPointAtLength(Math.max(0, distance - 5 * size));
+        const angle = Math.atan2(end.y - prev.y, end.x - prev.x) * 180 / Math.PI;
+        point.setAttribute('transform', `translate(${end.x} ${end.y}) rotate(${angle}) scale(${size})`);
+        for (const line of paths) line.setAttribute('stroke-dasharray', Math.max(0, distance - 12 * size) + ' ' + (len + 1));
+      }
+      if (more) actionFrame = requestAnimationFrame(draw);
+    }
+    draw(begin);
+  }
+  replay?.addEventListener('click', playAction);
   const go = view => {
     cancelAnimationFrame(raf); const name = view[0], svg = $(`[data-plate="${name}"]`), to = fit(view), fresh = live !== name;
-    const wide = [to[0] - to[2] * .06, to[1] - to[3] * .06, to[2] * 1.12, to[3] * 1.12], from = fresh ? wide : now[name] || to, t0 = performance.now(), ms = still ? 0 : fresh ? 1600 : 1300;
+    const wide = [to[0] - to[2] * .06, to[1] - to[3] * .06, to[2] * 1.12, to[3] * 1.12], from = fresh ? wide : now[name] || to, t0 = performance.now(), ms = still || (name === 'milne' && from.every((v,i) => v === to[i])) ? 0 : fresh ? 1600 : 1300;
+    if (replay) {
+      ready = false;
+      cancelAnimationFrame(actionFrame);
+      $$('.milne [data-start]', stage).forEach(el => el.style.visibility = 'hidden');
+      replay.hidden = still || !$('.milne .layer.on [data-start]', stage);
+      $('.action-caption', sheet).textContent = '';
+      replay.disabled = true;
+    }
     live = name; if (title) { const about = sheets[name]; [title, yards, $('.compass', stage)].forEach(x => { x.hidden = !about; }); if (about) { $('b', title).textContent = about[0]; $('span', title).textContent = about[1]; } }
     $$('.plate').forEach(p => p.classList.toggle('on', p === svg));
     const tick = t => {
       const k = ms ? Math.min((t - t0) / ms, 1) : 1, q = fresh ? 1 - (1 - k) ** 3 : k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
       const size = [2, 3].map(i => from[i] * (to[i] / from[i]) ** q), mid = [0, 1].map(i => { const a = from[i] + from[i + 2] / 2; return a + (to[i] + to[i + 2] / 2 - a) * q; });
       show(svg, now[name] = [mid[0] - size[0] / 2, mid[1] - size[1] / 2, ...size]); if (k < 1) raf = requestAnimationFrame(tick);
+      else if (replay && name === 'milne') {
+        ready = true;
+        replay.disabled = false;
+        playAction();
+      }
     };
     raf = requestAnimationFrame(tick);
   };
@@ -179,7 +240,17 @@ if (stage) {
     legend.forEach(li => { li.hidden = !$(`[data-plate="${live}"] .layer.on ${li.dataset.for}`, stage); });
   };
   const find = () => { const mid = innerHeight * (stacked() ? .72 : .55); set(steps.findLast(s => s.getBoundingClientRect().top < mid) || steps[0]); };
-  addEventListener('scroll', find, { passive: true }); addEventListener('resize', () => { current = null; find(); }); find();
+  addEventListener('scroll', find, { passive: true });
+  let stageSize;
+  const resize = () => {
+    // A phone’s address bar can move without changing the map’s dimensions.
+    const size = [stage.clientWidth, stage.clientHeight, stacked()].join('/');
+    if (!replay || stageSize !== size) current = null;
+    stageSize = size;
+    find();
+  };
+  addEventListener('resize', resize);
+  resize();
 }
 
 // The safe

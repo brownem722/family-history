@@ -104,7 +104,7 @@ text = "Japanese soldiers worked round through the sea, up to their necks, and t
 [[step]]
 time = "0430"
 date = "27 AUG"
-view = "mission"
+view = "gama"
 show = ["base", "withdraw"]
 title = "Back to the Gama"
 text = "Bicks’s men had gone two days without sleep, and tanks would come with the light. He took them back to the Gama River. In the afternoon fresh troops of the 2/10th Battalion passed through towards the mission."

@@ -255,41 +255,60 @@ def roadwork(P): return f'<path class="roadwork" d="{d_of(smooth(P))}"/><path cl
 P = milne['places']
 def label(k, text, dx=0, dy=0, cls='', anchor='start'):
     x, y = P[k]; return f'<text class="{cls}" x="{x + dx}" y="{y + dy}" text-anchor="{anchor}">{text}</text>'
-def arrow(cls, pts, u=.45):   # u: .45 for the close views, 1.6 along the coast, 2.8 for the whole bay
-    side = 'enemy' if cls.startswith('jap') else 'own'
-    if 'march' not in cls: return push(pts, u, side, '', 'thin' in cls)
-    return trail(pts, u, side, ';--at:.5s;--for:2.6s') + rider(smooth(pts), side)
-mx, my = P['motieau']; kx, ky = P['mission']; gx, gy = P['gama']; ex, ey = P['creek_east']; fx, fy = P['far']; wx, wy = P['waga']; lx, ly = P['lilihoa']; sx, sy = P['ships']
+def movement(side, path, start=0, duration=2100, style='', caption=''):
+    """Milne Bay only. The ink, its pale edge and the moving point share one centreline."""
+    return (f'<g class="move {side} {style}" data-start="{start}" data-duration="{duration}" data-caption="{caption}">'
+            f'<path class="rim" d="{path}"/><path class="ink" d="{path}"/>'
+            '<path class="point" d="M0 0L-20 -10L-16 0L-20 10Z"/></g>')
+
+def impact(x, y, delay, kind='shell'):
+    caption = 'Mortar fire near the creek' if kind == 'shell' else 'At the mission fence'
+    return (f'<g class="impact {kind} enemy" transform="translate({x} {y})" data-start="{delay}" data-caption="{caption}">'
+            '<g class="px"><circle r="16"/><path d="M-2 -6L2 -15L4 -5L13 -8L7 0L15 5L5 5L4 14L-2 7L-11 12L-7 3L-16 -2L-6 -3L-9 -11Z"/></g></g>')
+
+# Schematic routes. The modern track bends inland between KB Mission and the creek.
+# Keep the advance inland of the beach and the two flanking movements distinct.
 layers = {
- 'ships': ''.join(f'<g class="ship" transform="translate({sx + dx} {sy + dy}) scale(1.5)"><path d="M-22 0L-15 8H15L24 0Z M-6 0V-9H7V0Z"/></g>' for dx, dy in ((0, 0), (95, 45), (170, -30), (60, 120))),
- 'landing': f'<ellipse class="zone" cx="{(wx + lx) // 2}" cy="{(wy + ly) // 2 - 6}" rx="235" ry="62"/>' + label('waga', 'Landing area', 180, -110, 'enemy', 'middle'),
- 'advance1': arrow('jap', [(wx, wy - 14), (wx - 110, wy - 30), (ex + 30, ey - 12)], 1.6),
- 'bcoy': teeth([(ex, ey - 45), (ex, ey - 2)], .6, 'own', (ex + 90, ey)) + label('creek_east', 'B Company', 0, -62, 'own', 'middle'),
- 'attack': arrow('ausarrow', [(kx + 5, ky - 10), (fx - 6, fy - 12)]),
- 'japline': teeth([(fx + 6, fy - 48), (fx + 6, fy)], .5, 'enemy', (fx - 90, fy)),
- 'line': teeth([(mx - 8, my - 4), (mx + 6, my - 26), (mx + 30, my - 42)], .36, 'own', (mx + 90, my + 10)) + label('motieau', '61st Battalion', -12, 51, 'own', 'middle'),
- 'japattack': arrow('jap', [(kx - 8, ky + 4), (mx + 146, my + 50), (mx + 99, my + 33), (mx + 44, my - 10)]),
- 'forward': arrow('ausarrow', [(mx + 34, my - 34), (mx + 100, my + 8), (kx - 34, ky - 4)]),
- 'flame': f'<g class="flame" transform="translate({kx - 22} {ky - 8})"><circle r="11"/><circle r="6"/><circle r="2.5"/></g>',
- 'mortar': ''.join(f'<circle class="burst" style="--d:{i * .35}s" cx="{mx + dx}" cy="{my + dy}" r="6"/>' for i, (dx, dy) in enumerate(((-20, -34), (4, -44), (-10, -14), (20, -20)))),
- 'flank': arrow('jap thin', [(mx + 118, my + 78), (mx + 62, my + 60), (mx + 8, my + 34), (mx - 16, my + 10)]) + arrow('jap thin', [(mx + 96, my - 44), (mx + 50, my - 74), (mx - 4, my - 58)]) + label('motieau', 'by sea', 50, 74, 'enemy small') + label('motieau', 'by swamp', 56, -76, 'enemy small'),
- 'withdraw': arrow('march', [(mx - 4, my - 14), (gx + 14, gy + 14)]),
- 'arrive': arrow('march', [(2950, 1500), (2350, 1340), (1805, 1118)], 2.8) + label('giligili', 'The 61st land, from Townsville', 560, 300, 'own'),
- 'foothills': arrow('march', [(2640, 925), (2560, 850), (2440, 772), (2250, 760), (2100, 790), (2062, 850)], 1.6) + label('mission', 'Men still coming back', 62, -150, 'own'),
+ 'ships': ''.join(f'<g transform="translate({x} {y})"><path class="px vessel" d="M-14 0H14L9 5H-10Z M-6 0V-4H5V0 M-2 -4V-8H1V-4"/></g>'
+                  for x,y in [(3480,1530),(3680,1550),(3570,1640),(3760,1660)])
+          + movement('enemy','M3460 1490Q3330 1250 3080 1150',200,2000,'minor','Japanese landings')
+          + movement('enemy','M3410 1540Q3030 1450 2910 1100',550,2200,'minor'),
+ 'landing': '<path class="zone" d="M2860 1073Q3010 1140 3245 1133"/>' + label('waga','Landing area',142,-125,'enemy','middle'),
+ 'advance1': movement('enemy','M2881 1050C2770 1065 2820 966 2740 963S2670 908 2600 945',caption='Japanese advance')
+             + movement('own','M2577 941Q2522 916 2470 968',1600,1300,'minor','Sentries fall back'),
+ 'bcoy': teeth([(2590,936),(2590,979)],1.6,'own',(2680,981)) + label('creek_east','B Company',-55,-96,'own','middle'),
+ 'attack': movement('own','M2553 963Q2597 940 2627 949',0,1750,caption='B Company attacks')
+           + movement('own','M2624 963C2590 955 2552 973 2527 983',2200,1850,'minor','Withdrawal past the mission')
+           + label('mission','Advance · 800 yards',34,-58,'own','middle'),
+ 'japline': teeth([(2637,925),(2637,972)],.62,'enemy',(2540,972)),
+ 'line': teeth([(2358,959),(2375,932),(2397,915)],.5,'own',(2454,974))
+         + '<path class="leader" d="M2354 952L2323 969V989H2354"/>'
+         + label('motieau','61st Battalion',-10,41,'own','middle'),
+ 'japattack': movement('enemy','M2546 969C2510 967 2528 1012 2480 995S2420 945 2391 937',caption='Japanese attack'),
+ 'forward': movement('own','M2397 926C2430 943 2478 1019 2510 981S2525 968 2531 962',600,2200,caption='Two platoons move forward')
+            + movement('enemy','M2573 949Q2556 947 2541 958',0,1200,'minor','Japanese attack'),
+ 'flame': impact(2536,961,2750,'firefight'),
+ 'mortar': ''.join(impact(x,y,delay) for x,y,delay in [(2355,931,700),(2376,918,1200),(2368,947,1750),(2380,932,2350)]),
+ 'flank': movement('enemy','M2486 1033Q2394 1016 2342 963',1250,2050,'minor','Around the Australian line')
+          + movement('enemy','M2460 927Q2406 869 2348 921',1600,2050,'minor')
+          + label('motieau','By sea',65,93,'enemy','middle') + label('motieau','Through the swamp',55,-78,'enemy','middle'),
+ 'withdraw': movement('own','M2380 938Q2367 923 2344 920',0,1900,caption='Back to the Gama River')
+             + label('motieau','61st Battalion',-9,18,'own','middle'),
+ 'arrive': movement('own','M2850 1600Q2220 1480 1777 1100',0,2550,caption='The 61st arrives at Gili Gili') + label('giligili','From Townsville',655,610,'own','middle'),
+ 'foothills': movement('own','M2640 925C2500 735 2210 748 2062 850',0,2700,'minor') + label('mission','Returning through the hills',-113,-237,'own','middle'),
 }
-views = {'bay': [1650, 640, 2250, 1150], 'coast': [2000, 720, 1330, 480], 'mission': [gx - 40, gy - 60, 400, 230], 'creek': [mx - 60, my - 95, 285, 200]}
+views = {'bay':[1610,640,2320,1150], 'coast':[1935,665,1440,605], 'mission':[2478,865,228,175], 'creek':[2296,853,306,215], 'gama':[2260,830,208,192]}
 def milne_plate():
-    names = ''.join([label('giligili', 'Gili Gili', 0, 104, 'town harbour', 'middle'),
+    names = ''.join([label('giligili', 'Gili Gili', 0, -110, 'town harbour', 'middle'),
         label('ahioma', 'Ahioma', 0, -64, 'town harbour', 'middle'),
         label('strip3', 'No. 3 Strip', 0, -90, 'town', 'middle'),
         label('rabi', 'Rabi', 0, -60, 'place village-name', 'middle'),
-        label('gama', 'Gama River', 11, -40, 'stream gama-name'),
-        label('motieau', 'Motieau Creek', 51, -47, 'stream creek-name'),
+        label('gama', 'Gama River', -12, -37, 'stream gama-name', 'middle'),
+        label('motieau', 'Motieau Creek', 56, -44, 'stream creek-name'),
         label('mission', 'KB Mission', 0, 55, 'place', 'middle')])
     dots = ''.join(f'<circle class="dot" cx="{P[k][0]}" cy="{P[k][1]}" style="--r:{r}"/>' for k, r in (('giligili', 5), ('ahioma', 5), ('mission', 3.5), ('rabi', 3.5)))
-    mk = ''.join(f'<marker id="{i}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="{i}head" d="M0 1L10 5L0 9L2 5Z"/></marker>' for i in ('jap', 'ausarrow'))
     # One map unit is ten metres. The grid is a distance guide, not wartime coordinates.
-    mk += ''.join(f'<pattern id="{name}" width="{size}" height="{size}" patternUnits="userSpaceOnUse"><path d="M0 {size}V0H{size}" stroke="#586359" stroke-width="{weight}"/></pattern>' for name, size, weight in [('km', 100, 1.4), ('fifth', 20, .42)])
+    mk = ''.join(f'<pattern id="{name}" width="{size}" height="{size}" patternUnits="userSpaceOnUse"><path d="M0 {size}V0H{size}" stroke="#586359" stroke-width="{weight}"/></pattern>' for name, size, weight in [('km', 100, 1.4), ('fifth', 20, .42)])
     mk += f'<path id="bay-shore" vector-effect="non-scaling-stroke" d="{milne["land"]}"/><path id="coast-track" fill="none" vector-effect="non-scaling-stroke" d="{milne["track"]}"/>'
     hills = plate('milne')
     return (f'<defs>{mk}</defs><use href="#bay-shore" class="shoal"/><use href="#bay-shore" class="coast-edge"/><use href="#bay-shore" class="shoreline"/>'
