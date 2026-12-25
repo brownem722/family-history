@@ -83,7 +83,7 @@ def know(x):
     """A small question the reader can open, with how we know and where to read it."""
     if not x.get('know'): return ''
     see = ''.join(f'<a href="{f}.html{f"#page-{pg[0]}" if pg else ""}">{e(text)}</a>' for text, f, *pg in x.get('see', []))
-    shown = f'<figure><img src="static/img/{x["clip"]}" alt="{e(x["clip_alt"])}" loading="lazy"><figcaption>{e(x["clip_credit"])}</figcaption></figure>' if x.get('clip') else ''
+    shown = f'<figure><a class="zoom" href="static/img/{x["clip"]}"><img src="static/img/{x["clip"]}" alt="{e(x["clip_alt"])}" loading="lazy"></a><figcaption>{e(x["clip_credit"])}</figcaption></figure>' if x.get('clip') else ''
     return f'<details class="know"><summary>{e(x["know"])}</summary><div>{shown}{paras(x["how"])}{f"<p class=see>{see}</p>" if see else ""}</div></details>'
 def life(p):
     if p['born'] and p['died']: return f'{p["born"]} – {p["died"]}'
@@ -131,8 +131,11 @@ def ancestors(i): return [i] + [y for k in ('father', 'mother') if people[i].get
 def front(side):
     me = site['side'][side] if side else site; mine = lambda x: not side or x.get('side', side) == side
     routes = fleet = buttons = album = ''
+    album_n = 0; total_places = sum(1 for v in site['voyage'] if 'scene' in v)
+    total_live = sum(1 for s in site['story'] if s.get('file'))
     for n, v in enumerate(v for v in site['voyage'] if not side or v['branch'] in me['branches']):
         if scene := v.get('scene'):
+            album_n += 1
             photo = 'static/img/' + e(scene['image'])
             album += f'''<figure><a href="{photo}" aria-label="Enlarge photograph: {e(scene['title'])}"><img loading="lazy" src="{photo}" alt="{e(scene['alt'])}"></a>
 <figcaption><h3>{e(scene['title'])}</h3><p>{e(scene['caption'])}</p>
@@ -153,10 +156,14 @@ def front(side):
     for _ in range(2 if side else 1):
         pairs = [[people[i]['father'], people[i]['mother']] for c in pairs for i in c if people[i].get('father') and people[i].get('mother')]; couples += pairs
     couples = ''.join(f'<li><a href="tree.html#{a}">{e(people[a]["name"])}</a> and <a href="tree.html#{b}">{e(people[b]["name"])}</a></li>' for a, b in couples)
-    live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in tales if s.get('file'))
+    live_list = [s for s in tales if s.get('file')]
+    live = ''.join(f'''<a class="lead {stories[s["file"]]["look"]}" href="{s["file"]}.html"><img src="static/img/{s["image"]}" alt="{e(s["alt"])}"><div><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p><span class="go">{e(s["go"])}</span></div></a>''' for s in live_list)
     soon = ''.join(f'<li><p class="who">{e(s["who"])}</p><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in tales if not s.get('file'))
+    album_note = f'<p class="side-note">Showing {album_n} of {total_places} family places ({e(me["menu"])} side). <a href="index.html">Show both sides</a></p>' if side and album_n < total_places else ''
+    stories_note = f'<p class="side-note">Showing the {e(me["menu"])} side ({len(live_list)} of {total_live} stories). <a href="index.html#stories">Show both sides</a></p>' if side else ''
     page(f'{side or "index"}.html', 'index.html', me['title'], me['intro'], 'front', side,
-         album=f'<section class="voyage-album"><h2>Places in the family story</h2><div>{album}</div></section>' if album else '',
+         album=f'<section class="voyage-album"><h2>Places in the family story</h2>{album_note}<div>{album}</div></section>' if album else '',
+         stories_note=stories_note,
          w=chart_w, h=chart_h, land=world['land'], grid=grid, routes=routes, fleet=fleet, ships=(ROOT / 'templates/ships.svg').read_text(encoding='utf-8'), buttons=buttons, site=e(me['title']), intro=e(me['intro']),
          live=live, soon=f'<div class="soon"><h2>Still being written</h2><ul>{soon}</ul></div>' if soon else '', couples=couples, treehead=e(me['treehead']), treetext=e(me['treetext']),
          count=len({y for i in me['roots'] for y in ancestors(i)}), questions=questions(q for q in site['question'] if mine(q)))
@@ -207,7 +214,7 @@ def wounds(s):
             + ''.join(f'<span class="spot {m.get("side", "right")}" style="{spot(m)}">{e(m["text"])}</span>' for m in s['mapname'] if m['map'] == k)
             + ''.join(f'<a class="pin{" unsure" if m.get("unsure") else ""}" href="#hurt-{i}" style="{spot(m)}" aria-label="{e(m["who"])}, {e(m["place"])}, {e(m["date"])}: {e(m["title"])}">{symbol(m["kind"])}</a>' for i, m in enumerate(s['hurt'], 1) if m['map'] == k))
     out['cards'] = ''.join(f'''<li><details name="hurt" id="hurt-{i}"{" open" if i == 1 else ""}><summary>{symbol(m["kind"])}<span><b>{e(m["who"])}</b> {e(m["title"])}<small>{e(m["place"])}, {e(m["date"])}</small></span></summary>
-<div><figure><img src="static/img/{m["image"]}" alt="{e(m["alt"])}" loading="lazy"><figcaption>{e(m["credit"])}</figcaption></figure>{paras(m["text"])}<a class="more" href="{m["story"]}.html">Read: {e(stories[m["story"]]["title"])}</a></div></details></li>''' for i, m in enumerate(s['hurt'], 1))
+<div><figure><a class="zoom" href="static/img/{m["image"]}"><img src="static/img/{m["image"]}" alt="{e(m["alt"])}" loading="lazy"></a><figcaption>{e(m["credit"])}</figcaption></figure>{paras(m["text"])}<a class="more" href="{m["story"]}.html">Read: {e(stories[m["story"]]["title"])}</a></div></details></li>''' for i, m in enumerate(s['hurt'], 1))
     return out
 
 # ---------- the year map: who was where ----------
@@ -280,13 +287,13 @@ for n, s in stories.items():
     after = ''
     for x in s.get('after', []):
         rows_ = ''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a, b in x.get('ledger', []))   # a short list of amounts and things, beside the text
-        img = f'<img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy">' if x.get('image') else ''; cap = f'<figcaption>{e(x["caption"])}</figcaption>' if x.get('caption') else ''
+        img = f'<a class="zoom" href="static/img/{x["image"]}"><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"></a>' if x.get('image') else ''; cap = f'<figcaption>{e(x["caption"])}</figcaption>' if x.get('caption') else ''
         fig = f'<figure>{img}{cap if img else ""}{f"<table class=ledger><caption>{e(x["ledger_title"])}</caption><tbody>{rows_}</tbody></table>" if rows_ else ""}{"" if img else cap}</figure>' if img or rows_ else ''
         after += f'<section class="{"plain" if not fig else ""}"><div><h2>{e(x["title"])}</h2>{"<p class=tag>Family memory</p>" if x.get("kind") == "family" else ""}{paras(x["text"])}{know(x)}</div>{fig}</section>'
     src = ''.join(f'<li><a href="{e(x["url"])}">{e(x["label"])}</a></li>' if x.get('url') else f'<li>{e(x["label"])}</li>' for x in s['source'])
     rows = ''   # a story told as two lives side by side: who is one of the two, or both
     for i, x in enumerate(s.get('row', []), 1):
-        fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
+        fig = f'<figure><a class="zoom" href="static/img/{x["image"]}"><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"></a><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
         rows += f'<li class="{x["who"]}{" pictured" if fig else ""}" style="--n:{i}"><div><p class="when">{e(x["date"])}</p><h3>{e(x["title"])}</h3>{paras(x["text"])}{know(x)}</div>{fig}</li>'
     strands, now = '', {}   # three lives as ribbons: a man keeps his last place until a row moves him
     for x in s.get('strand', []):
@@ -294,7 +301,7 @@ for n, s in stories.items():
         for k in ('ea', 'cecil', 'roy'):
             moved = k in x; now[k] = x.get(k, now.get(k)); lanes += f'<span class="{now[k][0]}{" on" if k in x["mark"] else ""}">{e(now[k][1]) if moved else ""}</span>'
         cols = [('ea', 'cecil', 'roy').index(k) for k in x['mark']]
-        fig = f'<figure><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
+        fig = f'<figure><a class="zoom" href="static/img/{x["image"]}"><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"></a><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
         strands += f'<li><div class="lanes" style="--a:{min(cols)};--b:{max(cols)}">{lanes}</div><div class="tell"><p class="when">{e(x["date"])}</p><h2>{e(x["title"])}</h2>{paras(x["text"])}{know(x)}{fig}</div></li>'
     side = entry[n].get('side'); cards = [x for x in site['story'] if x.get('file')]; k = [x['file'] for x in cards].index(n)
     other = next((x for x in cards[k + 1:] + cards[:k] if not side or x.get('side', side) == side), None)

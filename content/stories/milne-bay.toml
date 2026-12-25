@@ -8,7 +8,555 @@ look = "war"
 milne = true
 
 [views]
+bay = ["milne", 1610, 640, 2320, 1150]
+coast = ["milne", 1935, 665, 1440, 605]
+mission = ["milne", 2478, 865, 228, 175]
+creek = ["milne", 2296, 853, 306, 215]
+gama = ["milne", 2225, 770, 385, 295]
+ahioma = ["milne", 2140, 540, 1470, 740]
+outcome = ["milne", 1860, 540, 1320, 900]
 coral = ["coral-sea", 141, -29.2, 158.5, -5]
+
+# ---- Milne Bay tactical layers (plate units: 1 unit = 10 m) ----
+[[layer]]
+id = "arrive"
+plate = "milne"
+kind = "move"
+side = "own"
+path = "M2850 1600Q2220 1480 1777 1100"
+start = 0
+duration = 2550
+caption = "The 61st arrives at Gili Gili"
+[[layer]]
+id = "arrive"
+plate = "milne"
+kind = "label"
+place = "giligili"
+text = "From Townsville"
+dx = 655
+dy = 610
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "ships"
+plate = "milne"
+kind = "vessel"
+points = [[3480, 1530], [3680, 1550], [3570, 1640], [3760, 1660]]
+[[layer]]
+id = "ships"
+plate = "milne"
+kind = "move"
+side = "enemy"
+minor = true
+path = "M3460 1490Q3330 1250 3080 1150"
+start = 200
+duration = 2000
+caption = "Japanese landings"
+[[layer]]
+id = "ships"
+plate = "milne"
+kind = "move"
+side = "enemy"
+minor = true
+path = "M3410 1540Q3030 1450 2910 1100"
+start = 550
+duration = 2200
+
+[[layer]]
+id = "landing"
+plate = "milne"
+kind = "zone"
+path = "M2860 1073Q3010 1140 3245 1133"
+[[layer]]
+id = "landing"
+plate = "milne"
+kind = "label"
+place = "waga"
+text = "Landing area"
+dx = 142
+dy = -125
+class = "enemy"
+anchor = "middle"
+
+[[layer]]
+id = "advance1"
+plate = "milne"
+kind = "move"
+side = "enemy"
+path = "M2881 1050C2770 1065 2820 966 2740 963S2670 908 2600 945"
+caption = "Japanese advance"
+[[layer]]
+id = "advance1"
+plate = "milne"
+kind = "move"
+side = "own"
+minor = true
+path = "M2577 941Q2522 916 2470 968"
+start = 1600
+duration = 1300
+caption = "Sentries fall back"
+[[layer]]
+id = "advance1"
+plate = "milne"
+kind = "fire"
+side = "enemy"
+shots = 3
+from = [[2620, 925], [2614, 968]]
+to = [[2584, 937], [2576, 965]]
+start = 1300
+
+[[layer]]
+id = "bcoy"
+plate = "milne"
+kind = "line"
+side = "own"
+scale = 0.8
+points = [[2590, 936], [2590, 979]]
+enemy = [2680, 981]
+[[layer]]
+id = "bcoy"
+plate = "milne"
+kind = "label"
+place = "creek_east"
+text = "B Company"
+dx = -55
+dy = -96
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "attack"
+plate = "milne"
+kind = "move"
+side = "own"
+path = "M2553 963Q2597 940 2627 949"
+start = 0
+duration = 1750
+caption = "B Company attacks"
+[[layer]]
+id = "attack"
+plate = "milne"
+kind = "move"
+side = "own"
+minor = true
+path = "M2624 963C2590 955 2552 973 2527 983"
+start = 2200
+duration = 1850
+caption = "Withdrawal past the mission"
+[[layer]]
+id = "attack"
+plate = "milne"
+kind = "fire"
+side = "enemy"
+shots = 5
+from = [[2637, 925], [2637, 972]]
+to = [[2605, 932], [2606, 963]]
+start = 1100
+[[layer]]
+id = "attack"
+plate = "milne"
+kind = "label"
+place = "mission"
+text = "Advance · 800 yards"
+dx = 34
+dy = -58
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "japline"
+plate = "milne"
+kind = "line"
+side = "enemy"
+scale = 0.62
+points = [[2637, 925], [2637, 972]]
+enemy = [2540, 972]
+
+[[layer]]
+id = "line"
+plate = "milne"
+kind = "line"
+side = "own"
+scale = 0.54
+points = [[2358, 959], [2397, 915]]
+enemy = [2454, 974]
+leader = "M2354 952L2323 969V989H2354"
+[[layer]]
+id = "line"
+plate = "milne"
+kind = "label"
+place = "motieau"
+text = "61st Battalion"
+dx = -10
+dy = 41
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "forward"
+plate = "milne"
+kind = "move"
+side = "own"
+from_front = { points = [[2358, 959], [2397, 915]], at = 0.75 }
+path = "C2426 961 2471 1019 2507 983Q2519 970 2531 962"
+start = 600
+duration = 2200
+caption = "Two platoons move forward"
+[[layer]]
+id = "forward"
+plate = "milne"
+kind = "move"
+side = "enemy"
+path = "M2583 946Q2560 944 2541 958"
+start = 0
+duration = 1200
+caption = "Japanese attack"
+
+[[layer]]
+id = "earlier-attack"
+plate = "milne"
+kind = "move"
+side = "enemy"
+earlier = true
+path = "M2583 946Q2560 944 2541 958"
+[[layer]]
+id = "earlier-attack"
+plate = "milne"
+kind = "label"
+place = "mission"
+text = "Earlier Japanese attack"
+dx = 34
+dy = -83
+class = "enemy"
+anchor = "end"
+
+[[layer]]
+id = "flame"
+plate = "milne"
+kind = "fire"
+side = "enemy"
+shots = 4
+from = [[2550, 937], [2552, 966]]
+to = [[2520, 938], [2525, 966]]
+start = 1350
+[[layer]]
+id = "flame"
+plate = "milne"
+kind = "shells"
+side = "own"
+points = [[2536, 961]]
+start = 2750
+caption = "Grenades at the mission fence"
+
+[[layer]]
+id = "mortar"
+plate = "milne"
+kind = "shells"
+side = "enemy"
+points = [[2350, 932], [2371, 912], [2363, 920], [2389, 941]]
+start = 0
+caption = "Mortar fire near the creek"
+
+[[layer]]
+id = "flank"
+plate = "milne"
+kind = "move"
+side = "enemy"
+minor = true
+path = "M2420 981C2419 1008 2406 1006 2386 995S2353 962 2345 951"
+start = 0
+duration = 2400
+caption = "Around both flanks"
+[[layer]]
+id = "flank"
+plate = "milne"
+kind = "move"
+side = "enemy"
+minor = true
+path = "M2444 923Q2406 869 2348 921"
+start = 350
+duration = 2300
+[[layer]]
+id = "flank"
+plate = "milne"
+kind = "label"
+place = "motieau"
+text = "Wading along the shore"
+dx = 43
+dy = 70
+class = "enemy"
+anchor = "middle"
+[[layer]]
+id = "flank"
+plate = "milne"
+kind = "label"
+place = "motieau"
+text = "Through the swamp"
+dx = 55
+dy = -78
+class = "enemy"
+anchor = "middle"
+
+[[layer]]
+id = "withdraw"
+plate = "milne"
+kind = "line"
+side = "own"
+scale = 0.54
+old = true
+points = [[2358, 959], [2397, 915]]
+enemy = [2454, 974]
+[[layer]]
+id = "withdraw"
+plate = "milne"
+kind = "move"
+side = "own"
+minor = true
+from_front = { points = [[2358, 959], [2397, 915]], at = 0.75 }
+path = "Q2420 947 2450 968"
+start = 0
+duration = 1300
+caption = "Covering patrol"
+[[layer]]
+id = "withdraw"
+plate = "milne"
+kind = "move"
+side = "own"
+from_front = { points = [[2358, 959], [2397, 915]], at = 0.5 }
+path = "Q2359 923 2346 892"
+start = 1500
+duration = 1700
+caption = "Back to the Gama"
+[[layer]]
+id = "withdraw"
+plate = "milne"
+kind = "deployment"
+start = 3050
+caption = "The 61st holds the Gama"
+items = [
+  { kind = "line", side = "own", scale = 0.48, points = [[2330, 902], [2362, 882]], enemy = [2440, 974], leader = "M2330 902L2303 927V948" },
+  { kind = "label", place = "gama", text = "61st Battalion", dx = -17, dy = 57, class = "own", anchor = "middle" },
+]
+[[layer]]
+id = "withdraw"
+plate = "milne"
+kind = "label"
+place = "motieau"
+text = "Covering patrol"
+dx = 138
+dy = -14
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "river-line"
+plate = "milne"
+kind = "line"
+side = "own"
+scale = 0.48
+points = [[2330, 902], [2362, 882]]
+enemy = [2440, 974]
+leader = "M2330 902L2303 927V948"
+[[layer]]
+id = "river-line"
+plate = "milne"
+kind = "label"
+place = "gama"
+text = "61st Battalion"
+dx = -17
+dy = 57
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "morning"
+plate = "milne"
+kind = "move"
+side = "own"
+minor = true
+from_front = { points = [[2330, 902], [2362, 882]], at = 0.5 }
+path = "L2382 933C2420 965 2472 1025 2507 990Q2520 969 2547 964"
+start = 0
+duration = 2150
+caption = "Patrol to KB Mission"
+[[layer]]
+id = "morning"
+plate = "milne"
+kind = "move"
+side = "own"
+minor = true
+from_front = { points = [[2330, 902], [2362, 882]], at = 0.75 }
+path = "Q2398 885 2401 844"
+start = 0
+duration = 1400
+[[layer]]
+id = "morning"
+plate = "milne"
+kind = "move"
+side = "own"
+minor = true
+path = "M2267 839Q2320 838 2338 883"
+start = 2500
+duration = 1500
+caption = "2/10th patrol arrives"
+[[layer]]
+id = "morning"
+plate = "milne"
+kind = "label"
+place = "rabi"
+text = "2/10th patrol"
+dx = 18
+dy = -44
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "relief"
+plate = "milne"
+kind = "move"
+side = "own"
+path = "M2267 839Q2320 838 2346 892L2382 933C2420 965 2472 1025 2507 990Q2520 969 2547 964"
+start = 0
+duration = 3000
+caption = "2/10th towards KB Mission"
+[[layer]]
+id = "relief"
+plate = "milne"
+kind = "label"
+place = "rabi"
+text = "2/10th Battalion"
+dx = 18
+dy = -44
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "foothills"
+plate = "milne"
+kind = "move"
+side = "own"
+minor = true
+path = "M3427 1104C3350 744 2552 700 2344 880"
+start = 0
+duration = 2900
+caption = "D Company returns on foot"
+[[layer]]
+id = "foothills"
+plate = "milne"
+kind = "label"
+place = "mission"
+text = "D Company on foot"
+dx = 309
+dy = -268
+class = "own"
+anchor = "middle"
+[[layer]]
+id = "foothills"
+plate = "milne"
+kind = "label"
+place = "gama"
+text = "Gama River"
+dx = 0
+dy = 105
+class = "stream"
+anchor = "middle"
+
+[[layer]]
+id = "night-ground"
+plate = "milne"
+kind = "ellipse"
+class = "night-area"
+cx = 2380
+cy = 939
+rx = 32
+ry = 28
+[[layer]]
+id = "night-ground"
+plate = "milne"
+kind = "label"
+place = "motieau"
+text = "Night fighting"
+dx = 8
+dy = 42
+class = "own"
+anchor = "middle"
+
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "line"
+side = "own"
+scale = 1.35
+points = [[1975, 900], [2126, 955]]
+enemy = [2070, 800]
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "label"
+place = "strip3"
+text = "No. 3 Strip"
+dx = -12
+dy = 126
+class = "own"
+anchor = "middle"
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "label"
+place = "mission"
+text = "KB Mission"
+dx = -18
+dy = 106
+class = "place"
+anchor = "middle"
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "move"
+side = "enemy"
+path = "M2552 925C2320 709 2115 681 2058 894"
+start = 0
+duration = 1650
+caption = "31 Aug · Attack on No. 3 Strip"
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "fire"
+side = "own"
+shots = 6
+from = [[1975, 900], [2126, 955]]
+to = [[2000, 816], [2138, 860]]
+start = 1300
+caption = "The defenders hold"
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "move"
+side = "own"
+path = "M2123 900C2230 786 2317 808 2412 921S2540 897 2702 949"
+start = 2400
+duration = 2300
+caption = "Australian counterattack"
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "move"
+side = "enemy"
+path = "M2774 1130Q2890 1240 3070 1250"
+start = 4800
+duration = 1600
+caption = "6–7 Sep · Evacuation by sea"
+[[layer]]
+id = "outcome"
+plate = "milne"
+kind = "deployment"
+side = "enemy"
+start = 4800
+items = [
+  { kind = "vessel", points = [[2774, 1130]] },
+  { kind = "label", place = "waga", text = "Evacuation", dx = 41, dy = 39, class = "enemy", anchor = "middle" },
+]
 
 [[layer]]
 id = "base"

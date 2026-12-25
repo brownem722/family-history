@@ -113,6 +113,16 @@ def facing(P, enemy):
     return 1 if (b[0] - a[0]) * (enemy[1] - a[1]) - (b[1] - a[1]) * (enemy[0] - a[0]) > 0 else -1
 
 
+def from_front(front, fraction, tail):
+    """Start between teeth on the same smoothed line used by teeth()."""
+    line = smooth(front)
+    total = length(line)
+    if not total or not 0 <= fraction <= 1:
+        raise ValueError('Movement must start on a non-empty front')
+    x, y, *_ = along(line, total, total * fraction)[0]
+    return f'M{x:.1f} {y:.1f}{tail}'
+
+
 def on_line(P, x):
     """Height of curve(P) where it last crosses x, so a ship can sit on its route."""
     for k in range(len(P) - 2, -1, -1):
@@ -259,7 +269,7 @@ def in_turn(layers):
     """Where consecutive legs in one layer meet end-to-end, sequence their timings."""
     chains = []
     for l in layers:
-        if l['kind'] not in ('route', 'arrow', 'snake') or l.get('doubt'):
+        if l['kind'] not in ('route', 'arrow', 'snake') or l.get('doubt') or 'points' not in l:
             continue
         (a, b), P = l['points'][0], l['points']
         near = .12 * sum(math.dist(p, q) for p, q in zip(P, P[1:]))
@@ -279,32 +289,63 @@ def in_turn(layers):
 
 def draw_layer(l, d, u=0):
     """Render one TOML [[layer]] entry into SVG markup on plate d."""
-    lon0, lat0, kx, ky = d['proj']
-    xy = lambda p: ((p[0] - lon0) * kx, (lat0 - p[1]) * ky)
+    if 'proj' in d:
+        lon0, lat0, kx, ky = d['proj']
+        xy = lambda p: ((p[0] - lon0) * kx, (lat0 - p[1]) * ky)
+    else:
+        xy = lambda p: (p[0], p[1])
     k, side = l['kind'], l.get('side', 'own')
-    # Start promptly once the camera settles (.stage.anim-ready gates playback).
     start, last = l.get('timing', (.15, l.get('takes', 1.1 if k == 'arrow' else 2.4)))
     when = f' style="--at:{start:.2f}s;--for:{last}s;--tip:{start + last - .1:.2f}s"'
 
     # Choreographed JS movement usable from any story's TOML.
     if k == 'move':
-        q = [xy(p) for p in l['points']]
-        p_d = d_of(q) if l.get('traced') else curve(q)
+        if 'from_front' in l:
+            ff = l['from_front']
+            p_d = from_front([xy(p) for p in ff['points']], ff['at'], l['path'])
+        elif 'path' in l:
+            p_d = l['path']
+        else:
+            q = [xy(p) for p in l['points']]
+            p_d = d_of(q) if l.get('traced') else curve(q)
         style = ' '.join(x for x in ('minor' if l.get('minor') else '', 'earlier' if l.get('earlier') else '') if x)
         return movement(side, p_d, int(l.get('start', 0)), int(l.get('duration', 2100)), style, l.get('caption', ''))
 
-    if u and k in ('route', 'arrow', 'line', 'front', 'track'):
+    if k == 'deployment':
+        cls = f'deployment {side}'.strip() if l.get('side') else 'deployment'
+        cap_attr = f' data-caption="{e(l["caption"])}"' if l.get('caption') else ''
+        inner = ''.join(draw_layer(item, d, u) for item in l['items'])
+        return f'<g class="{cls}" data-start="{int(l.get("start", 0))}"{cap_attr}>{inner}</g>'
+
+    if k == 'label':
+        x, y = d['places'][l['place']] if 'place' in l else xy(l['at'])
+        dx, dy = l.get('dx', 0), l.get('dy', 0)
+        cls = l.get('class', '')
+        anchor = l.get('anchor', 'start')
+        return f'<text class="{cls}" x="{x + dx:g}" y="{y + dy:g}" text-anchor="{anchor}">{e(l["text"])}</text>'
+
+    if k == 'ellipse':
+        cx, cy = xy((l['cx'], l['cy']))
+        return f'<ellipse class="{l.get("class", "")}" cx="{cx:g}" cy="{cy:g}" rx="{l["rx"]:g}" ry="{l["ry"]:g}"/>'
+
+    if (u or 'scale' in l) and k in ('route', 'arrow', 'line', 'front', 'track'):
         q = [xy(p) for p in (d['front'] if k == 'front' else l['points'])]
         timed = f';--at:{start:.2f}s;--for:{last}s'
+        su = l.get('scale', u)
         if k == 'arrow':
-            return push(q, u, side, timed)
+            return push(q, su, side, timed)
         if k == 'route':
-            return trail(q, u, side, timed, l.get('doubt')) + rider(smooth(q), side + (' doubt' if l.get('doubt') else ''), timed)
+            return trail(q, su, side, timed, l.get('doubt')) + rider(smooth(q), side + (' doubt' if l.get('doubt') else ''), timed)
         if k == 'track':
             return (railway if l['of'] == 'rail' else roadwork)(q)
         if k == 'front':
-            return teeth(q, u, 'own', xy((3.2, 50.13))) + at_px(*q[5], '<text class="own" x="-14" y="8" text-anchor="end">British front line</text>')
-        return (trench if l.get('trench') else teeth)(q, u, side, xy(l['enemy']))
+            return teeth(q, su, 'own', xy((3.2, 50.13))) + at_px(*q[5], '<text class="own" x="-14" y="8" text-anchor="end">British front line</text>')
+        body = (trench if l.get('trench') else teeth)(q, su, side, xy(l['enemy']))
+        if l.get('leader'):
+            body += f'<path class="leader" d="{l["leader"]}"/>'
+        if l.get('old'):
+            body = f'<g class="old-front">{body}</g>'
+        return body
 
     if k in ('route', 'arrow'):
         q = [xy(p) for p in l['points']]
@@ -336,9 +377,13 @@ def draw_layer(l, d, u=0):
                                    f'<text x="0" y="17" text-anchor="middle">{e(l["text"])}</text>'
                                    f'<text class="sub" x="0" y="33" text-anchor="middle">{e(l["sub"])}</text>')
     if k == 'vessel':
-        return ''.join(at_px(*xy(p), f'<path class="vessel {side}" d="{WARSHIP_ICON}"/>') for p in l['points'])
+        return ''.join(
+            f'<g transform="translate({x:g} {y:g})"><path class="px vessel" d="{WARSHIP_ICON}"/></g>'
+            for x, y in (xy(p) for p in l['points']))
     if k == 'zone':
-        return f'<path class="zone {side}" d="{curve([xy(p) for p in l["points"]])}"/>'
+        d_attr = l['path'] if 'path' in l else curve([xy(p) for p in l['points']])
+        cls = f'zone {l["side"]}' if l.get('side') else 'zone'
+        return f'<path class="{cls}" d="{d_attr}"/>'
     if k == 'line':
         return f'<path class="front {side}" d="{curve([xy(p) for p in l["points"]])}"/>'
     if k == 'front':
@@ -407,6 +452,41 @@ def drawn_plate(name, layers, scale=None):
         + '</g>' for i in ids)
 
 
+def milne_base_plate(milne, layers):
+    """Assemble the Milne Bay survey base plate and render declarative TOML layers on top."""
+    P = milne['places']
+    lbl = lambda k, text, dx=0, dy=0, cls='', anchor='start': f'<text class="{cls}" x="{P[k][0] + dx}" y="{P[k][1] + dy}" text-anchor="{anchor}">{text}</text>'
+    names = ''.join([
+        lbl('giligili', 'Gili Gili', 0, -110, 'town harbour', 'middle'),
+        lbl('ahioma', 'Ahioma', 0, -64, 'town harbour ahioma-name', 'middle'),
+        lbl('strip3', 'No. 3 Strip', 0, -90, 'town', 'middle'),
+        lbl('rabi', 'Rabi', 0, -60, 'place village-name', 'middle'),
+        lbl('gama', 'Gama River', 102, -68, 'stream gama-name'),
+        lbl('motieau', 'Motieau Creek', 56, -44, 'stream creek-name'),
+        lbl('mission', 'KB Mission', 0, 55, 'place', 'middle'),
+    ])
+    dots = ''.join(f'<circle class="dot" cx="{P[k][0]}" cy="{P[k][1]}" style="--r:{r}"/>'
+                   for k, r in (('giligili', 5), ('ahioma', 5), ('mission', 3.5), ('rabi', 3.5)))
+    mk = ''.join(f'<pattern id="{name}" width="{size}" height="{size}" patternUnits="userSpaceOnUse"><path d="M0 {size}V0H{size}" stroke="#586359" stroke-width="{weight}"/></pattern>'
+                 for name, size, weight in [('km', 100, 1.4), ('fifth', 20, .42)])
+    mk += f'<path id="bay-shore" vector-effect="non-scaling-stroke" d="{milne["land"]}"/><path id="coast-track" fill="none" vector-effect="non-scaling-stroke" d="{milne["track"]}"/>'
+    hills = plate('milne')
+    ids = list(dict.fromkeys(l['id'] for l in layers))
+    rendered = ''.join(
+        f'<g class="layer" data-layer="{i}">' + ''.join(draw_layer(l, milne) for l in layers if l['id'] == i) + '</g>'
+        for i in ids)
+    return (
+        f'<defs>{mk}</defs><rect width="6572" height="2765" fill="#c6dee1"/>'
+        '<use href="#bay-shore" class="shoal"/><use href="#bay-shore" class="coast-edge"/><use href="#bay-shore" class="shoreline"/>'
+        f'<path class="contour" d="{hills["contour"]}"/><path class="contour five" d="{hills["contour5"]}"/>'
+        '<rect width="6572" height="2765" fill="url(#km)" class="km-grid"/><rect width="6572" height="2765" fill="url(#fifth)" class="detail-grid"/>'
+        + ''.join(f'<path class="river" d="{r}"/>' for r in milne['rivers'].values())
+        + f'<path class="river" d="{milne["motieau"]}"/><use href="#coast-track" class="track-bed"/><use href="#coast-track" class="track"/>'
+        f'<path class="strip" d="{milne["strip1"]}"/><path class="strip" d="{milne["strip3"]}"/>{dots}{names}'
+        f'<text class="sea" x="2790" y="1440" text-anchor="middle">Milne Bay</text>{rendered}'
+    )
+
+
 def sheet_chrome():
     """Shared war-map sheet chrome: title, compass, dynamic symbol legend, and yard scale."""
     key = ''.join(f'<li data-for="{e(sel)}" hidden><svg viewBox="0 0 32 16" class="plate-key">{svg}</svg>{text}</li>' for sel, text, _, svg in KEY)
@@ -419,157 +499,36 @@ def sheet_chrome():
     )
 
 
-# ---------- Milne Bay tactical plate ----------
-
-MILNE_VIEWS = {
-    'bay': [1610, 640, 2320, 1150],
-    'coast': [1935, 665, 1440, 605],
-    'mission': [2478, 865, 228, 175],
-    'creek': [2296, 853, 306, 215],
-    'gama': [2225, 770, 385, 295],
-    'ahioma': [2140, 540, 1470, 740],
-    'outcome': [1860, 540, 1320, 900],
-}
-
-
-def _milne_layers(P):
-    label = lambda k, text, dx=0, dy=0, cls='', anchor='start': f'<text class="{cls}" x="{P[k][0] + dx}" y="{P[k][1] + dy}" text-anchor="{anchor}">{text}</text>'
-
-    def from_front(front, fraction, tail):
-        line = smooth(front)
-        total = length(line)
-        if not total or not 0 <= fraction <= 1:
-            raise ValueError('Movement must start on a non-empty front')
-        x, y, *_ = along(line, total, total * fraction)[0]
-        return f'M{x:.1f} {y:.1f}{tail}'
-
-    motieau_front = [(2358, 959), (2397, 915)]
-    gama_front = [(2330, 902), (2362, 882)]
-    strip_front = [(1975, 900), (2126, 955)]
-    gama_position = (teeth(gama_front, .48, 'own', (2440, 974))
-                     + '<path class="leader" d="M2330 902L2303 927V948"/>'
-                     + label('gama', '61st Battalion', -17, 57, 'own', 'middle'))
-    mission_road = 'C2420 965 2472 1025 2507 990Q2520 969 2547 964'
-    mission_attack = 'M2583 946Q2560 944 2541 958'
-
-    return {
-        'ships': ''.join(f'<g transform="translate({x} {y})"><path class="px vessel" d="{WARSHIP_ICON}"/></g>'
-                         for x, y in [(3480, 1530), (3680, 1550), (3570, 1640), (3760, 1660)])
-                 + movement('enemy', 'M3460 1490Q3330 1250 3080 1150', 200, 2000, 'minor', 'Japanese landings')
-                 + movement('enemy', 'M3410 1540Q3030 1450 2910 1100', 550, 2200, 'minor'),
-        'landing': '<path class="zone" d="M2860 1073Q3010 1140 3245 1133"/>' + label('waga', 'Landing area', 142, -125, 'enemy', 'middle'),
-        'advance1': movement('enemy', 'M2881 1050C2770 1065 2820 966 2740 963S2670 908 2600 945', caption='Japanese advance')
-                    + movement('own', 'M2577 941Q2522 916 2470 968', 1600, 1300, 'minor', 'Sentries fall back')
-                    + combat({'kind': 'fire', 'shots': 3, 'from': [(2620, 925), (2614, 968)], 'to': [(2584, 937), (2576, 965)]}, 1300),
-        'bcoy': teeth([(2590, 936), (2590, 979)], .8, 'own', (2680, 981)) + label('creek_east', 'B Company', -55, -96, 'own', 'middle'),
-        'attack': movement('own', 'M2553 963Q2597 940 2627 949', 0, 1750, caption='B Company attacks')
-                  + movement('own', 'M2624 963C2590 955 2552 973 2527 983', 2200, 1850, 'minor', 'Withdrawal past the mission')
-                  + combat({'kind': 'fire', 'shots': 5, 'from': [(2637, 925), (2637, 972)], 'to': [(2605, 932), (2606, 963)]}, 1100)
-                  + label('mission', 'Advance · 800 yards', 34, -58, 'own', 'middle'),
-        'japline': teeth([(2637, 925), (2637, 972)], .62, 'enemy', (2540, 972)),
-        'line': teeth(motieau_front, .54, 'own', (2454, 974))
-                + '<path class="leader" d="M2354 952L2323 969V989H2354"/>'
-                + label('motieau', '61st Battalion', -10, 41, 'own', 'middle'),
-        'forward': movement('own', from_front(motieau_front, .75, 'C2426 961 2471 1019 2507 983Q2519 970 2531 962'), 600, 2200, caption='Two platoons move forward')
-                   + movement('enemy', mission_attack, 0, 1200, caption='Japanese attack'),
-        'earlier-attack': movement('enemy', mission_attack, style='earlier')
-                          + label('mission', 'Earlier Japanese attack', 34, -83, 'enemy', 'end'),
-        'flame': combat({'kind': 'fire', 'shots': 4, 'from': [(2550, 937), (2552, 966)], 'to': [(2520, 938), (2525, 966)]}, 1350)
-                 + combat({'kind': 'shells', 'points': [(2536, 961)]}, 2750, 'Grenades at the mission fence', 'own'),
-        'mortar': combat({'kind': 'shells', 'points': [(2350, 932), (2371, 912), (2363, 920), (2389, 941)]}, 0, 'Mortar fire near the creek'),
-        'flank': movement('enemy', 'M2420 981C2419 1008 2406 1006 2386 995S2353 962 2345 951', 0, 2400, 'minor', 'Around both flanks')
-                 + movement('enemy', 'M2444 923Q2406 869 2348 921', 350, 2300, 'minor')
-                 + label('motieau', 'Wading along the shore', 43, 70, 'enemy', 'middle')
-                 + label('motieau', 'Through the swamp', 55, -78, 'enemy', 'middle'),
-        'withdraw': '<g class="old-front">' + teeth(motieau_front, .54, 'own', (2454, 974)) + '</g>'
-                    + movement('own', from_front(motieau_front, .75, 'Q2420 947 2450 968'), 0, 1300, 'minor', 'Covering patrol')
-                    + movement('own', from_front(motieau_front, .5, 'Q2359 923 2346 892'), 1500, 1700, caption='Back to the Gama')
-                    + '<g class="deployment" data-start="3050" data-caption="The 61st holds the Gama">' + gama_position + '</g>'
-                    + label('motieau', 'Covering patrol', 138, -14, 'own', 'middle'),
-        'river-line': gama_position,
-        'morning': movement('own', from_front(gama_front, .5, 'L2382 933' + mission_road), 0, 2150, 'minor', 'Patrol to KB Mission')
-                   + movement('own', from_front(gama_front, .75, 'Q2398 885 2401 844'), 0, 1400, 'minor')
-                   + movement('own', 'M2267 839Q2320 838 2338 883', 2500, 1500, 'minor', '2/10th patrol arrives')
-                   + label('rabi', '2/10th patrol', 18, -44, 'own', 'middle'),
-        'relief': movement('own', 'M2267 839Q2320 838 2346 892L2382 933' + mission_road, 0, 3000, caption='2/10th towards KB Mission')
-                  + label('rabi', '2/10th Battalion', 18, -44, 'own', 'middle'),
-        'outcome': teeth(strip_front, 1.35, 'own', (2070, 800))
-                   + label('strip3', 'No. 3 Strip', -12, 126, 'own', 'middle')
-                   + label('mission', 'KB Mission', -18, 106, 'place', 'middle')
-                   + movement('enemy', 'M2552 925C2320 709 2115 681 2058 894', 0, 1650, caption='31 Aug · Attack on No. 3 Strip')
-                   + combat({'kind': 'fire', 'shots': 6, 'from': strip_front, 'to': [(2000, 816), (2138, 860)]}, 1300, 'The defenders hold', 'own')
-                   + movement('own', 'M2123 900C2230 786 2317 808 2412 921S2540 897 2702 949', 2400, 2300, caption='Australian counterattack')
-                   + movement('enemy', 'M2774 1130Q2890 1240 3070 1250', 4800, 1600, caption='6–7 Sep · Evacuation by sea')
-                   + f'<g class="deployment enemy" data-start="4800"><g transform="translate(2774 1130)"><path class="px vessel" d="{WARSHIP_ICON}"/></g>'
-                   + label('waga', 'Evacuation', 41, 39, 'enemy', 'middle') + '</g>',
-        'night-ground': '<ellipse class="night-area" cx="2380" cy="939" rx="32" ry="28"/>'
-                        + label('motieau', 'Night fighting', 8, 42, 'own', 'middle'),
-        'arrive': movement('own', 'M2850 1600Q2220 1480 1777 1100', 0, 2550, caption='The 61st arrives at Gili Gili')
-                  + label('giligili', 'From Townsville', 655, 610, 'own', 'middle'),
-        'foothills': movement('own', 'M3427 1104C3350 744 2552 700 2344 880', 0, 2900, 'minor', 'D Company returns on foot')
-                     + label('mission', 'D Company on foot', 309, -268, 'own', 'middle')
-                     + label('gama', 'Gama River', 0, 105, 'stream', 'middle'),
-    }
-
-
-def milne_plate(milne):
-    P = milne['places']
-    label = lambda k, text, dx=0, dy=0, cls='', anchor='start': f'<text class="{cls}" x="{P[k][0] + dx}" y="{P[k][1] + dy}" text-anchor="{anchor}">{text}</text>'
-    names = ''.join([
-        label('giligili', 'Gili Gili', 0, -110, 'town harbour', 'middle'),
-        label('ahioma', 'Ahioma', 0, -64, 'town harbour ahioma-name', 'middle'),
-        label('strip3', 'No. 3 Strip', 0, -90, 'town', 'middle'),
-        label('rabi', 'Rabi', 0, -60, 'place village-name', 'middle'),
-        label('gama', 'Gama River', 102, -68, 'stream gama-name'),
-        label('motieau', 'Motieau Creek', 56, -44, 'stream creek-name'),
-        label('mission', 'KB Mission', 0, 55, 'place', 'middle'),
-    ])
-    dots = ''.join(f'<circle class="dot" cx="{P[k][0]}" cy="{P[k][1]}" style="--r:{r}"/>'
-                   for k, r in (('giligili', 5), ('ahioma', 5), ('mission', 3.5), ('rabi', 3.5)))
-    mk = ''.join(f'<pattern id="{name}" width="{size}" height="{size}" patternUnits="userSpaceOnUse"><path d="M0 {size}V0H{size}" stroke="#586359" stroke-width="{weight}"/></pattern>'
-                 for name, size, weight in [('km', 100, 1.4), ('fifth', 20, .42)])
-    mk += f'<path id="bay-shore" vector-effect="non-scaling-stroke" d="{milne["land"]}"/><path id="coast-track" fill="none" vector-effect="non-scaling-stroke" d="{milne["track"]}"/>'
-    hills = plate('milne')
-    layers = _milne_layers(P)
-    return (
-        f'<defs>{mk}</defs><rect width="6572" height="2765" fill="#c6dee1"/>'
-        '<use href="#bay-shore" class="shoal"/><use href="#bay-shore" class="coast-edge"/><use href="#bay-shore" class="shoreline"/>'
-        f'<path class="contour" d="{hills["contour"]}"/><path class="contour five" d="{hills["contour5"]}"/>'
-        '<rect width="6572" height="2765" fill="url(#km)" class="km-grid"/><rect width="6572" height="2765" fill="url(#fifth)" class="detail-grid"/>'
-        + ''.join(f'<path class="river" d="{r}"/>' for r in milne['rivers'].values())
-        + f'<path class="river" d="{milne["motieau"]}"/><use href="#coast-track" class="track-bed"/><use href="#coast-track" class="track"/>'
-        f'<path class="strip" d="{milne["strip1"]}"/><path class="strip" d="{milne["strip3"]}"/>{dots}{names}'
-        '<text class="sea" x="2790" y="1440" text-anchor="middle">Milne Bay</text>'
-        + ''.join(f'<g class="layer" data-layer="{k}">{v}</g>' for k, v in layers.items())
-    ), set(layers)
-
-
 def build_stage(s, milne=None):
     """Build all SVG plates and stage config JSON for a scrollytelling map story."""
-    V, plates, known = {}, {}, set()
+    V, plates = {}, {}
     war = s['look'].split()[0] in ('tunnel', 'war')
     scale = {}
     for x in s['step'] if war else []:
         if x['view'] in s.get('views', {}):
-            name, w, so, ea, no = s['views'][x['view']]
+            name, *coords = s['views'][x['view']]
+            if name == 'milne':
+                continue
+            w, so, ea, no = coords
             _, _, kx, ky = plate(name)['proj']
             for l in [*x['show'], '']:
                 scale.setdefault(name, {}).setdefault(l, []).append(max((ea - w) * kx / 814, (no - so) * ky / 722))
-    if s.get('milne'):
-        V |= {k: ['milne', *v] for k, v in MILNE_VIEWS.items()}
-        body, milne_known = milne_plate(milne)
-        plates['milne'] = (milne['size'], body)
-        known |= milne_known
-    for k, (name, w, so, ea, no) in s.get('views', {}).items():
-        lon0, lat0, kx, ky = plate(name)['proj']
-        V[k] = [name, *[round(v, 1) for v in ((w - lon0) * kx, (lat0 - no) * ky, (ea - w) * kx, (no - so) * ky)]]
-        if name not in plates:
-            p_layers = [l for l in s.get('layer', []) if l['plate'] == name]
-            plates[name] = (
-                plate(name)['size'],
-                drawn_plate(name, p_layers, {l: math.sqrt(min(v) * max(v)) for l, v in scale.get(name, {'': [1]}).items()} if war else None),
-            )
-    known |= {l['id'] for l in s.get('layer', [])}
+    for k, (name, *coords) in s.get('views', {}).items():
+        if name == 'milne':
+            V[k] = ['milne', *coords]
+            if 'milne' not in plates:
+                plates['milne'] = (milne['size'], milne_base_plate(milne, [l for l in s.get('layer', []) if l['plate'] == 'milne']))
+        else:
+            w, so, ea, no = coords
+            lon0, lat0, kx, ky = plate(name)['proj']
+            V[k] = [name, *[round(v, 1) for v in ((w - lon0) * kx, (lat0 - no) * ky, (ea - w) * kx, (no - so) * ky)]]
+            if name not in plates:
+                p_layers = [l for l in s.get('layer', []) if l['plate'] == name]
+                plates[name] = (
+                    plate(name)['size'],
+                    drawn_plate(name, p_layers, {l: math.sqrt(min(v) * max(v)) for l, v in scale.get(name, {'': [1]}).items()} if war else None),
+                )
+    known = {l['id'] for l in s.get('layer', [])}
     first = V[s['step'][0]['view']]
     svg = ''.join(
         f'<svg class="plate {n}{" on" if n == first[0] else ""}" data-plate="{n}" '

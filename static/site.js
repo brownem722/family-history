@@ -1,16 +1,23 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// The top bar remembers which side of the family the reader chose, on pages that belong to both or to that side
+// The top bar remembers which side of the family the reader chose, on pages that belong to both or to that side.
+// If the visitor hasn't chosen a side yet, story pages default Home/Tree to Both sides so nothing appears hidden.
 const nav = $('.top'), { kind, side } = document.body.dataset;
 if (nav) {
   let mode = side;
-  try { if (kind === 'page') { const kept = localStorage.getItem('side'); if (kept !== null && (!side || !kept || kept === side) && $(`.modes [data-side="${kept}"]`)) mode = kept; } else localStorage.setItem('side', side); } catch {}
+  try {
+    if (kind === 'page') {
+      const kept = localStorage.getItem('side');
+      if (kept === null) mode = '';
+      else if ((!side || !kept || kept === side) && $(`.modes [data-side="${kept}"]`)) mode = kept;
+    } else localStorage.setItem('side', side);
+  } catch {}
   if (mode !== side) {
     const home = (mode || 'index') + '.html', tree = (mode ? mode + '-' : '') + 'tree.html';
     $$('[data-go]', nav).forEach(a => a.setAttribute('href', (a.dataset.go === 'tree' ? tree : home) + a.hash));
     $$('.modes a').forEach(a => a.dataset.side === mode ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-    if (side) $$(`main a[href^="${side}-tree.html"]`).forEach(a => a.setAttribute('href', tree + a.hash));   // the full tree has everyone; a side's tree may not
+    if (side) $$(`main a[href^="${side}-tree.html"]`).forEach(a => a.setAttribute('href', tree + a.hash));
   }
 }
 
@@ -407,20 +414,38 @@ if (atlas) {
   const { first, final, folk, news, places } = JSON.parse($('#whereabouts').textContent);
   const slide = $('#slide'), play = $('#play'), pair = $('.yr-sheetpair', atlas), layer = $('.yr-dots', atlas), list = $('.yr-roll dl', atlas), says = $('.yr-news', atlas);
   const spots = Object.fromEntries($$('.yr-spot', atlas).map(s => [s.dataset.place, s]));
+  const branchBtns = $$('.yr-filter button', atlas), countEl = $('.yr-count', atlas);
   const years = Object.keys(news).map(Number).sort((a, b) => a - b);
   const tip = document.createElement('div');
   tip.className = 'yr-tip';
   tip.hidden = true;
   pair.append(tip);
-  let year = 0, timer = 0;
+  let year = 0, timer = 0, branch = '', pinned = null;
 
-  const focusFolk = (f, on) => {
+  const branchLabel = { '': 'people', robson: 'Robsons', obrien: 'O’Briens', browne: 'Brownes', svendsen: 'Svendsens' };
+  const clearTip = () => {
+    if (pinned) { pinned.dot.classList.remove('hi'); pinned.link?.classList.remove('hi'); pinned = null; }
+    tip.classList.remove('pinned');
+    tip.hidden = true;
+  };
+  const focusFolk = (f, on, pin = false) => {
+    if (!on && pinned === f) return;
+    if (pin) clearTip();
     f.dot.classList.toggle('hi', on);
     f.link?.classList.toggle('hi', on);
-    if (!on) { tip.hidden = true; return; }
+    if (!on) { if (!pinned) tip.hidden = true; return; }
     const s = now(f, year);
     const place = s && s[1] ? places[s[1]] : '';
-    tip.textContent = f.n + (place ? ' · ' + place : '') + (s?.[2] ? ' (probably)' : '');
+    const label = f.n + (place ? ' · ' + place : '') + (s?.[2] ? ' (probably)' : '');
+    tip.replaceChildren(document.createTextNode(label));
+    if (pin) {
+      pinned = f;
+      const a = document.createElement('a');
+      a.href = f.h;
+      a.textContent = 'View in tree →';
+      tip.append(' ', a);
+    }
+    tip.classList.toggle('pinned', pin);
     tip.hidden = false;
     const box = pair.getBoundingClientRect(), r = f.dot.getBoundingClientRect();
     const tw = tip.offsetWidth, th = tip.offsetHeight;
@@ -434,18 +459,36 @@ if (atlas) {
     f.dot.className = f.b;
     f.dot.textContent = f.b[0].toUpperCase();
     f.dot.title = f.n;
-    f.dot.onclick = () => { location.href = f.h; };
-    f.dot.addEventListener('mouseenter', () => focusFolk(f, true));
-    f.dot.addEventListener('mouseleave', () => focusFolk(f, false));
+    f.dot.addEventListener('pointerdown', ev => { f._touch = ev.pointerType === 'touch' || ev.pointerType === 'pen'; });
+    f.dot.onclick = ev => {
+      ev.stopPropagation();
+      if (f._touch || matchMedia('(hover: none)').matches) {
+        if (pinned === f) clearTip();
+        else focusFolk(f, true, true);
+      } else {
+        location.href = f.h;
+      }
+    };
+    f.dot.addEventListener('mouseenter', () => { if (!pinned) focusFolk(f, true); });
+    f.dot.addEventListener('mouseleave', () => { if (!pinned) focusFolk(f, false); });
     layer.append(f.dot);
   });
+  pair.addEventListener('click', ev => { if (pinned && !tip.contains(ev.target)) clearTip(); });
+  addEventListener('keydown', ev => { if (ev.key === 'Escape' && pinned) clearTip(); });
 
   const now = (f, y) => y > f.e ? null : f.s.findLast(s => s[0] <= y) ?? null;
   const show = y => {
-    tip.hidden = true;
+    clearTip();
     year = Math.min(final, Math.max(first, y)); slide.value = year; $('#year').value = year; $('.yr-roll .y', atlas).textContent = year; slide.setAttribute('aria-valuetext', year);
     const box = pair.getBoundingClientRect(), size = box.width < 700 ? 13 : 17, groups = {};
-    folk.forEach(f => { f.link = null; const s = now(f, year); if (s && s[1]) (groups[s[1]] ??= []).push([f, s]); else f.dot.classList.remove('on', 'hi'); });
+    let shown = 0;
+    folk.forEach(f => {
+      f.link = null;
+      const s = now(f, year);
+      if (s && s[1] && (!branch || f.b === branch)) { (groups[s[1]] ??= []).push([f, s]); shown++; }
+      else f.dot.classList.remove('on', 'hi');
+    });
+    if (countEl) countEl.textContent = `${shown} ${shown === 1 ? 'person' : branchLabel[branch]} placed`;
     for (const [p, el] of Object.entries(spots)) {
       const g = groups[p] ?? []; el.classList.toggle('on', g.length > 0);
       const r = el.getBoundingClientRect(), tray = !!el.closest('.yr-tray'), way = el.classList.contains('to-left') ? -1 : 1, across = tray ? Math.max(3, Math.floor((r.width - 12) / size)) : 6;
@@ -457,10 +500,10 @@ if (atlas) {
       groups[p].forEach(([f, s]) => {
         const a = document.createElement('a'); a.href = f.h; a.className = f.b; a.textContent = f.n + (s[2] ? ' (probably)' : '');
         f.link = a;
-        a.addEventListener('mouseenter', () => focusFolk(f, true));
-        a.addEventListener('mouseleave', () => focusFolk(f, false));
-        a.addEventListener('focus', () => focusFolk(f, true));
-        a.addEventListener('blur', () => focusFolk(f, false));
+        a.addEventListener('mouseenter', () => { if (!pinned) focusFolk(f, true); });
+        a.addEventListener('mouseleave', () => { if (!pinned) focusFolk(f, false); });
+        a.addEventListener('focus', () => { if (!pinned) focusFolk(f, true); });
+        a.addEventListener('blur', () => { if (!pinned) focusFolk(f, false); });
         dd.append(a);
       });
       d.append(dt, dd); return d;
@@ -468,6 +511,11 @@ if (atlas) {
     const last = years.findLast(v => v <= year), h = document.createElement('h2'); h.textContent = last ?? ''; says.classList.toggle('earlier', last !== year);
     says.replaceChildren(h, ...(news[last] ?? []).map(t => { const p = document.createElement('p'); p.textContent = t; return p; }));
   };
+  branchBtns.forEach(b => b.addEventListener('click', () => {
+    branch = b.dataset.branch;
+    branchBtns.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    show(year);
+  }));
   const stop = () => { clearTimeout(timer); timer = 0; play.textContent = 'Play'; };
   const tick = () => { if (year >= final) return stop(); show(year + 1); timer = setTimeout(tick, news[year] ? 650 + 260 * news[year].length : 70); };
   play.onclick = () => { if (timer) return stop(); if (year >= final) show(first); play.textContent = 'Pause'; timer = setTimeout(tick, 200); };
@@ -475,4 +523,74 @@ if (atlas) {
   $$('[data-year]', atlas).forEach(b => b.onclick = () => { stop(); show(+b.dataset.year); pair.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' }); });
   addEventListener('resize', () => show(year)); document.fonts?.ready.then(() => show(year));
   show(+location.hash.slice(1) || 1854);
+}
+
+// In-page archival photo lightbox for any link to static/img/*.{jpg,jpeg,png,webp}
+{
+  let dlg, img, cap, prev, next, counter, items = [], idx = 0, trigger = null;
+  const imgLink = el => el?.closest?.('a[href^="static/img/"]');
+  const isImageHref = a => /\.(jpe?g|png|webp)(\?|#|$)/i.test(a.getAttribute('href') || '');
+  const captionOf = a => {
+    const fig = a.closest('figure');
+    const fc = fig?.querySelector('figcaption');
+    if (fc) {
+      const h = fc.querySelector('h3')?.textContent?.trim();
+      const p = fc.querySelector('p')?.textContent?.trim();
+      const sm = fc.querySelector('small')?.textContent?.trim();
+      if (h || p) return [h, p, sm].filter(Boolean).join(' — ');
+      return fc.textContent.trim();
+    }
+    return a.querySelector('img')?.alt || a.getAttribute('aria-label') || a.textContent.trim();
+  };
+  const render = () => {
+    const a = items[idx];
+    if (!a) return;
+    img.src = a.href;
+    img.alt = a.querySelector('img')?.alt || a.textContent.trim() || 'Enlarged photograph';
+    cap.textContent = captionOf(a);
+    const multi = items.length > 1;
+    prev.hidden = !multi;
+    next.hidden = !multi;
+    counter.hidden = !multi;
+    if (multi) counter.textContent = `${idx + 1} / ${items.length}`;
+  };
+  const ensure = () => {
+    if (dlg) return;
+    dlg = document.createElement('dialog');
+    dlg.className = 'lightbox';
+    dlg.setAttribute('aria-label', 'Enlarged photograph');
+    dlg.innerHTML = '<div class="lb-head"><span class="lb-pos" hidden></span><button type="button" class="lb-close" aria-label="Close photograph">×</button></div>'
+      + '<div class="lb-stage"><button type="button" class="lb-nav lb-prev" aria-label="Previous photograph" hidden>‹</button>'
+      + '<figure><img alt=""><figcaption></figcaption></figure>'
+      + '<button type="button" class="lb-nav lb-next" aria-label="Next photograph" hidden>›</button></div>';
+    img = $('img', dlg);
+    cap = $('figcaption', dlg);
+    prev = $('.lb-prev', dlg);
+    next = $('.lb-next', dlg);
+    counter = $('.lb-pos', dlg);
+    $('.lb-close', dlg).onclick = () => dlg.close();
+    prev.onclick = () => { idx = (idx - 1 + items.length) % items.length; render(); };
+    next.onclick = () => { idx = (idx + 1) % items.length; render(); };
+    dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); });
+    dlg.addEventListener('keydown', ev => {
+      if (items.length < 2) return;
+      if (ev.key === 'ArrowLeft') { ev.preventDefault(); idx = (idx - 1 + items.length) % items.length; render(); }
+      if (ev.key === 'ArrowRight') { ev.preventDefault(); idx = (idx + 1) % items.length; render(); }
+    });
+    dlg.addEventListener('close', () => { trigger?.focus({ preventScroll: true }); trigger = null; });
+    document.body.append(dlg);
+  };
+  document.addEventListener('click', ev => {
+    if (ev.defaultPrevented || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey || ev.button !== 0) return;
+    const a = imgLink(ev.target);
+    if (!a || !isImageHref(a)) return;
+    ev.preventDefault();
+    ensure();
+    trigger = a;
+    const scope = a.closest('#card, .voyage-album, main') || document;
+    items = $$('a[href^="static/img/"]', scope).filter(x => isImageHref(x) && !x.closest('[hidden]'));
+    idx = Math.max(0, items.indexOf(a));
+    render();
+    dlg.showModal();
+  });
 }
