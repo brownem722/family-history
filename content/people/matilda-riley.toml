@@ -4,7 +4,8 @@ died = "1967"
 place = "Parramatta and Gladesville"
 branch = "robson"
 standing = "recorded"
-text = "Matilda was born at Parramatta, orphaned very young and adopted by Robert and Ellen Mary Caldwell. She married Edwin Arthur Robson at St Andrew’s Cathedral in 1893. For three years she kept the family while he drank, and in about 1912 she left him. The Army sent her the Military Medal her son Roy had won before he was killed. She lived to 98."
+text = "Matilda was born at Parramatta, orphaned very young and adopted by Robert and Ellen Mary Caldwell, caretakers at Sydney Girls’ High School. She married Edwin Arthur Robson at St Andrew’s Cathedral in 1893. For three years she kept the family while he drank, and in about 1912 she left him. The Army sent her the Military Medal her son Roy had won before he was killed. More than a hundred guests came to her house for her daughter Nina’s wedding in 1923. She lived to 98."
+story = "in-case"
 
 [picture]
 image = "gladesville-wharf.jpg"

@@ -239,6 +239,16 @@ who = "Edwin Arthur, Cecil and Roy Robson, 1915 to 1918"
 text = "A father and two sons went to the same war. We looked for a day when any two of them were in the same place."
 
 [[story]]
+file = "in-case"
+side = "robson"
+title = "In case he came back"
+who = "Matilda Robson, 1868 to 1967"
+text = "She kept a family of seven for three years, then left her husband. In 1919 the Army wanted to know where he was."
+go = "Call at Stansted"
+image = "girls-high-castlereagh-1922.jpg"
+alt = "The old Sydney Girls’ High School building"
+
+[[story]]
 file = "unofficially-killed"
 side = "robson"
 go = "Read his card"

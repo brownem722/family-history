@@ -1,0 +1,164 @@
+# Matilda Robson (Riley), 1868 to 1967. Chapters in [[after]] blocks. Look: lavender, pale pink and silver from her daughter's wedding report.
+title = "In case he came back"
+standfirst = "In October 1919 the Army sent a man to ask Matilda Robson where her husband was. She didn’t know. She wasn’t going to find out, either."
+person = "matilda-riley"
+template = "stansted"
+look = "stansted"
+
+[[after]]
+title = "Private Jackson calls at Stansted"
+text = """
+She lived in Victoria Road, Gladesville, in a house called Stansted. The Army always wrote it as Stansford.
+
+Private Joseph Jackson had come about her son Roy. He had won the Military Medal and been killed in France, and nobody had been given the medal. Under an Act of 1918 the Army had to ask whether his father was alive before it could hand it to his mother. It had written to her twice and she hadn’t answered. Neither letter had mentioned the medal.
+
+She told Jackson she had left her husband seven years before. For three years before that she had been supporting herself and the family, and she couldn’t support him and his drinking as well. He was a confirmed drunkard. She thought he lived somewhere around Glebe. She would make no inquiries, for fear that he might come back and annoy her.
+
+This is the closest we get to hearing her speak, and it comes through a private writing a report.
+"""
+image = "gladesville-tram-1911.jpg"
+alt = "An O class electric tram outside the Bayview Hotel, Gladesville"
+caption = "A tram outside the Bayview Hotel, Gladesville, in about 1911. Ryde Library Service"
+know = "Did that satisfy the Army?"
+how = """No. A month later a constable came to ask her again. She said she had been about to reply to the letters.
+
+Then the police went looking for Edwin Arthur, and found him in Glebe within a few days."""
+see = [["Private Jackson’s report", "roy-file", 34], ["The constable’s report", "roy-file", 24], ["The two letters", "roy-file", 51]]
+
+[[after]]
+title = "Names not known"
+text = """
+She was born at Parramatta in about 1868. When she married, the clerk at St Andrew’s Cathedral wrote that both her parents had died when she was very young. Under their names he put “not known”.
+
+She had been adopted by Robert and Ellen Mary Caldwell. Robert was caretaker of the High School. That was almost certainly Sydney Girls’ High, a convict-built schoolhouse in the middle of the city, where David Jones is now. It opened in 1883, one of the first government high schools for girls in the colony. Matilda was about fifteen.
+
+We don’t know when the Caldwells got the job, or whether she ever sat in a classroom there. She may have grown up with a broom in her hand, among girls learning Latin.
+"""
+image = "girls-high-1898.jpg"
+alt = "The Sydney Girls’ High School building in Elizabeth Street"
+caption = "Sydney Girls’ High School, Elizabeth Street, in about 1898. NSW State Archives, NRS 15051"
+
+[[after]]
+title = "Mrs Caldwell, caretaker"
+text = """
+In December 1908 the Government Gazette printed a list of public servants who were to be retired. One of them was the caretaker of the Girls’ High School, Sydney. It wasn’t Robert. It was Mrs E. M. Caldwell.
+
+So the woman who brought Matilda up had a government job in her own right, and kept it until she was made to stop, on 30 June 1909. We think Robert had died and she had taken his place, or that it had been her work all along.
+
+Matilda named her youngest daughter Ellen Mary.
+"""
+image = "girls-high-castlereagh-1922.jpg"
+alt = "The old Sydney Girls’ High School building from Castlereagh Street"
+caption = "The old school from Castlereagh Street in March 1922, after the girls had moved out. Another photograph from that year, which we haven’t been able to copy, shows a caretaker’s cottage in the courtyard. NSW State Archives, NRS 4481"
+
+[[after]]
+title = "The three years"
+text = """
+Matilda married Edwin Arthur Robson, a shopman, on 26 April 1893. That month banks were closing their doors all over the eastern colonies. Cecil was born a year later, then Roy, then May, then twins, Fred and Nina, and last of all Nellie.
+
+By her own account she began keeping the family in about 1909. That was the year Mrs Caldwell’s wage stopped too. Nellie was a toddler.
+
+We don’t know what work she did. We know roughly what it would have paid. In 1911 a commission in Sydney heard that women in factories were earning six to eleven shillings a week. The same winter a judge of the Industrial Court explained why women’s wages were lower than men’s. It was probably because “they were not family bread-winners”.
+
+By then Matilda had been one for about two years.
+"""
+ledger_title = "At home in 1909, more or less"
+ledger = [["Edwin Arthur", "about 37, drinking"], ["Matilda", "about 41, working"], ["Cecil", "15"], ["Roy", "about 12"], ["May", "about 9"], ["Fred and Nina", "about 7"], ["Nellie", "about 2"]]
+caption = "The children’s ages come from their mother’s death certificate, their Army papers and Cecil’s birth date."
+know = "Why three years?"
+how = """It may just be how long she put up with it. But three years meant something in the law of New South Wales.
+
+A wife could ask for a divorce if her husband had been a habitual drunkard for three years or more and had left her without support. That is very close to what she told Private Jackson. Perhaps somebody had explained it to her once, or perhaps it was something wives knew. We haven’t found any sign that she went to court."""
+
+[[after]]
+title = "She went"
+text = """
+In about 1912 she left him, and took the family to Gladesville, across the bridge and out along the tram line.
+
+She doesn’t seem to have shut the door on anybody else. When Cecil sailed for Gallipoli in June 1915 his wife Alice was living with her, by the look of his papers. Their son Edwin was two. He would be shot at Milne Bay in the next war.
+
+All three of her men went to the war within four months. Edwin Arthur enlisted first and put her down as his next of kin, in Carrington Road, Gladesville. The boys both gave Victoria Road. Perhaps she had just moved. Perhaps he wasn’t sure where she lived.
+"""
+
+[[after]]
+title = "Inserted by his sorrowful mother"
+text = """
+Cecil was home in months with a bad leg. Roy was away for two and a half years. In 1916 the telegrams told her he had been shot, and where, and that he was doing well. He went back to the line. In May 1917 he wrote his will in his pay book and left her everything.
+
+He was killed on 7 July 1918. The notice in the Herald calls him the son of Mr and Mrs E. A. Robson, of Victoria Road. Mr Robson had landed back in Australia a month before Roy was killed. By her own account she had left him six years earlier. She was keeping up appearances, or being fair to him. But the last line says who paid for it: “Inserted by his sorrowful mother.”
+
+His parcel came in March 1919. In it were his diary, a notebook, some photographs, letters, his medal ribbons and an American soldier’s ballad book. She signed for it.
+"""
+image = "clip-matilda-receipt.jpg"
+alt = "Printed receipt for one package, signed Matilda Robson, 24/3/19 March"
+caption = "Her signature, 24 March 1919. National Archives of Australia, B2455"
+know = "Did she get the medal?"
+how = "Almost certainly. The Army wrote to Edwin Arthur to ask if he objected, and he didn’t answer. The medal was posted to Sydney for her in January 1920. The last thing, a bronze plaque with Roy’s name on it, was sent in February 1923."
+see = [["The approval", "roy-file", 22], ["The medal is posted", "roy-file", 37], ["His will", "roy-file", 64]]
+
+[[after]]
+title = "Over a hundred guests"
+text = """
+Two months after the plaque, on 9 April 1923, Nina was married at St Anne’s, Ryde. The papers in Sydney and in Harden, where the bridegroom came from, printed all the clothes.
+
+Nina wore white georgette with a girdle of silver leaves and white roses, and a string of pearls from the groom. Her sister May was in lavender with a black picture hat. The other bridesmaid was in pale pink. Fred, her twin, was best man.
+
+Cecil gave her away. Three years before, Alice had taken out a warrant against him for deserting her. He turned up for this. The papers don’t mention the bride’s father at all. The reception was held “at the home of the bride’s mother”, and more than a hundred people came.
+
+About fourteen years after she started keeping the family, Matilda had a house she could fit a hundred guests into, or at least a yard.
+"""
+ledger_title = "Stansted, 9 April 1923"
+ledger = [["The bride", "white georgette, silver leaves, French veil, orange blossom"], ["May", "lavender georgette, black picture hat"], ["Miss Hoare", "pale pink georgette with beads"], ["Guests", "over 100"], ["The bride’s father", "not mentioned"]]
+
+[[after]]
+title = "Dearly beloved husband"
+text = """
+Edwin Arthur died in Sydney Hospital on 26 December 1937. She had left him twenty-five years before. The death notice says he was the “dearly beloved husband of Matilda”.
+
+That may be only what one put in the paper. One of the children may have written it. But she was still his wife. As far as we can tell she had never divorced him and never married anybody else.
+
+She lived for another twenty-nine years. She died at Kogarah on 19 March 1967, aged 98. Her certificate had to give her parents’ names, and somebody did their best. Her father is down as Robert Riley and her mother as Mary Caldwell, which is the surname she was born with mixed up with the names of the two people who took her in.
+"""
+know = "Is this all recorded?"
+how = "Her marriage and death details come from her page on WikiTree, where another researcher has set out both certificates. We haven’t seen the certificates ourselves. The interview, the receipt, the gazette and the newspaper notices we’ve read. Mrs E. M. Caldwell of the Girls’ High School being Ellen Mary is our conclusion, from the name, the job and the school."
+
+[[question]]
+ask = "What did she do for a living?"
+why = "Sewing, laundry, boarders, a shop? She kept a family of seven on it."
+[[question]]
+ask = "Is there a photograph of her?"
+why = "She lived until 1967, so some of her great-grandchildren could have met her. A wedding with a hundred guests in 1923 must have had a photographer."
+[[question]]
+ask = "What happened to Roy’s diary?"
+why = "She signed for it on 24 March 1919. It may have gone to May, Nina, Fred or Nellie."
+
+[[source]]
+label = "Private Jackson’s report, in Roy’s Army file, B2455, item 8037149, page 34"
+url = "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8037149&S=34"
+[[source]]
+label = "Matilda on WikiTree, with her marriage and death certificates set out"
+url = "https://www.wikitree.com/wiki/Riley-10844"
+[[source]]
+label = "Mrs E. M. Caldwell to be retired, NSW Government Gazette, 23 December 1908"
+url = "https://trove.nla.gov.au/newspaper/article/226597222"
+[[source]]
+label = "Women’s wages in Sydney, The Dominion, 3 August 1911"
+url = "https://paperspast.natlib.govt.nz/newspapers/DOM19110803.2.61"
+[[source]]
+label = "Matrimonial Causes Act 1899, New South Wales"
+url = "https://legislation.nsw.gov.au/view/whole/html/repealed/current/act-1899-014"
+[[source]]
+label = "Roy’s death notices, Sydney Morning Herald, 30 July 1918"
+url = "https://trove.nla.gov.au/newspaper/article/15795724"
+[[source]]
+label = "Nina’s wedding, Murrumburrah Signal, 26 April 1923"
+url = "https://trove.nla.gov.au/newspaper/article/214463105"
+[[source]]
+label = "The same wedding, with Miss Hoare’s dress, Daily Telegraph, 19 April 1923"
+url = "https://trove.nla.gov.au/newspaper/article/245818903"
+[[source]]
+label = "Edwin Arthur’s death notice, Sydney Morning Herald, 28 December 1937"
+url = "https://trove.nla.gov.au/newspaper/article/17443930"
+[[source]]
+label = "The old school’s building, Sydney High School history"
+url = "https://history.sydneyhigh.school/nodes/view/1565"
