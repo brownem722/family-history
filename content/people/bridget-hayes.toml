@@ -3,7 +3,7 @@ born = ""
 died = ""
 place = "Ireland"
 branch = "obrien"
-standing = "lead"
+standing = "strong"
 past = true
 text = "Catherine Barry’s gravestone names her mother as Bridget. Catherine’s daughter was a Bridget too."
 
@@ -14,4 +14,4 @@ sources = [["Catherine Barry’s grave", "https://austcemindex.com/inscription?i
 
 [stops]
 status = "stuck"
-why = "Known only from a gravestone in New South Wales, and we aren’t certain that it is the right Catherine. The county is probably Limerick but there is no parish to search."
+why = "Known only from a gravestone in New South Wales, which is very probably the right Catherine’s. The county is probably Limerick but there is no parish to search."

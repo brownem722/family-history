@@ -10,5 +10,5 @@ text = "Catherine and John Barry were farming at Miller’s Forest on the Hunter
 
 [evidence]
 question = "How was her name found?"
-answer = "A register of pioneers compiled in Maitland gives John Barry of Miller’s Forest a wife called Catherine Hayes. The gravestone has the right first name, age and place, but doesn’t name her husband."
-sources = [["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"]]
+answer = "A register of pioneers compiled in Maitland gives John Barry of Miller’s Forest a wife called Catherine Hayes. The gravestone has the right first name, age and place, but doesn’t name her husband. Bridget’s obituary says that both her parents farmed on the Manning until they died."
+sources = [["John in the Pioneer Register, quoted by Free Settler or Felon", "https://www.freesettlerorfelon.com/searchaction.php?page=2&surname=barry&firstname=john"], ["Catherine Barry’s grave", "https://austcemindex.com/inscription?id=8246444"], ["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"]]

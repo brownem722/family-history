@@ -4,7 +4,7 @@ died = "1925"
 place = "Manning River"
 branch = "obrien"
 standing = "recorded"
-text = "James was born in County Clare and came to Sydney as a young man. He went north to the Manning River soon after, worked on Cundle Plains and married Bridget Barry. They farmed at Redbank for forty years, then moved to Dumaresq Island and on to Cundletown. He liked to tell stories about the early days. He died on Good Friday 1925, eight months after Bridget, and was buried at Dawson River the next day."
+text = "James was born in County Clare and came to Sydney as a young man. He went north to the Manning River soon after, worked on Cundle Plains and married Bridget Barry. They farmed at Redbank for forty years. Their six-room house there, Thistle Glen, burned to the ground in 1903, and only a sewing machine was saved. They then moved to Dumaresq Island and on to Cundletown. He liked to tell stories about the early days. He died on Good Friday 1925, eight months after Bridget, and was buried at Dawson River the next day."
 
 [picture]
 image = "manning-harrington.jpg"
@@ -16,7 +16,7 @@ source = "https://commons.wikimedia.org/wiki/File:Manning_River_at_Harrington.JP
 [evidence]
 question = "How old was he, and when did he come?"
 answer = "His obituaries don’t agree. One says he was 91 and landed in Sydney at 17, which would be in about 1851. The other says he was 87, came in 1857 and married in 1864. Only the second names County Clare. We checked three men called James O’Brien or Brien on the passenger lists of the 1850s. They came from Tipperary, Limerick and Cavan."
-sources = [["His obituary, Northern Champion, April 1925", "https://trove.nla.gov.au/newspaper/article/158440705"], ["The one that names Clare, The Age, Brisbane, May 1925", "https://trove.nla.gov.au/newspaper/article/291967800"], ["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"], ["Daniel, a native of the Manning, 1937", "https://nla.gov.au/nla.news-article171470258"], ["David O’Brien’s grave, 1960", "https://austcemindex.com/inscription?id=8246039"]]
+sources = [["The fire, Maitland Weekly Mercury, 1903", "https://trove.nla.gov.au/newspaper/article/126599053"], ["His obituary, Northern Champion, April 1925", "https://trove.nla.gov.au/newspaper/article/158440705"], ["The one that names Clare, The Age, Brisbane, May 1925", "https://trove.nla.gov.au/newspaper/article/291967800"], ["Bridget’s obituary, 1924", "https://nla.gov.au/nla.news-article158438263"], ["Daniel, a native of the Manning, 1937", "https://nla.gov.au/nla.news-article171470258"], ["David O’Brien’s grave, 1960", "https://austcemindex.com/inscription?id=8246039"]]
 
 [stops]
 status = "waiting"
