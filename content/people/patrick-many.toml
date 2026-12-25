@@ -16,8 +16,8 @@ source = "https://commons.wikimedia.org/wiki/File:Locke%27s_Distillery_-_panoram
 
 [evidence]
 question = "Is there a record of him?"
-answer = "Not that we’ve found. The account doesn’t say where his name comes from. Ann’s marriage certificate of 1859 is the likeliest place."
-sources = [["Margaret Lewis on Ann Many", "https://immigrationplace.com.au/story/ann-many-or-manny/"], ["The Kilbeggan register", "https://registers.nli.ie/registers/vtls000635217"]]
+answer = "Not one that is certainly his. A witness at a Kilbeggan wedding in October 1828 looks like Patt Mann, on a page so faint that it is hard to be sure. The account doesn’t say where his name comes from. Ann’s marriage certificate of 1859 is the likeliest place."
+sources = [["Margaret Lewis on Ann Many", "https://immigrationplace.com.au/story/ann-many-or-manny/"], ["The wedding page of October 1828", "https://registers.nli.ie/pages/vtls000635217_153"], ["The Kilbeggan register", "https://registers.nli.ie/registers/vtls000635217"]]
 
 [stops]
 status = "closed"
