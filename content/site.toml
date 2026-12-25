@@ -339,6 +339,15 @@ image = "dundee-harbour.jpg"
 alt = "Hand-coloured view of ships’ masts and the Dundee skyline"
 
 [[story]]
+file = "estd-1884"
+side = "browne"
+title = "Estd A.D. 1884"
+who = "Henry Svendsen, Hjørring to Cairns, 1856 to 1937"
+text = "A shoemaker’s son from Denmark made the furniture in Cairns, and the coffins. It took him 27 years to get back for a visit."
+go = "Look round the workshop"
+image = "lawsen-svendsen.jpg"
+alt = "A timber shop with a verandah and a tall gable reading Estd A.D. 1884, Lawsen & Svendsen, Cabinetmakers"
+[[story]]
 file = "two-goats"
 side = "browne"
 title = "Two goats and a kid"

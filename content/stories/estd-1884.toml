@@ -1,0 +1,257 @@
+# Henry Svendsen, from Hjørring to Cairns, 1856 to 1937. Told in the "workshop" layout: one [[after]] block per chapter.
+title = "Estd A.D. 1884"
+standfirst = "Henry Svendsen was a shoemaker’s son from the top of Denmark. He started out in Cairns making furniture and coffins in a factory built of iron cases, and ended up chairman of the company."
+person = "henry-svendsen"
+template = "workshop"
+look = "workshop"
+
+[[after]]
+title = "The shoemaker’s house"
+text = """
+Henry’s great-grandfather Niels was a labourer in Hjørring, in the far north of Jutland. His grandfather Svend worked by the day. In 1825 they were all in one house on the town’s books: Niels and his wife, Svend and Ingeborg, and three small boys. Niels and Svend both died in 1833.
+
+The eldest of the boys, Jens, learned shoemaking and became a master. He married Kirstine Molsen, a farmer’s daughter. They had a son in 1855 and called him Henrik Marinus. He died at six months. The next boy, born on 18 October 1856, was given the same name.
+
+In the census of February 1880 Henrik is 23, at home with his widowed father, and a journeyman cabinetmaker. A journeyman had served his time and worked for wages in another man’s shop.
+"""
+image = "hjorring-1899-map.jpg"
+alt = "Printed street map of Hjørring"
+caption = "Hjørring in 1899, seventeen years after Henry left. V. F. A. Berggreen, public domain"
+know = "Were they poor?"
+how = """
+The registers call Niels a labourer and Svend a day labourer, so there can’t have been much to spare. An insurance book from about 1830 has Svend down as a butcher, which would have been a step up. Jens went a step further as a master with a trade of his own.
+
+On the other side, Kirstine’s father Christen had his own ground outside the town. We can follow the family in Hjørring back to the 1730s, and nobody we have found there owned a business bigger than one man’s trade.
+"""
+
+[[after]]
+title = "Ten weeks"
+text = """
+He left Denmark in 1882, aged about 26, on a ship built for the India run. The voyage took ten weeks. In January 1883 he landed at Maryborough, in the middle of a Queensland summer.
+
+He wasn’t the first. Queensland had been advertising for Scandinavians for years, with free or cheap passages, and the first assisted party had landed at Maryborough in 1871. There were 3,278 Scandinavians in the colony in 1881. Five years later there were 5,756, and he was one of them.
+"""
+image = "place-maryborough.jpg"
+alt = "A sailing ship at a wharf on a river"
+caption = "Walker’s Wharf, Maryborough, in the late 1880s. State Library of Queensland 108812"
+know = "Which ship was it?"
+how = "We don’t know. The ten weeks and the India run come from his obituary. He isn’t in the index of assisted passengers for 1882 to 1884, so he may have paid his own way."
+
+[[after]]
+title = "Galvanised iron"
+text = """
+In 1884 he went north to the Pyramid sugar plantation, outside Cairns. A few weeks later he was in town and in business with a partner called Lawsen.
+
+Cairns was eight years old, laid out on Yidinji country in 1876. The census of 1881 had counted 278 people. The mountains behind were full of cedar, and everybody who came needed a table, a bed and sooner or later a coffin.
+
+The first factory was built out of galvanised iron cases. There were no machines. By June 1886 the partners had at least two men working for them, and we know their names because they gave to a shipwreck fund. The firm gave 10s 6d. F. Goldbeck and J. Anderson gave half a crown each.
+"""
+image = "cairns-esplanade-1890.jpg"
+alt = "Large spreading trees on open ground, with a few people standing and sitting beneath them"
+caption = "The Esplanade at Cairns in about 1890. State Library of Queensland 109348"
+know = "Where was the shop?"
+how = "In Abbott Street first. The Cairns Post says the partners’ “new furniture mart” in Lake Street was open by 30 October 1889. The business stayed in Lake Street, across from the council chambers. Henry’s obituary has him moving there after a few months, and a book of place names says 1896, but the newspaper was there at the time."
+
+[[after]]
+title = "An oath and a wedding"
+text = """
+On 13 April 1886 he swore allegiance to Queen Victoria and signed himself Henry. On 1 September he married Honoria Canning, who had come out from Dundee the year before. Her story is in [[Two sweet shops and a wedding|sweet-shops]]. In 1887 a Frederick Lawsen, very probably the partner, married her sister Sarah.
+
+By then he had already helped to start two things that outlasted him. In 1885 he and ten others founded the Loyal Trinity Lodge of Oddfellows, a friendly society, where members paid in every week and drew on it when they were sick. The lodge got up a brass band the same year, and he played in it.
+"""
+image = "svendsen-oath-1886.jpg"
+alt = "A page of an old bound book with a form filled in by hand and signed"
+caption = "Henry’s oath of allegiance, Cairns, 13 April 1886. Queensland State Archives, ITM882268"
+
+[[after]]
+title = "Sideboards and coffins"
+text = """
+A cabinetmaker had the timber, the tools and the polish, so in a new town he usually made the coffins too. In 1890 the partners made a cedar sideboard with a plate-glass back for the Railway Hotel, and the Cairns Post called it “a splendid advertisement” for local timber and local talent.
+
+That November they supplied the coffin for Bernard Donelley, a railway workman of 22 who had died of consumption. His mates came in on the afternoon train and carried him on their shoulders behind the hearse. The paper reckoned it the biggest funeral that had ever come in from the line.
+
+The hospital contract went out to tender every year, and the price kept falling. Henry got it for a pound, with children buried free. In 1905 he won the Government contract for burying paupers. When a cabman found a man’s body in August 1902, with nothing on him to say who he was, it was Henry who buried him that day.
+"""
+ledger_title = "A hospital funeral, for an adult"
+ledger = [["1890", "£3 10s"], ["1892", "£2 17s 6d"], ["1898", "£1"], ["1899", "£1"]]
+image = "lawsen-svendsen.jpg"
+alt = "A timber shop with a verandah and a tall gable reading Estd A.D. 1884, Lawsen & Svendsen, Cabinetmakers"
+caption = "Lawsen and Svendsen’s shop in about 1892. State Library of Queensland 102224"
+know = "Why would he do it for a pound?"
+how = "We don’t know. In 1898 he had a rival, J. Clarke, who also tendered. In 1899 nobody else did, and he kept it at a pound anyway. The contract may have been worth having for the other funerals it brought in. The children cost £2 in 1892 and nothing by 1898. The printed 1892 figures are smudged, and £2 17s 6d is our best reading."
+
+[[after]]
+title = "£1,681"
+text = """
+In January 1893 Lawsen and Svendsen went into liquidation, owing £1,681. At £2 17s 6d each, that was 585 hospital funerals.
+
+It was a bad year to owe money. A few months later banks were shutting their doors all over eastern Australia. Henry was 36, with three children and a stepdaughter. Carl was born that September.
+
+The hospital didn’t drop them. In February it took the firm’s tender again. By 1897 the partner had gone and the advertisement in the Morning Post had one name on it: H. M. Svendsen, cabinetmaker, upholsterer and undertaker. He had furniture, bedding, cornice poles and picture mouldings, and “Coffin Trimmings, Shrouds, &c., always in stock”.
+"""
+know = "What happened to Lawsen?"
+how = "We haven’t found out. He and Sarah had a third daughter in April 1893, and after that we lose them. We haven’t found the end of the liquidation either, or how Henry came to keep the shop."
+
+[[after]]
+title = "Back to Denmark"
+text = """
+On Tuesday 12 April 1910 the Oddfellows gave him a smoke concert, an evening of tobacco, toasts and songs. He was going to Europe for six months. The chairman said he’d been at his post in the hard years “working like a Trojan”. Somebody played a concertina solo. They finished with Auld Lang Syne.
+
+Henry told them he had been 27 years in the north and thought he had earned a trip, but ill health was the reason for it. He was 53.
+
+By September he and Honoria were back in London after a visit to Denmark. A paper there reported how impressed they were with the way the Danes farmed. He had left as a journeyman, and went back with a business of his own. His father had been dead for nineteen years.
+
+They came home on the steamer Otway, and were due at Adelaide on 19 November.
+"""
+know = "Did he go to Hjørring?"
+how = "The newspapers only say Denmark. He had at least one brother and one sister when he left, Kristian, a ship’s mate, and Marie Caroline. We haven’t found out whether either was still living in 1910."
+
+[[after]]
+title = "Waiwera"
+text = """
+In 1912, when their eldest daughter Chrissie was married, the wedding breakfast was at home in Lake Street. By 1918 the Svendsens had a house on the Esplanade with a name, Waiwera, and the Bishop of Cairns came to the breakfast when Thyra, the youngest, was married.
+
+The paper reported their trips to Sydney in 1916 and 1918. Honoria was vice-president of the Red Cross. She had come up this coast in 1885 as a domestic servant.
+
+She died at Waiwera early on Sunday 15 April 1923. The Cairns Post said she was born in 1861. She was born in about 1854, so either the family didn’t know or she had never told them.
+"""
+image = "cairns-esplanade-1925.jpg"
+alt = "Houses set back along the Esplanade"
+caption = "Houses on the Esplanade in about 1925. We don’t know which was Waiwera, or whether it is in the picture. State Library of Queensland 101784"
+
+[[after]]
+title = "H. M. Svendsen Ltd"
+text = """
+In October 1921 he turned the business into a company and brought the whole family in. The eight people who signed were Henry, Honoria, their five children and Honoria’s daughter Estella Thomson. The two directors were Henry and Honoria.
+
+A reporter walked through the next month. The showroom was in front, on Lake Street. Behind it was the factory, where “a large number of skilled workmen” turned out polished furniture with the latest machines.
+
+The two sons were cabinetmakers like their father. In 1922 Carl and a mate built a 16-foot racing skiff in the factory, with a hickory keel and planks of local pine. Eddie ran the funerals, and in 1927 he bought a motor hearse. Henry was 70 that year, and came home in September from a trip to Hong Kong.
+"""
+image = "cairns-lake-street-1931.jpg"
+alt = "Lake Street, Cairns, with shops along it"
+caption = "Lake Street in about 1931. State Library of Queensland 145663"
+
+[[after]]
+title = "The last of the band"
+text = """
+Henry died at home in Aplin Street on 22 December 1937. He was 81, and still chairman of the board. He had seventeen grandchildren and two great-grandchildren. He was the last of the original brass band, which had gone on to win championships in Australia and New Zealand.
+
+There had been about 280 people in Cairns a few years before he came. There were about 12,000 at the census of 1933. A good many of them ate at his tables, and a good many were buried by his firm.
+
+The next winter the firm took the full width of the pavilion at the Cairns Show and fitted it out as four rooms: twin beds in honey-coloured walnut, a cocktail cabinet, and a kitchen in pale green and gold.
+
+Chrissie became state president of the Country Women’s Association and was awarded the OBE. There is a Svendsen Street in Cairns, named after Henry. There is also still a Burkin Svendsens Funerals.
+"""
+know = "Is it the same firm?"
+how = "The name must come from somewhere, and its listing says it has served Cairns since the late 1890s. We haven’t traced how it got from the family to the present owners."
+
+[[question]]
+ask = "Do you have anything made in the factory?"
+why = "Look for a label, stamp or pencil mark underneath or inside a drawer. A photograph would do."
+[[question]]
+ask = "Do you have a photograph of Henry, Honoria or Waiwera?"
+why = "We have his shop and his signature, and no picture of either of them."
+[[question]]
+ask = "How did the business leave the family?"
+why = "Eddie was still at the head of it in 1963. After that we lose track."
+[[question]]
+ask = "Did Carl go to the First World War?"
+why = "His name is on a list of Cairns volunteers in January 1916. He was married in December 1917. We haven’t looked for an Army file yet."
+
+[[source]]
+label = "Henry’s obituary, Northern Herald, 25 December 1937, page 9"
+url = "https://trove.nla.gov.au/newspaper/article/150599745"
+[[source]]
+label = "Hjørring in 1825, household 120 (PDF)"
+url = "https://slaegtsbibliotek.dk/911752.pdf#page=24"
+[[source]]
+label = "Hjørring census, 1 February 1880"
+url = "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS21-R71N-R"
+[[source]]
+label = "Scandinavians in colonial Queensland, Queensland Historical Atlas"
+url = "https://qhatlas.com.au/too-remote-too-primitive-and-too-expensive-scandinavian-settlers-colonial-queensland"
+[[source]]
+label = "Cairns and its census figures, Queensland Places"
+url = "https://www.queenslandplaces.com.au/cairns"
+[[source]]
+label = "The shipwreck fund, Cairns Post, 10 June 1886"
+url = "https://trove.nla.gov.au/newspaper/article/39431073"
+[[source]]
+label = "The new shop in Lake Street, Cairns Post, 30 October 1889"
+url = "https://trove.nla.gov.au/newspaper/article/39431663"
+[[source]]
+label = "The sideboard, Cairns Post, 6 August 1890"
+url = "https://trove.nla.gov.au/newspaper/article/39434735"
+[[source]]
+label = "Bernard Donelley’s funeral, Cairns Post, 19 November 1890"
+url = "https://trove.nla.gov.au/newspaper/article/39435856"
+[[source]]
+label = "Hospital tenders, 1890"
+url = "https://trove.nla.gov.au/newspaper/article/39430873"
+[[source]]
+label = "Hospital tenders, 1892"
+url = "https://trove.nla.gov.au/newspaper/article/39440541"
+[[source]]
+label = "Hospital tenders, 1898"
+url = "https://trove.nla.gov.au/newspaper/article/42935627"
+[[source]]
+label = "Hospital tenders, 1899"
+url = "https://trove.nla.gov.au/newspaper/article/42937855"
+[[source]]
+label = "The liquidation, Logan Witness, 21 January 1893"
+url = "https://trove.nla.gov.au/newspaper/article/163895611"
+[[source]]
+label = "The hospital’s tender of February 1893"
+url = "https://trove.nla.gov.au/newspaper/article/39445540"
+[[source]]
+label = "His advertisement, Morning Post, 2 December 1897"
+url = "https://trove.nla.gov.au/newspaper/article/42935148"
+[[source]]
+label = "The man found in the street, Morning Post, 26 August 1902"
+url = "https://trove.nla.gov.au/newspaper/article/42954992"
+[[source]]
+label = "The Government contract, Morning Post, 21 July 1905"
+url = "https://trove.nla.gov.au/newspaper/article/44413284"
+[[source]]
+label = "The smoke concert, Cairns Post, 14 April 1910"
+url = "https://trove.nla.gov.au/newspaper/article/39389782"
+[[source]]
+label = "Back from Denmark, The Telegraph, 5 October 1910"
+url = "https://trove.nla.gov.au/newspaper/article/186541040"
+[[source]]
+label = "Coming home on the Otway, Cairns Post, 19 November 1910"
+url = "https://trove.nla.gov.au/newspaper/article/39871740"
+[[source]]
+label = "Chrissie’s wedding, Cairns Post, 15 April 1912"
+url = "https://trove.nla.gov.au/newspaper/article/39911290"
+[[source]]
+label = "Thyra’s wedding, Cairns Post, 7 November 1918"
+url = "https://trove.nla.gov.au/newspaper/article/40306094"
+[[source]]
+label = "Honoria’s obituary, Cairns Post, 16 April 1923"
+url = "https://trove.nla.gov.au/newspaper/article/40174560"
+[[source]]
+label = "The company, Townsville Daily Bulletin, 13 October 1921"
+url = "https://trove.nla.gov.au/newspaper/article/64064921"
+[[source]]
+label = "Svendsen’s Furniture Factory, Cairns Post, 3 November 1921"
+url = "https://trove.nla.gov.au/newspaper/article/40141888"
+[[source]]
+label = "Carl’s skiff, Cairns Post, 29 August 1922"
+url = "https://trove.nla.gov.au/newspaper/article/40168152"
+[[source]]
+label = "Home from Hong Kong, Cairns Post, 26 September 1927"
+url = "https://trove.nla.gov.au/newspaper/article/40591848"
+[[source]]
+label = "The motor hearse, Cairns Post, 14 December 1927"
+url = "https://trove.nla.gov.au/newspaper/article/40588715"
+[[source]]
+label = "The Cairns Show, Cairns Post, 28 July 1938"
+url = "https://trove.nla.gov.au/newspaper/article/42128942"
+[[source]]
+label = "Svendsen Street, in Jeremy Hodes’s place names"
+url = "https://queenslandhistory.blogspot.com/2011/03/far-north-queensland-place-names-s.html"
+[[source]]
+label = "Chrissie Atherton, in the Atherton family history, page 30 (PDF)"
+url = "https://athoman.com/FamilyResearch/john%20atherton%20family%2022-4-07.pdf"

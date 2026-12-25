@@ -6,7 +6,7 @@ branch = "svendsen"
 standing = "recorded"
 father = "henry-svendsen"
 mother = "honoria-canning"
-text = "Carl was born in September 1893, the year his father’s firm went into liquidation. He married Jane Guthrie, the police sergeant’s daughter, in December 1917. They had four daughters in Cairns, and by 1951 were living at Stratford, a few miles north. He died in 1982, aged 88."
+text = "Carl was born in September 1893, the year his father’s firm went into liquidation. He became a cabinetmaker in the family factory, and in 1922 he and a friend built a racing skiff there. He married Jane Guthrie, the police sergeant’s daughter, in December 1917. They had four daughters in Cairns, and by 1951 were living at Stratford, a few miles north. He died in 1982, aged 88."
 
 [picture]
 image = "cairns-abbott-1925.jpg"
@@ -18,4 +18,4 @@ source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_100508.jpg"
 [evidence]
 question = "Was he born in 1893 or 1894?"
 answer = "His birth entry says 29 September 1893. His death entry says 1894, but it was made 88 years later by someone else. Both name his parents as Henry Marinus Svendsen and Honoria Maria Canning."
-sources = [["His birth entry, 1893", "https://www.familyhistory.bdm.qld.gov.au/details/a39e783e28a2df995d6dd361060f5610df595c97e86e0c3d58fe629ec71da51c"], ["His death entry, 1982", "https://www.familyhistory.bdm.qld.gov.au/details/c405edf87dfa145c09ad450baf7007d3ae7450ad1dbab260c830ac50f4090793"], ["The firm’s liquidation, 1893", "https://trove.nla.gov.au/newspaper/article/163895611"], ["The Svendsens at Stratford, 1951", "https://trove.nla.gov.au/newspaper/article/42684665"]]
+sources = [["His birth entry, 1893", "https://www.familyhistory.bdm.qld.gov.au/details/a39e783e28a2df995d6dd361060f5610df595c97e86e0c3d58fe629ec71da51c"], ["His death entry, 1982", "https://www.familyhistory.bdm.qld.gov.au/details/c405edf87dfa145c09ad450baf7007d3ae7450ad1dbab260c830ac50f4090793"], ["The firm’s liquidation, 1893", "https://trove.nla.gov.au/newspaper/article/163895611"], ["The skiff, 1922", "https://trove.nla.gov.au/newspaper/article/40168152"], ["The Svendsens at Stratford, 1951", "https://trove.nla.gov.au/newspaper/article/42684665"]]

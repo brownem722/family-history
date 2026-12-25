@@ -536,6 +536,14 @@ body.shop{--rose:#b4304a;--bottle:#1f4a43;background:#fbf3e4;color:#2b2320;font-
 .shop .after{background:none}.shop .after h2{font-size:clamp(1.9rem,4vw,3.3rem);line-height:1.05;font-stretch:100%;color:var(--bottle)}.shop .after figcaption{color:#6a5a50}.shop .after img{border:1px solid #d9c6a6;max-height:36rem;object-fit:contain;background:#fffaf0}.shop .after .plain{margin-inline:0;border-left:3px solid var(--rose);padding-left:clamp(1rem,3vw,2rem)}
 .shop .ask{background:var(--bottle);color:#fbf3e4}.shop .ask :is(h2,h3){color:#fbf3e4}.shop .ask li{border-color:#e5a7b2}.shop .ask a{color:inherit;text-decoration-color:#e5a7b2}.shop .sources p{color:#6a5a50}
 .lead.shop{background:#1f4a43;color:#fbf3e4;border-top:clamp(14px,2vw,22px) solid;border-image:repeating-linear-gradient(90deg,#b4304a 0 18px,#fffaf0 18px 36px) 22}.lead.shop .who{color:#f0b9c2}.lead.shop h3{font:700 clamp(1.8rem,3.1vw,2.9rem)/1.02 "Old Standard TT",serif;color:#fbf3e4}.lead.shop img{filter:none;object-position:50% 50%}.lead.shop .go{border-color:#f0b9c2}.lead.shop:hover .go{background:#f0b9c2;color:#1f4a43}
+/* Estd A.D. 1884: a cedar shopfront with a tall gable, brass lettering, wood shavings below */
+body.workshop{--cedar:#6b2d1a;--brass:#e2b45c;background:#f4ead9;color:#2a1c14;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.workshop a{text-decoration-color:#a8642c}.workshop :focus-visible{outline-color:#a8642c}
+.workshop :is(h1,h2,h3){font-family:"Old Standard TT","Libre Caslon Display",serif;font-weight:700;color:var(--cedar)}
+.gable{background:repeating-linear-gradient(0deg,#0000 0 2.1rem,#0003 2.1rem 2.2rem),var(--cedar);color:#fbeed6;padding:clamp(7rem,17vw,14rem) clamp(1rem,5vw,5rem) clamp(2.5rem,6vw,5rem);text-align:center;clip-path:polygon(0 38%,12% 38%,50% 0,88% 38%,100% 38%,100% 100%,0 100%)}
+.gable h1{color:var(--brass);font-size:clamp(2.8rem,9vw,7.5rem);line-height:.95}.gable p{max-width:38rem;font-size:1.25rem;margin:1.3rem auto 0}.gable p+p{font-size:1.05rem}.gable a{color:inherit;text-decoration-color:var(--brass)}
+.workshop .after{background:none}.workshop .after h2{font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.02}.workshop .after figcaption{color:#6d5747}.workshop .after .plain{margin-inline:0;border-left:3px solid #a8642c;padding-left:clamp(1rem,3vw,2rem)}
+.workshop .ask{background:var(--cedar);color:#fbeed6}.workshop .ask :is(h2,h3){color:#fbeed6}.workshop .ask li{border-color:var(--brass)}.workshop .ask a{color:inherit;text-decoration-color:var(--brass)}.workshop .sources p{color:#6d5747}
+.lead.workshop{background:#6b2d1a;color:#fbeed6}.lead.workshop .who{color:#e2b45c}.lead.workshop h3{font:700 clamp(1.8rem,3.1vw,2.9rem)/1.02 "Old Standard TT",serif;color:#fbeed6}.lead.workshop .go{border-color:#e2b45c}.lead.workshop:hover .go{background:#e2b45c;color:#6b2d1a}
 /* Another Wallsend: pale rock above, a coal seam, lamplight below */
 body.pit{--lamp:#f3b544;background:#1b1a1d;color:#e9e4da;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.pit a{text-decoration-color:var(--lamp)}.pit :focus-visible{outline-color:var(--lamp)}
 .pit :is(h1,h2,h3){font-family:Archivo,sans-serif;font-weight:800;font-stretch:72%}
@@ -628,14 +636,14 @@ body.atlas{--sea:#cfe4ee;--pinkland:#f2b8b2;--navy:#12303f;background:#fff;color
 @media print{
 @page{margin:1.5cm}
 .top,.skip,.stage,.stage-bar,.field-sheet,.mapsheet,.replay,.step-pager,.yr-dial,.yr-filter,.yr-jumps,.lookup,#all,.open,.close,.door,.lightbox,.foot .onward,.ask a[href^="mailto:"],.side-note{display:none!important}
-html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.treeline,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
+html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.gable,.treeline,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
 body{font-size:11pt!important;line-height:1.45!important}
 h1,h2,h3,.who,.unit,.tag,.mark,.tell .when,.lives .when,.tunnel .form .date{color:#111!important}
 a{color:#111!important;text-decoration:underline!important}
 figcaption,.cap,.sources p,.from,.ed{color:#444!important}
 .opening,.plan .head,.album,.notice,.index,.bar,.house,.helmet,.fell,.visit,.ward,.yr-when{display:block!important;min-height:0!important;padding:0 0 1.2rem!important;margin:0!important}
 .opening img,.helmet img,.album img,.notice img,.wide img,.beam,.vault{max-height:9cm!important;width:auto!important;margin:0 0 .8rem!important;box-shadow:none!important;border:0!important;border-radius:0!important;clip-path:none!important}
-.seam{clip-path:none!important;padding:0 0 1rem!important}
+.seam,.gable{clip-path:none!important;padding:0 0 1rem!important}
 .awning::before,.band,.heads,.strands .lanes{display:none!important}
 .steps{margin:0!important;padding:0!important;pointer-events:auto!important}
 .step{min-height:0!important;padding:0!important;margin:0 0 1rem!important;break-inside:avoid}

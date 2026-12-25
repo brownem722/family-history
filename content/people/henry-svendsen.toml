@@ -6,7 +6,7 @@ branch = "svendsen"
 standing = "recorded"
 father = "jens-svendsen"
 mother = "kirstine-molsen"
-text = "Henry was already a journeyman cabinetmaker in Hjørring at 23. He landed at Maryborough in January 1883. In Cairns his firm made a cedar sideboard with a plate-glass back for the Railway Hotel. The same year, 1890, the partners had the hospital contract for funerals at £3 10s each. He also played in the Citizens’ Brass Band."
+text = "Henry was already a journeyman cabinetmaker in Hjørring at 23. He landed at Maryborough in January 1883. In Cairns his firm made a cedar sideboard with a plate-glass back for the Railway Hotel. The same year, 1890, the partners had the hospital contract for funerals at £3 10s each. He also played in the Citizens’ Brass Band. The firm failed in 1893 and he carried on alone. In 1910 he went back to Denmark for a visit, and in 1921 he made the business a family company. The whole story is in Estd A.D. 1884."
 
 [picture]
 image = "lawsen-svendsen.jpg"
@@ -18,4 +18,4 @@ source = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_102224_Shop_of_L
 [evidence]
 question = "Why does the Danish register call him Henrik?"
 answer = "Henrik Marinus Svendsen was born on 18 October 1856. In Cairns he signed his naturalisation papers as Henry, a Danish cabinetmaker aged 29. He took the oath in April 1886 and asked for another copy in 1907 after losing the first."
-sources = [["Henrik’s baptism, entry 41", "https://www.familysearch.org/ark:/61903/3:1:3QS7-894W-H4H1"], ["Hjørring census, 1 February 1880", "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS21-R71N-R"], ["Queensland naturalisation papers, pp. 53–54", "https://www.archivessearch.qld.gov.au/items/ITM882268"], ["The sideboard, Cairns Post", "https://trove.nla.gov.au/newspaper/article/39434735"], ["The hospital contract, Cairns Post", "https://trove.nla.gov.au/newspaper/article/39430873"], ["Henry’s obituary, Northern Herald", "https://trove.nla.gov.au/newspaper/article/150599745"]]
+sources = [["Henrik’s baptism, entry 41", "https://www.familysearch.org/ark:/61903/3:1:3QS7-894W-H4H1"], ["Hjørring census, 1 February 1880", "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS21-R71N-R"], ["Queensland naturalisation papers, pp. 53–54", "https://www.archivessearch.qld.gov.au/items/ITM882268"], ["The sideboard, Cairns Post", "https://trove.nla.gov.au/newspaper/article/39434735"], ["The hospital contract, Cairns Post", "https://trove.nla.gov.au/newspaper/article/39430873"], ["The visit to Denmark, 1910", "https://trove.nla.gov.au/newspaper/article/186541040"], ["The company, 1921", "https://trove.nla.gov.au/newspaper/article/64064921"], ["Henry’s obituary, Northern Herald", "https://trove.nla.gov.au/newspaper/article/150599745"]]
