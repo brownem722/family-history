@@ -172,7 +172,7 @@ if (stage) {
     const plate = $('.milne', stage), u = plate.viewBox.baseVal.width / stage.clientWidth;
     const events = $$('.layer.on [data-start]', plate).map(el => {
       const ink = $('.ink', el);
-      return { el, ink, paths: $$('path:not(.point)', el), point: $('.point', el),
+      return { el, ink, paths: $$('path:not(.point)', el), points: $$('.point', el),
         len: ink?.getTotalLength(), start: +el.dataset.start, duration: +el.dataset.duration || 920 };
     });
     const caption = $('.action-caption', sheet);
@@ -186,17 +186,17 @@ if (stage) {
         caption.classList.toggle('opposing', !!cue?.el.classList.contains('enemy'));
       }
       let more = false;
-      for (const {el, ink, paths, point, len, start, duration} of events) {
+      for (const {el, ink, paths, points, len, start, duration} of events) {
         const t = still ? 1 : Math.max(0, Math.min(1, (time - begin - start) / duration));
         more ||= t < 1;
         el.classList.toggle('playing', t > 0);
         if (!t || !ink) continue;
         const distance = len * t * (2 - t);
-        const size = Math.min(u, len / 4, distance / 15) * (el.classList.contains('minor') ? .8 : 1);
+        const size = Math.min(u, distance / 20) * (el.classList.contains('minor') ? .8 : 1);
         const end = ink.getPointAtLength(distance);
         const prev = ink.getPointAtLength(Math.max(0, distance - 5 * size));
         const angle = Math.atan2(end.y - prev.y, end.x - prev.x) * 180 / Math.PI;
-        point.setAttribute('transform', `translate(${end.x} ${end.y}) rotate(${angle}) scale(${size})`);
+        for (const point of points) point.setAttribute('transform', `translate(${end.x} ${end.y}) rotate(${angle}) scale(${size})`);
         for (const line of paths) line.setAttribute('stroke-dasharray', Math.max(0, distance - 12 * size) + ' ' + (len + 1));
       }
       if (more) actionFrame = requestAnimationFrame(draw);

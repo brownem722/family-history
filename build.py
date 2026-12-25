@@ -218,9 +218,12 @@ def facing(P, enemy):
     """+1 or -1: which side of the line the enemy is on."""
     a, b = min(zip(P, P[1:]), key=lambda s: math.dist(((s[0][0] + s[1][0]) / 2, (s[0][1] + s[1][1]) / 2), enemy))
     return 1 if (b[0] - a[0]) * (enemy[1] - a[1]) - (b[1] - a[1]) * (enemy[0] - a[0]) > 0 else -1
+# All travelling points use the same 20 by 18 silhouette, with the tip at the origin.
+ARROW_POINT = 'M0 0L-20 -9L-15 0L-20 9Z'
+
 def rider(P, side, when=''):
     """An arrowhead that travels along the line as it is drawn, and stops at the end."""
-    return f'<g class="rider" style="offset-path:path(&quot;{d_of(P)}&quot;){when}"><path class="px tip {side}" d="M6 0L-14 -9L-9 0L-14 9Z"/></g>'
+    return f'<g class="rider" style="offset-path:path(&quot;{d_of(P)}&quot;){when}"><g class="px"><path class="tip {side}" transform="translate(6 0)" d="{ARROW_POINT}"/></g></g>'
 def d_of(P): return 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in P)
 def revealed(P, width, when, inner):
     revealed.n = getattr(revealed, 'n', 0) + 1; xs, ys = [p[0] for p in P], [p[1] for p in P]; m = width * 2
@@ -255,11 +258,20 @@ def roadwork(P): return f'<path class="roadwork" d="{d_of(smooth(P))}"/><path cl
 P = milne['places']
 def label(k, text, dx=0, dy=0, cls='', anchor='start'):
     x, y = P[k]; return f'<text class="{cls}" x="{x + dx}" y="{y + dy}" text-anchor="{anchor}">{text}</text>'
+def from_front(front, fraction, curve):
+    """Start between the teeth on the same smoothed line used by teeth()."""
+    line = smooth(front)
+    total = length(line)
+    if not total or not 0 <= fraction <= 1:
+        raise ValueError('Movement must start on a non-empty front')
+    x, y, *_ = along(line, total, total * fraction)[0]
+    return f'M{x:.1f} {y:.1f}{curve}'
+
 def movement(side, path, start=0, duration=2100, style='', caption=''):
     """Milne Bay only. The ink, its pale edge and the moving point share one centreline."""
     return (f'<g class="move {side} {style}" data-start="{start}" data-duration="{duration}" data-caption="{caption}">'
-            f'<path class="rim" d="{path}"/><path class="ink" d="{path}"/>'
-            '<path class="point" d="M0 0L-20 -10L-16 0L-20 10Z"/></g>')
+            f'<path class="rim" d="{path}"/><path class="point edge" d="{ARROW_POINT}"/>'
+            f'<path class="ink" d="{path}"/><path class="point" d="{ARROW_POINT}"/></g>')
 
 def battle_marks(l, xy=lambda p: p):
     """Shared Gallipoli and Milne Bay fire symbols in plate coordinates."""
@@ -281,6 +293,7 @@ def combat(marks, delay, caption='', side='enemy'):
 
 # Schematic routes. The modern track bends inland between KB Mission and the creek.
 # Keep the advance inland of the beach and the two flanking movements distinct.
+motieau_front = [(2358,959),(2397,915)]
 layers = {
  'ships': ''.join(f'<g transform="translate({x} {y})"><path class="px vessel" d="M-14 0H14L9 5H-10Z M-6 0V-4H5V0 M-2 -4V-8H1V-4"/></g>'
                   for x,y in [(3480,1530),(3680,1550),(3570,1640),(3760,1660)])
@@ -296,11 +309,11 @@ layers = {
            + combat({'kind':'fire','shots':5,'from':[(2637,925),(2637,972)],'to':[(2605,932),(2606,963)]}, 1100)
            + label('mission','Advance · 800 yards',34,-58,'own','middle'),
  'japline': teeth([(2637,925),(2637,972)],.62,'enemy',(2540,972)),
- 'line': teeth([(2358,959),(2397,915)],.54,'own',(2454,974))
+ 'line': teeth(motieau_front,.54,'own',(2454,974))
          + '<path class="leader" d="M2354 952L2323 969V989H2354"/>'
          + label('motieau','61st Battalion',-10,41,'own','middle'),
- 'forward': movement('own','M2397 926C2430 943 2478 1019 2510 981S2525 968 2531 962',600,2200,caption='Two platoons move forward')
-            + movement('enemy','M2573 949Q2556 947 2541 958',0,1200,'minor','Japanese attack'),
+ 'forward': movement('own',from_front(motieau_front, .75, 'C2426 961 2471 1019 2507 983Q2519 970 2531 962'),600,2200,caption='Two platoons move forward')
+            + movement('enemy','M2583 946Q2560 944 2541 958',0,1200,caption='Japanese attack'),
  'flame': combat({'kind':'fire','shots':4,'from':[(2550,937),(2552,966)],'to':[(2520,938),(2525,966)]}, 1350)
           + combat({'kind':'shells','points':[(2536,961)]}, 2750, 'Grenades at the mission fence', 'own'),
  'mortar': combat({'kind':'shells','points':[(2350,932),(2371,912),(2363,920),(2389,941)]}, 0, 'Mortar fire near the creek'),

@@ -208,7 +208,8 @@ body.war{--land:#2b4132;--coast:#7c9a7c;--contour:#3d5943;--own:#f3ecd2;--enemy:
 .milne .move .ink{stroke:currentColor;stroke-width:calc(7px*var(--u))}
 .milne .minor .rim{stroke-width:calc(7px*var(--u))}
 .milne .minor .ink{stroke-width:calc(4px*var(--u))}
-.milne .move .point,.milne .vessel{fill:currentColor;stroke:#fff9e8;stroke-width:1.5;stroke-linejoin:round}
+.milne .move .point{fill:currentColor}
+.milne .move .edge,.milne .vessel{fill:currentColor;stroke:#fff9e8;stroke-width:2;stroke-linejoin:round}
 .milne .vessel{color:var(--jap)}
 .milne .zone{fill:none;stroke-width:11;stroke-dasharray:3 2;opacity:.7}
 .milne .combat{visibility:hidden;--halo:#fff4c8;--label:#6a3114;--burst:#cc4619}
