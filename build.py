@@ -374,7 +374,7 @@ for n, s in stories.items():
             if l != 'base' and l not in known: sys.exit(f'{n}: unknown map layer {l}')
         if x['view'] not in V['views']: sys.exit(f'{n}: unknown view {x["view"]}')
         img = f'<figure><a href="static/img/{x["image"]}"><img src="static/img/{x["image"]}" alt="{e(x["alt"])}" loading="lazy"></a><figcaption>{e(x["credit"])}</figcaption></figure>' if x.get('image') else ''
-        if s['look'].split()[0] in ('tunnel', 'snake', 'lantern', 'serge'): top = f'<p class="date"><span>Date</span>{e(x["date"])}</p><p><span>Place</span>{e(x["place"])}</p>'
+        if s['look'].split()[0] in ('tunnel', 'snake', 'lantern', 'serge', 'dispensary'): top = f'<p class="date"><span>Date</span>{e(x["date"])}</p><p><span>Place</span>{e(x["place"])}</p>'
         else: top = f'<p>{e(x.get("unit", "61 Aust. Inf. Bn."))}</p><p class="date"><span>Date</span>{e(x.get("date", "1942"))}</p>' + (f'<p class="time"><span>Time</span>{e(x["time"])}</p>' if x.get('time') else '')
         stamp = ''
         if s.get('milne') and x['view'] != 'coral':
@@ -406,7 +406,7 @@ for n, s in stories.items():
     other = next((x for x in cards[k + 1:] + cards[:k] if not side or x.get('side', side) == side), None)
     onward = f'<p class="onward">Next story: <a href="{other["file"]}.html">{e(other["title"])}</a></p>' if other else ''
     page(n + '.html', s['template'] + '.html', f'{s["title"]} · {(site["side"][side] if side else site)["title"]}', s['standfirst'], s['look'], side, entry[n]['image'], heading=e(s['title']), standfirst=e(s['standfirst']), map=svg,
-         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], route=' <span aria-hidden="true">›</span> '.join(f'<a href="tree.html#{j}">{e(everyone[j]["name"])}</a>' for j in route(s['person'])) if s.get('person') in everyone else '', **wounds(s), **whereabouts(s), **{'note_' + x['id']: know(x) for x in s.get('note', [])})
+         views=json.dumps(V), steps=steps, rows=rows, strands=strands, onward=onward, after=after, sources=src, questions=questions(s['question']), person=s['person'], **{f'hero_{k}': e(v) for k, v in s.get('hero', {}).items()}, route=' <span aria-hidden="true">›</span> '.join(f'<a href="tree.html#{j}">{e(everyone[j]["name"])}</a>' for j in route(s['person'])) if s.get('person') in everyone else '', **wounds(s), **whereabouts(s), **{'note_' + x['id']: know(x) for x in s.get('note', [])})
 
 # ---------- transcripts ----------
 def inline(t):

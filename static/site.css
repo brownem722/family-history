@@ -568,6 +568,18 @@ body.pit{--lamp:#f3b544;background:#1b1a1d;color:#e9e4da;font-family:"Source Ser
 .pit .after{background:none}.pit .after h2{font-size:clamp(2rem,4.6vw,3.8rem);line-height:.95;color:var(--lamp)}.pit .after figcaption{color:#b3aa9b}.pit .after .plain{margin-inline:0;border-left:3px solid var(--lamp);padding-left:clamp(1rem,3vw,2rem)}
 .pit .ask{background:#cdbf9f;color:#26211a}.pit .ask li{border-color:#26211a}.pit .ask a{color:inherit;text-decoration-color:#26211a}.pit .sources p{color:#b3aa9b}
 .lead.pit{background:#1b1a1d;color:#e9e4da}.lead.pit .who{color:#f3b544}.lead.pit h3{font-weight:800;font-stretch:72%}.lead.pit .go{border-color:#f3b544}.lead.pit:hover .go{background:#f3b544;color:#1b1a1d}
+/* Popular pharmaceutist: poison-bottle blue and a dispensing label */
+body.dispensary{--blue:#20308c;--red:#b9302a;--land:#f1ead6;--coast:#8d93b8;--river:#9db4d8;--label:#1a2258;--halo:#fbf8ee;--waterlabel:#5866a0;--own:#b9302a;--sheet:#c5d0ea;background:#f4f3ee;color:#1c2036;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}
+.dispensary :is(h1,h2,h3){font-family:"Old Standard TT","Libre Caslon Text",serif;font-weight:700;line-height:1.04}.dispensary a{text-decoration-color:var(--red)}.dispensary :focus-visible{outline-color:var(--red)}
+.splash{background:var(--blue);color:#f7f5ec;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:92vh;min-height:92svh}.splash figure{margin:0;position:relative;min-height:100%}.splash img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.splash>div{align-self:end;padding:clamp(2rem,5vw,5rem) clamp(1rem,4vw,4.5rem)}.splash h1{font-size:clamp(2.6rem,5.6vw,6rem);line-height:.98;letter-spacing:-.02em;margin-bottom:.5em;overflow-wrap:normal}.splash p{max-width:36rem;font-size:1.2rem}.splash p+p{font-size:1.05rem;margin-top:1.1rem}.splash .cap{font:400 .88rem/1.5 Archivo,sans-serif}.splash a{color:inherit}
+.moves{padding:clamp(3rem,6vw,6rem) clamp(1rem,5vw,5rem)}.moves h2{font-size:clamp(2rem,4.4vw,3.8rem);color:var(--blue);margin-bottom:.5em}.moves p{max-width:40rem}
+.dispensary .stage{background:var(--sheet)}.dispensary .plate text{font-size:15px}.dispensary .plate circle{fill:var(--red);stroke:#fff;stroke-width:1.5}.dispensary .form{background:#fffef8;color:#1c2036;border:2px solid var(--blue);border-top:0;box-shadow:0 10px 30px #20308c2e}.dispensary .form header{grid-template-columns:1fr auto;background:var(--blue);color:#f7f5ec;border:0;margin:0 -1.3rem .9rem;padding:.5rem 1.3rem}.dispensary .form header p{font-size:1rem;font-weight:600;border:0;padding:0;margin:0}.dispensary .form header span{display:none}.dispensary .form h2{font-size:1.8rem;margin-bottom:.4em}.dispensary .form>p{font-size:1.05rem}
+.dispensary .after{background:none}.dispensary :is(.after,.sources) h2{color:var(--blue);font-size:clamp(1.8rem,3.6vw,3rem)}.dispensary .after figcaption,.dispensary .sources p{color:#555a72}.dispensary .after .plain{margin-inline:0;border-left:3px solid var(--red);padding-left:clamp(1rem,3vw,2rem)}
+.dispensary .ask{background:var(--blue);color:#f7f5ec}.dispensary .ask li{border-color:#f0a59f}.dispensary .ask a{color:inherit;text-decoration-color:#f0a59f}
+.lead.dispensary{background:#20308c;color:#f7f5ec}.lead.dispensary .who{color:#ffc9c2}.lead.dispensary h3{font:700 clamp(1.8rem,3.1vw,2.9rem)/1.02 "Old Standard TT",serif}.lead.dispensary img{object-position:50% 35%}.lead.dispensary .go{border-color:#f7f5ec}.lead.dispensary:hover .go{background:#f7f5ec;color:#20308c}
+@media(max-width:800px){.splash{grid-template-columns:minmax(0,1fr);min-height:0}.splash figure{min-height:58vh;min-height:58svh}.splash h1{font-size:clamp(2.3rem,12vw,4.4rem)}}
+
 /* Sixty miners and seven women: verdigris and raw copper, with the route as a lode */
 body.copper{--cu:#a4481f;--verd:#1f6b62;background:#dfe9e2;color:#1d2624;font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem}.copper a{text-decoration-color:var(--cu)}.copper :focus-visible{outline-color:var(--cu)}
 .copper :is(h1,h2,h3){font-family:"Libre Caslon Display","Source Serif 4",serif;font-weight:400}
@@ -667,7 +679,7 @@ body.atlas{--sea:#cfe4ee;--pinkland:#f2b8b2;--navy:#12303f;background:#fff;color
 @media print{
 @page{margin:1.5cm}
 .top,.skip,.stage,.stage-bar,.field-sheet,.mapsheet,.replay,.step-pager,.yr-dial,.yr-filter,.yr-jumps,.lookup,#all,.open,.close,.door,.lightbox,.foot .onward,.kin-draw,.ask a[href^="mailto:"],.side-note{display:none!important}
-html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.gable,.signal,.lifehead,.treeline,.kinband,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
+html,body,.after,.ask,.bar,.helmet,.offices,.bill,.borrowed,.platform,.stone,.lode,.seam,.gable,.signal,.lifehead,.splash,.treeline,.kinband,.voyage-album,.casualties,.programme,.form,.wide,.vault,.inside,.watchhouse,.yr-news,.filehead,.typed{background:#fff!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}
 body{font-size:11pt!important;line-height:1.45!important}
 h1,h2,h3,.who,.unit,.tag,.mark,.tell .when,.lives .when,.tunnel .form .date{color:#111!important}
 a{color:#111!important;text-decoration:underline!important}

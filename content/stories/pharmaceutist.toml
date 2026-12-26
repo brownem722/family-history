@@ -1,8 +1,263 @@
 title = "Popular pharmaceutist"
 standfirst = "Nancy Svendsen left school with seven As, trained as a pharmacist in Brisbane during the war, and then married a bank manager who was moved from town to town. Her family remembers her running pharmacies in the places they went."
 person = "nancy-svendsen"
-template = "life"
-look = "life"
+template = "dispensary"
+look = "dispensary"
+
+# The big picture at the top. When a photograph of Nancy arrives, save it in static/img/ and change these three lines (and image and alt for this story in site.toml).
+[hero]
+image = "bank-and-chemist-1952.jpg"
+alt = "A chemist’s shop next door to a bank on a Brisbane street corner"
+caption = "His trade and hers: the National Bank of Australasia next door to L. S. Irwin’s chemist shop, Clarence Corner, Woolloongabba, about 1952. This isn’t known to be a shop where Nancy worked. It’s here until we have a photograph of her. State Library of Queensland 54380"
+
+[views]
+north = ["queensland", 144.4, -20.0, 148.0, -16.2]
+state = ["queensland", 142.0, -29.0, 154.4, -15.6]
+south = ["queensland", 149.2, -28.4, 154.0, -24.2]
+west = ["queensland", 142.4, -28.6, 154.2, -20.6]
+
+[[layer]]
+id = "base"
+plate = "queensland"
+kind = "names"
+names = [["Cairns", 145.775, -16.92, "dot", 10, -4]]
+[[layer]]
+id = "cairnsring"
+plate = "queensland"
+kind = "ring"
+at = [145.775, -16.92]
+[[layer]]
+id = "base"
+plate = "queensland"
+kind = "names"
+names = [["Brisbane", 153.025, -27.47, "dot", -10, 16]]
+[[layer]]
+id = "brisbanering"
+plate = "queensland"
+kind = "ring"
+at = [153.025, -27.47]
+[[layer]]
+id = "monto"
+plate = "queensland"
+kind = "names"
+names = [["Monto", 151.12, -24.865, "dot", 10, 5]]
+[[layer]]
+id = "montoring"
+plate = "queensland"
+kind = "ring"
+at = [151.12, -24.865]
+[[layer]]
+id = "longreach"
+plate = "queensland"
+kind = "names"
+names = [["Longreach", 144.25, -23.44, "dot", 10, 5]]
+[[layer]]
+id = "longreachring"
+plate = "queensland"
+kind = "ring"
+at = [144.25, -23.44]
+[[layer]]
+id = "mareeba"
+plate = "queensland"
+kind = "names"
+names = [["Mareeba", 145.42, -16.99, "dot", -10, -6]]
+[[layer]]
+id = "mareebaring"
+plate = "queensland"
+kind = "ring"
+at = [145.42, -16.99]
+[[layer]]
+id = "ayr"
+plate = "queensland"
+kind = "names"
+names = [["Ayr", 147.4, -19.575, "dot", 10, 5]]
+[[layer]]
+id = "ayrring"
+plate = "queensland"
+kind = "ring"
+at = [147.4, -19.575]
+[[layer]]
+id = "dimbulah"
+plate = "queensland"
+kind = "names"
+names = [["Dimbulah", 145.11, -17.15, "dot", -10, 12]]
+[[layer]]
+id = "dimbulahring"
+plate = "queensland"
+kind = "ring"
+at = [145.11, -17.15]
+[[layer]]
+id = "nanango"
+plate = "queensland"
+kind = "names"
+names = [["Nanango", 152.0, -26.67, "dot", -10, 5]]
+[[layer]]
+id = "nanangoring"
+plate = "queensland"
+kind = "ring"
+at = [152.0, -26.67]
+[[layer]]
+id = "gordonvale"
+plate = "queensland"
+kind = "names"
+names = [["Gordonvale", 145.78, -17.09, "dot", 10, 14]]
+[[layer]]
+id = "gordonvalering"
+plate = "queensland"
+kind = "ring"
+at = [145.78, -17.09]
+[[layer]]
+id = "tully"
+plate = "queensland"
+kind = "names"
+names = [["Tully", 145.925, -17.935, "dot", 10, 6]]
+[[layer]]
+id = "tullyring"
+plate = "queensland"
+kind = "ring"
+at = [145.925, -17.935]
+[[layer]]
+id = "school"
+plate = "queensland"
+kind = "route"
+points = [[145.775, -16.92], [146.0, -18.0], [146.75, -19.35], [149.0, -21.3], [150.4, -23.4], [152.2, -25.1], [153.025, -27.47]]
+[[layer]]
+id = "home"
+plate = "queensland"
+kind = "route"
+points = [[153.025, -27.47], [153.5, -25.0], [151.4, -21.8], [147.6, -18.2], [145.775, -16.92]]
+[[layer]]
+id = "honeymoon"
+plate = "queensland"
+kind = "route"
+points = [[145.775, -16.92], [146.0, -18.0], [146.75, -19.35], [149.0, -21.3], [150.4, -23.4], [152.2, -25.1], [153.025, -27.47]]
+[[layer]]
+id = "longreach1"
+plate = "queensland"
+kind = "route"
+points = [[153.025, -27.47], [150.6, -25.6], [147.4, -23.9], [144.25, -23.44]]
+[[layer]]
+id = "fromlongreach"
+plate = "queensland"
+kind = "route"
+points = [[144.25, -23.44], [147.2, -26.0], [150.2, -27.2], [153.025, -27.47]]
+[[layer]]
+id = "tobacco"
+plate = "queensland"
+kind = "route"
+points = [[153.025, -27.47], [151.0, -26.0], [148.5, -23.6], [146.4, -20.2], [145.42, -16.99]]
+[[layer]]
+id = "toayr"
+plate = "queensland"
+kind = "route"
+doubt = true
+points = [[145.42, -16.99], [145.9, -18.3], [147.4, -19.575]]
+[[layer]]
+id = "todimbulah"
+plate = "queensland"
+kind = "route"
+doubt = true
+points = [[147.4, -19.575], [145.7, -18.7], [145.11, -17.15]]
+[[layer]]
+id = "tonanango"
+plate = "queensland"
+kind = "route"
+points = [[145.11, -17.15], [146.2, -20.4], [148.9, -23.9], [152.0, -26.67]]
+[[layer]]
+id = "togordonvale"
+plate = "queensland"
+kind = "route"
+doubt = true
+points = [[152.0, -26.67], [151.3, -24.2], [148.6, -20.9], [146.4, -18.6], [145.78, -17.09]]
+[[layer]]
+id = "totully"
+plate = "queensland"
+kind = "route"
+doubt = true
+points = [[145.78, -17.09], [145.98, -17.5], [145.925, -17.935]]
+[[layer]]
+id = "last"
+plate = "queensland"
+kind = "route"
+doubt = true
+points = [[145.925, -17.935], [147.2, -18.9], [150.2, -21.4], [153.0, -24.3], [153.025, -27.47]]
+[[step]]
+date = "1925"
+place = "Cairns"
+view = "north"
+show = ["cairnsring"]
+title = "Where she started"
+text = "Nancy was born in Cairns on 23 October 1925 and grew up in Grafton Street, in a family that made the town’s furniture. Brisbane was the best part of two days away by train."
+[[step]]
+date = "By 1940"
+place = "Brisbane"
+view = "state"
+show = ["school", "brisbanering"]
+title = "Sent away to school"
+text = "She went to All Hallows’ Convent in Brisbane, about 1,700 kilometres down the coast. She sat her Junior examination there at the end of 1940, when she was fifteen."
+[[step]]
+date = "By January 1945"
+place = "Brisbane"
+view = "south"
+show = ["brisbanering"]
+title = "The pharmacy student"
+text = "She trained in Brisbane during the war. The Cairns Post noticed when she came home for a holiday, and in December 1945 and December 1946 she did it by plane."
+[[step]]
+date = "1948 to 1950"
+place = "Cairns"
+view = "state"
+show = ["home", "cairnsring"]
+title = "Home, with a profession"
+text = "By August 1948 she was back in Cairns and playing golf. By 1950 she was the “popular pharmaceutist”. That December she married John Browne, who worked for the National Bank."
+[[step]]
+date = "January 1951"
+place = "Longreach"
+view = "west"
+show = ["honeymoon", "longreach1", "longreach", "monto", "longreachring"]
+title = "Longreach"
+text = "They honeymooned in Brisbane and went on to Longreach. The bank had moved John there from Monto. It was sheep country, a long way from the sea."
+[[step]]
+date = "By November 1952"
+place = "Brisbane"
+view = "west"
+show = ["longreach", "fromlongreach", "brisbanering"]
+title = "Back to Brisbane"
+text = "Nancy’s mother spent several weeks with them in Brisbane that spring. They were still there in July 1954. The family remembers them living at New Farm on one of their Brisbane postings."
+[[step]]
+date = "About 1956"
+place = "Mareeba"
+view = "state"
+show = ["tobacco", "mareeba", "mareebaring"]
+title = "Tobacco country"
+text = "John said in 1964 that he had spent eight years in or around the tobacco districts behind Cairns. The family puts Mareeba first. Nancy was an hour or two from her parents again."
+[[step]]
+date = "1950s to 1964"
+place = "Ayr and Dimbulah"
+view = "north"
+show = ["mareeba", "toayr", "ayr", "todimbulah", "dimbulah", "dimbulahring"]
+title = "Ayr, then Dimbulah"
+text = "The family remembers Ayr, in the sugar country, between the two tobacco towns. The newspapers have John at the Dimbulah bank in August 1960, when he was made a Justice of the Peace."
+[[step]]
+date = "April 1964"
+place = "Nanango"
+view = "state"
+show = ["dimbulah", "tonanango", "nanango", "nanangoring"]
+title = "Nanango"
+text = "John took over the Nanango branch and came down ahead with their eldest son. Nancy followed with the other three. They lived in Drayton Street and stayed for more than two years."
+[[step]]
+date = "After 1966"
+place = "Gordonvale and Tully"
+view = "north"
+show = ["togordonvale", "gordonvale", "totully", "tully", "tullyring"]
+title = "North again"
+text = "Next came two sugar towns south of Cairns, Gordonvale and then Tully. The newspapers that are online stop in the 1960s, so this part comes from the family."
+[[step]]
+date = "Later"
+place = "Brisbane"
+view = "state"
+show = ["tully", "last", "school", "home", "longreach1", "fromlongreach", "tobacco", "tonanango", "longreach", "mareeba", "ayr", "dimbulah", "nanango", "gordonvale", "brisbanering"]
+title = "All of it"
+text = "The last posting was Brisbane. As a married woman Nancy had set up house nine times in eight towns. Somewhere along these lines are the pharmacies she ran, and we’d love to put them on the map."
 
 [[after]]
 title = "Seven As"
@@ -81,9 +336,7 @@ At Longreach John became secretary of the golf club. Mrs J. Browne won the final
 
 In 1964 he became manager at Nanango. They came with four sons. Within five months Nancy was treasurer of the Country Women’s Association branch. She presented a “very comprehensive” financial report in a brown wool suit and a dusty pink hat, and they elected her again the next year. She had got an A for bookkeeping. She also bowled, judged the talent quest at the Rose Festival, and made the cake for a youth club’s birthday.
 """
-ledger_title = "The postings"
-ledger = [["to 1951", "Monto (John)"], ["1951", "Longreach"], ["1952", "Brisbane"], ["about 1956", "Mareeba, Ayr, Dimbulah"], ["1964", "Nanango"], ["after 1966", "Gordonvale, Tully, Brisbane"]]
-know = "Which of these are certain?"
+know = "Which of the postings are certain?"
 how = "The papers put John at Monto and then Longreach in January 1951, at Dimbulah in August 1960, and at Nanango from about the end of April 1964 until at least September 1966. The couple were in Brisbane in November 1952 and July 1954. In 1964 John said he had spent eight years in or around the tobacco districts. Mareeba, Ayr, Gordonvale, Tully and the last move to Brisbane, and the order, come from the family. We take the Longreach golfer to be Nancy: John was the club secretary, and she had played at Cairns."
 
 [[after]]
@@ -107,8 +360,11 @@ ask = "What did she say about it?"
 why = "Was she ever the only woman in the room? Did she need anybody’s permission? Who looked after the boys when she was in the shop?"
 [[question]]
 ask = "Is there a photograph of her at work, or at school?"
-why = "We have no picture of her on this site yet."
+why = "We’d like to put her at the top of this page."
 
+[[source]]
+label = "Clarence Corner, about 1952, State Library of Queensland"
+url = "https://commons.wikimedia.org/wiki/File:StateLibQld_1_54380_Bank_and_chemist_at_Clarence_Corner,_Woolloongabba,_ca._1952.jpg"
 [[source]]
 label = "Birthday party, Cairns Post, August 1931"
 url = "https://trove.nla.gov.au/newspaper/article/48717358"

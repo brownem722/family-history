@@ -445,6 +445,8 @@ def drawn_plate(name, layers, scale=None):
             out += f'<path class="{"contour five" if k == "contour5" else k}" d="{d[k]}"/>'
     at_lbl = lambda t, x, y, c: f'<g transform="translate({x} {y})"><text class="px {c}" text-anchor="middle" y="9">{t}</text></g>'
     out += ''.join(at_lbl(*v, 'letter') for v in d.get('letters', [])) + ''.join(at_lbl(*v, 'number') for v in d.get('numbers', []))
+    if name == 'queensland':   # carry the land on west of the plate, so the map can slide out from behind the cards
+        out = out.replace('/>', f'/><path class="land" style="stroke:none" d="M-4000 365H3V{h}H-4000Z"/>', 1)
     ids = sorted(dict.fromkeys(l['id'] for l in layers), key=lambda i: i == 'base')
     return out + ''.join(
         f'<g class="layer{" always" if i == "base" else ""}" data-layer="{i}">'
@@ -541,6 +543,6 @@ def build_stage(s, milne=None):
         'sizes': {n: z for n, (z, _) in plates.items()},
         'open': [n for n in plates if n != 'milne' and plate(n).get('open')],
         'sheets': {n: SHEETS[n] for n in plates if n in SHEETS},
-        'inland': [n for n in plates if n != 'milne' and (n == 'channel' or not plate(n).get('land'))],
+        'inland': [n for n in plates if n != 'milne' and (n in ('channel', 'queensland') or not plate(n).get('land'))],
     }
     return svg, cfg, known

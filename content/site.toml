@@ -325,9 +325,9 @@ side = "browne"
 title = "Popular pharmaceutist"
 who = "Nancy Svendsen, born Cairns, 1925"
 text = "She trained as a pharmacist in wartime Brisbane, then kept her profession through marriage, four sons and a string of country towns."
-go = "Read about Nancy"
-image = "technical-college-chemistry-1915.jpg"
-alt = "Students at benches in a chemistry laboratory in Brisbane"
+go = "Follow Nancy"
+image = "bank-and-chemist-1952.jpg"
+alt = "A chemist’s shop next door to the National Bank in Brisbane in about 1952"
 
 [[story]]
 file = "seven-women"
