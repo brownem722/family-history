@@ -120,7 +120,8 @@ at = [145.925, -17.935]
 id = "school"
 plate = "queensland"
 kind = "route"
-points = [[145.775, -16.92], [146.0, -18.0], [146.75, -19.35], [149.0, -21.3], [150.4, -23.4], [152.2, -25.1], [153.025, -27.47]]
+takes = 4
+points = [[145.775, -16.92], [146.25, -17.4], [147.0, -18.7], [148.9, -19.9], [150.7, -21.7], [151.9, -23.3], [153.5, -24.6], [153.65, -26.3], [153.35, -27.1], [153.025, -27.47]]
 [[layer]]
 id = "home"
 plate = "queensland"
@@ -187,14 +188,14 @@ place = "Cairns"
 view = "north"
 show = ["cairnsring"]
 title = "Where she started"
-text = "Nancy was born in Cairns on 23 October 1925 and grew up in Grafton Street, in a family that made the town’s furniture. Brisbane was the best part of two days away by train."
+text = "Nancy was born in Cairns on 23 October 1925 and grew up in Grafton Street, in a family that made the town’s furniture. People going south often went by ship."
 [[step]]
 date = "By 1940"
 place = "Brisbane"
 view = "state"
 show = ["school", "brisbanering"]
-title = "Sent away to school"
-text = "She went to All Hallows’ Convent in Brisbane, about 1,700 kilometres down the coast. She sat her Junior examination there at the end of 1940, when she was fifteen."
+title = "By ship to school"
+text = "She went to All Hallows’ Convent in Brisbane, about 1,500 kilometres down the coast. The family remembers that she travelled by ship. She sat her Junior examination there at the end of 1940, when she was fifteen."
 [[step]]
 date = "By January 1945"
 place = "Brisbane"
@@ -266,7 +267,9 @@ Ann Therese Svendsen was born in Cairns on 23 October 1925, and was Nancy or Nan
 
 She first appears in the Cairns Post at five, at a birthday party with Thyra. The next year she was at St Monica’s children’s festival in white crêpe de Chine.
 
-The family could afford to send the girls away to school. Nancy went to All Hallows’ Convent in Brisbane, about 1,700 kilometres by rail from home. In January 1941 the Telegraph printed the results of the Junior public examination, which was taken at about fifteen. Nancy had eight subjects. She got a B in English and an A in everything else: French, German, arithmetic, algebra, geometry, bookkeeping, and shorthand and typing.
+The family could afford to send the girls away to school. Nancy went to All Hallows’ Convent in Brisbane, about 1,500 kilometres down the coast, and the family remembers that she went by ship. She had made a voyage south before she was twelve: in February 1937 the Cairns Post’s list of passengers sailing for Melbourne and the ports on the way has Mr and Mrs C. Svendsen and three Misses Svendsen, one of them Miss N.
+
+In January 1941 the Telegraph printed the results of the Junior public examination, which was taken at about fifteen. Nancy had eight subjects. She got a B in English and an A in everything else: French, German, arithmetic, algebra, geometry, bookkeeping, and shorthand and typing.
 
 In the same list, from the same school, is Thea M. Astley. She became one of Australia’s best-known novelists and won the Miles Franklin Award four times. The two girls were born two months apart.
 """
@@ -371,6 +374,9 @@ url = "https://trove.nla.gov.au/newspaper/article/48717358"
 [[source]]
 label = "Children’s festival, Cairns Post, August 1932"
 url = "https://trove.nla.gov.au/newspaper/article/41169159"
+[[source]]
+label = "Sailing south, Cairns Post, 17 February 1937"
+url = "https://trove.nla.gov.au/newspaper/article/41784594"
 [[source]]
 label = "Junior results with the key to subjects, The Telegraph, 20 January 1941"
 url = "https://trove.nla.gov.au/newspaper/article/172722441"
